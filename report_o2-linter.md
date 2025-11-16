@@ -9,7 +9,7 @@
 | `import-std-name` |            5 |
 | `include-iostream` |           115 |
 | `logging` |                    319 |
-| `magic-number` |               7533 |
+| `magic-number` |               7532 |
 | `name/configurable` |          6721 |
 | `name/o2-column` |             2246 |
 | `name/o2-table` |              94 |
@@ -27,7 +27,7 @@
 | `std-prefix` |                 1251 |
 | `two-pi-add-subtract` |        132 |
 | `using-directive` |            143 |
-| total |                      26567 |
+| total |                      26566 |
 
 ## Issues
 
@@ -726,12 +726,6 @@ Common/CCDB/macros/upload_trigger_aliases_run3.C:91: error: Avoid magic numbers 
 Common/CCDB/macros/upload_trigger_aliases_run3.C:93: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Common/CCDB/macros/upload_trigger_aliases_run3.C:95: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Common/CCDB/macros/upload_trigger_aliases_run3.C:110: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `Common/Core/AnalysisCoreLinkDef.h`
-
-```text
-Common/Core/AnalysisCoreLinkDef.h:22: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Common/Core/EventPlaneHelper.cxx`
