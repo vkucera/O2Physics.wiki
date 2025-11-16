@@ -5,7 +5,7 @@
 | category | issues |
 |---|---|
 | `build/c++17` |                    1 |
-| `build/header_guard` |             95 |
+| `build/header_guard` |             87 |
 | `build/include` |                  12 |
 | `build/include_what_you_use` |     348 |
 | `build/storage_class` |            1 |
@@ -23,17 +23,11 @@
 | `whitespace/ending_newline` |      10 |
 | `whitespace/newline` |             16 |
 | `whitespace/parens` |              28 |
-| total |                          991 |
+| total |                          983 |
 
 ## Issues
 
 ### ALICE3
-
-#### `ALICE3/Core/ALICE3CoreLinkDef.h`
-
-```text
-ALICE3/Core/ALICE3CoreLinkDef.h:0:  No #ifndef header guard found, suggested CPP variable is: ALICE3_CORE_ALICE3CORELINKDEF_H_  [build/header_guard] [5]
-```
 
 #### `ALICE3/Core/DelphesO2LutWriter.cxx`
 
@@ -283,22 +277,10 @@ Common/Tools/Multiplicity/multCalibrator.cxx:269:  Do not use variable-length ar
 Common/Tools/Multiplicity/multCalibrator.cxx:270:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
 ```
 
-#### `Common/Tools/Multiplicity/multToolsLinkDef.h`
-
-```text
-Common/Tools/Multiplicity/multToolsLinkDef.h:0:  No #ifndef header guard found, suggested CPP variable is: COMMON_TOOLS_MULTIPLICITY_MULTTOOLSLINKDEF_H_  [build/header_guard] [5]
-```
-
 #### `Common/Tools/timestampModule.h`
 
 ```text
 Common/Tools/timestampModule.h:139:  Using deprecated casting style.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-```
-
-#### `Common/Tools/trackSelectionRequestLinkDef.h`
-
-```text
-Common/Tools/trackSelectionRequestLinkDef.h:0:  No #ifndef header guard found, suggested CPP variable is: COMMON_TOOLS_TRACKSELECTIONREQUESTLINKDEF_H_  [build/header_guard] [5]
 ```
 
 ### DPG
@@ -1231,12 +1213,6 @@ PWGDQ/Core/MixingLibrary.cxx:196:  Add #include <vector> for vector<>  [build/in
 
 ```text
 PWGDQ/Core/MixingLibrary.h:0:  No #ifndef header guard found, suggested CPP variable is: PWGDQ_CORE_MIXINGLIBRARY_H_  [build/header_guard] [5]
-```
-
-#### `PWGDQ/Core/PWGDQCoreLinkDef.h`
-
-```text
-PWGDQ/Core/PWGDQCoreLinkDef.h:0:  No #ifndef header guard found, suggested CPP variable is: PWGDQ_CORE_PWGDQCORELINKDEF_H_  [build/header_guard] [5]
 ```
 
 #### `PWGDQ/Macros/fit_library/CB2Pdf.cxx`
@@ -2198,12 +2174,6 @@ PWGUD/AQC/udQCmidRap.cxx:333:  Add #include <vector> for vector<>  [build/includ
 PWGUD/Core/DGCutparHolder.cxx:137:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
-#### `PWGUD/Core/DGPIDSelectorLinkDef.h`
-
-```text
-PWGUD/Core/DGPIDSelectorLinkDef.h:0:  No #ifndef header guard found, suggested CPP variable is: PWGUD_CORE_DGPIDSELECTORLINKDEF_H_  [build/header_guard] [5]
-```
-
 #### `PWGUD/Core/SGCutParHolder.cxx`
 
 ```text
@@ -2223,18 +2193,6 @@ PWGUD/Core/UDFSParser.cxx:162:  Add #include <vector> for vector<>  [build/inclu
 PWGUD/Core/UDGoodRunSelector.cxx:72:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 PWGUD/Core/UDGoodRunSelector.cxx:120:  Add #include <string> for string  [build/include_what_you_use] [4]
 PWGUD/Core/UDGoodRunSelector.cxx:178:  Add #include <cstdio> for fclose  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Core/UDGoodRunSelectorLinkDef.h`
-
-```text
-PWGUD/Core/UDGoodRunSelectorLinkDef.h:0:  No #ifndef header guard found, suggested CPP variable is: PWGUD_CORE_UDGOODRUNSELECTORLINKDEF_H_  [build/header_guard] [5]
-```
-
-#### `PWGUD/Core/UPCCutparHolderLinkDef.h`
-
-```text
-PWGUD/Core/UPCCutparHolderLinkDef.h:0:  No #ifndef header guard found, suggested CPP variable is: PWGUD_CORE_UPCCUTPARHOLDERLINKDEF_H_  [build/header_guard] [5]
 ```
 
 #### `PWGUD/DataModel/McPIDTable.h`
@@ -2566,12 +2524,6 @@ Tutorials/include/configurableCut.h:12:  #ifndef header guard has wrong style, p
 Tutorials/include/configurableCut.h:66:  #endif line should be "#endif  // TUTORIALS_INCLUDE_CONFIGURABLECUT_H_"  [build/header_guard] [5]
 Tutorials/include/configurableCut.h:58:  Add #include <string> for string  [build/include_what_you_use] [4]
 Tutorials/include/configurableCut.h:58:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `Tutorials/src/ConfigurableCutLinkDef.h`
-
-```text
-Tutorials/src/ConfigurableCutLinkDef.h:0:  No #ifndef header guard found, suggested CPP variable is: TUTORIALS_SRC_CONFIGURABLECUTLINKDEF_H_  [build/header_guard] [5]
 ```
 
 #### `Tutorials/src/associatedExample.cxx`
