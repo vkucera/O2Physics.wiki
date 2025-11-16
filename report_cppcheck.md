@@ -9,7 +9,7 @@
 | `resourceLeak` |          7 |
 | `uninitStructMember` |    4 |
 | `uninitvar` |             1 |
-| total |                 78 |
+| total |                   78 |
 
 ## Issues
 

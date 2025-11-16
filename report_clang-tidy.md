@@ -6,16 +6,16 @@
 |---|---|
 | `clang-analyzer-core.CallAndMessage` |                  5 |
 | `clang-analyzer-core.DivideZero` |                      1 |
-| `clang-analyzer-core.StackAddressEscape` |              9 |
+| `clang-analyzer-core.StackAddressEscape` |              5 |
 | `clang-analyzer-core.uninitialized.Assign` |            4 |
 | `clang-analyzer-cplusplus.NewDeleteLeaks` |             11 |
 | `clang-analyzer-deadcode.DeadStores` |                  85 |
 | `clang-analyzer-optin.core.EnumCastOutOfRange` |        1 |
-| `clang-analyzer-optin.cplusplus.UninitializedObject` |  3 |
+| `clang-analyzer-optin.cplusplus.UninitializedObject` |  1 |
 | `clang-analyzer-optin.cplusplus.VirtualCall` |          5 |
 | `clang-analyzer-security.FloatLoopCounter` |            16 |
-| `clang-diagnostic-absolute-value` |                     160 |
-| `clang-diagnostic-error` |                              560 |
+| `clang-diagnostic-absolute-value` |                     151 |
+| `clang-diagnostic-error` |                              509 |
 | `clang-diagnostic-format` |                             2 |
 | `clang-diagnostic-reorder-ctor` |                       2 |
 | `clang-diagnostic-sign-compare` |                       15 |
@@ -23,7 +23,7 @@
 | `clang-diagnostic-unused-parameter` |                   2 |
 | `clang-diagnostic-unused-variable` |                    9 |
 | `clang-diagnostic-vla-cxx-extension` |                  58 |
-| total |                                               949 |
+| total |                                                 883 |
 
 ## Issues
 
@@ -559,16 +559,6 @@ PWGCF/FemtoUniverse/Core/FemtoUniverseSHContainer.h:117:128: error: use of undec
 PWGCF/FemtoUniverse/Core/FemtoUniverseSHContainer.h:123:81: error: use of undeclared identifier 'kTH3D'; did you mean 'framework::kTH3D'? [clang-diagnostic-error]
 PWGCF/FemtoUniverse/Core/FemtoUniverseSHContainer.h:126:81: error: use of undeclared identifier 'kTH3D'; did you mean 'framework::kTH3D'? [clang-diagnostic-error]
 PWGCF/FemtoUniverse/Core/FemtoUniverseSHContainer.h:260:3: error: unknown type name 'HistogramRegistry'; did you mean 'framework::HistogramRegistry'? [clang-diagnostic-error]
-PWGCF/FemtoUniverse/Core/FemtoUniverseSHContainer.h:70:13: error: unknown type name 'HistogramRegistry'; did you mean 'framework::HistogramRegistry'? [clang-diagnostic-error]
-PWGCF/FemtoUniverse/Core/FemtoUniverseSHContainer.h:102:118: error: no member named 'femtouniverse_mc_particle' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGCF/FemtoUniverse/Core/FemtoUniverseSHContainer.h:102:165: error: no member named 'femtouniverse_mc_particle' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGCF/FemtoUniverse/Core/FemtoUniverseSHContainer.h:113:128: error: use of undeclared identifier 'kTH1D'; did you mean 'framework::kTH1D'? [clang-diagnostic-error]
-PWGCF/FemtoUniverse/Core/FemtoUniverseSHContainer.h:114:128: error: use of undeclared identifier 'kTH1D'; did you mean 'framework::kTH1D'? [clang-diagnostic-error]
-PWGCF/FemtoUniverse/Core/FemtoUniverseSHContainer.h:116:128: error: use of undeclared identifier 'kTH1D'; did you mean 'framework::kTH1D'? [clang-diagnostic-error]
-PWGCF/FemtoUniverse/Core/FemtoUniverseSHContainer.h:117:128: error: use of undeclared identifier 'kTH1D'; did you mean 'framework::kTH1D'? [clang-diagnostic-error]
-PWGCF/FemtoUniverse/Core/FemtoUniverseSHContainer.h:123:81: error: use of undeclared identifier 'kTH3D'; did you mean 'framework::kTH3D'? [clang-diagnostic-error]
-PWGCF/FemtoUniverse/Core/FemtoUniverseSHContainer.h:126:81: error: use of undeclared identifier 'kTH3D'; did you mean 'framework::kTH3D'? [clang-diagnostic-error]
-PWGCF/FemtoUniverse/Core/FemtoUniverseSHContainer.h:260:3: error: unknown type name 'HistogramRegistry'; did you mean 'framework::HistogramRegistry'? [clang-diagnostic-error]
 ```
 
 #### `PWGCF/FemtoUniverse/Core/FemtoUniverseSoftPionRemoval.h`
@@ -583,8 +573,6 @@ PWGCF/FemtoUniverse/Core/FemtoUniverseSoftPionRemoval.h:115:3: error: unknown ty
 #### `PWGCF/FemtoUniverse/Core/FemtoUniverseSpherHarMath.h`
 
 ```text
-PWGCF/FemtoUniverse/Core/FemtoUniverseSpherHarMath.h:39:48: error: no member named 'constants' in namespace 'o2' [clang-diagnostic-error]
-PWGCF/FemtoUniverse/Core/FemtoUniverseSpherHarMath.h:39:48: error: no member named 'constants' in namespace 'o2' [clang-diagnostic-error]
 PWGCF/FemtoUniverse/Core/FemtoUniverseSpherHarMath.h:39:48: error: no member named 'constants' in namespace 'o2' [clang-diagnostic-error]
 ```
 
@@ -617,12 +605,6 @@ PWGCF/FemtoWorld/Core/FemtoWorldDetaDphiStar.h:203:14: error: use of undeclared 
 PWGCF/FemtoWorld/Core/FemtoWorldObjectSelection.h:45:22: error: no member named 'femtoworldparticle' in namespace 'o2::aod' [clang-diagnostic-error]
 PWGCF/FemtoWorld/Core/FemtoWorldObjectSelection.h:49:64: error: no member named 'femtoworldparticle' in namespace 'o2::aod' [clang-diagnostic-error]
 PWGCF/FemtoWorld/Core/FemtoWorldObjectSelection.h:50:60: error: no member named 'femtoworldparticle' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGCF/FemtoWorld/Core/FemtoWorldObjectSelection.h:45:22: error: no member named 'femtoworldparticle' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGCF/FemtoWorld/Core/FemtoWorldObjectSelection.h:49:64: error: no member named 'femtoworldparticle' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGCF/FemtoWorld/Core/FemtoWorldObjectSelection.h:50:60: error: no member named 'femtoworldparticle' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGCF/FemtoWorld/Core/FemtoWorldObjectSelection.h:45:22: error: no member named 'femtoworldparticle' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGCF/FemtoWorld/Core/FemtoWorldObjectSelection.h:49:64: error: no member named 'femtoworldparticle' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGCF/FemtoWorld/Core/FemtoWorldObjectSelection.h:50:60: error: no member named 'femtoworldparticle' in namespace 'o2::aod' [clang-diagnostic-error]
 ```
 
 #### `PWGCF/FemtoWorld/Core/FemtoWorldPhiSelection.h`
@@ -634,16 +616,6 @@ PWGCF/FemtoWorld/Core/FemtoWorldPhiSelection.h:546:7: warning: using integer abs
 #### `PWGCF/FemtoWorld/Core/FemtoWorldSelection.h`
 
 ```text
-PWGCF/FemtoWorld/Core/FemtoWorldSelection.h:80:17: error: use of undeclared identifier 'std' [clang-diagnostic-error]
-PWGCF/FemtoWorld/Core/FemtoWorldSelection.h:85:17: error: use of undeclared identifier 'std' [clang-diagnostic-error]
-PWGCF/FemtoWorld/Core/FemtoWorldSelection.h:89:17: error: use of undeclared identifier 'std' [clang-diagnostic-error]
-PWGCF/FemtoWorld/Core/FemtoWorldSelection.h:89:50: error: use of undeclared identifier 'std' [clang-diagnostic-error]
-PWGCF/FemtoWorld/Core/FemtoWorldSelection.h:101:73: error: unknown type name 'size_t' [clang-diagnostic-error]
-PWGCF/FemtoWorld/Core/FemtoWorldSelection.h:80:17: error: use of undeclared identifier 'std' [clang-diagnostic-error]
-PWGCF/FemtoWorld/Core/FemtoWorldSelection.h:85:17: error: use of undeclared identifier 'std' [clang-diagnostic-error]
-PWGCF/FemtoWorld/Core/FemtoWorldSelection.h:89:17: error: use of undeclared identifier 'std' [clang-diagnostic-error]
-PWGCF/FemtoWorld/Core/FemtoWorldSelection.h:89:50: error: use of undeclared identifier 'std' [clang-diagnostic-error]
-PWGCF/FemtoWorld/Core/FemtoWorldSelection.h:101:73: error: unknown type name 'size_t' [clang-diagnostic-error]
 PWGCF/FemtoWorld/Core/FemtoWorldSelection.h:80:17: error: use of undeclared identifier 'std' [clang-diagnostic-error]
 PWGCF/FemtoWorld/Core/FemtoWorldSelection.h:85:17: error: use of undeclared identifier 'std' [clang-diagnostic-error]
 PWGCF/FemtoWorld/Core/FemtoWorldSelection.h:89:17: error: use of undeclared identifier 'std' [clang-diagnostic-error]
@@ -672,8 +644,6 @@ PWGCF/FemtoWorld/Core/FemtoWorldUtils.h:50:14: warning: The value '3' provided t
 PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:449:28: error: use of undeclared identifier 'TDatabasePDG' [clang-diagnostic-error]
 PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:489:13: error: no member named 'checkSelectionSetBit' in 'o2::analysis::femtoWorld::FemtoWorldSelection<float, o2::analysis::femtoWorld::femtoWorldV0Selection::V0Sel>' [clang-diagnostic-error]
 PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:513:11: error: no member named 'checkSelectionSetBit' in 'o2::analysis::femtoWorld::FemtoWorldSelection<float, o2::analysis::femtoWorld::femtoWorldV0Selection::V0Sel>' [clang-diagnostic-error]
-PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:383:9: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:449:28: error: use of undeclared identifier 'TDatabasePDG' [clang-diagnostic-error]
 PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:383:9: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
 PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:452:21: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
 ```
@@ -883,7 +853,6 @@ PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:378:17: w
 
 ```text
 PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:137:31: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:137:31: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
 ```
 
 #### `PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx`
@@ -896,7 +865,6 @@ PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:311:17: war
 #### `PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h`
 
 ```text
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:546:29: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:546:29: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
 ```
 
@@ -954,7 +922,6 @@ PWGDQ/Core/HistogramsLibrary.cxx:2299:105: warning: Potential leak of memory poi
 ```text
 PWGDQ/Core/VarManager.h:2098:11: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
 PWGDQ/Core/VarManager.h:2098:32: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGDQ/Core/VarManager.h:2098:11: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
 ```
 
 #### `PWGDQ/Macros/dqFlowAccWeights.C`
@@ -1119,8 +1086,6 @@ PWGEM/PhotonMeson/Tasks/MaterialBudget.cxx:1280:7: warning: Value stored to 'isF
 #### `PWGEM/PhotonMeson/Utils/HNMUtilities.h`
 
 ```text
-PWGEM/PhotonMeson/Utils/HNMUtilities.h:72:5: warning: 1 uninitialized field at the end of the constructor call [clang-analyzer-optin.cplusplus.UninitializedObject]
-PWGEM/PhotonMeson/Utils/HNMUtilities.h:72:5: warning: 1 uninitialized field at the end of the constructor call [clang-analyzer-optin.cplusplus.UninitializedObject]
 PWGEM/PhotonMeson/Utils/HNMUtilities.h:72:5: warning: 1 uninitialized field at the end of the constructor call [clang-analyzer-optin.cplusplus.UninitializedObject]
 ```
 
@@ -1485,9 +1450,6 @@ PWGLF/Tasks/Strangeness/vzero_cascade_absorption.cxx:441:11: warning: using inte
 
 ```text
 PWGLF/Utils/inelGt.h:118:11: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGLF/Utils/inelGt.h:118:11: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGLF/Utils/inelGt.h:118:11: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGLF/Utils/inelGt.h:118:11: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
 ```
 
 #### `PWGLF/Utils/mcParticle.h`
@@ -1543,7 +1505,6 @@ PWGLF/Utils/strangenessMasks.h:154:1: error: use of undeclared identifier 'std' 
 #### `PWGLF/Utils/v0SelectionBits.h`
 
 ```text
-PWGLF/Utils/v0SelectionBits.h:18:18: error: unknown type name 'uint64_t' [clang-diagnostic-error]
 PWGLF/Utils/v0SelectionBits.h:18:18: error: unknown type name 'uint64_t' [clang-diagnostic-error]
 ```
 
@@ -1663,23 +1624,17 @@ PWGUD/Core/DGPIDSelector.cxx:515:44: warning: Division by zero [clang-analyzer-c
 
 ```text
 PWGUD/Core/DGPIDSelector.h:345:26: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGUD/Core/DGPIDSelector.h:345:26: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
 PWGUD/Core/DGPIDSelector.h:345:70: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
 PWGUD/Core/DGPIDSelector.h:348:25: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
 PWGUD/Core/DGPIDSelector.h:348:67: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGUD/Core/DGPIDSelector.h:345:26: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
 ```
 
 #### `PWGUD/Core/SGSelector.h`
 
 ```text
 PWGUD/Core/SGSelector.h:128:5: warning: Address of stack memory associated with local variable 'newbc' is still referred to by the stack variable 'sgSelectionResult' upon returning to the caller.  This will be a dangling reference [clang-analyzer-core.StackAddressEscape]
-PWGUD/Core/SGSelector.h:128:5: warning: Address of stack memory associated with local variable 'newbc' is still referred to by the stack variable 'sgSelectionResult' upon returning to the caller.  This will be a dangling reference [clang-analyzer-core.StackAddressEscape]
-PWGUD/Core/SGSelector.h:128:5: warning: Address of stack memory associated with local variable 'newbc' is still referred to by the stack variable 'sgSelectionResult' upon returning to the caller.  This will be a dangling reference [clang-analyzer-core.StackAddressEscape]
 PWGUD/Core/SGSelector.h:128:5: warning: Address of stack memory associated with local variable 'newbc' is still referred to by the stack variable 'isSGEvent' upon returning to the caller.  This will be a dangling reference [clang-analyzer-core.StackAddressEscape]
-PWGUD/Core/SGSelector.h:128:5: warning: Address of stack memory associated with local variable 'newbc' is still referred to by the stack variable 'sgSelectionResult' upon returning to the caller.  This will be a dangling reference [clang-analyzer-core.StackAddressEscape]
 PWGUD/Core/SGSelector.h:128:5: warning: Address of stack memory associated with local variable 'newbc' is still referred to by the stack variable 'selectorResult' upon returning to the caller.  This will be a dangling reference [clang-analyzer-core.StackAddressEscape]
-PWGUD/Core/SGSelector.h:128:5: warning: Address of stack memory associated with local variable 'newbc' is still referred to by the stack variable 'isSGEvent' upon returning to the caller.  This will be a dangling reference [clang-analyzer-core.StackAddressEscape]
 ```
 
 #### `PWGUD/Core/UPCJpsiCentralBarrelCorrHelper.h`
@@ -1814,8 +1769,6 @@ PWGUD/Tasks/upcPhotonuclearAnalysisJMG.cxx:678:26: warning: Although the value s
 
 ```text
 Tools/KFparticle/KFUtilities.h:35:10: error: 'KFPTrack.h' file not found [clang-diagnostic-error]
-Tools/KFparticle/KFUtilities.h:35:10: error: 'KFPTrack.h' file not found [clang-diagnostic-error]
-Tools/KFparticle/KFUtilities.h:35:10: error: 'KFPTrack.h' file not found [clang-diagnostic-error]
 ```
 
 #### `Tools/KFparticle/qaKFParticle.cxx`
@@ -1851,25 +1804,6 @@ Tools/KFparticle/qaKFParticleLc.cxx:407:15: warning: using integer absolute valu
 #### `Tools/ML/model.h`
 
 ```text
-Tools/ML/model.h:25:10: error: 'onnxruntime_cxx_api.h' file not found [clang-diagnostic-error]
-Tools/ML/model.h:25:10: error: 'onnxruntime_cxx_api.h' file not found [clang-diagnostic-error]
-Tools/ML/model.h:25:10: error: 'onnxruntime_cxx_api.h' file not found [clang-diagnostic-error]
-Tools/ML/model.h:25:10: error: 'onnxruntime_cxx_api.h' file not found [clang-diagnostic-error]
-Tools/ML/model.h:25:10: error: 'onnxruntime_cxx_api.h' file not found [clang-diagnostic-error]
-Tools/ML/model.h:25:10: error: 'onnxruntime_cxx_api.h' file not found [clang-diagnostic-error]
-Tools/ML/model.h:25:10: error: 'onnxruntime_cxx_api.h' file not found [clang-diagnostic-error]
-Tools/ML/model.h:25:10: error: 'onnxruntime_cxx_api.h' file not found [clang-diagnostic-error]
-Tools/ML/model.h:25:10: error: 'onnxruntime_cxx_api.h' file not found [clang-diagnostic-error]
-Tools/ML/model.h:25:10: error: 'onnxruntime_cxx_api.h' file not found [clang-diagnostic-error]
-Tools/ML/model.h:25:10: error: 'onnxruntime_cxx_api.h' file not found [clang-diagnostic-error]
-Tools/ML/model.h:25:10: error: 'onnxruntime_cxx_api.h' file not found [clang-diagnostic-error]
-Tools/ML/model.h:25:10: error: 'onnxruntime_cxx_api.h' file not found [clang-diagnostic-error]
-Tools/ML/model.h:25:10: error: 'onnxruntime_cxx_api.h' file not found [clang-diagnostic-error]
-Tools/ML/model.h:25:10: error: 'onnxruntime_cxx_api.h' file not found [clang-diagnostic-error]
-Tools/ML/model.h:25:10: error: 'onnxruntime_cxx_api.h' file not found [clang-diagnostic-error]
-Tools/ML/model.h:25:10: error: 'onnxruntime_cxx_api.h' file not found [clang-diagnostic-error]
-Tools/ML/model.h:25:10: error: 'onnxruntime_cxx_api.h' file not found [clang-diagnostic-error]
-Tools/ML/model.h:25:10: error: 'onnxruntime_cxx_api.h' file not found [clang-diagnostic-error]
 Tools/ML/model.h:25:10: error: 'onnxruntime_cxx_api.h' file not found [clang-diagnostic-error]
 ```
 

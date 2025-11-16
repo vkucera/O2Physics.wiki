@@ -9,7 +9,7 @@
 | `build/include` |                  12 |
 | `build/include_what_you_use` |     348 |
 | `build/storage_class` |            1 |
-| `readability/alt_tokens` |         105 |
+| `readability/alt_tokens` |         90 |
 | `readability/braces` |             34 |
 | `readability/casting` |            224 |
 | `readability/inheritance` |        41 |
@@ -23,7 +23,7 @@
 | `whitespace/ending_newline` |      10 |
 | `whitespace/newline` |             16 |
 | `whitespace/parens` |              28 |
-| total |                          983 |
+| total |                            968 |
 
 ## Issues
 
@@ -647,9 +647,6 @@ PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:82:  You don't need a ; after a } 
 PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:336:  Extra space before ( in function call  [whitespace/parens] [4]
 PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:336:  Use operator || instead of or  [readability/alt_tokens] [2]
 PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:336:  Use operator && instead of and  [readability/alt_tokens] [2]
-PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:336:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:383:  Use operator && instead of and  [readability/alt_tokens] [2]
-PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:383:  Use operator && instead of and  [readability/alt_tokens] [2]
 PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:383:  Use operator && instead of and  [readability/alt_tokens] [2]
 PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:409:  Use operator && instead of and  [readability/alt_tokens] [2]
 PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:468:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
@@ -847,10 +844,8 @@ PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:68:  Use 
 PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:296:  Extra space before ( in function call  [whitespace/parens] [4]
 PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:296:  Use operator ! instead of not  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:296:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:296:  Use operator || instead of or  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:319:  Extra space before ( in function call  [whitespace/parens] [4]
 PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:319:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:319:  Use operator || instead of or  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:319:  Use operator || instead of or  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:458:  If statement had no body and no else clause  [whitespace/empty_if_body] [4]
 PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:340:  Add #include <set> for set<>  [build/include_what_you_use] [4]
@@ -865,7 +860,6 @@ PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:11:  #ifnde
 PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:268:  #endif line should be "#endif  // PWGCF_TWOPARTICLECORRELATIONS_CORE_EVENTSELECTIONFILTERANDANALYSIS_H_"  [build/header_guard] [5]
 PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:107:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:137:  Use operator && instead of and  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:137:  Use operator && instead of and  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:227:  If statement had no body and no else clause  [whitespace/empty_if_body] [4]
 PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:58:  Add #include <string> for string  [build/include_what_you_use] [4]
 PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:247:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
@@ -878,14 +872,11 @@ PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:70:  Use op
 PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:229:  Extra space before ( in function call  [whitespace/parens] [4]
 PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:229:  Use operator ! instead of not  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:229:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:229:  Use operator || instead of or  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:251:  Extra space before ( in function call  [whitespace/parens] [4]
 PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:251:  Use operator ! instead of not  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:251:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:251:  Use operator || instead of or  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:275:  Extra space before ( in function call  [whitespace/parens] [4]
 PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:275:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:275:  Use operator || instead of or  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:275:  Use operator || instead of or  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:256:  Add #include <set> for set<>  [build/include_what_you_use] [4]
 PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:273:  Add #include <string> for string  [build/include_what_you_use] [4]
@@ -953,18 +944,14 @@ PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:671:  Using depr
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:706:  Extra space before ( in function call  [whitespace/parens] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:706:  Use operator ! instead of not  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:706:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:706:  Use operator || instead of or  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:748:  Extra space before ( in function call  [whitespace/parens] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:748:  Use operator && instead of and  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:830:  Extra space before ( in function call  [whitespace/parens] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:830:  Use operator ! instead of not  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:830:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:830:  Use operator || instead of or  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:848:  Use operator ! instead of not  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:848:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:848:  Use operator || instead of or  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:957:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:957:  Use operator || instead of or  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:957:  Use operator || instead of or  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:1016:  Use operator ! instead of not  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:1016:  Use operator && instead of and  [readability/alt_tokens] [2]
@@ -1082,10 +1069,8 @@ PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:219:  Usi
 PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:281:  Extra space before ( in function call  [whitespace/parens] [4]
 PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:281:  Use operator ! instead of not  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:281:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:281:  Use operator || instead of or  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:326:  Extra space before ( in function call  [whitespace/parens] [4]
 PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:326:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:326:  Use operator || instead of or  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:326:  Use operator || instead of or  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:345:  Using C-style cast.  Use reinterpret_cast<TrackSelectionBrick*>(...) instead  [readability/casting] [4]
 PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:350:  Using C-style cast.  Use reinterpret_cast<TrackSelectionBrick*>(...) instead  [readability/casting] [4]

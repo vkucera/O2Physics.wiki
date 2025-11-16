@@ -27,7 +27,7 @@
 | `std-prefix` |                 1251 |
 | `two-pi-add-subtract` |        132 |
 | `using-directive` |            143 |
-| total |                      26566 |
+| total |                        26566 |
 
 ## Issues
 
