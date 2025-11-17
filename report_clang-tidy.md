@@ -9,13 +9,13 @@
 | `clang-analyzer-core.StackAddressEscape` |              5 |
 | `clang-analyzer-core.uninitialized.Assign` |            4 |
 | `clang-analyzer-cplusplus.NewDeleteLeaks` |             11 |
-| `clang-analyzer-deadcode.DeadStores` |                  85 |
+| `clang-analyzer-deadcode.DeadStores` |                  86 |
 | `clang-analyzer-optin.core.EnumCastOutOfRange` |        1 |
 | `clang-analyzer-optin.cplusplus.UninitializedObject` |  1 |
 | `clang-analyzer-optin.cplusplus.VirtualCall` |          5 |
 | `clang-analyzer-security.FloatLoopCounter` |            16 |
 | `clang-diagnostic-absolute-value` |                     151 |
-| `clang-diagnostic-error` |                              509 |
+| `clang-diagnostic-error` |                              510 |
 | `clang-diagnostic-format` |                             2 |
 | `clang-diagnostic-reorder-ctor` |                       2 |
 | `clang-diagnostic-sign-compare` |                       15 |
@@ -23,7 +23,7 @@
 | `clang-diagnostic-unused-parameter` |                   2 |
 | `clang-diagnostic-unused-variable` |                    9 |
 | `clang-diagnostic-vla-cxx-extension` |                  58 |
-| total |                                                 883 |
+| total |                                                 885 |
 
 ## Issues
 
@@ -267,7 +267,7 @@ Common/Tools/PID/handleParamBase.h:57:10: warning: Potential leak of memory poin
 #### `Common/Tools/TrackTuner.h`
 
 ```text
-Common/Tools/TrackTuner.h:591:50: warning: Called C++ object pointer is null [clang-analyzer-core.CallAndMessage]
+Common/Tools/TrackTuner.h:611:50: warning: Called C++ object pointer is null [clang-analyzer-core.CallAndMessage]
 ```
 
 #### `Common/Tools/aodDataModelGraph.cxx`
@@ -448,13 +448,14 @@ PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:1017:44: warning: using 
 #### `PWGCF/Femto3D/TableProducer/Converters/singleTrackSelectorConverter.cxx`
 
 ```text
-PWGCF/Femto3D/TableProducer/Converters/singleTrackSelectorConverter.cxx:17:10: error: 'PWGCF/Femto3D/DataModel/singletrackselector.h' file not found [clang-diagnostic-error]
+PWGCF/Femto3D/TableProducer/Converters/singleTrackSelectorConverter.cxx:29:21: error: no member named 'SingleTrackSels_v1' in namespace 'o2::aod' [clang-diagnostic-error]
+PWGCF/Femto3D/TableProducer/Converters/singleTrackSelectorConverter.cxx:33:25: error: no type named 'SingleTrackSels_v0' in namespace 'o2::aod' [clang-diagnostic-error]
 ```
 
 #### `PWGCF/Femto3D/TableProducer/Converters/singleTrackSelectorConverterV1.cxx`
 
 ```text
-PWGCF/Femto3D/TableProducer/Converters/singleTrackSelectorConverterV1.cxx:17:10: error: 'PWGCF/Femto3D/DataModel/singletrackselector.h' file not found [clang-diagnostic-error]
+PWGCF/Femto3D/TableProducer/Converters/singleTrackSelectorConverterV1.cxx:33:25: error: no type named 'SingleTrackSels_v1' in namespace 'o2::aod' [clang-diagnostic-error]
 ```
 
 #### `PWGCF/Femto3D/Tasks/PIDoptimization.cxx`
@@ -1282,6 +1283,12 @@ PWGLF/TableProducer/Nuspex/pidTOFGeneric.cxx:247:11: warning: Value stored to 'w
 
 ```text
 PWGLF/TableProducer/Strangeness/Converters/stradautracksconverter.cxx:56:7: error: no matching function for call to object of type 'Produces<aod::DauTrackTOFPIDs>' (aka 'Produces<Table<Hash<"DauTrackTOFPIDs_001"_h>, Hash<"DAUTRACKTOFPID/1"_h>, o2::aod::Hash<"AOD"_h>>>') [clang-diagnostic-error]
+```
+
+#### `PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx`
+
+```text
+PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:1046:13: warning: Value stored to 'pid' is never read [clang-analyzer-deadcode.DeadStores]
 ```
 
 #### `PWGLF/Tasks/Nuspex/AntimatterAbsorptionHMPID.cxx`
