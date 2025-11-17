@@ -36,7 +36,7 @@
   - Throw a fatal for critical problems that make further running of the code impossible or useless.
 - Write code with a collaborative spirit.
   - Factor out common utilities and make them available to others.
-  - Follow [existing O2 conventions](https://github.com/AliceO2Group/CodingGuidelines).
+  - Follow the [existing O2 conventions](https://github.com/AliceO2Group/CodingGuidelines).
   - Use meaningful names.
   - Document your code.
   - O2Physics is a repository of the ALICE collaboration code, not a collection of personal analysis tasks, macros, and scripts.
@@ -81,7 +81,7 @@
 #### Little known facts
 
 - Metadata reading requires the input to be provided via the command line option `--aod-file`. (The `aod-file-parent` key in the JSON cannot be used instead.)
-- Table decription is truncated to 15 characters if longer. (That is the description used for output.)
+- Table description is truncated to 15 characters if longer. (That is the description used for output.)
 - `[CRITICAL]` and `[ERROR]` log messages do not trigger non-zero exit code. Only `[FATAL]` messages do.
 - If you want a non-zero exit code on errors, use `--min-failure-level error`.
 - AliHyperloop does not check for errors or warnings in the log.
@@ -102,7 +102,7 @@ That includes the following steps.
 
 #### Follow the recompilation instructions properly
 
-The *only* official instructions on installation and recompilation of O2Physics are [here](https://aliceo2group.github.io/analysis-framework/docs/gettingstarted/installing.html).
+The *only* official instructions on installation and recompilation of O2Physics are in the [official documentation](https://aliceo2group.github.io/analysis-framework/docs/gettingstarted/installing.html).
 Follow them properly!
 
 There are two kinds of environments to use with O2Physics (and other packages built by `aliBuild`) which are not interchangeable.
@@ -149,7 +149,7 @@ If you do, the recompilation will probably fail with: `/lib/x86_64-linux-gnu/lib
 - Convert a PR to draft if not ready to merge (work in progress, required checks fail, pending requested changes, requires another pending PR). You will avoid unnecessary (re)compilations which would slow down merging of other PRs in the queue.
 - Do not mark someone else's comment as resolved. (It's up to them to assess whether their comment has been addressed, which is hard to do when the comment is collapsed.)
 
-#### For codeowners (approvers)
+#### For code owners (approvers)
 
 - Make sure you understand which part of the repository you are supposed to review.
   - If not sure, ask the convener of the group and check that your assignment in [`CODEOWNERS`](https://github.com/AliceO2Group/O2Physics/blob/master/CODEOWNERS) is correct.
