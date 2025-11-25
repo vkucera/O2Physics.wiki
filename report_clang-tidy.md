@@ -4,26 +4,25 @@
 
 | category | issues |
 |---|---|
-| `clang-analyzer-core.CallAndMessage` |                  5 |
-| `clang-analyzer-core.DivideZero` |                      1 |
-| `clang-analyzer-core.StackAddressEscape` |              5 |
-| `clang-analyzer-core.uninitialized.Assign` |            4 |
-| `clang-analyzer-cplusplus.NewDeleteLeaks` |             11 |
-| `clang-analyzer-deadcode.DeadStores` |                  86 |
-| `clang-analyzer-optin.core.EnumCastOutOfRange` |        1 |
-| `clang-analyzer-optin.cplusplus.UninitializedObject` |  1 |
-| `clang-analyzer-optin.cplusplus.VirtualCall` |          5 |
-| `clang-analyzer-security.FloatLoopCounter` |            16 |
-| `clang-diagnostic-absolute-value` |                     151 |
-| `clang-diagnostic-error` |                              510 |
-| `clang-diagnostic-format` |                             2 |
-| `clang-diagnostic-reorder-ctor` |                       2 |
-| `clang-diagnostic-sign-compare` |                       15 |
-| `clang-diagnostic-unneeded-internal-declaration` |      1 |
-| `clang-diagnostic-unused-parameter` |                   2 |
-| `clang-diagnostic-unused-variable` |                    9 |
-| `clang-diagnostic-vla-cxx-extension` |                  58 |
-| total |                                                 885 |
+| `clang-analyzer-core.CallAndMessage` |              5 |
+| `clang-analyzer-core.DivideZero` |                  1 |
+| `clang-analyzer-core.StackAddressEscape` |          5 |
+| `clang-analyzer-core.uninitialized.Assign` |        4 |
+| `clang-analyzer-cplusplus.NewDeleteLeaks` |         11 |
+| `clang-analyzer-deadcode.DeadStores` |              86 |
+| `clang-analyzer-optin.core.EnumCastOutOfRange` |    1 |
+| `clang-analyzer-optin.cplusplus.VirtualCall` |      5 |
+| `clang-analyzer-security.FloatLoopCounter` |        18 |
+| `clang-diagnostic-absolute-value` |                 138 |
+| `clang-diagnostic-error` |                          502 |
+| `clang-diagnostic-format` |                         2 |
+| `clang-diagnostic-reorder-ctor` |                   2 |
+| `clang-diagnostic-sign-compare` |                   15 |
+| `clang-diagnostic-unneeded-internal-declaration` |  1 |
+| `clang-diagnostic-unused-parameter` |               2 |
+| `clang-diagnostic-unused-variable` |                9 |
+| `clang-diagnostic-vla-cxx-extension` |              58 |
+| total |                                             865 |
 
 ## Issues
 
@@ -38,13 +37,13 @@ ALICE3/Core/TOFResoALICE3.h:38:21: warning: using integer absolute value functio
 #### `ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx`
 
 ```text
-ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:265:7: warning: Value stored to 'length' is never read [clang-analyzer-deadcode.DeadStores]
+ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:434:7: warning: Value stored to 'length' is never read [clang-analyzer-deadcode.DeadStores]
 ```
 
 #### `ALICE3/TableProducer/OTF/onTheFlyTracker.cxx`
 
 ```text
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:786:13: warning: Value stored to 'nCand' is never read [clang-analyzer-deadcode.DeadStores]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:962:13: warning: Value stored to 'nCand' is never read [clang-analyzer-deadcode.DeadStores]
 ```
 
 #### `ALICE3/TableProducer/OTF/onTheFlyTrackerPid.cxx`
@@ -840,7 +839,7 @@ PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:62:39: error: use of
 #### `PWGCF/MultiparticleCorrelations/Tasks/threeParticleCorrelations.cxx`
 
 ```text
-PWGCF/MultiparticleCorrelations/Tasks/threeParticleCorrelations.cxx:1249:7: warning: Variable 'r' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
+PWGCF/MultiparticleCorrelations/Tasks/threeParticleCorrelations.cxx:1229:7: warning: Variable 'r' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
 ```
 
 #### `PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx`
@@ -884,7 +883,8 @@ PWGCF/TwoParticleCorrelations/Tasks/corrSparse.cxx:280:13: warning: Variable 'ra
 #### `PWGCF/TwoParticleCorrelations/Tasks/diHadronCor.cxx`
 
 ```text
-PWGCF/TwoParticleCorrelations/Tasks/diHadronCor.cxx:560:13: warning: Variable 'rad' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
+PWGCF/TwoParticleCorrelations/Tasks/diHadronCor.cxx:569:13: warning: Variable 'rad' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
+PWGCF/TwoParticleCorrelations/Tasks/diHadronCor.cxx:672:13: warning: Variable 'rad' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
 ```
 
 #### `PWGCF/TwoParticleCorrelations/Tasks/longRangeDihadronCor.cxx`
@@ -897,8 +897,8 @@ PWGCF/TwoParticleCorrelations/Tasks/longRangeDihadronCor.cxx:262:29: warning: As
 #### `PWGCF/TwoParticleCorrelations/Tasks/pidDiHadron.cxx`
 
 ```text
-PWGCF/TwoParticleCorrelations/Tasks/pidDiHadron.cxx:750:13: warning: Variable 'rad' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
-PWGCF/TwoParticleCorrelations/Tasks/pidDiHadron.cxx:852:13: warning: Variable 'rad' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
+PWGCF/TwoParticleCorrelations/Tasks/pidDiHadron.cxx:878:13: warning: Variable 'rad' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
+PWGCF/TwoParticleCorrelations/Tasks/pidDiHadron.cxx:980:13: warning: Variable 'rad' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
 ```
 
 ### PWGDQ
@@ -915,14 +915,14 @@ PWGDQ/Core/DQMlResponse.h:135:38: error: use of undeclared identifier 'VarManage
 #### `PWGDQ/Core/HistogramsLibrary.cxx`
 
 ```text
-PWGDQ/Core/HistogramsLibrary.cxx:2299:105: warning: Potential leak of memory pointed to by 'xbins' [clang-analyzer-cplusplus.NewDeleteLeaks]
+PWGDQ/Core/HistogramsLibrary.cxx:2312:105: warning: Potential leak of memory pointed to by 'xbins' [clang-analyzer-cplusplus.NewDeleteLeaks]
 ```
 
 #### `PWGDQ/Core/VarManager.h`
 
 ```text
-PWGDQ/Core/VarManager.h:2098:11: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGDQ/Core/VarManager.h:2098:32: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
+PWGDQ/Core/VarManager.h:2134:11: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
+PWGDQ/Core/VarManager.h:2134:32: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
 ```
 
 #### `PWGDQ/Macros/dqFlowAccWeights.C`
@@ -946,9 +946,9 @@ PWGDQ/Macros/evalMchTrackingEfficiency.cxx:91:15: warning: unused variable 'hStN
 #### `PWGDQ/Tasks/dqEfficiency_withAssoc.cxx`
 
 ```text
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3984:33: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4385:11: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4453:11: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3997:33: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4421:11: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4489:11: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
 ```
 
 #### `PWGDQ/Tasks/v0selector.cxx`
@@ -962,7 +962,7 @@ PWGDQ/Tasks/v0selector.cxx:654:9: warning: using integer absolute value function
 #### `PWGEM/Dilepton/TableProducer/skimmerPrimaryElectron.cxx`
 
 ```text
-PWGEM/Dilepton/TableProducer/skimmerPrimaryElectron.cxx:187:24: warning: variable length arrays in C++ are a Clang extension [clang-diagnostic-vla-cxx-extension]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryElectron.cxx:190:24: warning: variable length arrays in C++ are a Clang extension [clang-diagnostic-vla-cxx-extension]
 ```
 
 #### `PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx`
@@ -1043,57 +1043,10 @@ PWGEM/Dilepton/Utils/EventHistograms.h:254:122: error: use of undeclared identif
 PWGEM/Dilepton/Utils/EventHistograms.h:255:122: error: use of undeclared identifier 'RecoDecay' [clang-diagnostic-error]
 ```
 
-#### `PWGEM/PhotonMeson/DataModel/mesonTables.h`
-
-```text
-PWGEM/PhotonMeson/DataModel/mesonTables.h:23:1: error: declaration of variable 'index_targets' with deduced type 'const auto' requires an initializer [clang-diagnostic-error]
-PWGEM/PhotonMeson/DataModel/mesonTables.h:23:1: error: unknown type name 'binding_t'; did you mean 'CollisionId::binding_t'? [clang-diagnostic-error]
-PWGEM/PhotonMeson/DataModel/mesonTables.h:24:31: error: unknown type name 'SkimEMCClusters' [clang-diagnostic-error]
-PWGEM/PhotonMeson/DataModel/mesonTables.h:24:31: error: use of undeclared identifier 'SkimEMCClusters' [clang-diagnostic-error]
-PWGEM/PhotonMeson/DataModel/mesonTables.h:26:1: error: declaration of variable 'index_targets' with deduced type 'const auto' requires an initializer [clang-diagnostic-error]
-PWGEM/PhotonMeson/DataModel/mesonTables.h:26:1: error: unknown type name 'binding_t'; did you mean 'CollisionId::binding_t'? [clang-diagnostic-error]
-PWGEM/PhotonMeson/DataModel/mesonTables.h:27:31: error: unknown type name 'SkimEMCClusters' [clang-diagnostic-error]
-PWGEM/PhotonMeson/DataModel/mesonTables.h:27:31: error: use of undeclared identifier 'SkimEMCClusters' [clang-diagnostic-error]
-```
-
-#### `PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx`
-
-```text
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:238:27: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:241:27: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:244:27: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:254:27: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:257:92: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-```
-
-#### `PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx`
-
-```text
-PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:346:13: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:346:36: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:346:62: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:346:85: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:422:9: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:426:9: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:430:9: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-```
-
 #### `PWGEM/PhotonMeson/Tasks/MaterialBudget.cxx`
 
 ```text
 PWGEM/PhotonMeson/Tasks/MaterialBudget.cxx:1280:7: warning: Value stored to 'isFirst' is never read [clang-analyzer-deadcode.DeadStores]
-```
-
-#### `PWGEM/PhotonMeson/Utils/HNMUtilities.h`
-
-```text
-PWGEM/PhotonMeson/Utils/HNMUtilities.h:72:5: warning: 1 uninitialized field at the end of the constructor call [clang-analyzer-optin.cplusplus.UninitializedObject]
-```
-
-#### `PWGEM/PhotonMeson/Utils/PairUtilities.h`
-
-```text
-PWGEM/PhotonMeson/Utils/PairUtilities.h:64:70: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
 ```
 
 #### `PWGEM/Tasks/phosAlign.cxx`
@@ -1216,9 +1169,9 @@ PWGJE/Tasks/jetChargedV2.cxx:1857:11: warning: Value stored to 'leadingJetPt' is
 #### `PWGJE/Tasks/jetFinderQA.cxx`
 
 ```text
-PWGJE/Tasks/jetFinderQA.cxx:1076:13: warning: Variable 'pt' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
 PWGJE/Tasks/jetFinderQA.cxx:1082:13: warning: Variable 'pt' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
 PWGJE/Tasks/jetFinderQA.cxx:1088:13: warning: Variable 'pt' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
+PWGJE/Tasks/jetFinderQA.cxx:1094:13: warning: Variable 'pt' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
 ```
 
 #### `PWGJE/Tasks/jetHadronRecoil.cxx`
@@ -1327,7 +1280,13 @@ PWGLF/Tasks/Nuspex/mcspectraefficiency.cxx:66:11: warning: using integer absolut
 #### `PWGLF/Tasks/Nuspex/nucleitpcpbpb.cxx`
 
 ```text
-PWGLF/Tasks/Nuspex/nucleitpcpbpb.cxx:637:11: warning: Value stored to 'decayType' is never read [clang-analyzer-deadcode.DeadStores]
+PWGLF/Tasks/Nuspex/nucleitpcpbpb.cxx:653:11: warning: Value stored to 'decayType' is never read [clang-analyzer-deadcode.DeadStores]
+```
+
+#### `PWGLF/Tasks/Nuspex/spectraKinkPiKa.cxx`
+
+```text
+PWGLF/Tasks/Nuspex/spectraKinkPiKa.cxx:282:9: warning: Variable 'R' with floating point type 'float' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
 ```
 
 #### `PWGLF/Tasks/Nuspex/spectraTPCPiKaPr.cxx`
@@ -1428,7 +1387,7 @@ PWGLF/Tasks/Strangeness/cascpolsp.cxx:441:11: warning: Value stored to 'tagb' du
 #### `PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:576:5: warning: Variable 'r' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:574:5: warning: Variable 'r' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
 ```
 
 #### `PWGLF/Tasks/Strangeness/lambdakzeroanalysisMC.cxx`
@@ -1472,8 +1431,8 @@ PWGLF/Utils/mcParticle.h:325:13: error: use of undeclared identifier 'debug' [cl
 #### `PWGLF/Utils/nucleiUtils.h`
 
 ```text
-PWGLF/Utils/nucleiUtils.h:135:10: error: use of undeclared identifier 'PDG_t' [clang-diagnostic-error]
-PWGLF/Utils/nucleiUtils.h:227:44: error: use of undeclared identifier 'PDG_t' [clang-diagnostic-error]
+PWGLF/Utils/nucleiUtils.h:138:10: error: use of undeclared identifier 'PDG_t' [clang-diagnostic-error]
+PWGLF/Utils/nucleiUtils.h:230:44: error: use of undeclared identifier 'PDG_t' [clang-diagnostic-error]
 ```
 
 #### `PWGLF/Utils/pidTOFGeneric.h`
@@ -1527,14 +1486,14 @@ PWGLF/Utils/v0SelectionTools.h:114:42: error: no member named 'aod' in namespace
 #### `PWGMM/Lumi/Tasks/lumiStability.cxx`
 
 ```text
-PWGMM/Lumi/Tasks/lumiStability.cxx:240:7: warning: Value stored to 'nOrbitsPerTF' is never read [clang-analyzer-deadcode.DeadStores]
-PWGMM/Lumi/Tasks/lumiStability.cxx:242:7: warning: Value stored to 'nOrbitsPerTF' is never read [clang-analyzer-deadcode.DeadStores]
-PWGMM/Lumi/Tasks/lumiStability.cxx:403:9: warning: Value stored to 'deltaIndex' is never read [clang-analyzer-deadcode.DeadStores]
-PWGMM/Lumi/Tasks/lumiStability.cxx:404:9: warning: Value stored to 'deltaBC' is never read [clang-analyzer-deadcode.DeadStores]
-PWGMM/Lumi/Tasks/lumiStability.cxx:568:11: warning: Value stored to 'deltaIndex' is never read [clang-analyzer-deadcode.DeadStores]
-PWGMM/Lumi/Tasks/lumiStability.cxx:569:11: warning: Value stored to 'deltaBC' is never read [clang-analyzer-deadcode.DeadStores]
-PWGMM/Lumi/Tasks/lumiStability.cxx:715:9: warning: Value stored to 'deltaIndex' is never read [clang-analyzer-deadcode.DeadStores]
-PWGMM/Lumi/Tasks/lumiStability.cxx:716:9: warning: Value stored to 'deltaBC' is never read [clang-analyzer-deadcode.DeadStores]
+PWGMM/Lumi/Tasks/lumiStability.cxx:268:7: warning: Value stored to 'nOrbitsPerTF' is never read [clang-analyzer-deadcode.DeadStores]
+PWGMM/Lumi/Tasks/lumiStability.cxx:270:7: warning: Value stored to 'nOrbitsPerTF' is never read [clang-analyzer-deadcode.DeadStores]
+PWGMM/Lumi/Tasks/lumiStability.cxx:500:9: warning: Value stored to 'deltaIndex' is never read [clang-analyzer-deadcode.DeadStores]
+PWGMM/Lumi/Tasks/lumiStability.cxx:501:9: warning: Value stored to 'deltaBC' is never read [clang-analyzer-deadcode.DeadStores]
+PWGMM/Lumi/Tasks/lumiStability.cxx:666:11: warning: Value stored to 'deltaIndex' is never read [clang-analyzer-deadcode.DeadStores]
+PWGMM/Lumi/Tasks/lumiStability.cxx:667:11: warning: Value stored to 'deltaBC' is never read [clang-analyzer-deadcode.DeadStores]
+PWGMM/Lumi/Tasks/lumiStability.cxx:813:9: warning: Value stored to 'deltaIndex' is never read [clang-analyzer-deadcode.DeadStores]
+PWGMM/Lumi/Tasks/lumiStability.cxx:814:9: warning: Value stored to 'deltaBC' is never read [clang-analyzer-deadcode.DeadStores]
 ```
 
 #### `PWGMM/Lumi/macros/merger.C`

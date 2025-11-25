@@ -6,24 +6,24 @@
 |---|---|
 | `build/c++17` |                    1 |
 | `build/header_guard` |             87 |
-| `build/include` |                  12 |
-| `build/include_what_you_use` |     348 |
+| `build/include` |                  15 |
+| `build/include_what_you_use` |     346 |
 | `build/storage_class` |            1 |
 | `readability/alt_tokens` |         90 |
-| `readability/braces` |             34 |
-| `readability/casting` |            224 |
+| `readability/braces` |             33 |
+| `readability/casting` |            226 |
 | `readability/inheritance` |        41 |
 | `readability/multiline_comment` |  1 |
 | `readability/namespace` |          1 |
 | `runtime/arrays` |                 12 |
 | `runtime/explicit` |               18 |
-| `runtime/int` |                    30 |
+| `runtime/int` |                    33 |
 | `runtime/string` |                 12 |
 | `whitespace/empty_if_body` |       2 |
 | `whitespace/ending_newline` |      10 |
-| `whitespace/newline` |             16 |
+| `whitespace/newline` |             21 |
 | `whitespace/parens` |              28 |
-| total |                            968 |
+| total |                            978 |
 
 ## Issues
 
@@ -78,14 +78,6 @@ ALICE3/TableProducer/alice3-centrality.cxx:42:  Using C-style cast.  Use static_
 ALICE3/TableProducer/alice3-centrality.cxx:35:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
-#### `ALICE3/TableProducer/alice3-decayfinder.cxx`
-
-```text
-ALICE3/TableProducer/alice3-decayfinder.cxx:638:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-ALICE3/TableProducer/alice3-decayfinder.cxx:785:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-ALICE3/TableProducer/alice3-decayfinder.cxx:785:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
-```
-
 #### `ALICE3/Tasks/alice3-lutmaker.cxx`
 
 ```text
@@ -103,6 +95,15 @@ ALICE3/Tasks/alice3-qa-multiplicity.cxx:34:  Using C-style cast.  Use static_cas
 
 ```text
 ALICE3/Tasks/alice3-qa-singleparticle.cxx:539:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+```
+
+#### `ALICE3/Tasks/alice3-strangeness.cxx`
+
+```text
+ALICE3/Tasks/alice3-strangeness.cxx:35:  "Framework/AnalysisDataModel.h" already included at ./ALICE3/Tasks/alice3-strangeness.cxx:24  [build/include] [4]
+ALICE3/Tasks/alice3-strangeness.cxx:36:  "Framework/AnalysisTask.h" already included at ./ALICE3/Tasks/alice3-strangeness.cxx:25  [build/include] [4]
+ALICE3/Tasks/alice3-strangeness.cxx:39:  "Framework/runDataProcessing.h" already included at ./ALICE3/Tasks/alice3-strangeness.cxx:26  [build/include] [4]
+ALICE3/Tasks/alice3-strangeness.cxx:72:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
 #### `ALICE3/Tasks/alice3TrackingPerformance.cxx`
@@ -1306,10 +1307,20 @@ PWGDQ/Tasks/taskMuonMchTrkEfficiency.cxx:83:  Add #include <vector> for vector<>
 
 ### PWGEM
 
+#### `PWGEM/Dilepton/Core/Dilepton.h`
+
+```text
+PWGEM/Dilepton/Core/Dilepton.h:1551:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
+PWGEM/Dilepton/Core/Dilepton.h:1602:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
+PWGEM/Dilepton/Core/Dilepton.h:1653:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
+```
+
 #### `PWGEM/Dilepton/DataModel/dileptonTables.h`
 
 ```text
 PWGEM/Dilepton/DataModel/dileptonTables.h:916:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:960:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:966:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 ```
 
 #### `PWGEM/Dilepton/DataModel/lmeeMLTables.h`
@@ -1334,6 +1345,17 @@ PWGEM/Dilepton/Tasks/MCtemplates.cxx:571:  Using deprecated casting style.  Use 
 PWGEM/Dilepton/Tasks/MCtemplates.cxx:236:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
 PWGEM/Dilepton/Tasks/MCtemplates.cxx:691:  Add #include <string> for string  [build/include_what_you_use] [4]
 PWGEM/Dilepton/Tasks/MCtemplates.cxx:698:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+```
+
+#### `PWGEM/Dilepton/Tasks/dileptonPolarization.cxx`
+
+```text
+PWGEM/Dilepton/Tasks/dileptonPolarization.cxx:552:  Using deprecated casting style.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
+PWGEM/Dilepton/Tasks/dileptonPolarization.cxx:553:  Using deprecated casting style.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
+PWGEM/Dilepton/Tasks/dileptonPolarization.cxx:554:  Using deprecated casting style.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
+PWGEM/Dilepton/Tasks/dileptonPolarization.cxx:702:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
+PWGEM/Dilepton/Tasks/dileptonPolarization.cxx:751:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
+PWGEM/Dilepton/Tasks/dileptonPolarization.cxx:800:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
 ```
 
 #### `PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx`
@@ -1370,20 +1392,6 @@ PWGEM/PhotonMeson/TableProducer/createPCM.cxx:70:  Add #include <string> for str
 PWGEM/PhotonMeson/TableProducer/createPCM.cxx:328:  Add #include <set> for set<>  [build/include_what_you_use] [4]
 PWGEM/PhotonMeson/TableProducer/createPCM.cxx:451:  Add #include <map> for map<>  [build/include_what_you_use] [4]
 PWGEM/PhotonMeson/TableProducer/createPCM.cxx:505:  Add #include <utility> for make_pair  [build/include_what_you_use] [4]
-```
-
-#### `PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx`
-
-```text
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:64:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:160:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:160:  Add #include <set> for set<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx`
-
-```text
-PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:149:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx`
@@ -1670,12 +1678,12 @@ PWGLF/TableProducer/Strangeness/cascadefinder.cxx:316:  Using C-style cast.  Use
 #### `PWGLF/TableProducer/Strangeness/cascadeflow.cxx`
 
 ```text
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1171:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1485:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1880:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1896:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2073:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2223:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1196:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1510:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1923:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1939:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2116:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2266:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/cascademcbuilder.cxx`
@@ -1921,7 +1929,8 @@ PWGLF/Tasks/QC/v0cascadesqa.cxx:267:  Add #include <vector> for vector<>  [build
 #### `PWGLF/Tasks/Resonances/doublephimeson.cxx`
 
 ```text
-PWGLF/Tasks/Resonances/doublephimeson.cxx:815:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:982:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1067:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `PWGLF/Tasks/Resonances/highmasslambdasvx.cxx`
@@ -1978,18 +1987,19 @@ PWGLF/Tasks/Strangeness/lambdakzeroanalysisMC.cxx:480:  Add #include <vector> fo
 #### `PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:468:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:468:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:982:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1061:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:729:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:808:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1005:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1003:  Add #include <unordered_set> for unordered_set<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGLF/Tasks/Strangeness/nonPromptCascade.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:369:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:223:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:227:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:381:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:772:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:227:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:231:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGLF/Tasks/Strangeness/sigmaanalysis.cxx`
@@ -2036,17 +2046,17 @@ PWGLF/Utils/v0SelectionGroup.cxx:76:  Using deprecated casting style.  Use stati
 
 ### PWGMM
 
+#### `PWGMM/Lumi/Tasks/LumiFDDFT0.cxx`
+
+```text
+PWGMM/Lumi/Tasks/LumiFDDFT0.cxx:455:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+```
+
 #### `PWGMM/Lumi/Tasks/fitLumi.cxx`
 
 ```text
 PWGMM/Lumi/Tasks/fitLumi.cxx:122:  Add #include <map> for map<>  [build/include_what_you_use] [4]
 PWGMM/Lumi/Tasks/fitLumi.cxx:147:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGMM/Lumi/Tasks/lumiStability.cxx`
-
-```text
-PWGMM/Lumi/Tasks/lumiStability.cxx:90:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGMM/Lumi/macros/non_fac.C`
