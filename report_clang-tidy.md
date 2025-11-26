@@ -4,25 +4,43 @@
 
 | category | issues |
 |---|---|
-| `clang-analyzer-core.CallAndMessage` |              5 |
-| `clang-analyzer-core.DivideZero` |                  1 |
-| `clang-analyzer-core.StackAddressEscape` |          5 |
-| `clang-analyzer-core.uninitialized.Assign` |        4 |
-| `clang-analyzer-cplusplus.NewDeleteLeaks` |         11 |
-| `clang-analyzer-deadcode.DeadStores` |              86 |
-| `clang-analyzer-optin.core.EnumCastOutOfRange` |    1 |
-| `clang-analyzer-optin.cplusplus.VirtualCall` |      5 |
-| `clang-analyzer-security.FloatLoopCounter` |        18 |
-| `clang-diagnostic-absolute-value` |                 138 |
-| `clang-diagnostic-error` |                          502 |
-| `clang-diagnostic-format` |                         2 |
-| `clang-diagnostic-reorder-ctor` |                   2 |
-| `clang-diagnostic-sign-compare` |                   15 |
-| `clang-diagnostic-unneeded-internal-declaration` |  1 |
-| `clang-diagnostic-unused-parameter` |               2 |
-| `clang-diagnostic-unused-variable` |                9 |
-| `clang-diagnostic-vla-cxx-extension` |              58 |
-| total |                                             865 |
+| `clang-analyzer-core.CallAndMessage`             | 5 |
+| `clang-analyzer-core.DivideZero`                 | 1 |
+| `clang-analyzer-core.StackAddressEscape`         | 5 |
+| `clang-analyzer-core.uninitialized.Assign`       | 4 |
+| `clang-analyzer-cplusplus.NewDeleteLeaks`        | 11 |
+| `clang-analyzer-deadcode.DeadStores`             | 86 |
+| `clang-analyzer-optin.core.EnumCastOutOfRange`   | 1 |
+| `clang-analyzer-optin.cplusplus.VirtualCall`     | 5 |
+| `clang-analyzer-security.FloatLoopCounter`       | 18 |
+| `clang-diagnostic-absolute-value`                | 138 |
+| `clang-diagnostic-error`                         | 502 |
+| `clang-diagnostic-format`                        | 2 |
+| `clang-diagnostic-reorder-ctor`                  | 2 |
+| `clang-diagnostic-sign-compare`                  | 15 |
+| `clang-diagnostic-unneeded-internal-declaration` | 1 |
+| `clang-diagnostic-unused-parameter`              | 2 |
+| `clang-diagnostic-unused-variable`               | 9 |
+| `clang-diagnostic-vla-cxx-extension`             | 58 |
+| total                                            | 865 |
+
+| directory | issues | issues per 1000 lines |
+|---|---|---|
+| `ALICE3`         | 29 | 2.06 |
+| `Common`         | 119 | 2.83 |
+| `DPG`            | 3 | 0.098 |
+| `EventFiltering` | 61 | 4.01 |
+| `PWGCF`          | 248 | 1.64 |
+| `PWGDQ`          | 19 | 0.394 |
+| `PWGEM`          | 43 | 0.694 |
+| `PWGHF`          | 45 | 0.424 |
+| `PWGJE`          | 31 | 0.534 |
+| `PWGLF`          | 87 | 0.494 |
+| `PWGMM`          | 55 | 3.29 |
+| `PWGUD`          | 59 | 1.43 |
+| `Tools`          | 23 | 4.58 |
+| `Tutorials`      | 43 | 4.24 |
+| total            | 865 | 1.11 |
 
 ## Issues
 

@@ -4,12 +4,19 @@
 
 | category | issues |
 |---|---|
-| `containerOutOfBounds` |  65 |
-| `legacyUninitvar` |       1 |
-| `resourceLeak` |          7 |
-| `uninitStructMember` |    4 |
-| `uninitvar` |             1 |
-| total |                   78 |
+| `containerOutOfBounds` | 65 |
+| `legacyUninitvar`      | 1 |
+| `resourceLeak`         | 7 |
+| `uninitStructMember`   | 4 |
+| `uninitvar`            | 1 |
+| total                  | 78 |
+
+| directory | issues | issues per 1000 lines |
+|---|---|---|
+| `PWGDQ` | 2 | 0.0415 |
+| `PWGLF` | 69 | 0.391 |
+| `PWGUD` | 7 | 0.17 |
+| total   | 78 | 0.1 |
 
 ## Issues
 

@@ -4,30 +4,48 @@
 
 | category | issues |
 |---|---|
-| `const-ref-in-for-loop` |      2552 |
-| `const-ref-in-process` |       468 |
-| `import-std-name` |            5 |
-| `include-iostream` |           114 |
-| `logging` |                    316 |
-| `magic-number` |               7570 |
-| `name/configurable` |          6867 |
-| `name/o2-column` |             2299 |
-| `name/o2-table` |              95 |
-| `name/o2-task` |               779 |
-| `name/o2-workflow` |           692 |
-| `name/workflow-file` |         799 |
-| `o2-workflow-options` |        16 |
-| `pdg/database` |               196 |
-| `pdg/explicit-code` |          1471 |
-| `pdg/explicit-mass` |          157 |
-| `pdg/known-mass` |             47 |
-| `pwghf/name/struct-class` |    6 |
-| `pwghf/struct-member-order` |  33 |
-| `root/lorentz-vector` |        824 |
-| `std-prefix` |                 1230 |
-| `two-pi-add-subtract` |        135 |
-| `using-directive` |            151 |
-| total |                        26822 |
+| `const-ref-in-for-loop`     | 2552 |
+| `const-ref-in-process`      | 468 |
+| `import-std-name`           | 5 |
+| `include-iostream`          | 114 |
+| `logging`                   | 316 |
+| `magic-number`              | 7570 |
+| `name/configurable`         | 6867 |
+| `name/o2-column`            | 2299 |
+| `name/o2-table`             | 95 |
+| `name/o2-task`              | 779 |
+| `name/o2-workflow`          | 692 |
+| `name/workflow-file`        | 799 |
+| `o2-workflow-options`       | 16 |
+| `pdg/database`              | 196 |
+| `pdg/explicit-code`         | 1471 |
+| `pdg/explicit-mass`         | 157 |
+| `pdg/known-mass`            | 47 |
+| `pwghf/name/struct-class`   | 6 |
+| `pwghf/struct-member-order` | 33 |
+| `root/lorentz-vector`       | 824 |
+| `std-prefix`                | 1230 |
+| `two-pi-add-subtract`       | 135 |
+| `using-directive`           | 151 |
+| total                       | 26822 |
+
+| directory | issues | issues per 1000 lines |
+|---|---|---|
+| `ALICE3`         | 460 | 32.6 |
+| `Common`         | 1219 | 29 |
+| `DPG`            | 974 | 31.8 |
+| `EventFiltering` | 549 | 36.1 |
+| `PWGCF`          | 3876 | 25.6 |
+| `PWGDQ`          | 2249 | 46.6 |
+| `PWGEM`          | 3997 | 64.5 |
+| `PWGHF`          | 234 | 2.21 |
+| `PWGJE`          | 1666 | 28.7 |
+| `PWGLF`          | 7609 | 43.2 |
+| `PWGMM`          | 561 | 33.5 |
+| `PWGUD`          | 2168 | 52.6 |
+| `Tools`          | 239 | 47.5 |
+| `Tutorials`      | 1021 | 101 |
+| total            | 26822 | 34.5 |
 
 ## Issues
 

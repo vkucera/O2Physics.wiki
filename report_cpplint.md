@@ -4,26 +4,44 @@
 
 | category | issues |
 |---|---|
-| `build/c++17` |                    1 |
-| `build/header_guard` |             87 |
-| `build/include` |                  15 |
-| `build/include_what_you_use` |     346 |
-| `build/storage_class` |            1 |
-| `readability/alt_tokens` |         90 |
-| `readability/braces` |             33 |
-| `readability/casting` |            226 |
-| `readability/inheritance` |        41 |
-| `readability/multiline_comment` |  1 |
-| `readability/namespace` |          1 |
-| `runtime/arrays` |                 12 |
-| `runtime/explicit` |               18 |
-| `runtime/int` |                    33 |
-| `runtime/string` |                 12 |
-| `whitespace/empty_if_body` |       2 |
-| `whitespace/ending_newline` |      10 |
-| `whitespace/newline` |             21 |
-| `whitespace/parens` |              28 |
-| total |                            978 |
+| `build/c++17`                   | 1 |
+| `build/header_guard`            | 87 |
+| `build/include`                 | 15 |
+| `build/include_what_you_use`    | 346 |
+| `build/storage_class`           | 1 |
+| `readability/alt_tokens`        | 90 |
+| `readability/braces`            | 33 |
+| `readability/casting`           | 226 |
+| `readability/inheritance`       | 41 |
+| `readability/multiline_comment` | 1 |
+| `readability/namespace`         | 1 |
+| `runtime/arrays`                | 12 |
+| `runtime/explicit`              | 18 |
+| `runtime/int`                   | 33 |
+| `runtime/string`                | 12 |
+| `whitespace/empty_if_body`      | 2 |
+| `whitespace/ending_newline`     | 10 |
+| `whitespace/newline`            | 21 |
+| `whitespace/parens`             | 28 |
+| total                           | 978 |
+
+| directory | issues | issues per 1000 lines |
+|---|---|---|
+| `ALICE3`         | 26 | 1.85 |
+| `Common`         | 57 | 1.35 |
+| `DPG`            | 34 | 1.11 |
+| `EventFiltering` | 33 | 2.17 |
+| `PWGCF`          | 332 | 2.2 |
+| `PWGDQ`          | 54 | 1.12 |
+| `PWGEM`          | 76 | 1.23 |
+| `PWGHF`          | 2 | 0.0189 |
+| `PWGJE`          | 37 | 0.637 |
+| `PWGLF`          | 176 | 0.999 |
+| `PWGMM`          | 34 | 2.03 |
+| `PWGUD`          | 56 | 1.36 |
+| `Tools`          | 4 | 0.796 |
+| `Tutorials`      | 57 | 5.61 |
+| total            | 978 | 1.26 |
 
 ## Issues
 
