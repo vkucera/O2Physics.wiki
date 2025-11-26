@@ -2,6 +2,8 @@
 
 ## Summary
 
+### Per category
+
 | category | issues |
 |---|---|
 | `build/c++17`                   | 1 |
@@ -24,6 +26,8 @@
 | `whitespace/newline`            | 21 |
 | `whitespace/parens`             | 28 |
 | total                           | 978 |
+
+### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|

@@ -2,6 +2,8 @@
 
 ## Summary
 
+### Per category
+
 | category | issues |
 |---|---|
 | `containerOutOfBounds` | 65 |
@@ -10,6 +12,8 @@
 | `uninitStructMember`   | 4 |
 | `uninitvar`            | 1 |
 | total                  | 78 |
+
+### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|

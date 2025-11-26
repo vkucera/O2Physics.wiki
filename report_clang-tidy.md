@@ -2,6 +2,8 @@
 
 ## Summary
 
+### Per category
+
 | category | issues |
 |---|---|
 | `clang-analyzer-core.CallAndMessage`             | 5 |
@@ -23,6 +25,8 @@
 | `clang-diagnostic-unused-variable`               | 9 |
 | `clang-diagnostic-vla-cxx-extension`             | 58 |
 | total                                            | 865 |
+
+### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|

@@ -2,6 +2,8 @@
 
 ## Summary
 
+### Per category
+
 | category | issues |
 |---|---|
 | `const-ref-in-for-loop`     | 2552 |
@@ -28,6 +30,8 @@
 | `two-pi-add-subtract`       | 135 |
 | `using-directive`           | 151 |
 | total                       | 26822 |
+
+### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
