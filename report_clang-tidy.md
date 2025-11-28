@@ -30,21 +30,21 @@
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| `ALICE3`         | 29 | 2.06 |
-| `Common`         | 119 | 2.83 |
-| `DPG`            | 3 | 0.098 |
-| `EventFiltering` | 61 | 4.01 |
-| `PWGCF`          | 248 | 1.64 |
-| `PWGDQ`          | 19 | 0.394 |
-| `PWGEM`          | 43 | 0.694 |
-| `PWGHF`          | 45 | 0.424 |
-| `PWGJE`          | 31 | 0.534 |
-| `PWGLF`          | 87 | 0.494 |
-| `PWGMM`          | 55 | 3.29 |
-| `PWGUD`          | 59 | 1.43 |
-| `Tools`          | 23 | 4.58 |
-| `Tutorials`      | 43 | 4.24 |
-| total            | 865 | 1.11 |
+| [`ALICE3`](#alice3)                 | 29 | 2.06 |
+| [`Common`](#common)                 | 119 | 2.83 |
+| [`DPG`](#dpg)                       | 3 | 0.098 |
+| [`EventFiltering`](#eventfiltering) | 61 | 4.01 |
+| [`PWGCF`](#pwgcf)                   | 248 | 1.64 |
+| [`PWGDQ`](#pwgdq)                   | 19 | 0.394 |
+| [`PWGEM`](#pwgem)                   | 43 | 0.694 |
+| [`PWGHF`](#pwghf)                   | 45 | 0.424 |
+| [`PWGJE`](#pwgje)                   | 31 | 0.534 |
+| [`PWGLF`](#pwglf)                   | 87 | 0.494 |
+| [`PWGMM`](#pwgmm)                   | 55 | 3.29 |
+| [`PWGUD`](#pwgud)                   | 59 | 1.43 |
+| [`Tools`](#tools)                   | 23 | 4.58 |
+| [`Tutorials`](#tutorials)           | 43 | 4.24 |
+| total                               | 865 | 1.11 |
 
 ## Issues
 

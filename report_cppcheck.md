@@ -17,10 +17,10 @@
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| `PWGDQ` | 2 | 0.0415 |
-| `PWGLF` | 69 | 0.391 |
-| `PWGUD` | 7 | 0.17 |
-| total   | 78 | 0.1 |
+| [`PWGDQ`](#pwgdq) | 2 | 0.0415 |
+| [`PWGLF`](#pwglf) | 69 | 0.391 |
+| [`PWGUD`](#pwgud) | 7 | 0.17 |
+| total             | 78 | 0.1 |
 
 ## Issues
 
