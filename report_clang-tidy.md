@@ -8,43 +8,43 @@
 |---|---|
 | `clang-analyzer-core.CallAndMessage`             | 5 |
 | `clang-analyzer-core.DivideZero`                 | 1 |
-| `clang-analyzer-core.StackAddressEscape`         | 5 |
+| `clang-analyzer-core.StackAddressEscape`         | 2 |
 | `clang-analyzer-core.uninitialized.Assign`       | 4 |
 | `clang-analyzer-cplusplus.NewDeleteLeaks`        | 11 |
 | `clang-analyzer-deadcode.DeadStores`             | 86 |
 | `clang-analyzer-optin.core.EnumCastOutOfRange`   | 1 |
 | `clang-analyzer-optin.cplusplus.VirtualCall`     | 5 |
 | `clang-analyzer-security.FloatLoopCounter`       | 18 |
-| `clang-diagnostic-absolute-value`                | 138 |
-| `clang-diagnostic-error`                         | 502 |
+| `clang-diagnostic-absolute-value`                | 134 |
+| `clang-diagnostic-error`                         | 494 |
 | `clang-diagnostic-format`                        | 2 |
 | `clang-diagnostic-reorder-ctor`                  | 2 |
 | `clang-diagnostic-sign-compare`                  | 15 |
 | `clang-diagnostic-unneeded-internal-declaration` | 1 |
 | `clang-diagnostic-unused-parameter`              | 2 |
-| `clang-diagnostic-unused-variable`               | 9 |
-| `clang-diagnostic-vla-cxx-extension`             | 58 |
-| total                                            | 865 |
+| `clang-diagnostic-unused-variable`               | 10 |
+| `clang-diagnostic-vla-cxx-extension`             | 56 |
+| total                                            | 849 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 29 | 2.06 |
-| [`Common`](#common)                 | 119 | 2.83 |
-| [`DPG`](#dpg)                       | 3 | 0.098 |
+| [`ALICE3`](#alice3)                 | 31 | 2.11 |
+| [`Common`](#common)                 | 119 | 2.81 |
+| [`DPG`](#dpg)                       | 3 | 0.0979 |
 | [`EventFiltering`](#eventfiltering) | 61 | 4.01 |
-| [`PWGCF`](#pwgcf)                   | 248 | 1.64 |
+| [`PWGCF`](#pwgcf)                   | 248 | 1.62 |
 | [`PWGDQ`](#pwgdq)                   | 19 | 0.394 |
-| [`PWGEM`](#pwgem)                   | 43 | 0.694 |
-| [`PWGHF`](#pwghf)                   | 45 | 0.424 |
-| [`PWGJE`](#pwgje)                   | 31 | 0.534 |
-| [`PWGLF`](#pwglf)                   | 87 | 0.494 |
+| [`PWGEM`](#pwgem)                   | 40 | 0.667 |
+| [`PWGHF`](#pwghf)                   | 48 | 0.467 |
+| [`PWGJE`](#pwgje)                   | 31 | 0.528 |
+| [`PWGLF`](#pwglf)                   | 86 | 0.489 |
 | [`PWGMM`](#pwgmm)                   | 55 | 3.29 |
-| [`PWGUD`](#pwgud)                   | 59 | 1.43 |
+| [`PWGUD`](#pwgud)                   | 42 | 1.02 |
 | [`Tools`](#tools)                   | 23 | 4.58 |
 | [`Tutorials`](#tutorials)           | 43 | 4.24 |
-| total                               | 865 | 1.11 |
+| total                               | 849 | 1.1 |
 
 ## Issues
 
@@ -65,7 +65,7 @@ ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:434:7: warning: Value stored to 'len
 #### `ALICE3/TableProducer/OTF/onTheFlyTracker.cxx`
 
 ```text
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:962:13: warning: Value stored to 'nCand' is never read [clang-analyzer-deadcode.DeadStores]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:984:13: warning: Value stored to 'nCand' is never read [clang-analyzer-deadcode.DeadStores]
 ```
 
 #### `ALICE3/TableProducer/OTF/onTheFlyTrackerPid.cxx`
@@ -117,6 +117,13 @@ ALICE3/Tasks/alice3-cdeuteron.cxx:410:15: warning: using integer absolute value 
 ```text
 ALICE3/Tasks/alice3-qa-multiplicity.cxx:48:11: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
 ALICE3/Tasks/alice3-qa-multiplicity.cxx:48:42: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
+```
+
+#### `ALICE3/macros/drawFastTracker.C`
+
+```text
+ALICE3/macros/drawFastTracker.C:45:8: warning: Value stored to 'field' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+ALICE3/macros/drawFastTracker.C:45:8: warning: unused variable 'field' [clang-diagnostic-unused-variable]
 ```
 
 ### Common
@@ -459,11 +466,11 @@ PWGCF/EbyEFluctuations/Tasks/v0ptHadPiKaProt.cxx:159:32: warning: Assigned value
 #### `PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx`
 
 ```text
-PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:492:9: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:492:58: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:544:9: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:544:48: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:1017:44: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
+PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:494:9: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
+PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:494:58: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
+PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:546:9: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
+PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:546:48: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
+PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:1018:44: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
 ```
 
 #### `PWGCF/Femto3D/TableProducer/Converters/singleTrackSelectorConverter.cxx`
@@ -919,8 +926,8 @@ PWGCF/TwoParticleCorrelations/Tasks/longRangeDihadronCor.cxx:262:29: warning: As
 #### `PWGCF/TwoParticleCorrelations/Tasks/pidDiHadron.cxx`
 
 ```text
-PWGCF/TwoParticleCorrelations/Tasks/pidDiHadron.cxx:878:13: warning: Variable 'rad' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
-PWGCF/TwoParticleCorrelations/Tasks/pidDiHadron.cxx:980:13: warning: Variable 'rad' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
+PWGCF/TwoParticleCorrelations/Tasks/pidDiHadron.cxx:903:13: warning: Variable 'rad' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
+PWGCF/TwoParticleCorrelations/Tasks/pidDiHadron.cxx:1005:13: warning: Variable 'rad' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
 ```
 
 ### PWGDQ
@@ -1014,55 +1021,42 @@ PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1156:38: warning: variable length arrays
 PWGEM/Dilepton/Tasks/lmeeLFCocktail.cxx:327:7: warning: Value stored to 'i' is never read [clang-analyzer-deadcode.DeadStores]
 ```
 
-#### `PWGEM/Dilepton/Tasks/vpPairQC.cxx`
-
-```text
-PWGEM/Dilepton/Tasks/vpPairQC.cxx:352:24: warning: variable length arrays in C++ are a Clang extension [clang-diagnostic-vla-cxx-extension]
-```
-
-#### `PWGEM/Dilepton/Tasks/vpPairQCMC.cxx`
-
-```text
-PWGEM/Dilepton/Tasks/vpPairQCMC.cxx:358:24: warning: variable length arrays in C++ are a Clang extension [clang-diagnostic-vla-cxx-extension]
-```
-
 #### `PWGEM/Dilepton/Utils/EMFwdTrack.h`
 
 ```text
-PWGEM/Dilepton/Utils/EMFwdTrack.h:25:58: error: unknown type name 'int8_t' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EMFwdTrack.h:46:3: error: unknown type name 'int8_t' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EMFwdTrack.h:49:40: error: no member named 'sqrt' in namespace 'std' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EMFwdTrack.h:49:50: error: no member named 'pow' in namespace 'std' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EMFwdTrack.h:49:71: error: no member named 'pow' in namespace 'std' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EMFwdTrack.h:50:39: error: no member named 'cosh' in namespace 'std' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EMFwdTrack.h:51:40: error: no member named 'cos' in namespace 'std' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EMFwdTrack.h:52:40: error: no member named 'sin' in namespace 'std' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EMFwdTrack.h:53:40: error: no member named 'sinh' in namespace 'std' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EMFwdTrack.h:65:3: error: unknown type name 'int8_t' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EMFwdTrack.h:23:58: error: unknown type name 'int8_t' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EMFwdTrack.h:43:3: error: unknown type name 'int8_t' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EMFwdTrack.h:46:35: error: use of undeclared identifier 'std' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EMFwdTrack.h:46:45: error: use of undeclared identifier 'std' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EMFwdTrack.h:46:66: error: use of undeclared identifier 'std' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EMFwdTrack.h:47:34: error: use of undeclared identifier 'std' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EMFwdTrack.h:48:35: error: use of undeclared identifier 'std' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EMFwdTrack.h:49:35: error: use of undeclared identifier 'std' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EMFwdTrack.h:50:35: error: use of undeclared identifier 'std' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EMFwdTrack.h:51:28: error: use of undeclared identifier 'std' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EMFwdTrack.h:51:45: error: use of undeclared identifier 'std' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EMFwdTrack.h:63:3: error: unknown type name 'int8_t' [clang-diagnostic-error]
 ```
 
 #### `PWGEM/Dilepton/Utils/EventHistograms.h`
 
 ```text
-PWGEM/Dilepton/Utils/EventHistograms.h:157:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EventHistograms.h:160:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EventHistograms.h:163:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EventHistograms.h:166:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EventHistograms.h:169:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EventHistograms.h:172:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EventHistograms.h:175:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EventHistograms.h:178:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EventHistograms.h:187:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EventHistograms.h:190:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EventHistograms.h:193:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EventHistograms.h:196:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EventHistograms.h:199:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EventHistograms.h:202:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EventHistograms.h:205:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EventHistograms.h:208:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EventHistograms.h:253:122: error: use of undeclared identifier 'RecoDecay' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EventHistograms.h:254:122: error: use of undeclared identifier 'RecoDecay' [clang-diagnostic-error]
-PWGEM/Dilepton/Utils/EventHistograms.h:255:122: error: use of undeclared identifier 'RecoDecay' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EventHistograms.h:173:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EventHistograms.h:176:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EventHistograms.h:179:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EventHistograms.h:182:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EventHistograms.h:185:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EventHistograms.h:188:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EventHistograms.h:191:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EventHistograms.h:194:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EventHistograms.h:203:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EventHistograms.h:206:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EventHistograms.h:209:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EventHistograms.h:212:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EventHistograms.h:215:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EventHistograms.h:218:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EventHistograms.h:221:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
+PWGEM/Dilepton/Utils/EventHistograms.h:224:40: error: no member named 'evsel' in namespace 'o2::aod' [clang-diagnostic-error]
 ```
 
 #### `PWGEM/PhotonMeson/Tasks/MaterialBudget.cxx`
@@ -1085,6 +1079,14 @@ PWGEM/Tasks/phosNbar.cxx:277:19: warning: using integer absolute value function 
 ```
 
 ### PWGHF
+
+#### `PWGHF/D2H/Core/DataCreationCharmReso.h`
+
+```text
+PWGHF/D2H/Core/DataCreationCharmReso.h:1026:27: error: use of undeclared identifier 'HfHelper' [clang-diagnostic-error]
+PWGHF/D2H/Core/DataCreationCharmReso.h:1045:28: error: use of undeclared identifier 'HfHelper' [clang-diagnostic-error]
+PWGHF/D2H/Core/DataCreationCharmReso.h:1046:31: error: use of undeclared identifier 'HfHelper' [clang-diagnostic-error]
+```
 
 #### `PWGHF/HFC/Macros/DhCorrelationExtraction.cxx`
 
@@ -1191,9 +1193,9 @@ PWGJE/Tasks/jetChargedV2.cxx:1857:11: warning: Value stored to 'leadingJetPt' is
 #### `PWGJE/Tasks/jetFinderQA.cxx`
 
 ```text
-PWGJE/Tasks/jetFinderQA.cxx:1082:13: warning: Variable 'pt' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
-PWGJE/Tasks/jetFinderQA.cxx:1088:13: warning: Variable 'pt' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
-PWGJE/Tasks/jetFinderQA.cxx:1094:13: warning: Variable 'pt' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
+PWGJE/Tasks/jetFinderQA.cxx:1083:13: warning: Variable 'pt' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
+PWGJE/Tasks/jetFinderQA.cxx:1089:13: warning: Variable 'pt' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
+PWGJE/Tasks/jetFinderQA.cxx:1095:13: warning: Variable 'pt' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
 ```
 
 #### `PWGJE/Tasks/jetHadronRecoil.cxx`
@@ -1258,12 +1260,6 @@ PWGLF/TableProducer/Nuspex/pidTOFGeneric.cxx:247:11: warning: Value stored to 'w
 
 ```text
 PWGLF/TableProducer/Strangeness/Converters/stradautracksconverter.cxx:56:7: error: no matching function for call to object of type 'Produces<aod::DauTrackTOFPIDs>' (aka 'Produces<Table<Hash<"DauTrackTOFPIDs_001"_h>, Hash<"DAUTRACKTOFPID/1"_h>, o2::aod::Hash<"AOD"_h>>>') [clang-diagnostic-error]
-```
-
-#### `PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx`
-
-```text
-PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:1046:13: warning: Value stored to 'pid' is never read [clang-analyzer-deadcode.DeadStores]
 ```
 
 #### `PWGLF/Tasks/Nuspex/AntimatterAbsorptionHMPID.cxx`
@@ -1608,23 +1604,6 @@ PWGMM/UE/Tasks/dedx_analysys.cxx:333:7: warning: Value stored to 'centrality' is
 PWGUD/Core/DGPIDSelector.cxx:515:44: warning: Division by zero [clang-analyzer-core.DivideZero]
 ```
 
-#### `PWGUD/Core/DGPIDSelector.h`
-
-```text
-PWGUD/Core/DGPIDSelector.h:345:26: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGUD/Core/DGPIDSelector.h:345:70: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGUD/Core/DGPIDSelector.h:348:25: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-PWGUD/Core/DGPIDSelector.h:348:67: warning: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value]
-```
-
-#### `PWGUD/Core/SGSelector.h`
-
-```text
-PWGUD/Core/SGSelector.h:128:5: warning: Address of stack memory associated with local variable 'newbc' is still referred to by the stack variable 'sgSelectionResult' upon returning to the caller.  This will be a dangling reference [clang-analyzer-core.StackAddressEscape]
-PWGUD/Core/SGSelector.h:128:5: warning: Address of stack memory associated with local variable 'newbc' is still referred to by the stack variable 'isSGEvent' upon returning to the caller.  This will be a dangling reference [clang-analyzer-core.StackAddressEscape]
-PWGUD/Core/SGSelector.h:128:5: warning: Address of stack memory associated with local variable 'newbc' is still referred to by the stack variable 'selectorResult' upon returning to the caller.  This will be a dangling reference [clang-analyzer-core.StackAddressEscape]
-```
-
 #### `PWGUD/Core/UPCJpsiCentralBarrelCorrHelper.h`
 
 ```text
@@ -1647,21 +1626,6 @@ PWGUD/Core/UPCJpsiCentralBarrelCorrHelper.h:102:3: error: unknown type name 'Flo
 PWGUD/Core/UPCJpsiCentralBarrelCorrHelper.h:104:3: error: unknown type name 'TLorentzVector' [clang-diagnostic-error]
 PWGUD/Core/UPCJpsiCentralBarrelCorrHelper.h:104:24: error: use of undeclared identifier 'TVector3' [clang-diagnostic-error]
 PWGUD/Core/UPCJpsiCentralBarrelCorrHelper.h:105:3: error: unknown type name 'TLorentzVector' [clang-diagnostic-error]
-```
-
-#### `PWGUD/DataModel/UDIndex.h`
-
-```text
-PWGUD/DataModel/UDIndex.h:27:1: error: declaration of variable 'index_targets' with deduced type 'const auto' requires an initializer [clang-diagnostic-error]
-PWGUD/DataModel/UDIndex.h:27:1: error: unknown type name 'UDTracks' [clang-diagnostic-error]
-PWGUD/DataModel/UDIndex.h:27:1: error: unknown type name 'binding_t' [clang-diagnostic-error]
-PWGUD/DataModel/UDIndex.h:27:1: error: use of undeclared identifier 'UDTracks' [clang-diagnostic-error]
-PWGUD/DataModel/UDIndex.h:27:1: error: use of undeclared identifier 'binding_t' [clang-diagnostic-error]
-PWGUD/DataModel/UDIndex.h:28:1: error: declaration of variable 'index_targets' with deduced type 'const auto' requires an initializer [clang-diagnostic-error]
-PWGUD/DataModel/UDIndex.h:28:1: error: unknown type name 'UDCollisions' [clang-diagnostic-error]
-PWGUD/DataModel/UDIndex.h:28:1: error: unknown type name 'binding_t' [clang-diagnostic-error]
-PWGUD/DataModel/UDIndex.h:28:1: error: use of undeclared identifier 'UDCollisions' [clang-diagnostic-error]
-PWGUD/DataModel/UDIndex.h:28:1: error: use of undeclared identifier 'binding_t' [clang-diagnostic-error]
 ```
 
 #### `PWGUD/TableProducer/UPCCandidateProducer.cxx`

@@ -8,12 +8,12 @@
 |---|---|
 | `build/c++17`                   | 1 |
 | `build/header_guard`            | 87 |
-| `build/include`                 | 15 |
-| `build/include_what_you_use`    | 346 |
+| `build/include`                 | 13 |
+| `build/include_what_you_use`    | 335 |
 | `build/storage_class`           | 1 |
 | `readability/alt_tokens`        | 90 |
 | `readability/braces`            | 33 |
-| `readability/casting`           | 226 |
+| `readability/casting`           | 223 |
 | `readability/inheritance`       | 41 |
 | `readability/multiline_comment` | 1 |
 | `readability/namespace`         | 1 |
@@ -21,31 +21,31 @@
 | `runtime/explicit`              | 18 |
 | `runtime/int`                   | 33 |
 | `runtime/string`                | 12 |
-| `whitespace/empty_if_body`      | 2 |
+| `whitespace/empty_if_body`      | 3 |
 | `whitespace/ending_newline`     | 10 |
-| `whitespace/newline`            | 21 |
+| `whitespace/newline`            | 15 |
 | `whitespace/parens`             | 28 |
-| total                           | 978 |
+| total                           | 957 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 26 | 1.85 |
+| [`ALICE3`](#alice3)                 | 26 | 1.77 |
 | [`Common`](#common)                 | 57 | 1.35 |
 | [`DPG`](#dpg)                       | 34 | 1.11 |
 | [`EventFiltering`](#eventfiltering) | 33 | 2.17 |
-| [`PWGCF`](#pwgcf)                   | 332 | 2.2 |
+| [`PWGCF`](#pwgcf)                   | 332 | 2.17 |
 | [`PWGDQ`](#pwgdq)                   | 54 | 1.12 |
-| [`PWGEM`](#pwgem)                   | 76 | 1.23 |
-| [`PWGHF`](#pwghf)                   | 2 | 0.0189 |
-| [`PWGJE`](#pwgje)                   | 37 | 0.637 |
-| [`PWGLF`](#pwglf)                   | 176 | 0.999 |
+| [`PWGEM`](#pwgem)                   | 61 | 1.02 |
+| [`PWGHF`](#pwghf)                   | 2 | 0.0195 |
+| [`PWGJE`](#pwgje)                   | 39 | 0.664 |
+| [`PWGLF`](#pwglf)                   | 175 | 0.996 |
 | [`PWGMM`](#pwgmm)                   | 34 | 2.03 |
-| [`PWGUD`](#pwgud)                   | 56 | 1.36 |
+| [`PWGUD`](#pwgud)                   | 49 | 1.19 |
 | [`Tools`](#tools)                   | 4 | 0.796 |
 | [`Tutorials`](#tutorials)           | 57 | 5.61 |
-| total                               | 978 | 1.26 |
+| total                               | 957 | 1.24 |
 
 ## Issues
 
@@ -128,17 +128,17 @@ ALICE3/Tasks/alice3-strangeness.cxx:39:  "Framework/runDataProcessing.h" already
 ALICE3/Tasks/alice3-strangeness.cxx:72:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
-#### `ALICE3/Tasks/alice3TrackingPerformance.cxx`
-
-```text
-ALICE3/Tasks/alice3TrackingPerformance.cxx:35:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
-```
-
 #### `ALICE3/Tasks/pidRICHqa.cxx`
 
 ```text
 ALICE3/Tasks/pidRICHqa.cxx:32:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ALICE3/Tasks/pidRICHqa.cxx:36:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+```
+
+#### `ALICE3/macros/drawFastTracker.C`
+
+```text
+ALICE3/macros/drawFastTracker.C:77:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `ALICE3/macros/testFastTracker.C`
@@ -1329,20 +1329,12 @@ PWGDQ/Tasks/taskMuonMchTrkEfficiency.cxx:83:  Add #include <vector> for vector<>
 
 ### PWGEM
 
-#### `PWGEM/Dilepton/Core/Dilepton.h`
-
-```text
-PWGEM/Dilepton/Core/Dilepton.h:1551:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
-PWGEM/Dilepton/Core/Dilepton.h:1602:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
-PWGEM/Dilepton/Core/Dilepton.h:1653:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
-```
-
 #### `PWGEM/Dilepton/DataModel/dileptonTables.h`
 
 ```text
-PWGEM/Dilepton/DataModel/dileptonTables.h:916:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGEM/Dilepton/DataModel/dileptonTables.h:960:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGEM/Dilepton/DataModel/dileptonTables.h:966:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:924:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:970:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:976:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 ```
 
 #### `PWGEM/Dilepton/DataModel/lmeeMLTables.h`
@@ -1367,17 +1359,6 @@ PWGEM/Dilepton/Tasks/MCtemplates.cxx:571:  Using deprecated casting style.  Use 
 PWGEM/Dilepton/Tasks/MCtemplates.cxx:236:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
 PWGEM/Dilepton/Tasks/MCtemplates.cxx:691:  Add #include <string> for string  [build/include_what_you_use] [4]
 PWGEM/Dilepton/Tasks/MCtemplates.cxx:698:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGEM/Dilepton/Tasks/dileptonPolarization.cxx`
-
-```text
-PWGEM/Dilepton/Tasks/dileptonPolarization.cxx:552:  Using deprecated casting style.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/dileptonPolarization.cxx:553:  Using deprecated casting style.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/dileptonPolarization.cxx:554:  Using deprecated casting style.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/dileptonPolarization.cxx:702:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
-PWGEM/Dilepton/Tasks/dileptonPolarization.cxx:751:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
-PWGEM/Dilepton/Tasks/dileptonPolarization.cxx:800:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
 ```
 
 #### `PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx`
@@ -1419,10 +1400,7 @@ PWGEM/PhotonMeson/TableProducer/createPCM.cxx:505:  Add #include <utility> for m
 #### `PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx`
 
 ```text
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:385:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:89:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:127:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:213:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:388:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGEM/PhotonMeson/Tasks/gammaConversions.h`
@@ -1445,14 +1423,6 @@ PWGEM/PhotonMeson/Tasks/gammaConversions.h:165:  Could not find a newline charac
 ```text
 PWGEM/PhotonMeson/Tasks/gammaConversionsTruthOnlyMc.cxx:37:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 PWGEM/PhotonMeson/Tasks/gammaConversionsTruthOnlyMc.cxx:166:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
-```
-
-#### `PWGEM/PhotonMeson/Tasks/phosQC.cxx`
-
-```text
-PWGEM/PhotonMeson/Tasks/phosQC.cxx:53:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGEM/PhotonMeson/Tasks/phosQC.cxx:54:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-PWGEM/PhotonMeson/Tasks/phosQC.cxx:91:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGEM/Tasks/phosAlign.cxx`
@@ -1528,6 +1498,18 @@ PWGJE/JetFinders/Duplicates/jetFinderMCDCharged1.cxx:16:  Do not include .cxx fi
 PWGJE/JetFinders/Duplicates/jetFinderMCPCharged1.cxx:16:  Do not include .cxx files from other packages  [build/include] [4]
 ```
 
+#### `PWGJE/TableProducer/mcOutlierRejector.cxx`
+
+```text
+PWGJE/TableProducer/mcOutlierRejector.cxx:46:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `PWGJE/Tasks/jetCrossSectionEfficiency.cxx`
+
+```text
+PWGJE/Tasks/jetCrossSectionEfficiency.cxx:117:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
 #### `PWGJE/Tasks/jetFormationTimeReclustering.cxx`
 
 ```text
@@ -1539,23 +1521,23 @@ PWGJE/Tasks/jetFormationTimeReclustering.cxx:212:  "cstdint" already included at
 #### `PWGJE/Tasks/jetOutlierQA.cxx`
 
 ```text
-PWGJE/Tasks/jetOutlierQA.cxx:358:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:361:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:607:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:608:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:658:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:659:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:660:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:661:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:662:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:364:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:367:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:613:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:614:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:664:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 PWGJE/Tasks/jetOutlierQA.cxx:665:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:666:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:667:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:668:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 PWGJE/Tasks/jetOutlierQA.cxx:671:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:683:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:690:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:700:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:701:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:437:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:516:  Add #include <set> for set<>  [build/include_what_you_use] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:677:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:689:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:705:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:717:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:718:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:443:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:522:  Add #include <set> for set<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGJE/Tasks/jetSubstructure.cxx`
@@ -1683,13 +1665,6 @@ PWGLF/TableProducer/Strangeness/Converters/straevselsconverter5.cxx:62:  Add #in
 PWGLF/TableProducer/Strangeness/cascadeMLSelectionTreeCreator.cxx:64:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
 ```
 
-#### `PWGLF/TableProducer/Strangeness/cascadebuilder.cxx`
-
-```text
-PWGLF/TableProducer/Strangeness/cascadebuilder.cxx:47:  "string" already included at ./PWGLF/TableProducer/Strangeness/cascadebuilder.cxx:39  [build/include] [4]
-PWGLF/TableProducer/Strangeness/cascadebuilder.cxx:48:  "vector" already included at ./PWGLF/TableProducer/Strangeness/cascadebuilder.cxx:40  [build/include] [4]
-```
-
 #### `PWGLF/TableProducer/Strangeness/cascadefinder.cxx`
 
 ```text
@@ -1765,8 +1740,7 @@ PWGLF/TableProducer/Strangeness/lambdakzeromlselection.cxx:220:  Add #include <v
 #### `PWGLF/TableProducer/Strangeness/sigma0builder.cxx`
 
 ```text
-PWGLF/TableProducer/Strangeness/sigma0builder.cxx:106:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGLF/TableProducer/Strangeness/sigma0builder.cxx:1004:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+PWGLF/TableProducer/Strangeness/sigma0builder.cxx:1814:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/sigmaminustask.cxx`
@@ -2027,9 +2001,11 @@ PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:231:  Add #include <unordered_map> 
 #### `PWGLF/Tasks/Strangeness/sigmaanalysis.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1158:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1166:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1514:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1213:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1221:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1255:  If statement had no body and no else clause  [whitespace/empty_if_body] [4]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1234:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1635:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGLF/Utils/strangenessBuilderHelper.h`
@@ -2183,33 +2159,6 @@ PWGMM/Mult/Tasks/vertexing-fwd.cxx:279:  Add #include <vector> for vector<>  [bu
 
 ```text
 PWGUD/AQC/udQCmidRap.cxx:333:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Core/DGCutparHolder.cxx`
-
-```text
-PWGUD/Core/DGCutparHolder.cxx:137:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Core/SGCutParHolder.cxx`
-
-```text
-PWGUD/Core/SGCutParHolder.cxx:90:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Core/UDFSParser.cxx`
-
-```text
-PWGUD/Core/UDFSParser.cxx:156:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGUD/Core/UDFSParser.cxx:162:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Core/UDGoodRunSelector.cxx`
-
-```text
-PWGUD/Core/UDGoodRunSelector.cxx:72:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-PWGUD/Core/UDGoodRunSelector.cxx:120:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGUD/Core/UDGoodRunSelector.cxx:178:  Add #include <cstdio> for fclose  [build/include_what_you_use] [4]
 ```
 
 #### `PWGUD/DataModel/McPIDTable.h`
