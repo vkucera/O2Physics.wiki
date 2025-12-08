@@ -65,7 +65,8 @@
 - Prefer STL algorithms instead of raw loops and other custom implementations.
 - Avoid expensive copies.
   - Pass objects bigger than their address (64 b) by reference to const (`const&`) instead of by value.
-- [Include what you use](https://github.com/AliceO2Group/O2Physics/issues/8357).
+- [**Include what you use**](https://github.com/AliceO2Group/O2Physics/issues/8357).
+  - Violating this rule in your file breaks the header dependencies not only for your file but also for other files and can break compilation in all of them!
   - Do not leave comment lines between includes. They prevent clang-format from sorting and grouping the includes.
 - [Avoid using-directives in the global scope in headers](https://github.com/AliceO2Group/O2Physics/issues/3326). (reported by O2 linter)
 - Use `const` for runtime constants.
