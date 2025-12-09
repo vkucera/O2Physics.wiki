@@ -8,11 +8,11 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `incomplete-path`      | 184 |
+| `incomplete-path`      | 172 |
 | `relative-path`        | 10 |
 | `wrong-style-external` | 7263 |
 | `wrong-style-local`    | 18 |
-| total                  | 7475 |
+| total                  | 7463 |
 
 ### Per directory, per line
 
@@ -28,11 +28,11 @@ To access the full raw file, add `.md` in the URL.
 | [`PWGHF`](#pwghf)                   | 4 | 0.0389 |
 | [`PWGJE`](#pwgje)                   | 478 | 8.14 |
 | [`PWGLF`](#pwglf)                   | 2263 | 12.9 |
-| [`PWGMM`](#pwgmm)                   | 293 | 17.5 |
+| [`PWGMM`](#pwgmm)                   | 283 | 16.9 |
 | [`PWGUD`](#pwgud)                   | 482 | 11.6 |
 | [`Tools`](#tools)                   | 54 | 10.7 |
-| [`Tutorials`](#tutorials)           | 381 | 37.5 |
-| total                               | 7475 | 9.65 |
+| [`Tutorials`](#tutorials)           | 379 | 37.3 |
+| total                               | 7463 | 9.63 |
 
 ## Issues
 
@@ -11869,7 +11869,6 @@ PWGMM/Mult/TableProducer/particles2tracks.cxx:23: Incomplete path Index.h to PWG
 #### `PWGMM/Mult/TableProducer/percentiles.cxx`
 
 ```text
-PWGMM/Mult/TableProducer/percentiles.cxx:11: Incomplete path Selections.h to PWGMM/Mult/Core/include/Selections.h [incomplete-path]
 PWGMM/Mult/TableProducer/percentiles.cxx:16: Wrong include style for project header Common/DataModel/EventSelection.h [wrong-style-local]
 PWGMM/Mult/TableProducer/percentiles.cxx:18: Wrong include style for project header Common/DataModel/TrackSelectionTables.h [wrong-style-local]
 PWGMM/Mult/TableProducer/percentiles.cxx:23: Incomplete path Gencentralities.h to PWGMM/Mult/DataModel/Gencentralities.h [incomplete-path]
@@ -11880,7 +11879,6 @@ PWGMM/Mult/TableProducer/percentiles.cxx:23: Incomplete path Gencentralities.h t
 ```text
 PWGMM/Mult/TableProducer/reducer.cxx:13: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
 PWGMM/Mult/TableProducer/reducer.cxx:14: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGMM/Mult/TableProducer/reducer.cxx:16: Incomplete path Selections.h to PWGMM/Mult/Core/include/Selections.h [incomplete-path]
 PWGMM/Mult/TableProducer/reducer.cxx:17: Incomplete path ReducedTables.h to PWGMM/Mult/DataModel/ReducedTables.h [incomplete-path]
 PWGMM/Mult/TableProducer/reducer.cxx:19: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
@@ -11949,16 +11947,11 @@ PWGMM/Mult/Tasks/dndeta.cxx:20: Wrong include style for external header Framewor
 PWGMM/Mult/Tasks/dndeta.cxx:24: Incomplete path Gencentralities.h to PWGMM/Mult/DataModel/Gencentralities.h [incomplete-path]
 PWGMM/Mult/Tasks/dndeta.cxx:25: Incomplete path Index.h to PWGMM/Mult/DataModel/Index.h [incomplete-path]
 PWGMM/Mult/Tasks/dndeta.cxx:26: Incomplete path bestCollisionTable.h to PWGMM/Mult/DataModel/bestCollisionTable.h [incomplete-path]
-PWGMM/Mult/Tasks/dndeta.cxx:28: Incomplete path Axes.h to PWGMM/Mult/Core/include/Axes.h [incomplete-path]
-PWGMM/Mult/Tasks/dndeta.cxx:29: Incomplete path Functions.h to PWGMM/Mult/Core/include/Functions.h [incomplete-path]
-PWGMM/Mult/Tasks/dndeta.cxx:30: Incomplete path Selections.h to PWGMM/Mult/Core/include/Selections.h [incomplete-path]
-PWGMM/Mult/Tasks/dndeta.cxx:31: Incomplete path Histograms.h to PWGMM/Mult/Core/include/Histograms.h [incomplete-path]
 ```
 
 #### `PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx`
 
 ```text
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:18: Incomplete path Functions.h to PWGMM/Mult/Core/include/Functions.h [incomplete-path]
 PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:19: Incomplete path Index.h to PWGMM/Mult/DataModel/Index.h [incomplete-path]
 PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:20: Incomplete path bestCollisionTable.h to PWGMM/Mult/DataModel/bestCollisionTable.h [incomplete-path]
 PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:29: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
@@ -12062,7 +12055,6 @@ PWGMM/Mult/Tasks/multiplicityPbPb.cxx:26: Wrong include style for external heade
 #### `PWGMM/Mult/Tasks/pseudoEffMFT.cxx`
 
 ```text
-PWGMM/Mult/Tasks/pseudoEffMFT.cxx:18: Incomplete path Functions.h to PWGMM/Mult/Core/include/Functions.h [incomplete-path]
 PWGMM/Mult/Tasks/pseudoEffMFT.cxx:19: Incomplete path Index.h to PWGMM/Mult/DataModel/Index.h [incomplete-path]
 PWGMM/Mult/Tasks/pseudoEffMFT.cxx:20: Incomplete path bestCollisionTable.h to PWGMM/Mult/DataModel/bestCollisionTable.h [incomplete-path]
 PWGMM/Mult/Tasks/pseudoEffMFT.cxx:30: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
@@ -12086,8 +12078,6 @@ PWGMM/Mult/Tasks/puremc-dndeta.cxx:12: Wrong include style for external header F
 PWGMM/Mult/Tasks/puremc-dndeta.cxx:13: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
 PWGMM/Mult/Tasks/puremc-dndeta.cxx:14: Wrong include style for external header Framework/O2DatabasePDGPlugin.h [wrong-style-external]
 PWGMM/Mult/Tasks/puremc-dndeta.cxx:15: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-PWGMM/Mult/Tasks/puremc-dndeta.cxx:20: Incomplete path Axes.h to PWGMM/Mult/Core/include/Axes.h [incomplete-path]
-PWGMM/Mult/Tasks/puremc-dndeta.cxx:21: Incomplete path Histograms.h to PWGMM/Mult/Core/include/Histograms.h [incomplete-path]
 ```
 
 #### `PWGMM/Mult/Tasks/run2dndeta.cxx`
@@ -13850,16 +13840,9 @@ Tutorials/src/conditionalExpressions.cxx:14: Wrong include style for external he
 Tutorials/src/conditionalExpressions.cxx:15: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
 ```
 
-#### `Tutorials/src/configurableCut.cxx`
-
-```text
-Tutorials/src/configurableCut.cxx:12: Incomplete path configurableCut.h to Tutorials/include/configurableCut.h [incomplete-path]
-```
-
 #### `Tutorials/src/configurableObjects.cxx`
 
 ```text
-Tutorials/src/configurableObjects.cxx:19: Incomplete path configurableCut.h to Tutorials/include/configurableCut.h [incomplete-path]
 Tutorials/src/configurableObjects.cxx:20: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 Tutorials/src/configurableObjects.cxx:21: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
 ```
