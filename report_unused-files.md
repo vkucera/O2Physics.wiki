@@ -1,57 +1,26 @@
 # Report from Unused files
 
+To access the full raw file, add `.md` in the URL.
+
 ## Summary
 
 ### Per category
 
 | category | issues |
 |---|---|
-| `none` | 23 |
-| total  | 23 |
+| `none` | 18 |
+| total  | 18 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`PWGCF`](#pwgcf) | 5 | 0.0327 |
 | [`PWGJE`](#pwgje) | 14 | 0.238 |
-| [`PWGLF`](#pwglf) | 3 | 0.0171 |
-| [`PWGMM`](#pwgmm) | 1 | 0.0598 |
-| total             | 23 | 0.0297 |
+| [`PWGLF`](#pwglf) | 3 | 0.017 |
+| [`PWGMM`](#pwgmm) | 1 | 0.0597 |
+| total             | 18 | 0.0232 |
 
 ## Issues
-
-### PWGCF
-
-#### `PWGCF/FemtoWorld/Tasks/femtoWorldDebugTrack.cxx`
-
-```text
-PWGCF/FemtoWorld/Tasks/femtoWorldDebugTrack.cxx
-```
-
-#### `PWGCF/FemtoWorld/Tasks/femtoWorldDebugV0.cxx`
-
-```text
-PWGCF/FemtoWorld/Tasks/femtoWorldDebugV0.cxx
-```
-
-#### `PWGCF/FemtoWorld/Tasks/femtoWorldHashTask.cxx`
-
-```text
-PWGCF/FemtoWorld/Tasks/femtoWorldHashTask.cxx
-```
-
-#### `PWGCF/FemtoWorld/Tasks/femtoWorldPairTaskTrackV0.cxx`
-
-```text
-PWGCF/FemtoWorld/Tasks/femtoWorldPairTaskTrackV0.cxx
-```
-
-#### `PWGCF/TwoParticleCorrelations/TableProducer/Productions/skimmingconf_20221115.cxx`
-
-```text
-PWGCF/TwoParticleCorrelations/TableProducer/Productions/skimmingconf_20221115.cxx
-```
 
 ### PWGJE
 

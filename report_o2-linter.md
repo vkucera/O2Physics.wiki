@@ -1,5 +1,7 @@
 # Report from O2 linter
 
+To access the full raw file, add `.md` in the URL.
+
 ## Summary
 
 ### Per category
@@ -41,12 +43,12 @@
 | [`EventFiltering`](#eventfiltering) | 549 | 36.1 |
 | [`PWGCF`](#pwgcf)                   | 3877 | 25.4 |
 | [`PWGDQ`](#pwgdq)                   | 2249 | 46.6 |
-| [`PWGEM`](#pwgem)                   | 3746 | 62.4 |
-| [`PWGHF`](#pwghf)                   | 233 | 2.27 |
+| [`PWGEM`](#pwgem)                   | 3746 | 62.5 |
+| [`PWGHF`](#pwghf)                   | 233 | 2.26 |
 | [`PWGJE`](#pwgje)                   | 1668 | 28.4 |
-| [`PWGLF`](#pwglf)                   | 7512 | 42.8 |
+| [`PWGLF`](#pwglf)                   | 7512 | 42.7 |
 | [`PWGMM`](#pwgmm)                   | 561 | 33.5 |
-| [`PWGUD`](#pwgud)                   | 2163 | 52.5 |
+| [`PWGUD`](#pwgud)                   | 2163 | 52.2 |
 | [`Tools`](#tools)                   | 239 | 47.5 |
 | [`Tutorials`](#tutorials)           | 1021 | 101 |
 | total                               | 26472 | 34.2 |
