@@ -1,5 +1,7 @@
 # Report from Include analyser
 
+To access the full raw file, add `.md` in the URL.
+
 ## Summary
 
 ### Per category
