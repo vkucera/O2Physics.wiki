@@ -9,13 +9,13 @@ To access the full raw file, add `.md` in the URL.
 | category | issues |
 |---|---|
 | `build/c++17`                   | 1 |
-| `build/header_guard`            | 87 |
-| `build/include`                 | 13 |
-| `build/include_what_you_use`    | 335 |
+| `build/header_guard`            | 88 |
+| `build/include`                 | 12 |
+| `build/include_what_you_use`    | 319 |
 | `build/storage_class`           | 1 |
 | `readability/alt_tokens`        | 90 |
 | `readability/braces`            | 33 |
-| `readability/casting`           | 223 |
+| `readability/casting`           | 220 |
 | `readability/inheritance`       | 41 |
 | `readability/multiline_comment` | 1 |
 | `readability/namespace`         | 1 |
@@ -23,11 +23,11 @@ To access the full raw file, add `.md` in the URL.
 | `runtime/explicit`              | 18 |
 | `runtime/int`                   | 33 |
 | `runtime/string`                | 12 |
-| `whitespace/empty_if_body`      | 3 |
-| `whitespace/ending_newline`     | 10 |
+| `whitespace/empty_if_body`      | 2 |
+| `whitespace/ending_newline`     | 9 |
 | `whitespace/newline`            | 15 |
 | `whitespace/parens`             | 28 |
-| total                           | 957 |
+| total                           | 936 |
 
 ### Per directory, per line
 
@@ -37,17 +37,17 @@ To access the full raw file, add `.md` in the URL.
 | [`Common`](#common)                 | 57 | 1.35 |
 | [`DPG`](#dpg)                       | 34 | 1.11 |
 | [`EventFiltering`](#eventfiltering) | 33 | 2.17 |
-| [`PWGCF`](#pwgcf)                   | 332 | 2.17 |
+| [`PWGCF`](#pwgcf)                   | 318 | 2.09 |
 | [`PWGDQ`](#pwgdq)                   | 54 | 1.12 |
 | [`PWGEM`](#pwgem)                   | 61 | 1.02 |
 | [`PWGHF`](#pwghf)                   | 2 | 0.0194 |
 | [`PWGJE`](#pwgje)                   | 39 | 0.664 |
-| [`PWGLF`](#pwglf)                   | 175 | 0.994 |
+| [`PWGLF`](#pwglf)                   | 168 | 0.955 |
 | [`PWGMM`](#pwgmm)                   | 34 | 2.03 |
 | [`PWGUD`](#pwgud)                   | 49 | 1.18 |
 | [`Tools`](#tools)                   | 4 | 0.796 |
 | [`Tutorials`](#tutorials)           | 57 | 5.61 |
-| total                               | 957 | 1.24 |
+| total                               | 936 | 1.21 |
 
 ## Issues
 
@@ -699,26 +699,6 @@ PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:183:  Use int16_
 PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:238:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
-#### `PWGCF/FemtoWorld/Tasks/femtoWorldDebugTrack.cxx`
-
-```text
-PWGCF/FemtoWorld/Tasks/femtoWorldDebugTrack.cxx:38:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGCF/FemtoWorld/Tasks/femtoWorldDebugTrack.cxx:65:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGCF/FemtoWorld/Tasks/femtoWorldDebugV0.cxx`
-
-```text
-PWGCF/FemtoWorld/Tasks/femtoWorldDebugV0.cxx:52:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGCF/FemtoWorld/Tasks/femtoWorldHashTask.cxx`
-
-```text
-PWGCF/FemtoWorld/Tasks/femtoWorldHashTask.cxx:21:  "Framework/AnalysisTask.h" already included at ./PWGCF/FemtoWorld/Tasks/femtoWorldHashTask.cxx:20  [build/include] [4]
-PWGCF/FemtoWorld/Tasks/femtoWorldHashTask.cxx:34:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
 #### `PWGCF/FemtoWorld/Tasks/femtoWorldPairTaskPionPion.cxx`
 
 ```text
@@ -753,13 +733,6 @@ PWGCF/FemtoWorld/Tasks/femtoWorldPairTaskTrackTrack.cxx:217:  If an else has a b
 PWGCF/FemtoWorld/Tasks/femtoWorldPairTaskTrackTrack.cxx:223:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 PWGCF/FemtoWorld/Tasks/femtoWorldPairTaskTrackTrack.cxx:227:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 PWGCF/FemtoWorld/Tasks/femtoWorldPairTaskTrackTrack.cxx:138:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGCF/FemtoWorld/Tasks/femtoWorldPairTaskTrackV0.cxx`
-
-```text
-PWGCF/FemtoWorld/Tasks/femtoWorldPairTaskTrackV0.cxx:42:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGCF/FemtoWorld/Tasks/femtoWorldPairTaskTrackV0.cxx:86:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGCF/FemtoWorld/Tasks/femtoWorldPionPairTaskTrackTrack.cxx`
@@ -1130,32 +1103,10 @@ PWGCF/TwoParticleCorrelations/DataModel/TwoParticleCorrelationsFiltered.h:11:  #
 PWGCF/TwoParticleCorrelations/DataModel/TwoParticleCorrelationsFiltered.h:49:  #endif line should be "#endif  // PWGCF_TWOPARTICLECORRELATIONS_DATAMODEL_TWOPARTICLECORRELATIONSFILTERED_H_"  [build/header_guard] [5]
 ```
 
-#### `PWGCF/TwoParticleCorrelations/TableProducer/twoParticleCorrelationsFiltering.cxx`
+#### `PWGCF/TwoParticleCorrelations/TableProducer/Productions/skimmingconf_20221115.h`
 
 ```text
-PWGCF/TwoParticleCorrelations/TableProducer/twoParticleCorrelationsFiltering.cxx:105:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/TableProducer/twoParticleCorrelationsFiltering.cxx:48:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGCF/TwoParticleCorrelations/TableProducer/twoParticleCorrelationsFullSkimming.cxx`
-
-```text
-PWGCF/TwoParticleCorrelations/TableProducer/twoParticleCorrelationsFullSkimming.cxx:113:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
-#### `PWGCF/TwoParticleCorrelations/TableProducer/twoParticleCorrelationsNotStoredSkimming.cxx`
-
-```text
-PWGCF/TwoParticleCorrelations/TableProducer/twoParticleCorrelationsNotStoredSkimming.cxx:110:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
-#### `PWGCF/TwoParticleCorrelations/Tasks/twoParticleCorrelations.cxx`
-
-```text
-PWGCF/TwoParticleCorrelations/Tasks/twoParticleCorrelations.cxx:757:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Tasks/twoParticleCorrelations.cxx:687:  Add #include <cstdio> for sscanf  [build/include_what_you_use] [4]
-PWGCF/TwoParticleCorrelations/Tasks/twoParticleCorrelations.cxx:698:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGCF/TwoParticleCorrelations/Tasks/twoParticleCorrelations.cxx:698:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+PWGCF/TwoParticleCorrelations/TableProducer/Productions/skimmingconf_20221115.h:0:  No #ifndef header guard found, suggested CPP variable is: PWGCF_TWOPARTICLECORRELATIONS_TABLEPRODUCER_PRODUCTIONS_SKIMMINGCONF_20221115_H_  [build/header_guard] [5]
 ```
 
 ### PWGDQ
@@ -1645,7 +1596,6 @@ PWGLF/TableProducer/Strangeness/Converters/stradautracksextraconverter.cxx:40:  
 
 ```text
 PWGLF/TableProducer/Strangeness/Converters/stradautrackstofpidconverter.cxx:27:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-PWGLF/TableProducer/Strangeness/Converters/stradautrackstofpidconverter.cxx:65:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/Converters/stradautrackstofpidconverter2.cxx`
@@ -1737,12 +1687,6 @@ PWGLF/TableProducer/Strangeness/lambdakzeromlselection.cxx:63:  Add #include <io
 PWGLF/TableProducer/Strangeness/lambdakzeromlselection.cxx:78:  Add #include <map> for map<>  [build/include_what_you_use] [4]
 PWGLF/TableProducer/Strangeness/lambdakzeromlselection.cxx:114:  Add #include <string> for string  [build/include_what_you_use] [4]
 PWGLF/TableProducer/Strangeness/lambdakzeromlselection.cxx:220:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGLF/TableProducer/Strangeness/sigma0builder.cxx`
-
-```text
-PWGLF/TableProducer/Strangeness/sigma0builder.cxx:1814:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/sigmaminustask.cxx`
@@ -1994,20 +1938,10 @@ PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1003:  Add #include <unordered
 #### `PWGLF/Tasks/Strangeness/nonPromptCascade.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:381:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:772:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:227:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:231:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGLF/Tasks/Strangeness/sigmaanalysis.cxx`
-
-```text
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1213:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1221:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1255:  If statement had no body and no else clause  [whitespace/empty_if_body] [4]
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1234:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1635:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:807:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:848:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:868:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:229:  Add #include <map> for map<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGLF/Utils/strangenessBuilderHelper.h`
