@@ -10,29 +10,29 @@ To access the full raw file, add `.md` in the URL.
 |---|---|
 | `incomplete-path`      | 172 |
 | `relative-path`        | 10 |
-| `wrong-style-external` | 7235 |
-| `wrong-style-local`    | 18 |
-| total                  | 7435 |
+| `wrong-style-external` | 7202 |
+| `wrong-style-local`    | 23 |
+| total                  | 7407 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 172 | 11.7 |
-| [`Common`](#common)                 | 61 | 1.44 |
+| [`ALICE3`](#alice3)                 | 172 | 11.6 |
+| [`Common`](#common)                 | 61 | 1.43 |
 | [`DPG`](#dpg)                       | 266 | 8.68 |
 | [`EventFiltering`](#eventfiltering) | 152 | 10 |
 | [`PWGCF`](#pwgcf)                   | 1696 | 11.1 |
-| [`PWGDQ`](#pwgdq)                   | 378 | 7.82 |
-| [`PWGEM`](#pwgem)                   | 765 | 12.7 |
+| [`PWGDQ`](#pwgdq)                   | 390 | 7.65 |
+| [`PWGEM`](#pwgem)                   | 697 | 11.5 |
 | [`PWGHF`](#pwghf)                   | 4 | 0.0389 |
-| [`PWGJE`](#pwgje)                   | 478 | 8.14 |
-| [`PWGLF`](#pwglf)                   | 2263 | 12.9 |
+| [`PWGJE`](#pwgje)                   | 497 | 8.05 |
+| [`PWGLF`](#pwglf)                   | 2272 | 12.9 |
 | [`PWGMM`](#pwgmm)                   | 285 | 17 |
 | [`PWGUD`](#pwgud)                   | 482 | 11.6 |
 | [`Tools`](#tools)                   | 54 | 10.7 |
 | [`Tutorials`](#tutorials)           | 379 | 37.3 |
-| total                               | 7435 | 9.6 |
+| total                               | 7407 | 9.47 |
 
 ## Issues
 
@@ -1781,31 +1781,31 @@ PWGCF/Femto/DataModel/FemtoTables.h:26: Wrong include style for external header 
 PWGCF/Femto/DataModel/FemtoTables.h:27: Wrong include style for external header Framework/Expressions.h [wrong-style-external]
 ```
 
-#### `PWGCF/Femto/FemtoNuclei/DataModel/PionNucleiTables.h`
+#### `PWGCF/Femto/FemtoNuclei/DataModel/HadronNucleiTables.h`
 
 ```text
-PWGCF/Femto/FemtoNuclei/DataModel/PionNucleiTables.h:18: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
-PWGCF/Femto/FemtoNuclei/DataModel/PionNucleiTables.h:19: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGCF/Femto/FemtoNuclei/DataModel/HadronNucleiTables.h:18: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
+PWGCF/Femto/FemtoNuclei/DataModel/HadronNucleiTables.h:19: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
 ```
 
-#### `PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx`
+#### `PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx`
 
 ```text
-PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:40: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
-PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:41: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
-PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:42: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:43: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
-PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:44: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
-PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:45: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
-PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:46: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
-PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:47: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:48: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:49: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
-PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:50: Wrong include style for external header Framework/StepTHn.h [wrong-style-external]
-PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:51: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:52: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
-PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:54: Wrong include style for external header Math/Boost.h [wrong-style-external]
-PWGCF/Femto/FemtoNuclei/TableProducer/PiNucleiFemto.cxx:55: Wrong include style for external header Math/Vector4D.h [wrong-style-external]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:40: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:41: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:42: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:43: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:44: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:45: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:46: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:47: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:48: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:49: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:50: Wrong include style for external header Framework/StepTHn.h [wrong-style-external]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:51: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:52: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:54: Wrong include style for external header Math/Boost.h [wrong-style-external]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:55: Wrong include style for external header Math/Vector4D.h [wrong-style-external]
 ```
 
 #### `PWGCF/Femto/TableProducer/femtoProducer.cxx`
@@ -4771,6 +4771,23 @@ PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:39: Wrong include style for external head
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:41: Wrong include style for external header TGeoGlobalMagField.h [wrong-style-external]
 ```
 
+#### `PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx`
+
+```text
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:35: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:36: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:37: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:38: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:39: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:40: Wrong include style for external header Field/MagneticField.h [wrong-style-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:41: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:42: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:43: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:44: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:45: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:47: Wrong include style for external header TGeoGlobalMagField.h [wrong-style-external]
+```
+
 #### `PWGDQ/Tasks/dqFlow.cxx`
 
 ```text
@@ -5769,50 +5786,20 @@ PWGEM/Dilepton/Utils/PairUtilities.h:26: Wrong include style for external header
 PWGEM/PhotonMeson/Core/DalitzEECut.cxx:18: Wrong include style for external header Framework/Logger.h [wrong-style-external]
 ```
 
-#### `PWGEM/PhotonMeson/Core/DalitzEECut.h`
-
-```text
-PWGEM/PhotonMeson/Core/DalitzEECut.h:25: Wrong include style for external header CommonConstants/PhysicsConstants.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/DalitzEECut.h:26: Wrong include style for external header Framework/DataTypes.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/DalitzEECut.h:27: Wrong include style for external header Framework/Logger.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/DalitzEECut.h:29: Wrong include style for external header Math/Vector4D.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/DalitzEECut.h:30: Wrong include style for external header TNamed.h [wrong-style-external]
-```
-
 #### `PWGEM/PhotonMeson/Core/DiphotonHadronMPC.h`
 
 ```text
-PWGEM/PhotonMeson/Core/DiphotonHadronMPC.h:37: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/DiphotonHadronMPC.h:38: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/DiphotonHadronMPC.h:39: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/DiphotonHadronMPC.h:40: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/DiphotonHadronMPC.h:41: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/DiphotonHadronMPC.h:42: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/DiphotonHadronMPC.h:43: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/DiphotonHadronMPC.h:44: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/DiphotonHadronMPC.h:46: Wrong include style for external header Math/Vector4D.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/DiphotonHadronMPC.h:47: Wrong include style for external header TString.h [wrong-style-external]
+PWGEM/PhotonMeson/Core/DiphotonHadronMPC.h:29: Wrong include style for project header Common/CCDB/RCTSelectionFlags.h [wrong-style-local]
+PWGEM/PhotonMeson/Core/DiphotonHadronMPC.h:30: Wrong include style for project header Common/Core/RecoDecay.h [wrong-style-local]
+PWGEM/PhotonMeson/Core/DiphotonHadronMPC.h:31: Wrong include style for project header Common/DataModel/Centrality.h [wrong-style-local]
+PWGEM/PhotonMeson/Core/DiphotonHadronMPC.h:32: Wrong include style for project header Common/DataModel/EventSelection.h [wrong-style-local]
+PWGEM/PhotonMeson/Core/DiphotonHadronMPC.h:33: Wrong include style for project header Common/DataModel/PIDResponseTPC.h [wrong-style-local]
 ```
 
 #### `PWGEM/PhotonMeson/Core/EMPhotonEventCut.cxx`
 
 ```text
 PWGEM/PhotonMeson/Core/EMPhotonEventCut.cxx:16: Wrong include style for external header Framework/Logger.h [wrong-style-external]
-```
-
-#### `PWGEM/PhotonMeson/Core/PHOSPhotonCut.cxx`
-
-```text
-PWGEM/PhotonMeson/Core/PHOSPhotonCut.cxx:16: Wrong include style for external header Framework/Logger.h [wrong-style-external]
-```
-
-#### `PWGEM/PhotonMeson/Core/PHOSPhotonCut.h`
-
-```text
-PWGEM/PhotonMeson/Core/PHOSPhotonCut.h:23: Wrong include style for external header Framework/Logger.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/PHOSPhotonCut.h:24: Wrong include style for external header Framework/DataTypes.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/PHOSPhotonCut.h:25: Wrong include style for external header Rtypes.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/PHOSPhotonCut.h:26: Wrong include style for external header TNamed.h [wrong-style-external]
 ```
 
 #### `PWGEM/PhotonMeson/Core/PairCut.cxx`
@@ -5829,34 +5816,6 @@ PWGEM/PhotonMeson/Core/PairCut.h:24: Wrong include style for external header Fra
 PWGEM/PhotonMeson/Core/PairCut.h:25: Wrong include style for external header Rtypes.h [wrong-style-external]
 PWGEM/PhotonMeson/Core/PairCut.h:26: Wrong include style for external header TNamed.h [wrong-style-external]
 PWGEM/PhotonMeson/Core/PairCut.h:27: Wrong include style for external header TMath.h [wrong-style-external]
-```
-
-#### `PWGEM/PhotonMeson/Core/PhotonHBT.h`
-
-```text
-PWGEM/PhotonMeson/Core/PhotonHBT.h:33: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/PhotonHBT.h:34: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/PhotonHBT.h:35: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/PhotonHBT.h:36: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/PhotonHBT.h:37: Wrong include style for external header MathUtils/Utils.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/PhotonHBT.h:39: Wrong include style for external header Math/GenVector/Boost.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/PhotonHBT.h:40: Wrong include style for external header Math/Vector3D.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/PhotonHBT.h:41: Wrong include style for external header Math/Vector4D.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/PhotonHBT.h:42: Wrong include style for external header TString.h [wrong-style-external]
-```
-
-#### `PWGEM/PhotonMeson/Core/V0PhotonCut.cxx`
-
-```text
-PWGEM/PhotonMeson/Core/V0PhotonCut.cxx:19: Wrong include style for external header Framework/Logger.h [wrong-style-external]
-```
-
-#### `PWGEM/PhotonMeson/Core/V0PhotonCut.h`
-
-```text
-PWGEM/PhotonMeson/Core/V0PhotonCut.h:19: Wrong include style for external header Rtypes.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/V0PhotonCut.h:23: Wrong include style for external header TMath.h [wrong-style-external]
-PWGEM/PhotonMeson/Core/V0PhotonCut.h:24: Wrong include style for external header TNamed.h [wrong-style-external]
 ```
 
 #### `PWGEM/PhotonMeson/DataModel/bcWiseTables.h`
@@ -5890,21 +5849,6 @@ PWGEM/PhotonMeson/TableProducer/bcWiseClusterSkimmer.cxx:29: Wrong include style
 PWGEM/PhotonMeson/TableProducer/bcWiseClusterSkimmer.cxx:30: Wrong include style for external header EMCALBase/Geometry.h [wrong-style-external]
 PWGEM/PhotonMeson/TableProducer/bcWiseClusterSkimmer.cxx:31: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
 PWGEM/PhotonMeson/TableProducer/bcWiseClusterSkimmer.cxx:32: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-```
-
-#### `PWGEM/PhotonMeson/TableProducer/createPCM.cxx`
-
-```text
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:20: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:21: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:22: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:23: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:27: Wrong include style for external header DCAFitter/DCAFitterN.h [wrong-style-external]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:28: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:29: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:30: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:31: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:32: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
 ```
 
 #### `PWGEM/PhotonMeson/TableProducer/skimmerGammaConversion.cxx`
@@ -5990,18 +5934,6 @@ PWGEM/PhotonMeson/Tasks/HeavyNeutralMeson.cxx:41: Wrong include style for extern
 PWGEM/PhotonMeson/Tasks/HeavyNeutralMeson.cxx:43: Wrong include style for external header fairlogger/Logger.h [wrong-style-external]
 ```
 
-#### `PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx`
-
-```text
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:31: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:32: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:33: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:34: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:35: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:37: Wrong include style for external header Math/Vector4D.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:38: Wrong include style for external header TString.h [wrong-style-external]
-```
-
 #### `PWGEM/PhotonMeson/Tasks/OmegaMesonEMC.cxx`
 
 ```text
@@ -6036,7 +5968,7 @@ PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:17: Incomplete path EMPhotonEventCut.h 
 #### `PWGEM/PhotonMeson/Tasks/SinglePhotonMC.cxx`
 
 ```text
-PWGEM/PhotonMeson/Tasks/SinglePhotonMC.cxx:17: Incomplete path EMPhotonEventCut.h to PWGEM/PhotonMeson/Core/EMPhotonEventCut.h [incomplete-path]
+PWGEM/PhotonMeson/Tasks/SinglePhotonMC.cxx:16: Incomplete path EMPhotonEventCut.h to PWGEM/PhotonMeson/Core/EMPhotonEventCut.h [incomplete-path]
 ```
 
 #### `PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx`
@@ -6121,29 +6053,6 @@ PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:32: Wrong include style for ex
 PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:33: Wrong include style for external header TString.h [wrong-style-external]
 ```
 
-#### `PWGEM/PhotonMeson/Tasks/gammaConversions.cxx`
-
-```text
-PWGEM/PhotonMeson/Tasks/gammaConversions.cxx:26: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/gammaConversions.cxx:27: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/gammaConversions.cxx:28: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-```
-
-#### `PWGEM/PhotonMeson/Tasks/gammaConversions.h`
-
-```text
-PWGEM/PhotonMeson/Tasks/gammaConversions.h:15: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-```
-
-#### `PWGEM/PhotonMeson/Tasks/gammaConversionsTruthOnlyMc.cxx`
-
-```text
-PWGEM/PhotonMeson/Tasks/gammaConversionsTruthOnlyMc.cxx:20: Wrong include style for external header TVector3.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/gammaConversionsTruthOnlyMc.cxx:22: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/gammaConversionsTruthOnlyMc.cxx:23: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/gammaConversionsTruthOnlyMc.cxx:24: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-```
-
 #### `PWGEM/PhotonMeson/Tasks/mcGeneratorStudies.cxx`
 
 ```text
@@ -6158,45 +6067,25 @@ PWGEM/PhotonMeson/Tasks/mcGeneratorStudies.cxx:25: Wrong include style for exter
 #### `PWGEM/PhotonMeson/Tasks/pcmQC.cxx`
 
 ```text
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:22: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:23: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:24: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:25: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGEM/PhotonMeson/Tasks/pcmQC.cxx:24: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGEM/PhotonMeson/Tasks/pcmQC.cxx:25: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGEM/PhotonMeson/Tasks/pcmQC.cxx:26: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
 #### `PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx`
 
 ```text
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:24: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:25: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:26: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:27: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:26: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:27: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:28: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
 #### `PWGEM/PhotonMeson/Tasks/phosQC.cxx`
 
 ```text
-PWGEM/PhotonMeson/Tasks/phosQC.cxx:29: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/phosQC.cxx:30: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/phosQC.cxx:31: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/phosQC.cxx:32: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/phosQC.cxx:33: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/phosQC.cxx:35: Wrong include style for external header THashList.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/phosQC.cxx:36: Wrong include style for external header TString.h [wrong-style-external]
-```
-
-#### `PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx`
-
-```text
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:24: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:25: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:26: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:28: Wrong include style for external header Math/Vector4D.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:39: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:40: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:41: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:42: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:43: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
+PWGEM/PhotonMeson/Tasks/phosQC.cxx:24: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGEM/PhotonMeson/Tasks/phosQC.cxx:25: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGEM/PhotonMeson/Tasks/phosQC.cxx:26: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
 #### `PWGEM/Tasks/phosAlign.cxx`
@@ -7195,6 +7084,15 @@ PWGJE/Tasks/bjetTreeCreator.cxx:30: Wrong include style for external header Fram
 PWGJE/Tasks/bjetTreeCreator.cxx:31: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
 ```
 
+#### `PWGJE/Tasks/chargedJetHadron.cxx`
+
+```text
+PWGJE/Tasks/chargedJetHadron.cxx:24: Wrong include style for external header CommonConstants/MathConstants.h [wrong-style-external]
+PWGJE/Tasks/chargedJetHadron.cxx:25: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
+PWGJE/Tasks/chargedJetHadron.cxx:26: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGJE/Tasks/chargedJetHadron.cxx:27: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+```
+
 #### `PWGJE/Tasks/dijetFinderQA.cxx`
 
 ```text
@@ -7320,6 +7218,16 @@ PWGJE/Tasks/hadronPhotonCorrelation.cxx:39: Wrong include style for external hea
 PWGJE/Tasks/hadronPhotonCorrelation.cxx:40: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
+#### `PWGJE/Tasks/hfDebug.cxx`
+
+```text
+PWGJE/Tasks/hfDebug.cxx:28: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
+PWGJE/Tasks/hfDebug.cxx:29: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGJE/Tasks/hfDebug.cxx:30: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGJE/Tasks/hfDebug.cxx:31: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGJE/Tasks/hfDebug.cxx:37: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+```
+
 #### `PWGJE/Tasks/hfFragmentationFunction.cxx`
 
 ```text
@@ -7371,6 +7279,16 @@ PWGJE/Tasks/jetChargedV2.cxx:39: Wrong include style for external header Framewo
 PWGJE/Tasks/jetCrossSectionEfficiency.cxx:20: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
 PWGJE/Tasks/jetCrossSectionEfficiency.cxx:21: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
 PWGJE/Tasks/jetCrossSectionEfficiency.cxx:22: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+```
+
+#### `PWGJE/Tasks/jetDebug.cxx`
+
+```text
+PWGJE/Tasks/jetDebug.cxx:27: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
+PWGJE/Tasks/jetDebug.cxx:28: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGJE/Tasks/jetDebug.cxx:29: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGJE/Tasks/jetDebug.cxx:30: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGJE/Tasks/jetDebug.cxx:36: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
 #### `PWGJE/Tasks/jetFinderB0QA.cxx`
@@ -7441,9 +7359,9 @@ PWGJE/Tasks/jetFinderLcQA.cxx:16: Wrong include style for external header PWGJE/
 
 ```text
 PWGJE/Tasks/jetFinderQA.cxx:16: Incomplete path RecoDecay.h to Common/Core/RecoDecay.h [incomplete-path]
-PWGJE/Tasks/jetFinderQA.cxx:24: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
-PWGJE/Tasks/jetFinderQA.cxx:25: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGJE/Tasks/jetFinderQA.cxx:26: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGJE/Tasks/jetFinderQA.cxx:25: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
+PWGJE/Tasks/jetFinderQA.cxx:26: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGJE/Tasks/jetFinderQA.cxx:27: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
 ```
 
 #### `PWGJE/Tasks/jetFinderV0QA.cxx`
@@ -7853,6 +7771,16 @@ PWGJE/Tasks/statPromptPhoton.cxx:45: Wrong include style for external header Fra
 PWGJE/Tasks/statPromptPhoton.cxx:46: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
 ```
 
+#### `PWGJE/Tasks/substructureDebug.cxx`
+
+```text
+PWGJE/Tasks/substructureDebug.cxx:28: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
+PWGJE/Tasks/substructureDebug.cxx:29: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGJE/Tasks/substructureDebug.cxx:30: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGJE/Tasks/substructureDebug.cxx:31: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGJE/Tasks/substructureDebug.cxx:37: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+```
+
 #### `PWGJE/Tasks/trackEfficiency.cxx`
 
 ```text
@@ -8042,6 +7970,13 @@ PWGLF/DataModel/LFParticleIdentification.h:27: Wrong include style for external 
 
 ```text
 PWGLF/DataModel/LFResonanceTables.h:32: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+```
+
+#### `PWGLF/DataModel/LFSigmaProtonTables.h`
+
+```text
+PWGLF/DataModel/LFSigmaProtonTables.h:22: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
+PWGLF/DataModel/LFSigmaProtonTables.h:23: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
 ```
 
 #### `PWGLF/DataModel/LFSigmaTables.h`
@@ -9241,6 +9176,14 @@ PWGLF/TableProducer/Strangeness/sigma0builder.cxx:43: Wrong include style for ex
 PWGLF/TableProducer/Strangeness/sigma0builder.cxx:45: Wrong include style for external header Math/Vector3D.h [wrong-style-external]
 ```
 
+#### `PWGLF/TableProducer/Strangeness/sigmaProtonCorr.cxx`
+
+```text
+PWGLF/TableProducer/Strangeness/sigmaProtonCorr.cxx:24: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGLF/TableProducer/Strangeness/sigmaProtonCorr.cxx:25: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGLF/TableProducer/Strangeness/sigmaProtonCorr.cxx:26: Wrong include style for external header ReconstructionDataFormats/PID.h [wrong-style-external]
+```
+
 #### `PWGLF/TableProducer/Strangeness/sigmaminustask.cxx`
 
 ```text
@@ -9723,17 +9666,21 @@ PWGLF/Tasks/Nuspex/nucleiEbye.cxx:26: Wrong include style for external header TD
 #### `PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx`
 
 ```text
-PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:21: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
-PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:22: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
-PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:23: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:24: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:25: Wrong include style for external header Framework/DataTypes.h [wrong-style-external]
-PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:26: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
-PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:27: Wrong include style for external header Framework/RunningWorkflowInfo.h [wrong-style-external]
-PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:28: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:29: Wrong include style for external header ReconstructionDataFormats/DCA.h [wrong-style-external]
-PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:30: Wrong include style for external header ReconstructionDataFormats/PID.h [wrong-style-external]
-PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:31: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:21: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:22: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:23: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:24: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:25: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:26: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:27: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:28: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:29: Wrong include style for external header Framework/DataTypes.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:30: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:31: Wrong include style for external header Framework/RunningWorkflowInfo.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:32: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:33: Wrong include style for external header ReconstructionDataFormats/DCA.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:34: Wrong include style for external header ReconstructionDataFormats/PID.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/nucleiFromHypertritonMap.cxx:35: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
 ```
 
 #### `PWGLF/Tasks/Nuspex/nuclei_in_toward_transv_regions.cxx`

@@ -15,10 +15,10 @@ To access the full raw file, add `.md` in the URL.
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`PWGJE`](#pwgje) | 14 | 0.238 |
+| [`PWGJE`](#pwgje) | 14 | 0.227 |
 | [`PWGLF`](#pwglf) | 3 | 0.017 |
 | [`PWGMM`](#pwgmm) | 1 | 0.0597 |
-| total             | 18 | 0.0232 |
+| total             | 18 | 0.023 |
 
 ## Issues
 

@@ -9,45 +9,45 @@ To access the full raw file, add `.md` in the URL.
 | category | issues |
 |---|---|
 | `build/c++17`                   | 1 |
-| `build/header_guard`            | 88 |
+| `build/header_guard`            | 87 |
 | `build/include`                 | 12 |
-| `build/include_what_you_use`    | 319 |
+| `build/include_what_you_use`    | 318 |
 | `build/storage_class`           | 1 |
 | `readability/alt_tokens`        | 90 |
-| `readability/braces`            | 33 |
-| `readability/casting`           | 220 |
+| `readability/braces`            | 34 |
+| `readability/casting`           | 216 |
 | `readability/inheritance`       | 41 |
-| `readability/multiline_comment` | 1 |
+| `readability/multiline_comment` | 5 |
 | `readability/namespace`         | 1 |
 | `runtime/arrays`                | 12 |
-| `runtime/explicit`              | 18 |
+| `runtime/explicit`              | 13 |
 | `runtime/int`                   | 33 |
 | `runtime/string`                | 12 |
 | `whitespace/empty_if_body`      | 2 |
-| `whitespace/ending_newline`     | 9 |
+| `whitespace/ending_newline`     | 7 |
 | `whitespace/newline`            | 15 |
 | `whitespace/parens`             | 28 |
-| total                           | 936 |
+| total                           | 928 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 26 | 1.77 |
-| [`Common`](#common)                 | 57 | 1.35 |
+| [`ALICE3`](#alice3)                 | 26 | 1.76 |
+| [`Common`](#common)                 | 57 | 1.34 |
 | [`DPG`](#dpg)                       | 34 | 1.11 |
 | [`EventFiltering`](#eventfiltering) | 33 | 2.17 |
 | [`PWGCF`](#pwgcf)                   | 318 | 2.09 |
-| [`PWGDQ`](#pwgdq)                   | 54 | 1.12 |
-| [`PWGEM`](#pwgem)                   | 61 | 1.02 |
+| [`PWGDQ`](#pwgdq)                   | 59 | 1.16 |
+| [`PWGEM`](#pwgem)                   | 42 | 0.693 |
 | [`PWGHF`](#pwghf)                   | 2 | 0.0194 |
-| [`PWGJE`](#pwgje)                   | 39 | 0.664 |
-| [`PWGLF`](#pwglf)                   | 168 | 0.955 |
+| [`PWGJE`](#pwgje)                   | 44 | 0.713 |
+| [`PWGLF`](#pwglf)                   | 169 | 0.957 |
 | [`PWGMM`](#pwgmm)                   | 34 | 2.03 |
 | [`PWGUD`](#pwgud)                   | 49 | 1.18 |
 | [`Tools`](#tools)                   | 4 | 0.796 |
 | [`Tutorials`](#tutorials)           | 57 | 5.61 |
-| total                               | 936 | 1.21 |
+| total                               | 928 | 1.19 |
 
 ## Issues
 
@@ -1252,6 +1252,16 @@ PWGDQ/Tasks/dqCorrelation.cxx:146:  Add #include <string> for string  [build/inc
 PWGDQ/Tasks/dqCorrelation.cxx:217:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
 
+#### `PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx`
+
+```text
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2244:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2254:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2308:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2308:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3103:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+```
+
 #### `PWGDQ/Tasks/muonDCA.cxx`
 
 ```text
@@ -1339,45 +1349,6 @@ PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:2011:  Add #include <string> for string 
 PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:2018:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
 
-#### `PWGEM/PhotonMeson/TableProducer/createPCM.cxx`
-
-```text
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:405:  Using deprecated casting style.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:406:  Using deprecated casting style.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:70:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:328:  Add #include <set> for set<>  [build/include_what_you_use] [4]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:451:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:505:  Add #include <utility> for make_pair  [build/include_what_you_use] [4]
-```
-
-#### `PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx`
-
-```text
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:388:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-```
-
-#### `PWGEM/PhotonMeson/Tasks/gammaConversions.h`
-
-```text
-PWGEM/PhotonMeson/Tasks/gammaConversions.h:0:  No #ifndef header guard found, suggested CPP variable is: PWGEM_PHOTONMESON_TASKS_GAMMACONVERSIONS_H_  [build/header_guard] [5]
-PWGEM/PhotonMeson/Tasks/gammaConversions.h:85:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGEM/PhotonMeson/Tasks/gammaConversions.h:131:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGEM/PhotonMeson/Tasks/gammaConversions.h:137:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGEM/PhotonMeson/Tasks/gammaConversions.h:144:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGEM/PhotonMeson/Tasks/gammaConversions.h:159:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGEM/PhotonMeson/Tasks/gammaConversions.h:19:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-PWGEM/PhotonMeson/Tasks/gammaConversions.h:102:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-PWGEM/PhotonMeson/Tasks/gammaConversions.h:161:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGEM/PhotonMeson/Tasks/gammaConversions.h:165:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
-```
-
-#### `PWGEM/PhotonMeson/Tasks/gammaConversionsTruthOnlyMc.cxx`
-
-```text
-PWGEM/PhotonMeson/Tasks/gammaConversionsTruthOnlyMc.cxx:37:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGEM/PhotonMeson/Tasks/gammaConversionsTruthOnlyMc.cxx:166:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
-```
-
 #### `PWGEM/Tasks/phosAlign.cxx`
 
 ```text
@@ -1412,9 +1383,9 @@ PWGHF/HFC/Macros/FitCorrel.C:132:  Do not use variable-length arrays.  Use an ap
 #### `PWGJE/DataModel/JetReducedData.h`
 
 ```text
-PWGJE/DataModel/JetReducedData.h:359:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-PWGJE/DataModel/JetReducedData.h:361:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-PWGJE/DataModel/JetReducedData.h:363:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+PWGJE/DataModel/JetReducedData.h:370:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+PWGJE/DataModel/JetReducedData.h:372:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+PWGJE/DataModel/JetReducedData.h:374:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 ```
 
 #### `PWGJE/DataModel/JetReducedDataDQ.h`
@@ -1457,10 +1428,23 @@ PWGJE/JetFinders/Duplicates/jetFinderMCPCharged1.cxx:16:  Do not include .cxx fi
 PWGJE/TableProducer/mcOutlierRejector.cxx:46:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
+#### `PWGJE/Tasks/hfDebug.cxx`
+
+```text
+PWGJE/Tasks/hfDebug.cxx:269:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+```
+
 #### `PWGJE/Tasks/jetCrossSectionEfficiency.cxx`
 
 ```text
 PWGJE/Tasks/jetCrossSectionEfficiency.cxx:117:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `PWGJE/Tasks/jetDebug.cxx`
+
+```text
+PWGJE/Tasks/jetDebug.cxx:97:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+PWGJE/Tasks/jetDebug.cxx:124:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `PWGJE/Tasks/jetFormationTimeReclustering.cxx`
@@ -1503,6 +1487,13 @@ PWGJE/Tasks/jetSubstructure.cxx:132:  Add #include <string> for string  [build/i
 
 ```text
 PWGJE/Tasks/jetSubstructureHF.cxx:138:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `PWGJE/Tasks/substructureDebug.cxx`
+
+```text
+PWGJE/Tasks/substructureDebug.cxx:84:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+PWGJE/Tasks/substructureDebug.cxx:90:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `PWGJE/Tasks/triggerCorrelations.cxx`
@@ -1627,12 +1618,12 @@ PWGLF/TableProducer/Strangeness/cascadefinder.cxx:316:  Using C-style cast.  Use
 #### `PWGLF/TableProducer/Strangeness/cascadeflow.cxx`
 
 ```text
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1196:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1510:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1923:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1939:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2116:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2266:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1253:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1567:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1991:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2007:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2185:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2335:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/cascademcbuilder.cxx`
@@ -1687,6 +1678,12 @@ PWGLF/TableProducer/Strangeness/lambdakzeromlselection.cxx:63:  Add #include <io
 PWGLF/TableProducer/Strangeness/lambdakzeromlselection.cxx:78:  Add #include <map> for map<>  [build/include_what_you_use] [4]
 PWGLF/TableProducer/Strangeness/lambdakzeromlselection.cxx:114:  Add #include <string> for string  [build/include_what_you_use] [4]
 PWGLF/TableProducer/Strangeness/lambdakzeromlselection.cxx:220:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+```
+
+#### `PWGLF/TableProducer/Strangeness/sigmaProtonCorr.cxx`
+
+```text
+PWGLF/TableProducer/Strangeness/sigmaProtonCorr.cxx:73:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/sigmaminustask.cxx`
