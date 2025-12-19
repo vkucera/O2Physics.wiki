@@ -8,50 +8,50 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `const-ref-in-for-loop`     | 2535 |
+| `const-ref-in-for-loop`     | 2531 |
 | `const-ref-in-process`      | 463 |
 | `import-std-name`           | 5 |
-| `include-iostream`          | 115 |
-| `logging`                   | 359 |
-| `magic-number`              | 7477 |
-| `name/configurable`         | 6719 |
-| `name/o2-column`            | 2350 |
+| `include-iostream`          | 114 |
+| `logging`                   | 361 |
+| `magic-number`              | 7462 |
+| `name/configurable`         | 6645 |
+| `name/o2-column`            | 2354 |
 | `name/o2-table`             | 95 |
-| `name/o2-task`              | 781 |
-| `name/o2-workflow`          | 691 |
-| `name/workflow-file`        | 792 |
+| `name/o2-task`              | 779 |
+| `name/o2-workflow`          | 690 |
+| `name/workflow-file`        | 791 |
 | `o2-workflow-options`       | 17 |
-| `pdg/database`              | 197 |
-| `pdg/explicit-code`         | 1456 |
-| `pdg/explicit-mass`         | 152 |
+| `pdg/database`              | 196 |
+| `pdg/explicit-code`         | 1453 |
+| `pdg/explicit-mass`         | 150 |
 | `pdg/known-mass`            | 46 |
 | `pwghf/name/struct-class`   | 6 |
 | `pwghf/struct-member-order` | 33 |
-| `root/lorentz-vector`       | 821 |
-| `std-prefix`                | 1120 |
-| `two-pi-add-subtract`       | 133 |
-| `using-directive`           | 149 |
-| total                       | 26512 |
+| `root/lorentz-vector`       | 823 |
+| `std-prefix`                | 1115 |
+| `two-pi-add-subtract`       | 131 |
+| `using-directive`           | 145 |
+| total                       | 26405 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 467 | 31.6 |
-| [`Common`](#common)                 | 1221 | 28.7 |
-| [`DPG`](#dpg)                       | 974 | 31.8 |
+| [`ALICE3`](#alice3)                 | 467 | 31.4 |
+| [`Common`](#common)                 | 1222 | 28.7 |
+| [`DPG`](#dpg)                       | 954 | 31 |
 | [`EventFiltering`](#eventfiltering) | 549 | 36.1 |
-| [`PWGCF`](#pwgcf)                   | 3831 | 25.1 |
+| [`PWGCF`](#pwgcf)                   | 3751 | 24.2 |
 | [`PWGDQ`](#pwgdq)                   | 2506 | 49.2 |
-| [`PWGEM`](#pwgem)                   | 3676 | 60.6 |
-| [`PWGHF`](#pwghf)                   | 233 | 2.26 |
-| [`PWGJE`](#pwgje)                   | 1673 | 27.1 |
-| [`PWGLF`](#pwglf)                   | 7398 | 41.9 |
-| [`PWGMM`](#pwgmm)                   | 561 | 33.5 |
-| [`PWGUD`](#pwgud)                   | 2163 | 52.2 |
-| [`Tools`](#tools)                   | 239 | 47.5 |
+| [`PWGEM`](#pwgem)                   | 3676 | 60.1 |
+| [`PWGHF`](#pwghf)                   | 233 | 2.25 |
+| [`PWGJE`](#pwgje)                   | 1664 | 26.7 |
+| [`PWGLF`](#pwglf)                   | 7405 | 41.6 |
+| [`PWGMM`](#pwgmm)                   | 562 | 33.5 |
+| [`PWGUD`](#pwgud)                   | 2156 | 51.4 |
+| [`Tools`](#tools)                   | 239 | 46.9 |
 | [`Tutorials`](#tutorials)           | 1021 | 101 |
-| total                               | 26512 | 33.9 |
+| total                               | 26405 | 33.5 |
 
 ## Issues
 
@@ -100,23 +100,23 @@ ALICE3/Core/DelphesO2TrackSmearer.h:143: error: Avoid magic numbers in expressio
 #### `ALICE3/Core/FastTracker.cxx`
 
 ```text
-ALICE3/Core/FastTracker.cxx:692: error: Use std:: prefix for names from the std namespace. [std-prefix]
-ALICE3/Core/FastTracker.cxx:730: error: Use std:: prefix for names from the std namespace. [std-prefix]
-ALICE3/Core/FastTracker.cxx:743: error: Use std:: prefix for names from the std namespace. [std-prefix]
-ALICE3/Core/FastTracker.cxx:354: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Core/FastTracker.cxx:484: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Core/FastTracker.cxx:566: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Core/FastTracker.cxx:638: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Core/FastTracker.cxx:648: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Core/FastTracker.cxx:675: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Core/FastTracker.cxx:683: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Core/FastTracker.cxx:685: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Core/FastTracker.cxx:686: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Core/FastTracker.cxx:704: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Core/FastTracker.cxx:725: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Core/FastTracker.cxx:727: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Core/FastTracker.cxx:701: error: Use std:: prefix for names from the std namespace. [std-prefix]
+ALICE3/Core/FastTracker.cxx:739: error: Use std:: prefix for names from the std namespace. [std-prefix]
+ALICE3/Core/FastTracker.cxx:752: error: Use std:: prefix for names from the std namespace. [std-prefix]
+ALICE3/Core/FastTracker.cxx:363: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Core/FastTracker.cxx:493: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Core/FastTracker.cxx:575: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Core/FastTracker.cxx:647: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Core/FastTracker.cxx:657: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Core/FastTracker.cxx:684: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Core/FastTracker.cxx:692: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Core/FastTracker.cxx:694: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Core/FastTracker.cxx:695: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Core/FastTracker.cxx:713: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Core/FastTracker.cxx:734: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ALICE3/Core/FastTracker.cxx:736: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Core/FastTracker.cxx:738: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Core/FastTracker.cxx:745: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Core/FastTracker.cxx:747: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `ALICE3/Core/TOFResoALICE3.cxx`
@@ -245,6 +245,13 @@ ALICE3/DataModel/RICH.h:96: error: Use UpperCamelCase for names of O2 columns an
 ALICE3/DataModel/RICH.h:114: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
+#### `ALICE3/Macros/drawFastTracker.C`
+
+```text
+ALICE3/Macros/drawFastTracker.C:30: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+ALICE3/Macros/drawFastTracker.C:114: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
 #### `ALICE3/TableProducer/CMakeLists.txt`
 
 ```text
@@ -342,28 +349,28 @@ ALICE3/TableProducer/alice3-correlatorDDbar.cxx:1: error: Name of a workflow fil
 ALICE3/TableProducer/alice3-decayfinder.cxx:284: error: Use std:: prefix for names from the std namespace. [std-prefix]
 ALICE3/TableProducer/alice3-decayfinder.cxx:288: error: Use std:: prefix for names from the std namespace. [std-prefix]
 ALICE3/TableProducer/alice3-decayfinder.cxx:289: error: Use std:: prefix for names from the std namespace. [std-prefix]
-ALICE3/TableProducer/alice3-decayfinder.cxx:398: error: Use std:: prefix for names from the std namespace. [std-prefix]
-ALICE3/TableProducer/alice3-decayfinder.cxx:404: error: Use std:: prefix for names from the std namespace. [std-prefix]
-ALICE3/TableProducer/alice3-decayfinder.cxx:405: error: Use std:: prefix for names from the std namespace. [std-prefix]
+ALICE3/TableProducer/alice3-decayfinder.cxx:401: error: Use std:: prefix for names from the std namespace. [std-prefix]
+ALICE3/TableProducer/alice3-decayfinder.cxx:407: error: Use std:: prefix for names from the std namespace. [std-prefix]
+ALICE3/TableProducer/alice3-decayfinder.cxx:408: error: Use std:: prefix for names from the std namespace. [std-prefix]
 ALICE3/TableProducer/alice3-decayfinder.cxx:152: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
 ALICE3/TableProducer/alice3-decayfinder.cxx:153: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
 ALICE3/TableProducer/alice3-decayfinder.cxx:154: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
 ALICE3/TableProducer/alice3-decayfinder.cxx:155: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-ALICE3/TableProducer/alice3-decayfinder.cxx:619: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-ALICE3/TableProducer/alice3-decayfinder.cxx:636: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-ALICE3/TableProducer/alice3-decayfinder.cxx:452: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-ALICE3/TableProducer/alice3-decayfinder.cxx:453: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+ALICE3/TableProducer/alice3-decayfinder.cxx:623: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+ALICE3/TableProducer/alice3-decayfinder.cxx:640: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+ALICE3/TableProducer/alice3-decayfinder.cxx:455: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+ALICE3/TableProducer/alice3-decayfinder.cxx:456: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 ALICE3/TableProducer/alice3-decayfinder.cxx:152: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ALICE3/TableProducer/alice3-decayfinder.cxx:153: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ALICE3/TableProducer/alice3-decayfinder.cxx:154: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ALICE3/TableProducer/alice3-decayfinder.cxx:155: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/alice3-decayfinder.cxx:610: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/alice3-decayfinder.cxx:619: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/alice3-decayfinder.cxx:627: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/alice3-decayfinder.cxx:636: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/alice3-decayfinder.cxx:809: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/alice3-decayfinder.cxx:866: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/alice3-decayfinder.cxx:952: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/alice3-decayfinder.cxx:614: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/alice3-decayfinder.cxx:623: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/alice3-decayfinder.cxx:631: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/alice3-decayfinder.cxx:640: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/alice3-decayfinder.cxx:813: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/alice3-decayfinder.cxx:870: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/alice3-decayfinder.cxx:956: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ALICE3/TableProducer/alice3-decayfinder.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ALICE3/TableProducer/alice3-decayfinder.cxx:97: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ALICE3/TableProducer/alice3-decayfinder.cxx:98: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -394,7 +401,7 @@ ALICE3/TableProducer/alice3-decayfinder.cxx:127: error: Use lowerCamelCase for n
 #### `ALICE3/TableProducer/alice3-decaypreselector.cxx`
 
 ```text
-ALICE3/TableProducer/alice3-decaypreselector.cxx:93: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+ALICE3/TableProducer/alice3-decaypreselector.cxx:95: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 ALICE3/TableProducer/alice3-decaypreselector.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
@@ -645,14 +652,12 @@ ALICE3/Tasks/alice3-qa-multiplicity.cxx:30: error: Use lowerCamelCase for names 
 
 ```text
 ALICE3/Tasks/alice3-qa-singleparticle.cxx:23: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
-ALICE3/Tasks/alice3-qa-singleparticle.cxx:341: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Tasks/alice3-qa-singleparticle.cxx:512: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Tasks/alice3-qa-singleparticle.cxx:631: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Tasks/alice3-qa-singleparticle.cxx:348: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Tasks/alice3-qa-singleparticle.cxx:528: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Tasks/alice3-qa-singleparticle.cxx:650: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ALICE3/Tasks/alice3-qa-singleparticle.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-ALICE3/Tasks/alice3-qa-singleparticle.cxx:32: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-ALICE3/Tasks/alice3-qa-singleparticle.cxx:33: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+ALICE3/Tasks/alice3-qa-singleparticle.cxx:34: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ALICE3/Tasks/alice3-qa-singleparticle.cxx:35: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-ALICE3/Tasks/alice3-qa-singleparticle.cxx:36: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ALICE3/Tasks/alice3-qa-singleparticle.cxx:37: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ALICE3/Tasks/alice3-qa-singleparticle.cxx:38: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ALICE3/Tasks/alice3-qa-singleparticle.cxx:39: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -665,6 +670,8 @@ ALICE3/Tasks/alice3-qa-singleparticle.cxx:45: error: Use lowerCamelCase for name
 ALICE3/Tasks/alice3-qa-singleparticle.cxx:46: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ALICE3/Tasks/alice3-qa-singleparticle.cxx:47: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ALICE3/Tasks/alice3-qa-singleparticle.cxx:48: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+ALICE3/Tasks/alice3-qa-singleparticle.cxx:49: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+ALICE3/Tasks/alice3-qa-singleparticle.cxx:50: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `ALICE3/Tasks/alice3-strangeness.cxx`
@@ -725,13 +732,6 @@ ALICE3/Tasks/pidRICHqa.cxx:48: error: Use UpperCamelCase for names of O2 columns
 ALICE3/Tasks/pidRICHqa.cxx:406: error: Specified task name pidRICH-qa-El produces device name pid-r-i-c-h-qa-el which does not match the device name rich-pid-qa-mc from the struct name richPidQaMc. (Matching struct name PidRICHQaEl) [name/o2-task]
 ALICE3/Tasks/pidRICHqa.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 ALICE3/Tasks/pidRICHqa.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-```
-
-#### `ALICE3/macros/drawFastTracker.C`
-
-```text
-ALICE3/macros/drawFastTracker.C:30: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-ALICE3/macros/drawFastTracker.C:114: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 ### Common
@@ -852,7 +852,7 @@ Common/Core/TPCVDriftManager.h:116: error: Avoid magic numbers in expressions. A
 #### `Common/Core/TableHelper.h`
 
 ```text
-Common/Core/TableHelper.h:84: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+Common/Core/TableHelper.h:85: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 ```
 
 #### `Common/Core/TrackSelection.cxx`
@@ -883,8 +883,8 @@ Common/Core/ZorroSummary.cxx:36: error: Use constant references for non-modified
 #### `Common/Core/fwdtrackUtilities.h`
 
 ```text
-Common/Core/fwdtrackUtilities.h:104: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Core/fwdtrackUtilities.h:125: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Core/fwdtrackUtilities.h:143: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Core/fwdtrackUtilities.h:164: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Common/DataModel/CaloClusters.h`
@@ -2333,33 +2333,34 @@ Common/Tasks/zdcTableReader.cxx:48: error: Use lowerCamelCase for names of confi
 #### `Common/Tools/EventSelectionModule.h`
 
 ```text
-Common/Tools/EventSelectionModule.h:1438: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Common/Tools/EventSelectionModule.h:1441: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Common/Tools/EventSelectionModule.h:693: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:1459: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Common/Tools/EventSelectionModule.h:1462: error: Use std:: prefix for names from the std namespace. [std-prefix]
 Common/Tools/EventSelectionModule.h:695: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Common/Tools/EventSelectionModule.h:697: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Common/Tools/EventSelectionModule.h:699: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/EventSelectionModule.h:777: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/EventSelectionModule.h:787: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:701: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:779: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Common/Tools/EventSelectionModule.h:789: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/EventSelectionModule.h:1019: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/EventSelectionModule.h:1055: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/EventSelectionModule.h:1164: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/EventSelectionModule.h:1344: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/EventSelectionModule.h:1391: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/EventSelectionModule.h:1437: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/EventSelectionModule.h:1440: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/EventSelectionModule.h:1631: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/EventSelectionModule.h:1633: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/EventSelectionModule.h:1635: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/EventSelectionModule.h:1730: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/EventSelectionModule.h:1731: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/EventSelectionModule.h:1732: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/EventSelectionModule.h:1733: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/EventSelectionModule.h:1735: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/EventSelectionModule.h:1736: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/EventSelectionModule.h:1737: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/EventSelectionModule.h:1738: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:791: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:1021: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:1057: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:1166: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:1365: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:1412: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:1458: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:1461: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:1652: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:1654: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:1656: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:1751: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:1752: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:1753: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:1754: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:1756: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:1757: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:1758: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:1759: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/EventSelectionModule.h:99: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `Common/Tools/Multiplicity/MultModule.h`
@@ -3156,14 +3157,14 @@ DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFEvTime.cxx:1: error: Name of a workflow file 
 #### `DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFMC.cxx`
 
 ```text
-DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFMC.cxx:676: error: Argument Trks& tracks is not const&. [const-ref-in-process]
-DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFMC.cxx:676: error: Argument aod::McParticles& mcParticles is not const&. [const-ref-in-process]
-DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFMC.cxx:676: error: Argument aod::McCollisions& is not const&. [const-ref-in-process]
+DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFMC.cxx:683: error: Argument Trks& tracks is not const&. [const-ref-in-process]
+DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFMC.cxx:683: error: Argument aod::McParticles& mcParticles is not const&. [const-ref-in-process]
+DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFMC.cxx:683: error: Argument aod::McCollisions& is not const&. [const-ref-in-process]
 DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFMC.cxx:1: error: Use constant references for table subscriptions in process functions. [const-ref-in-process]
-DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFMC.cxx:495: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFMC.cxx:561: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFMC.cxx:653: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFMC.cxx:734: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFMC.cxx:496: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFMC.cxx:562: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFMC.cxx:660: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFMC.cxx:741: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFMC.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
@@ -3524,20 +3525,20 @@ DPG/Tasks/AOTTrack/qaEventTrackLiteProducer.cxx:287: error: Avoid magic numbers 
 #### `DPG/Tasks/AOTTrack/qaFakeHits.cxx`
 
 ```text
-DPG/Tasks/AOTTrack/qaFakeHits.cxx:129: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DPG/Tasks/AOTTrack/qaFakeHits.cxx:190: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DPG/Tasks/AOTTrack/qaFakeHits.cxx:198: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DPG/Tasks/AOTTrack/qaFakeHits.cxx:53: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-DPG/Tasks/AOTTrack/qaFakeHits.cxx:54: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-DPG/Tasks/AOTTrack/qaFakeHits.cxx:55: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-DPG/Tasks/AOTTrack/qaFakeHits.cxx:56: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-DPG/Tasks/AOTTrack/qaFakeHits.cxx:57: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+DPG/Tasks/AOTTrack/qaFakeHits.cxx:135: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+DPG/Tasks/AOTTrack/qaFakeHits.cxx:197: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+DPG/Tasks/AOTTrack/qaFakeHits.cxx:208: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 DPG/Tasks/AOTTrack/qaFakeHits.cxx:58: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 DPG/Tasks/AOTTrack/qaFakeHits.cxx:59: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 DPG/Tasks/AOTTrack/qaFakeHits.cxx:60: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 DPG/Tasks/AOTTrack/qaFakeHits.cxx:61: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-DPG/Tasks/AOTTrack/qaFakeHits.cxx:67: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-DPG/Tasks/AOTTrack/qaFakeHits.cxx:68: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+DPG/Tasks/AOTTrack/qaFakeHits.cxx:62: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+DPG/Tasks/AOTTrack/qaFakeHits.cxx:63: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+DPG/Tasks/AOTTrack/qaFakeHits.cxx:64: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+DPG/Tasks/AOTTrack/qaFakeHits.cxx:65: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+DPG/Tasks/AOTTrack/qaFakeHits.cxx:66: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+DPG/Tasks/AOTTrack/qaFakeHits.cxx:72: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+DPG/Tasks/AOTTrack/qaFakeHits.cxx:73: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `DPG/Tasks/AOTTrack/qaImpPar.cxx`
@@ -3685,26 +3686,6 @@ DPG/Tasks/AOTTrack/qaTrackSplitting.cxx:1: error: Name of a workflow file must m
 #### `DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx`
 
 ```text
-DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx:420: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx:423: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx:426: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx:450: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx:458: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx:471: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx:478: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx:252: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx:253: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx:449: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx:457: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx:477: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx:740: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx:742: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx:872: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx:891: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx:905: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx:907: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx:1380: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx:1504: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
@@ -4692,15 +4673,13 @@ PWGCF/DataModel/FemtoDerived.h:52: error: Use UpperCamelCase for names of O2 col
 PWGCF/DataModel/FemtoDerived.h:53: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGCF/DataModel/FemtoDerived.h:54: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGCF/DataModel/FemtoDerived.h:99: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGCF/DataModel/FemtoDerived.h:159: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGCF/DataModel/FemtoDerived.h:165: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGCF/DataModel/FemtoDerived.h:193: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGCF/DataModel/FemtoDerived.h:194: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGCF/DataModel/FemtoDerived.h:161: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGCF/DataModel/FemtoDerived.h:167: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGCF/DataModel/FemtoDerived.h:195: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGCF/DataModel/FemtoDerived.h:196: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGCF/DataModel/FemtoDerived.h:197: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGCF/DataModel/FemtoDerived.h:201: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGCF/DataModel/FemtoDerived.h:202: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGCF/DataModel/FemtoDerived.h:198: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGCF/DataModel/FemtoDerived.h:199: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGCF/DataModel/FemtoDerived.h:203: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGCF/DataModel/FemtoDerived.h:204: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGCF/DataModel/FemtoDerived.h:205: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
@@ -4721,13 +4700,15 @@ PWGCF/DataModel/FemtoDerived.h:219: error: Use UpperCamelCase for names of O2 co
 PWGCF/DataModel/FemtoDerived.h:220: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGCF/DataModel/FemtoDerived.h:221: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGCF/DataModel/FemtoDerived.h:222: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGCF/DataModel/FemtoDerived.h:266: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGCF/DataModel/FemtoDerived.h:267: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGCF/DataModel/FemtoDerived.h:268: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGCF/DataModel/FemtoDerived.h:280: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGCF/DataModel/FemtoDerived.h:527: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGCF/DataModel/FemtoDerived.h:548: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGCF/DataModel/FemtoDerived.h:554: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGCF/DataModel/FemtoDerived.h:223: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGCF/DataModel/FemtoDerived.h:224: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGCF/DataModel/FemtoDerived.h:262: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGCF/DataModel/FemtoDerived.h:263: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGCF/DataModel/FemtoDerived.h:264: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGCF/DataModel/FemtoDerived.h:276: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGCF/DataModel/FemtoDerived.h:688: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGCF/DataModel/FemtoDerived.h:709: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGCF/DataModel/FemtoDerived.h:715: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
 #### `PWGCF/EbyEFluctuations/Tasks/CMakeLists.txt`
@@ -4784,38 +4765,6 @@ PWGCF/EbyEFluctuations/Tasks/Diff_pT_fluct_PID.cxx:88: error: Use lowerCamelCase
 PWGCF/EbyEFluctuations/Tasks/Diff_pT_fluct_PID.cxx:96: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGCF/EbyEFluctuations/Tasks/Diff_pT_fluct_PID.cxx:107: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGCF/EbyEFluctuations/Tasks/Diff_pT_fluct_PID.cxx:108: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-```
-
-#### `PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx`
-
-```text
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:16: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:99: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:100: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:106: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:146: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:148: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:130: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:174: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:187: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:314: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:37: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:38: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:39: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:40: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:41: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:42: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:43: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:44: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:45: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:46: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:47: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:48: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:49: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:50: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:51: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:52: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGCF/EbyEFluctuations/Tasks/NetProtonCumulants.cxx`
@@ -5158,10 +5107,10 @@ PWGCF/Femto/FemtoNuclei/TableProducer/CMakeLists.txt:1: error: Use kebab-case fo
 #### `PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx`
 
 ```text
-PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:497: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:533: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:607: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:1079: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:502: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:553: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:629: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:1101: error: Use std:: prefix for names from the std namespace. [std-prefix]
 ```
 
 #### `PWGCF/Femto3D/Core/femto3dPairTask.h`
@@ -5626,55 +5575,66 @@ PWGCF/FemtoDream/Core/femtoDreamContainerThreeBody.h:136: error: Do not use TDat
 ```text
 PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:27: error: Do not put using directives at global scope in headers. [using-directive]
 PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:28: error: Do not put using directives at global scope in headers. [using-directive]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:76: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:69: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:79: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:86: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:93: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:97: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:104: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:111: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:129: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:140: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:147: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:159: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:166: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:196: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:216: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:229: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:238: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:242: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:276: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:278: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:294: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:307: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:319: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:327: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:331: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:354: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:367: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:387: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:399: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:407: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:411: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:433: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:435: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:451: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:464: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:476: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:484: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:488: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:547: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:567: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:579: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:128: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:139: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:146: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:158: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:165: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:195: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:215: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:228: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:237: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:241: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:275: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:277: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:293: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:306: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:318: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:326: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:330: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:353: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:366: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:386: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:398: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:406: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:410: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:432: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:434: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:450: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:463: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:475: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:483: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:487: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:511: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:521: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:541: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:553: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:561: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:565: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:587: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:591: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:613: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:626: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:646: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:659: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:667: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:671: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:760: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:863: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:901: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:598: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:618: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:630: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:638: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:642: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:664: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:677: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:697: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:710: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:718: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:722: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:811: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:838: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:849: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:891: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:898: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:917: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamDetaDphiStar.h:950: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGCF/FemtoDream/Core/femtoDreamEventHisto.h`
@@ -5735,8 +5695,8 @@ PWGCF/FemtoDream/Core/femtoDreamTrackSelection.h:481: error: Avoid magic numbers
 #### `PWGCF/FemtoDream/Core/femtoDreamUtils.h`
 
 ```text
-PWGCF/FemtoDream/Core/femtoDreamUtils.h:119: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGCF/FemtoDream/Core/femtoDreamUtils.h:143: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamUtils.h:128: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGCF/FemtoDream/Core/femtoDreamUtils.h:152: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGCF/FemtoDream/Core/femtoDreamV0Selection.h`
@@ -5890,7 +5850,7 @@ PWGCF/FemtoDream/TableProducer/femtoDreamProducerTask.cxx:286: error: Use lowerC
 #### `PWGCF/FemtoDream/TableProducer/femtoDreamProducerTaskForSpecificAnalysis.cxx`
 
 ```text
-PWGCF/FemtoDream/TableProducer/femtoDreamProducerTaskForSpecificAnalysis.cxx:69: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/TableProducer/femtoDreamProducerTaskForSpecificAnalysis.cxx:70: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGCF/FemtoDream/Tasks/CMakeLists.txt`
@@ -6878,14 +6838,14 @@ PWGCF/FemtoUniverse/Core/FemtoUniverseObjectSelection.h:183: error: Use constant
 
 ```text
 PWGCF/FemtoUniverse/Core/FemtoUniverseParticleHisto.h:31: error: Do not put using directives at global scope in headers. [using-directive]
-PWGCF/FemtoUniverse/Core/FemtoUniverseParticleHisto.h:443: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGCF/FemtoUniverse/Core/FemtoUniverseParticleHisto.h:445: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGCF/FemtoUniverse/Core/FemtoUniverseParticleHisto.h:447: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGCF/FemtoUniverse/Core/FemtoUniverseParticleHisto.h:450: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGCF/FemtoUniverse/Core/FemtoUniverseParticleHisto.h:453: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGCF/FemtoUniverse/Core/FemtoUniverseParticleHisto.h:447: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Core/FemtoUniverseParticleHisto.h:450: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Core/FemtoUniverseParticleHisto.h:453: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Core/FemtoUniverseParticleHisto.h:459: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGCF/FemtoUniverse/Core/FemtoUniverseParticleHisto.h:461: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGCF/FemtoUniverse/Core/FemtoUniverseParticleHisto.h:463: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGCF/FemtoUniverse/Core/FemtoUniverseParticleHisto.h:466: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGCF/FemtoUniverse/Core/FemtoUniverseParticleHisto.h:469: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGCF/FemtoUniverse/Core/FemtoUniverseParticleHisto.h:463: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Core/FemtoUniverseParticleHisto.h:466: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Core/FemtoUniverseParticleHisto.h:469: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGCF/FemtoUniverse/Core/FemtoUniversePhiSelection.h`
@@ -7467,111 +7427,37 @@ PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackMC.cxx:162: error: Use 
 PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackMC.cxx:163: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
-#### `PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackMultKtExtended.cxx`
-
-```text
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackMultKtExtended.cxx:40: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackMultKtExtended.cxx:244: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackMultKtExtended.cxx:245: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackMultKtExtended.cxx:246: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackMultKtExtended.cxx:248: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackMultKtExtended.cxx:249: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackMultKtExtended.cxx:250: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackMultKtExtended.cxx:251: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackMultKtExtended.cxx:285: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackMultKtExtended.cxx:399: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackMultKtExtended.cxx:408: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
 #### `PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx`
 
 ```text
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:287: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:288: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:289: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:293: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:294: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:295: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:300: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:299: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:305: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:306: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:307: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:313: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:314: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:315: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:380: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:494: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:504: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:607: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:626: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:654: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:673: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:855: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:857: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:864: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:866: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:984: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:993: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:1032: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:1272: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:1281: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:1290: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:379: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:493: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:503: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:606: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:625: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:653: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:672: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:854: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:856: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:863: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:865: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:983: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:992: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:1031: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:1271: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:1280: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:1289: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:67: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:68: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:69: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:70: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:71: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:72: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:73: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:75: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:76: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:77: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:78: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:79: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:80: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:81: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:82: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:83: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:84: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:85: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:86: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:87: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:88: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:89: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:90: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:91: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:93: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:115: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:117: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:118: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:119: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:120: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:135: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:137: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:139: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:140: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:141: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:160: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:161: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:162: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:163: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:164: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:165: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:166: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:176: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:177: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:180: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:181: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:182: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:183: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:184: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:186: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:187: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:192: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:193: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:194: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:195: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:196: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:197: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:198: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:205: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:175: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Helicity.cxx`
@@ -8438,52 +8324,57 @@ PWGCF/GenericFramework/Core/FlowContainer.cxx:297: error: Use O2 logging (LOG, L
 PWGCF/GenericFramework/Core/FlowContainer.cxx:303: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 PWGCF/GenericFramework/Core/FlowContainer.cxx:329: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 PWGCF/GenericFramework/Core/FlowContainer.cxx:377: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+PWGCF/GenericFramework/Core/FlowContainer.cxx:419: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+PWGCF/GenericFramework/Core/FlowContainer.cxx:463: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+PWGCF/GenericFramework/Core/FlowContainer.cxx:876: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGCF/GenericFramework/Core/FlowContainer.cxx:878: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGCF/GenericFramework/Core/FlowContainer.cxx:880: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:882: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowContainer.cxx:886: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGCF/GenericFramework/Core/FlowContainer.cxx:888: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGCF/GenericFramework/Core/FlowContainer.cxx:890: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:892: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:1042: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:1063: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:1118: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:1142: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowContainer.cxx:1040: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowContainer.cxx:1061: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowContainer.cxx:1116: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowContainer.cxx:1140: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGCF/GenericFramework/Core/FlowPtContainer.cxx`
 
 ```text
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:149: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:239: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:327: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:411: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:426: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:427: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:433: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:465: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:480: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:481: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:487: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:518: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:533: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:534: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:540: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:851: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:857: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:865: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:912: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:927: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:946: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:970: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:989: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowPtContainer.cxx:1694: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:413: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:484: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:554: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:649: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:652: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:141: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:231: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:319: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:435: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:436: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:442: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:506: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:507: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:513: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:576: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:577: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:583: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:872: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:878: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:886: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:903: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:935: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:950: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:969: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:993: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:1012: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/GenericFramework/Core/FlowPtContainer.cxx:1717: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGCF/GenericFramework/Core/FlowPtContainer.h`
 
 ```text
-PWGCF/GenericFramework/Core/FlowPtContainer.h:39: error: Do not put using directives at global scope in headers. [using-directive]
-PWGCF/GenericFramework/Core/FlowPtContainer.h:40: error: Do not put using directives at global scope in headers. [using-directive]
+PWGCF/GenericFramework/Core/FlowPtContainer.h:42: error: Do not put using directives at global scope in headers. [using-directive]
+PWGCF/GenericFramework/Core/FlowPtContainer.h:43: error: Do not put using directives at global scope in headers. [using-directive]
 ```
 
 #### `PWGCF/GenericFramework/Core/GFW.cxx`
@@ -15707,10 +15598,10 @@ PWGEM/PhotonMeson/Tasks/CMakeLists.txt:134: error: Workflow name material-budget
 PWGEM/PhotonMeson/Tasks/CMakeLists.txt:139: error: Workflow name material-budget-mc does not match its file name MaterialBudgetMC.cxx. (Matches materialBudgetMc.cxx.) [name/o2-workflow]
 PWGEM/PhotonMeson/Tasks/CMakeLists.txt:144: error: Workflow name check-mc-v0 does not match its file name CheckMCV0.cxx. (Matches checkMcV0.cxx.) [name/o2-workflow]
 PWGEM/PhotonMeson/Tasks/CMakeLists.txt:149: error: Workflow name pi0-flow-emc does not match its file name taskPi0FlowEMC.cxx. (Matches pi0FlowEmc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:159: error: Workflow name tagging-pi0-pcmdalitzee does not match its file name TaggingPi0PCMDalitzEE.cxx. (Matches taggingPi0Pcmdalitzee.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:164: error: Workflow name tagging-pi0-mc-pcmdalitzee does not match its file name TaggingPi0MCPCMDalitzEE.cxx. (Matches taggingPi0McPcmdalitzee.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:169: error: Workflow name diphoton-hadron-mpc-pcmpcm does not match its file name diphotonHadronMPCPCMPCM.cxx. (Matches diphotonHadronMpcPcmpcm.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:180: error: Workflow name diphoton-hadron-mpc-pcmdalitzee does not match its file name diphotonHadronMPCPCMDalitzEE.cxx. (Matches diphotonHadronMpcPcmdalitzee.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:164: error: Workflow name tagging-pi0-pcmdalitzee does not match its file name TaggingPi0PCMDalitzEE.cxx. (Matches taggingPi0Pcmdalitzee.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:169: error: Workflow name tagging-pi0-mc-pcmdalitzee does not match its file name TaggingPi0MCPCMDalitzEE.cxx. (Matches taggingPi0McPcmdalitzee.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:174: error: Workflow name diphoton-hadron-mpc-pcmpcm does not match its file name diphotonHadronMPCPCMPCM.cxx. (Matches diphotonHadronMpcPcmpcm.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:185: error: Workflow name diphoton-hadron-mpc-pcmdalitzee does not match its file name diphotonHadronMPCPCMDalitzEE.cxx. (Matches diphotonHadronMpcPcmdalitzee.cxx.) [name/o2-workflow]
 PWGEM/PhotonMeson/Tasks/CMakeLists.txt:1: error: Use kebab-case for names of workflows and match the name of the workflow file. [name/o2-workflow]
 ```
 
@@ -17019,7 +16910,6 @@ PWGJE/Core/FastJetUtilities.cxx:22: error: Avoid magic numbers in expressions. A
 #### `PWGJE/Core/FastJetUtilities.h`
 
 ```text
-PWGJE/Core/FastJetUtilities.h:34: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
 PWGJE/Core/FastJetUtilities.h:111: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGJE/Core/FastJetUtilities.h:114: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGJE/Core/FastJetUtilities.h:117: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -17041,10 +16931,9 @@ PWGJE/Core/JetCandidateUtilities.h:148: error: Use constant references for non-m
 #### `PWGJE/Core/JetDerivedDataUtilities.h`
 
 ```text
-PWGJE/Core/JetDerivedDataUtilities.h:36: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGJE/Core/JetDerivedDataUtilities.h:86: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Core/JetDerivedDataUtilities.h:218: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Core/JetDerivedDataUtilities.h:260: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Core/JetDerivedDataUtilities.h:93: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Core/JetDerivedDataUtilities.h:245: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Core/JetDerivedDataUtilities.h:287: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 ```
 
 #### `PWGJE/Core/JetFinder.cxx`
@@ -17126,7 +17015,7 @@ PWGJE/Core/JetTaggingUtilities.h:985: error: Avoid magic numbers in expressions.
 #### `PWGJE/Core/MlResponseHfTagging.h`
 
 ```text
-PWGJE/Core/MlResponseHfTagging.h:212: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Core/MlResponseHfTagging.h:211: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGJE/Core/MlResponseHfTagging.h:411: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGJE/Core/MlResponseHfTagging.h:457: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 ```
@@ -17192,28 +17081,28 @@ PWGJE/DataModel/Jet.h:107: error: Use UpperCamelCase for names of O2 columns and
 ```text
 PWGJE/DataModel/JetReducedData.h:35: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGJE/DataModel/JetReducedData.h:72: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/DataModel/JetReducedData.h:116: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/DataModel/JetReducedData.h:245: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/DataModel/JetReducedData.h:256: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/DataModel/JetReducedData.h:261: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/DataModel/JetReducedData.h:262: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/DataModel/JetReducedData.h:263: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/DataModel/JetReducedData.h:264: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/DataModel/JetReducedData.h:265: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/DataModel/JetReducedData.h:121: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/DataModel/JetReducedData.h:255: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGJE/DataModel/JetReducedData.h:266: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/DataModel/JetReducedData.h:267: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/DataModel/JetReducedData.h:268: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/DataModel/JetReducedData.h:324: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/DataModel/JetReducedData.h:325: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/DataModel/JetReducedData.h:326: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/DataModel/JetReducedData.h:340: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/DataModel/JetReducedData.h:413: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/DataModel/JetReducedData.h:421: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/DataModel/JetReducedData.h:422: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/DataModel/JetReducedData.h:271: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/DataModel/JetReducedData.h:272: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/DataModel/JetReducedData.h:273: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/DataModel/JetReducedData.h:274: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/DataModel/JetReducedData.h:275: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/DataModel/JetReducedData.h:276: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/DataModel/JetReducedData.h:277: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/DataModel/JetReducedData.h:278: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/DataModel/JetReducedData.h:334: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/DataModel/JetReducedData.h:335: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/DataModel/JetReducedData.h:336: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/DataModel/JetReducedData.h:350: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGJE/DataModel/JetReducedData.h:423: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/DataModel/JetReducedData.h:424: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/DataModel/JetReducedData.h:436: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/DataModel/JetReducedData.h:477: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/DataModel/JetReducedData.h:431: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/DataModel/JetReducedData.h:432: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/DataModel/JetReducedData.h:433: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/DataModel/JetReducedData.h:434: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/DataModel/JetReducedData.h:446: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/DataModel/JetReducedData.h:487: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
 #### `PWGJE/DataModel/JetReducedDataDQ.h`
@@ -17311,7 +17200,7 @@ PWGJE/JetFinders/Duplicates/CMakeLists.txt:1: error: Use kebab-case for names of
 #### `PWGJE/JetFinders/Duplicates/jetFinderDataCharged1.cxx`
 
 ```text
-PWGJE/JetFinders/Duplicates/jetFinderDataCharged1.cxx:35: error: Device names jet-finder-data-charged-1 and jet-finder-data-charged1 generated from the specified task name jet-finder-data-charged-1 and from the struct name JetFinderDataCharged1, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to JetFinderDataCharged1 and removing TaskName. [name/o2-task]
+PWGJE/JetFinders/Duplicates/jetFinderDataCharged1.cxx:38: error: Device names jet-finder-data-charged-1 and jet-finder-data-charged1 generated from the specified task name jet-finder-data-charged-1 and from the struct name JetFinderDataCharged1, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to JetFinderDataCharged1 and removing TaskName. [name/o2-task]
 PWGJE/JetFinders/Duplicates/jetFinderDataCharged1.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/Duplicates/jetFinderDataCharged1.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17319,7 +17208,7 @@ PWGJE/JetFinders/Duplicates/jetFinderDataCharged1.cxx:1: error: Name of a workfl
 #### `PWGJE/JetFinders/Duplicates/jetFinderMCDCharged1.cxx`
 
 ```text
-PWGJE/JetFinders/Duplicates/jetFinderMCDCharged1.cxx:35: error: Specified task name jet-finder-mcd-charged-1 produces device name jet-finder-mcd-charged-1 which does not match the device name jet-finder-m-c-detector-level-charged1 from the struct name JetFinderMCDetectorLevelCharged1. (Matching struct name JetFinderMcdCharged1) [name/o2-task]
+PWGJE/JetFinders/Duplicates/jetFinderMCDCharged1.cxx:38: error: Specified task name jet-finder-mcd-charged-1 produces device name jet-finder-mcd-charged-1 which does not match the device name jet-finder-m-c-detector-level-charged1 from the struct name JetFinderMCDetectorLevelCharged1. (Matching struct name JetFinderMcdCharged1) [name/o2-task]
 PWGJE/JetFinders/Duplicates/jetFinderMCDCharged1.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/Duplicates/jetFinderMCDCharged1.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17327,24 +17216,24 @@ PWGJE/JetFinders/Duplicates/jetFinderMCDCharged1.cxx:1: error: Name of a workflo
 #### `PWGJE/JetFinders/Duplicates/jetFinderMCPCharged1.cxx`
 
 ```text
-PWGJE/JetFinders/Duplicates/jetFinderMCPCharged1.cxx:35: error: Specified task name jet-finder-mcp-charged-1 produces device name jet-finder-mcp-charged-1 which does not match the device name jet-finder-m-c-particle-level-charged1 from the struct name JetFinderMCParticleLevelCharged1. (Matching struct name JetFinderMcpCharged1) [name/o2-task]
+PWGJE/JetFinders/Duplicates/jetFinderMCPCharged1.cxx:38: error: Specified task name jet-finder-mcp-charged-1 produces device name jet-finder-mcp-charged-1 which does not match the device name jet-finder-m-c-particle-level-charged1 from the struct name JetFinderMCParticleLevelCharged1. (Matching struct name JetFinderMcpCharged1) [name/o2-task]
 PWGJE/JetFinders/Duplicates/jetFinderMCPCharged1.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/Duplicates/jetFinderMCPCharged1.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
-#### `PWGJE/JetFinders/jetFinder.cxx`
+#### `PWGJE/JetFinders/jetFinder.h`
 
 ```text
-PWGJE/JetFinders/jetFinder.cxx:136: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/JetFinders/jetFinder.cxx:170: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/JetFinders/jetFinder.cxx:84: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGJE/JetFinders/jetFinder.cxx:109: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGJE/JetFinders/jetFinder.h:134: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/JetFinders/jetFinder.h:168: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/JetFinders/jetFinder.h:82: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGJE/JetFinders/jetFinder.h:107: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGJE/JetFinders/jetFinderB0DataCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderB0DataCharged.cxx:35: error: Specified task name jet-finder-b0-data-charged and the struct name JetFinderB0DataCharged produce the same device name jet-finder-b0-data-charged. TaskName is redundant. [name/o2-task]
+PWGJE/JetFinders/jetFinderB0DataCharged.cxx:38: error: Specified task name jet-finder-b0-data-charged and the struct name JetFinderB0DataCharged produce the same device name jet-finder-b0-data-charged. TaskName is redundant. [name/o2-task]
 PWGJE/JetFinders/jetFinderB0DataCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderB0DataCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17352,7 +17241,7 @@ PWGJE/JetFinders/jetFinderB0DataCharged.cxx:1: error: Name of a workflow file mu
 #### `PWGJE/JetFinders/jetFinderB0MCDCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderB0MCDCharged.cxx:35: error: Specified task name jet-finder-b0-mcd-charged produces device name jet-finder-b0-mcd-charged which does not match the device name jet-finder-b0-m-c-detector-level-charged from the struct name JetFinderB0MCDetectorLevelCharged. (Matching struct name JetFinderB0McdCharged) [name/o2-task]
+PWGJE/JetFinders/jetFinderB0MCDCharged.cxx:38: error: Specified task name jet-finder-b0-mcd-charged produces device name jet-finder-b0-mcd-charged which does not match the device name jet-finder-b0-m-c-detector-level-charged from the struct name JetFinderB0MCDetectorLevelCharged. (Matching struct name JetFinderB0McdCharged) [name/o2-task]
 PWGJE/JetFinders/jetFinderB0MCDCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderB0MCDCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17360,7 +17249,7 @@ PWGJE/JetFinders/jetFinderB0MCDCharged.cxx:1: error: Name of a workflow file mus
 #### `PWGJE/JetFinders/jetFinderB0MCPCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderB0MCPCharged.cxx:35: error: Specified task name jet-finder-b0-mcp-charged produces device name jet-finder-b0-mcp-charged which does not match the device name jet-finder-b0-m-c-particle-level-charged from the struct name JetFinderB0MCParticleLevelCharged. (Matching struct name JetFinderB0McpCharged) [name/o2-task]
+PWGJE/JetFinders/jetFinderB0MCPCharged.cxx:38: error: Specified task name jet-finder-b0-mcp-charged produces device name jet-finder-b0-mcp-charged which does not match the device name jet-finder-b0-m-c-particle-level-charged from the struct name JetFinderB0MCParticleLevelCharged. (Matching struct name JetFinderB0McpCharged) [name/o2-task]
 PWGJE/JetFinders/jetFinderB0MCPCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderB0MCPCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17368,7 +17257,7 @@ PWGJE/JetFinders/jetFinderB0MCPCharged.cxx:1: error: Name of a workflow file mus
 #### `PWGJE/JetFinders/jetFinderBplusDataCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderBplusDataCharged.cxx:35: error: Specified task name jet-finder-bplus-data-charged and the struct name JetFinderBplusDataCharged produce the same device name jet-finder-bplus-data-charged. TaskName is redundant. [name/o2-task]
+PWGJE/JetFinders/jetFinderBplusDataCharged.cxx:38: error: Specified task name jet-finder-bplus-data-charged and the struct name JetFinderBplusDataCharged produce the same device name jet-finder-bplus-data-charged. TaskName is redundant. [name/o2-task]
 PWGJE/JetFinders/jetFinderBplusDataCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderBplusDataCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17376,7 +17265,7 @@ PWGJE/JetFinders/jetFinderBplusDataCharged.cxx:1: error: Name of a workflow file
 #### `PWGJE/JetFinders/jetFinderBplusMCDCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderBplusMCDCharged.cxx:35: error: Specified task name jet-finder-bplus-mcd-charged produces device name jet-finder-bplus-mcd-charged which does not match the device name jet-finder-bplus-m-c-detector-level-charged from the struct name JetFinderBplusMCDetectorLevelCharged. (Matching struct name JetFinderBplusMcdCharged) [name/o2-task]
+PWGJE/JetFinders/jetFinderBplusMCDCharged.cxx:38: error: Specified task name jet-finder-bplus-mcd-charged produces device name jet-finder-bplus-mcd-charged which does not match the device name jet-finder-bplus-m-c-detector-level-charged from the struct name JetFinderBplusMCDetectorLevelCharged. (Matching struct name JetFinderBplusMcdCharged) [name/o2-task]
 PWGJE/JetFinders/jetFinderBplusMCDCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderBplusMCDCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17384,7 +17273,7 @@ PWGJE/JetFinders/jetFinderBplusMCDCharged.cxx:1: error: Name of a workflow file 
 #### `PWGJE/JetFinders/jetFinderBplusMCPCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderBplusMCPCharged.cxx:35: error: Specified task name jet-finder-bplus-mcp-charged produces device name jet-finder-bplus-mcp-charged which does not match the device name jet-finder-bplus-m-c-particle-level-charged from the struct name JetFinderBplusMCParticleLevelCharged. (Matching struct name JetFinderBplusMcpCharged) [name/o2-task]
+PWGJE/JetFinders/jetFinderBplusMCPCharged.cxx:38: error: Specified task name jet-finder-bplus-mcp-charged produces device name jet-finder-bplus-mcp-charged which does not match the device name jet-finder-bplus-m-c-particle-level-charged from the struct name JetFinderBplusMCParticleLevelCharged. (Matching struct name JetFinderBplusMcpCharged) [name/o2-task]
 PWGJE/JetFinders/jetFinderBplusMCPCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderBplusMCPCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17392,7 +17281,7 @@ PWGJE/JetFinders/jetFinderBplusMCPCharged.cxx:1: error: Name of a workflow file 
 #### `PWGJE/JetFinders/jetFinderD0DataCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderD0DataCharged.cxx:35: error: Specified task name jet-finder-d0-data-charged and the struct name JetFinderD0DataCharged produce the same device name jet-finder-d0-data-charged. TaskName is redundant. [name/o2-task]
+PWGJE/JetFinders/jetFinderD0DataCharged.cxx:38: error: Specified task name jet-finder-d0-data-charged and the struct name JetFinderD0DataCharged produce the same device name jet-finder-d0-data-charged. TaskName is redundant. [name/o2-task]
 PWGJE/JetFinders/jetFinderD0DataCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderD0DataCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17400,7 +17289,7 @@ PWGJE/JetFinders/jetFinderD0DataCharged.cxx:1: error: Name of a workflow file mu
 #### `PWGJE/JetFinders/jetFinderD0MCDCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderD0MCDCharged.cxx:35: error: Specified task name jet-finder-d0-mcd-charged produces device name jet-finder-d0-mcd-charged which does not match the device name jet-finder-d0-m-c-detector-level-charged from the struct name JetFinderD0MCDetectorLevelCharged. (Matching struct name JetFinderD0McdCharged) [name/o2-task]
+PWGJE/JetFinders/jetFinderD0MCDCharged.cxx:38: error: Specified task name jet-finder-d0-mcd-charged produces device name jet-finder-d0-mcd-charged which does not match the device name jet-finder-d0-m-c-detector-level-charged from the struct name JetFinderD0MCDetectorLevelCharged. (Matching struct name JetFinderD0McdCharged) [name/o2-task]
 PWGJE/JetFinders/jetFinderD0MCDCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderD0MCDCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17408,7 +17297,7 @@ PWGJE/JetFinders/jetFinderD0MCDCharged.cxx:1: error: Name of a workflow file mus
 #### `PWGJE/JetFinders/jetFinderD0MCPCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderD0MCPCharged.cxx:35: error: Specified task name jet-finder-d0-mcp-charged produces device name jet-finder-d0-mcp-charged which does not match the device name jet-finder-d0-m-c-particle-level-charged from the struct name JetFinderD0MCParticleLevelCharged. (Matching struct name JetFinderD0McpCharged) [name/o2-task]
+PWGJE/JetFinders/jetFinderD0MCPCharged.cxx:38: error: Specified task name jet-finder-d0-mcp-charged produces device name jet-finder-d0-mcp-charged which does not match the device name jet-finder-d0-m-c-particle-level-charged from the struct name JetFinderD0MCParticleLevelCharged. (Matching struct name JetFinderD0McpCharged) [name/o2-task]
 PWGJE/JetFinders/jetFinderD0MCPCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderD0MCPCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17416,7 +17305,7 @@ PWGJE/JetFinders/jetFinderD0MCPCharged.cxx:1: error: Name of a workflow file mus
 #### `PWGJE/JetFinders/jetFinderDataCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderDataCharged.cxx:35: error: Specified task name jet-finder-data-charged and the struct name JetFinderDataCharged produce the same device name jet-finder-data-charged. TaskName is redundant. [name/o2-task]
+PWGJE/JetFinders/jetFinderDataCharged.cxx:38: error: Specified task name jet-finder-data-charged and the struct name JetFinderDataCharged produce the same device name jet-finder-data-charged. TaskName is redundant. [name/o2-task]
 PWGJE/JetFinders/jetFinderDataCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderDataCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17424,7 +17313,7 @@ PWGJE/JetFinders/jetFinderDataCharged.cxx:1: error: Name of a workflow file must
 #### `PWGJE/JetFinders/jetFinderDataFull.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderDataFull.cxx:35: error: Specified task name jet-finder-data-full and the struct name JetFinderDataFull produce the same device name jet-finder-data-full. TaskName is redundant. [name/o2-task]
+PWGJE/JetFinders/jetFinderDataFull.cxx:38: error: Specified task name jet-finder-data-full and the struct name JetFinderDataFull produce the same device name jet-finder-data-full. TaskName is redundant. [name/o2-task]
 PWGJE/JetFinders/jetFinderDataFull.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderDataFull.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17432,7 +17321,7 @@ PWGJE/JetFinders/jetFinderDataFull.cxx:1: error: Name of a workflow file must ma
 #### `PWGJE/JetFinders/jetFinderDataNeutral.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderDataNeutral.cxx:35: error: Specified task name jet-finder-data-neutral and the struct name JetFinderDataNeutral produce the same device name jet-finder-data-neutral. TaskName is redundant. [name/o2-task]
+PWGJE/JetFinders/jetFinderDataNeutral.cxx:38: error: Specified task name jet-finder-data-neutral and the struct name JetFinderDataNeutral produce the same device name jet-finder-data-neutral. TaskName is redundant. [name/o2-task]
 PWGJE/JetFinders/jetFinderDataNeutral.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderDataNeutral.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17440,7 +17329,7 @@ PWGJE/JetFinders/jetFinderDataNeutral.cxx:1: error: Name of a workflow file must
 #### `PWGJE/JetFinders/jetFinderDielectronDataCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderDielectronDataCharged.cxx:35: error: Specified task name jet-finder-dielectron-data-charged and the struct name JetFinderDielectronDataCharged produce the same device name jet-finder-dielectron-data-charged. TaskName is redundant. [name/o2-task]
+PWGJE/JetFinders/jetFinderDielectronDataCharged.cxx:38: error: Specified task name jet-finder-dielectron-data-charged and the struct name JetFinderDielectronDataCharged produce the same device name jet-finder-dielectron-data-charged. TaskName is redundant. [name/o2-task]
 PWGJE/JetFinders/jetFinderDielectronDataCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderDielectronDataCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17448,7 +17337,7 @@ PWGJE/JetFinders/jetFinderDielectronDataCharged.cxx:1: error: Name of a workflow
 #### `PWGJE/JetFinders/jetFinderDielectronMCDCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderDielectronMCDCharged.cxx:35: error: Specified task name jet-finder-dielectron-mcd-charged produces device name jet-finder-dielectron-mcd-charged which does not match the device name jet-finder-dielectron-m-c-detector-level-charged from the struct name JetFinderDielectronMCDetectorLevelCharged. (Matching struct name JetFinderDielectronMcdCharged) [name/o2-task]
+PWGJE/JetFinders/jetFinderDielectronMCDCharged.cxx:38: error: Specified task name jet-finder-dielectron-mcd-charged produces device name jet-finder-dielectron-mcd-charged which does not match the device name jet-finder-dielectron-m-c-detector-level-charged from the struct name JetFinderDielectronMCDetectorLevelCharged. (Matching struct name JetFinderDielectronMcdCharged) [name/o2-task]
 PWGJE/JetFinders/jetFinderDielectronMCDCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderDielectronMCDCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17456,7 +17345,7 @@ PWGJE/JetFinders/jetFinderDielectronMCDCharged.cxx:1: error: Name of a workflow 
 #### `PWGJE/JetFinders/jetFinderDielectronMCPCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderDielectronMCPCharged.cxx:35: error: Specified task name jet-finder-dielectron-mcp-charged produces device name jet-finder-dielectron-mcp-charged which does not match the device name jet-finder-dielectron-m-c-particle-level-charged from the struct name JetFinderDielectronMCParticleLevelCharged. (Matching struct name JetFinderDielectronMcpCharged) [name/o2-task]
+PWGJE/JetFinders/jetFinderDielectronMCPCharged.cxx:38: error: Specified task name jet-finder-dielectron-mcp-charged produces device name jet-finder-dielectron-mcp-charged which does not match the device name jet-finder-dielectron-m-c-particle-level-charged from the struct name JetFinderDielectronMCParticleLevelCharged. (Matching struct name JetFinderDielectronMcpCharged) [name/o2-task]
 PWGJE/JetFinders/jetFinderDielectronMCPCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderDielectronMCPCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17464,7 +17353,7 @@ PWGJE/JetFinders/jetFinderDielectronMCPCharged.cxx:1: error: Name of a workflow 
 #### `PWGJE/JetFinders/jetFinderDplusDataCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderDplusDataCharged.cxx:35: error: Specified task name jet-finder-dplus-data-charged and the struct name JetFinderDplusDataCharged produce the same device name jet-finder-dplus-data-charged. TaskName is redundant. [name/o2-task]
+PWGJE/JetFinders/jetFinderDplusDataCharged.cxx:38: error: Specified task name jet-finder-dplus-data-charged and the struct name JetFinderDplusDataCharged produce the same device name jet-finder-dplus-data-charged. TaskName is redundant. [name/o2-task]
 PWGJE/JetFinders/jetFinderDplusDataCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderDplusDataCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17472,7 +17361,7 @@ PWGJE/JetFinders/jetFinderDplusDataCharged.cxx:1: error: Name of a workflow file
 #### `PWGJE/JetFinders/jetFinderDplusMCDCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderDplusMCDCharged.cxx:35: error: Specified task name jet-finder-dplus-mcd-charged produces device name jet-finder-dplus-mcd-charged which does not match the device name jet-finder-dplus-m-c-detector-level-charged from the struct name JetFinderDplusMCDetectorLevelCharged. (Matching struct name JetFinderDplusMcdCharged) [name/o2-task]
+PWGJE/JetFinders/jetFinderDplusMCDCharged.cxx:38: error: Specified task name jet-finder-dplus-mcd-charged produces device name jet-finder-dplus-mcd-charged which does not match the device name jet-finder-dplus-m-c-detector-level-charged from the struct name JetFinderDplusMCDetectorLevelCharged. (Matching struct name JetFinderDplusMcdCharged) [name/o2-task]
 PWGJE/JetFinders/jetFinderDplusMCDCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderDplusMCDCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17480,7 +17369,7 @@ PWGJE/JetFinders/jetFinderDplusMCDCharged.cxx:1: error: Name of a workflow file 
 #### `PWGJE/JetFinders/jetFinderDplusMCPCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderDplusMCPCharged.cxx:35: error: Specified task name jet-finder-dplus-mcp-charged produces device name jet-finder-dplus-mcp-charged which does not match the device name jet-finder-dplus-m-c-particle-level-charged from the struct name JetFinderDplusMCParticleLevelCharged. (Matching struct name JetFinderDplusMcpCharged) [name/o2-task]
+PWGJE/JetFinders/jetFinderDplusMCPCharged.cxx:38: error: Specified task name jet-finder-dplus-mcp-charged produces device name jet-finder-dplus-mcp-charged which does not match the device name jet-finder-dplus-m-c-particle-level-charged from the struct name JetFinderDplusMCParticleLevelCharged. (Matching struct name JetFinderDplusMcpCharged) [name/o2-task]
 PWGJE/JetFinders/jetFinderDplusMCPCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderDplusMCPCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17488,7 +17377,7 @@ PWGJE/JetFinders/jetFinderDplusMCPCharged.cxx:1: error: Name of a workflow file 
 #### `PWGJE/JetFinders/jetFinderDsDataCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderDsDataCharged.cxx:35: error: Specified task name jet-finder-ds-data-charged and the struct name JetFinderDsDataCharged produce the same device name jet-finder-ds-data-charged. TaskName is redundant. [name/o2-task]
+PWGJE/JetFinders/jetFinderDsDataCharged.cxx:38: error: Specified task name jet-finder-ds-data-charged and the struct name JetFinderDsDataCharged produce the same device name jet-finder-ds-data-charged. TaskName is redundant. [name/o2-task]
 PWGJE/JetFinders/jetFinderDsDataCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderDsDataCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17496,7 +17385,7 @@ PWGJE/JetFinders/jetFinderDsDataCharged.cxx:1: error: Name of a workflow file mu
 #### `PWGJE/JetFinders/jetFinderDsMCDCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderDsMCDCharged.cxx:35: error: Specified task name jet-finder-ds-mcd-charged produces device name jet-finder-ds-mcd-charged which does not match the device name jet-finder-ds-m-c-detector-level-charged from the struct name JetFinderDsMCDetectorLevelCharged. (Matching struct name JetFinderDsMcdCharged) [name/o2-task]
+PWGJE/JetFinders/jetFinderDsMCDCharged.cxx:38: error: Specified task name jet-finder-ds-mcd-charged produces device name jet-finder-ds-mcd-charged which does not match the device name jet-finder-ds-m-c-detector-level-charged from the struct name JetFinderDsMCDetectorLevelCharged. (Matching struct name JetFinderDsMcdCharged) [name/o2-task]
 PWGJE/JetFinders/jetFinderDsMCDCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderDsMCDCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17504,7 +17393,7 @@ PWGJE/JetFinders/jetFinderDsMCDCharged.cxx:1: error: Name of a workflow file mus
 #### `PWGJE/JetFinders/jetFinderDsMCPCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderDsMCPCharged.cxx:35: error: Specified task name jet-finder-ds-mcp-charged produces device name jet-finder-ds-mcp-charged which does not match the device name jet-finder-ds-m-c-particle-level-charged from the struct name JetFinderDsMCParticleLevelCharged. (Matching struct name JetFinderDsMcpCharged) [name/o2-task]
+PWGJE/JetFinders/jetFinderDsMCPCharged.cxx:38: error: Specified task name jet-finder-ds-mcp-charged produces device name jet-finder-ds-mcp-charged which does not match the device name jet-finder-ds-m-c-particle-level-charged from the struct name JetFinderDsMCParticleLevelCharged. (Matching struct name JetFinderDsMcpCharged) [name/o2-task]
 PWGJE/JetFinders/jetFinderDsMCPCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderDsMCPCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17512,7 +17401,7 @@ PWGJE/JetFinders/jetFinderDsMCPCharged.cxx:1: error: Name of a workflow file mus
 #### `PWGJE/JetFinders/jetFinderDstarDataCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderDstarDataCharged.cxx:35: error: Specified task name jet-finder-dstar-data-charged and the struct name JetFinderDstarDataCharged produce the same device name jet-finder-dstar-data-charged. TaskName is redundant. [name/o2-task]
+PWGJE/JetFinders/jetFinderDstarDataCharged.cxx:38: error: Specified task name jet-finder-dstar-data-charged and the struct name JetFinderDstarDataCharged produce the same device name jet-finder-dstar-data-charged. TaskName is redundant. [name/o2-task]
 PWGJE/JetFinders/jetFinderDstarDataCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderDstarDataCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17520,7 +17409,7 @@ PWGJE/JetFinders/jetFinderDstarDataCharged.cxx:1: error: Name of a workflow file
 #### `PWGJE/JetFinders/jetFinderDstarMCDCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderDstarMCDCharged.cxx:35: error: Specified task name jet-finder-dstar-mcd-charged produces device name jet-finder-dstar-mcd-charged which does not match the device name jet-finder-dstar-m-c-detector-level-charged from the struct name JetFinderDstarMCDetectorLevelCharged. (Matching struct name JetFinderDstarMcdCharged) [name/o2-task]
+PWGJE/JetFinders/jetFinderDstarMCDCharged.cxx:38: error: Specified task name jet-finder-dstar-mcd-charged produces device name jet-finder-dstar-mcd-charged which does not match the device name jet-finder-dstar-m-c-detector-level-charged from the struct name JetFinderDstarMCDetectorLevelCharged. (Matching struct name JetFinderDstarMcdCharged) [name/o2-task]
 PWGJE/JetFinders/jetFinderDstarMCDCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderDstarMCDCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17528,24 +17417,24 @@ PWGJE/JetFinders/jetFinderDstarMCDCharged.cxx:1: error: Name of a workflow file 
 #### `PWGJE/JetFinders/jetFinderDstarMCPCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderDstarMCPCharged.cxx:35: error: Specified task name jet-finder-dstar-mcp-charged produces device name jet-finder-dstar-mcp-charged which does not match the device name jet-finder-dstar-m-c-particle-level-charged from the struct name JetFinderDstarMCParticleLevelCharged. (Matching struct name JetFinderDstarMcpCharged) [name/o2-task]
+PWGJE/JetFinders/jetFinderDstarMCPCharged.cxx:38: error: Specified task name jet-finder-dstar-mcp-charged produces device name jet-finder-dstar-mcp-charged which does not match the device name jet-finder-dstar-m-c-particle-level-charged from the struct name JetFinderDstarMCParticleLevelCharged. (Matching struct name JetFinderDstarMcpCharged) [name/o2-task]
 PWGJE/JetFinders/jetFinderDstarMCPCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderDstarMCPCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
-#### `PWGJE/JetFinders/jetFinderHF.cxx`
+#### `PWGJE/JetFinders/jetFinderHF.h`
 
 ```text
-PWGJE/JetFinders/jetFinderHF.cxx:143: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/JetFinders/jetFinderHF.cxx:173: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/JetFinders/jetFinderHF.cxx:82: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGJE/JetFinders/jetFinderHF.cxx:114: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGJE/JetFinders/jetFinderHF.h:142: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/JetFinders/jetFinderHF.h:172: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/JetFinders/jetFinderHF.h:81: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGJE/JetFinders/jetFinderHF.h:113: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGJE/JetFinders/jetFinderLcDataCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderLcDataCharged.cxx:35: error: Specified task name jet-finder-lc-data-charged and the struct name JetFinderLcDataCharged produce the same device name jet-finder-lc-data-charged. TaskName is redundant. [name/o2-task]
+PWGJE/JetFinders/jetFinderLcDataCharged.cxx:38: error: Specified task name jet-finder-lc-data-charged and the struct name JetFinderLcDataCharged produce the same device name jet-finder-lc-data-charged. TaskName is redundant. [name/o2-task]
 PWGJE/JetFinders/jetFinderLcDataCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderLcDataCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17553,7 +17442,7 @@ PWGJE/JetFinders/jetFinderLcDataCharged.cxx:1: error: Name of a workflow file mu
 #### `PWGJE/JetFinders/jetFinderLcMCDCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderLcMCDCharged.cxx:35: error: Specified task name jet-finder-lc-mcd-charged produces device name jet-finder-lc-mcd-charged which does not match the device name jet-finder-lc-m-c-detector-level-charged from the struct name JetFinderLcMCDetectorLevelCharged. (Matching struct name JetFinderLcMcdCharged) [name/o2-task]
+PWGJE/JetFinders/jetFinderLcMCDCharged.cxx:38: error: Specified task name jet-finder-lc-mcd-charged produces device name jet-finder-lc-mcd-charged which does not match the device name jet-finder-lc-m-c-detector-level-charged from the struct name JetFinderLcMCDetectorLevelCharged. (Matching struct name JetFinderLcMcdCharged) [name/o2-task]
 PWGJE/JetFinders/jetFinderLcMCDCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderLcMCDCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17561,7 +17450,7 @@ PWGJE/JetFinders/jetFinderLcMCDCharged.cxx:1: error: Name of a workflow file mus
 #### `PWGJE/JetFinders/jetFinderLcMCPCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderLcMCPCharged.cxx:35: error: Specified task name jet-finder-lc-mcp-charged produces device name jet-finder-lc-mcp-charged which does not match the device name jet-finder-lc-m-c-particle-level-charged from the struct name JetFinderLcMCParticleLevelCharged. (Matching struct name JetFinderLcMcpCharged) [name/o2-task]
+PWGJE/JetFinders/jetFinderLcMCPCharged.cxx:38: error: Specified task name jet-finder-lc-mcp-charged produces device name jet-finder-lc-mcp-charged which does not match the device name jet-finder-lc-m-c-particle-level-charged from the struct name JetFinderLcMCParticleLevelCharged. (Matching struct name JetFinderLcMcpCharged) [name/o2-task]
 PWGJE/JetFinders/jetFinderLcMCPCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderLcMCPCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17569,7 +17458,7 @@ PWGJE/JetFinders/jetFinderLcMCPCharged.cxx:1: error: Name of a workflow file mus
 #### `PWGJE/JetFinders/jetFinderMCDCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderMCDCharged.cxx:35: error: Specified task name jet-finder-mcd-charged produces device name jet-finder-mcd-charged which does not match the device name jet-finder-m-c-detector-level-charged from the struct name JetFinderMCDetectorLevelCharged. (Matching struct name JetFinderMcdCharged) [name/o2-task]
+PWGJE/JetFinders/jetFinderMCDCharged.cxx:38: error: Specified task name jet-finder-mcd-charged produces device name jet-finder-mcd-charged which does not match the device name jet-finder-m-c-detector-level-charged from the struct name JetFinderMCDetectorLevelCharged. (Matching struct name JetFinderMcdCharged) [name/o2-task]
 PWGJE/JetFinders/jetFinderMCDCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderMCDCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17577,7 +17466,7 @@ PWGJE/JetFinders/jetFinderMCDCharged.cxx:1: error: Name of a workflow file must 
 #### `PWGJE/JetFinders/jetFinderMCDFull.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderMCDFull.cxx:35: error: Specified task name jet-finder-mcd-full produces device name jet-finder-mcd-full which does not match the device name jet-finder-m-c-detector-level-full from the struct name JetFinderMCDetectorLevelFull. (Matching struct name JetFinderMcdFull) [name/o2-task]
+PWGJE/JetFinders/jetFinderMCDFull.cxx:38: error: Specified task name jet-finder-mcd-full produces device name jet-finder-mcd-full which does not match the device name jet-finder-m-c-detector-level-full from the struct name JetFinderMCDetectorLevelFull. (Matching struct name JetFinderMcdFull) [name/o2-task]
 PWGJE/JetFinders/jetFinderMCDFull.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderMCDFull.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17585,7 +17474,7 @@ PWGJE/JetFinders/jetFinderMCDFull.cxx:1: error: Name of a workflow file must mat
 #### `PWGJE/JetFinders/jetFinderMCDNeutral.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderMCDNeutral.cxx:35: error: Specified task name jet-finder-mcd-neutral produces device name jet-finder-mcd-neutral which does not match the device name jet-finder-m-c-detector-level-neutral from the struct name JetFinderMCDetectorLevelNeutral. (Matching struct name JetFinderMcdNeutral) [name/o2-task]
+PWGJE/JetFinders/jetFinderMCDNeutral.cxx:38: error: Specified task name jet-finder-mcd-neutral produces device name jet-finder-mcd-neutral which does not match the device name jet-finder-m-c-detector-level-neutral from the struct name JetFinderMCDetectorLevelNeutral. (Matching struct name JetFinderMcdNeutral) [name/o2-task]
 PWGJE/JetFinders/jetFinderMCDNeutral.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderMCDNeutral.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17593,7 +17482,7 @@ PWGJE/JetFinders/jetFinderMCDNeutral.cxx:1: error: Name of a workflow file must 
 #### `PWGJE/JetFinders/jetFinderMCPCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderMCPCharged.cxx:35: error: Specified task name jet-finder-mcp-charged produces device name jet-finder-mcp-charged which does not match the device name jet-finder-m-c-particle-level-charged from the struct name JetFinderMCParticleLevelCharged. (Matching struct name JetFinderMcpCharged) [name/o2-task]
+PWGJE/JetFinders/jetFinderMCPCharged.cxx:38: error: Specified task name jet-finder-mcp-charged produces device name jet-finder-mcp-charged which does not match the device name jet-finder-m-c-particle-level-charged from the struct name JetFinderMCParticleLevelCharged. (Matching struct name JetFinderMcpCharged) [name/o2-task]
 PWGJE/JetFinders/jetFinderMCPCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderMCPCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17601,7 +17490,7 @@ PWGJE/JetFinders/jetFinderMCPCharged.cxx:1: error: Name of a workflow file must 
 #### `PWGJE/JetFinders/jetFinderMCPFull.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderMCPFull.cxx:35: error: Specified task name jet-finder-mcp-full produces device name jet-finder-mcp-full which does not match the device name jet-finder-m-c-particle-level-full from the struct name JetFinderMCParticleLevelFull. (Matching struct name JetFinderMcpFull) [name/o2-task]
+PWGJE/JetFinders/jetFinderMCPFull.cxx:38: error: Specified task name jet-finder-mcp-full produces device name jet-finder-mcp-full which does not match the device name jet-finder-m-c-particle-level-full from the struct name JetFinderMCParticleLevelFull. (Matching struct name JetFinderMcpFull) [name/o2-task]
 PWGJE/JetFinders/jetFinderMCPFull.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderMCPFull.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17609,27 +17498,27 @@ PWGJE/JetFinders/jetFinderMCPFull.cxx:1: error: Name of a workflow file must mat
 #### `PWGJE/JetFinders/jetFinderMCPNeutral.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderMCPNeutral.cxx:35: error: Specified task name jet-finder-mcp-neutral produces device name jet-finder-mcp-neutral which does not match the device name jet-finder-m-c-particle-level-neutral from the struct name JetFinderMCParticleLevelNeutral. (Matching struct name JetFinderMcpNeutral) [name/o2-task]
+PWGJE/JetFinders/jetFinderMCPNeutral.cxx:38: error: Specified task name jet-finder-mcp-neutral produces device name jet-finder-mcp-neutral which does not match the device name jet-finder-m-c-particle-level-neutral from the struct name JetFinderMCParticleLevelNeutral. (Matching struct name JetFinderMcpNeutral) [name/o2-task]
 PWGJE/JetFinders/jetFinderMCPNeutral.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderMCPNeutral.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
-#### `PWGJE/JetFinders/jetFinderV0.cxx`
+#### `PWGJE/JetFinders/jetFinderV0.h`
 
 ```text
-PWGJE/JetFinders/jetFinderV0.cxx:139: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGJE/JetFinders/jetFinderV0.cxx:142: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGJE/JetFinders/jetFinderV0.cxx:127: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/JetFinders/jetFinderV0.cxx:139: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/JetFinders/jetFinderV0.cxx:142: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/JetFinders/jetFinderV0.cxx:164: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/JetFinders/jetFinderV0.cxx:94: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGJE/JetFinders/jetFinderV0.h:138: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGJE/JetFinders/jetFinderV0.h:141: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGJE/JetFinders/jetFinderV0.h:126: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/JetFinders/jetFinderV0.h:138: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/JetFinders/jetFinderV0.h:141: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/JetFinders/jetFinderV0.h:163: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/JetFinders/jetFinderV0.h:93: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGJE/JetFinders/jetFinderV0DataCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderV0DataCharged.cxx:35: error: Specified task name jet-finder-v0-data-charged and the struct name JetFinderV0DataCharged produce the same device name jet-finder-v0-data-charged. TaskName is redundant. [name/o2-task]
+PWGJE/JetFinders/jetFinderV0DataCharged.cxx:38: error: Specified task name jet-finder-v0-data-charged and the struct name JetFinderV0DataCharged produce the same device name jet-finder-v0-data-charged. TaskName is redundant. [name/o2-task]
 PWGJE/JetFinders/jetFinderV0DataCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderV0DataCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17637,7 +17526,7 @@ PWGJE/JetFinders/jetFinderV0DataCharged.cxx:1: error: Name of a workflow file mu
 #### `PWGJE/JetFinders/jetFinderV0MCDCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderV0MCDCharged.cxx:35: error: Specified task name jet-finder-v0-mcd-charged produces device name jet-finder-v0-mcd-charged which does not match the device name jet-finder-v0-m-c-detector-level-charged from the struct name JetFinderV0MCDetectorLevelCharged. (Matching struct name JetFinderV0McdCharged) [name/o2-task]
+PWGJE/JetFinders/jetFinderV0MCDCharged.cxx:38: error: Specified task name jet-finder-v0-mcd-charged produces device name jet-finder-v0-mcd-charged which does not match the device name jet-finder-v0-m-c-detector-level-charged from the struct name JetFinderV0MCDetectorLevelCharged. (Matching struct name JetFinderV0McdCharged) [name/o2-task]
 PWGJE/JetFinders/jetFinderV0MCDCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderV0MCDCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17645,7 +17534,7 @@ PWGJE/JetFinders/jetFinderV0MCDCharged.cxx:1: error: Name of a workflow file mus
 #### `PWGJE/JetFinders/jetFinderV0MCPCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderV0MCPCharged.cxx:35: error: Specified task name jet-finder-v0-mcp-charged produces device name jet-finder-v0-mcp-charged which does not match the device name jet-finder-v0-m-c-particle-level-charged from the struct name JetFinderV0MCParticleLevelCharged. (Matching struct name JetFinderV0McpCharged) [name/o2-task]
+PWGJE/JetFinders/jetFinderV0MCPCharged.cxx:38: error: Specified task name jet-finder-v0-mcp-charged produces device name jet-finder-v0-mcp-charged which does not match the device name jet-finder-v0-m-c-particle-level-charged from the struct name JetFinderV0MCParticleLevelCharged. (Matching struct name JetFinderV0McpCharged) [name/o2-task]
 PWGJE/JetFinders/jetFinderV0MCPCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderV0MCPCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17653,7 +17542,7 @@ PWGJE/JetFinders/jetFinderV0MCPCharged.cxx:1: error: Name of a workflow file mus
 #### `PWGJE/JetFinders/jetFinderXicToXiPiPiDataCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderXicToXiPiPiDataCharged.cxx:35: error: Device names jet-finder-xictoxipipi-data-charged and jet-finder-xic-to-xi-pi-pi-data-charged generated from the specified task name jet-finder-xictoxipipi-data-charged and from the struct name JetFinderXicToXiPiPiDataCharged, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to JetFinderXictoxipipiDataCharged and removing TaskName. [name/o2-task]
+PWGJE/JetFinders/jetFinderXicToXiPiPiDataCharged.cxx:38: error: Device names jet-finder-xictoxipipi-data-charged and jet-finder-xic-to-xi-pi-pi-data-charged generated from the specified task name jet-finder-xictoxipipi-data-charged and from the struct name JetFinderXicToXiPiPiDataCharged, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to JetFinderXictoxipipiDataCharged and removing TaskName. [name/o2-task]
 PWGJE/JetFinders/jetFinderXicToXiPiPiDataCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderXicToXiPiPiDataCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17661,7 +17550,7 @@ PWGJE/JetFinders/jetFinderXicToXiPiPiDataCharged.cxx:1: error: Name of a workflo
 #### `PWGJE/JetFinders/jetFinderXicToXiPiPiMCDCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderXicToXiPiPiMCDCharged.cxx:35: error: Specified task name jet-finder-xictoxipipi-mcd-charged produces device name jet-finder-xictoxipipi-mcd-charged which does not match the device name jet-finder-xic-to-xi-pi-pi-m-c-detector-level-charged from the struct name JetFinderXicToXiPiPiMCDetectorLevelCharged. (Matching struct name JetFinderXictoxipipiMcdCharged) [name/o2-task]
+PWGJE/JetFinders/jetFinderXicToXiPiPiMCDCharged.cxx:38: error: Specified task name jet-finder-xictoxipipi-mcd-charged produces device name jet-finder-xictoxipipi-mcd-charged which does not match the device name jet-finder-xic-to-xi-pi-pi-m-c-detector-level-charged from the struct name JetFinderXicToXiPiPiMCDetectorLevelCharged. (Matching struct name JetFinderXictoxipipiMcdCharged) [name/o2-task]
 PWGJE/JetFinders/jetFinderXicToXiPiPiMCDCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderXicToXiPiPiMCDCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17669,7 +17558,7 @@ PWGJE/JetFinders/jetFinderXicToXiPiPiMCDCharged.cxx:1: error: Name of a workflow
 #### `PWGJE/JetFinders/jetFinderXicToXiPiPiMCPCharged.cxx`
 
 ```text
-PWGJE/JetFinders/jetFinderXicToXiPiPiMCPCharged.cxx:35: error: Specified task name jet-finder-xictoxipipi-mcp-charged produces device name jet-finder-xictoxipipi-mcp-charged which does not match the device name jet-finder-xic-to-xi-pi-pi-m-c-particle-level-charged from the struct name JetFinderXicToXiPiPiMCParticleLevelCharged. (Matching struct name JetFinderXictoxipipiMcpCharged) [name/o2-task]
+PWGJE/JetFinders/jetFinderXicToXiPiPiMCPCharged.cxx:38: error: Specified task name jet-finder-xictoxipipi-mcp-charged produces device name jet-finder-xictoxipipi-mcp-charged which does not match the device name jet-finder-xic-to-xi-pi-pi-m-c-particle-level-charged from the struct name JetFinderXicToXiPiPiMCParticleLevelCharged. (Matching struct name JetFinderXictoxipipiMcpCharged) [name/o2-task]
 PWGJE/JetFinders/jetFinderXicToXiPiPiMCPCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/JetFinders/jetFinderXicToXiPiPiMCPCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17745,7 +17634,7 @@ PWGJE/TableProducer/Matching/Duplicates/CMakeLists.txt:1: error: Use kebab-case 
 #### `PWGJE/TableProducer/Matching/Duplicates/jetMatchingDuplicatesChargedData1.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Duplicates/jetMatchingDuplicatesChargedData1.cxx:39: error: Specified task name jet-matching-data-ch-1 produces device name jet-matching-data-ch-1 which does not match the device name charged1-jet-data-matching-dupliacates from the struct name Charged1JetDataMatchingDupliacates. (Matching struct name JetMatchingDataCh1) [name/o2-task]
+PWGJE/TableProducer/Matching/Duplicates/jetMatchingDuplicatesChargedData1.cxx:42: error: Specified task name jet-matching-data-ch-1 produces device name jet-matching-data-ch-1 which does not match the device name charged1-jet-data-matching-dupliacates from the struct name Charged1JetDataMatchingDupliacates. (Matching struct name JetMatchingDataCh1) [name/o2-task]
 PWGJE/TableProducer/Matching/Duplicates/jetMatchingDuplicatesChargedData1.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Duplicates/jetMatchingDuplicatesChargedData1.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17753,7 +17642,7 @@ PWGJE/TableProducer/Matching/Duplicates/jetMatchingDuplicatesChargedData1.cxx:1:
 #### `PWGJE/TableProducer/Matching/Duplicates/jetMatchingDuplicatesChargedMCD1.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Duplicates/jetMatchingDuplicatesChargedMCD1.cxx:39: error: Specified task name jet-matching-mcd-ch-1 produces device name jet-matching-mcd-ch-1 which does not match the device name charged1-jet-m-c-d-matching-dupliacates from the struct name Charged1JetMCDMatchingDupliacates. (Matching struct name JetMatchingMcdCh1) [name/o2-task]
+PWGJE/TableProducer/Matching/Duplicates/jetMatchingDuplicatesChargedMCD1.cxx:42: error: Specified task name jet-matching-mcd-ch-1 produces device name jet-matching-mcd-ch-1 which does not match the device name charged1-jet-m-c-d-matching-dupliacates from the struct name Charged1JetMCDMatchingDupliacates. (Matching struct name JetMatchingMcdCh1) [name/o2-task]
 PWGJE/TableProducer/Matching/Duplicates/jetMatchingDuplicatesChargedMCD1.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Duplicates/jetMatchingDuplicatesChargedMCD1.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17761,7 +17650,7 @@ PWGJE/TableProducer/Matching/Duplicates/jetMatchingDuplicatesChargedMCD1.cxx:1: 
 #### `PWGJE/TableProducer/Matching/Duplicates/jetMatchingDuplicatesChargedMCP1.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Duplicates/jetMatchingDuplicatesChargedMCP1.cxx:39: error: Specified task name jet-matching-mcp-ch-1 produces device name jet-matching-mcp-ch-1 which does not match the device name charged1-jet-m-c-p-matching-dupliacates from the struct name Charged1JetMCPMatchingDupliacates. (Matching struct name JetMatchingMcpCh1) [name/o2-task]
+PWGJE/TableProducer/Matching/Duplicates/jetMatchingDuplicatesChargedMCP1.cxx:42: error: Specified task name jet-matching-mcp-ch-1 produces device name jet-matching-mcp-ch-1 which does not match the device name charged1-jet-m-c-p-matching-dupliacates from the struct name Charged1JetMCPMatchingDupliacates. (Matching struct name JetMatchingMcpCh1) [name/o2-task]
 PWGJE/TableProducer/Matching/Duplicates/jetMatchingDuplicatesChargedMCP1.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Duplicates/jetMatchingDuplicatesChargedMCP1.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17792,32 +17681,32 @@ PWGJE/TableProducer/Matching/Substructure/CMakeLists.txt:110: error: Workflow na
 PWGJE/TableProducer/Matching/Substructure/CMakeLists.txt:1: error: Use kebab-case for names of workflows and match the name of the workflow file. [name/o2-workflow]
 ```
 
-#### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.cxx`
+#### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.h`
 
 ```text
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.cxx:159: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.cxx:181: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.cxx:184: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.cxx:195: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.cxx:206: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.cxx:234: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.cxx:238: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.cxx:241: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.cxx:244: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.cxx:249: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.cxx:253: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.cxx:256: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.cxx:259: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.cxx:264: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.cxx:266: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.cxx:271: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.cxx:273: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.h:158: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.h:180: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.h:183: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.h:194: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.h:205: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.h:233: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.h:237: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.h:240: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.h:243: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.h:248: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.h:252: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.h:255: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.h:258: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.h:263: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.h:265: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.h:270: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatching.h:272: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 ```
 
 #### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCB0Charged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCB0Charged.cxx:49: error: Specified task name jet-substructure-matching-mc-b0-ch produces device name jet-substructure-matching-mc-b0-ch which does not match the device name b0-charged-jet-substructure-matching-m-c from the struct name B0ChargedJetSubstructureMatchingMC. (Matching struct name JetSubstructureMatchingMcB0Ch) [name/o2-task]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCB0Charged.cxx:52: error: Specified task name jet-substructure-matching-mc-b0-ch produces device name jet-substructure-matching-mc-b0-ch which does not match the device name b0-charged-jet-substructure-matching-m-c from the struct name B0ChargedJetSubstructureMatchingMC. (Matching struct name JetSubstructureMatchingMcB0Ch) [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCB0Charged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCB0Charged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17825,7 +17714,7 @@ PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCB0Charged.cxx
 #### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCBplusCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCBplusCharged.cxx:49: error: Specified task name jet-substructure-matching-mc-bplus-ch produces device name jet-substructure-matching-mc-bplus-ch which does not match the device name bplus-charged-jet-substructure-matching-m-c from the struct name BplusChargedJetSubstructureMatchingMC. (Matching struct name JetSubstructureMatchingMcBplusCh) [name/o2-task]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCBplusCharged.cxx:52: error: Specified task name jet-substructure-matching-mc-bplus-ch produces device name jet-substructure-matching-mc-bplus-ch which does not match the device name bplus-charged-jet-substructure-matching-m-c from the struct name BplusChargedJetSubstructureMatchingMC. (Matching struct name JetSubstructureMatchingMcBplusCh) [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCBplusCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCBplusCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17833,7 +17722,7 @@ PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCBplusCharged.
 #### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCCharged.cxx:49: error: Specified task name jet-substructure-matching-mc-ch produces device name jet-substructure-matching-mc-ch which does not match the device name charged-jet-substructure-matching-m-c from the struct name ChargedJetSubstructureMatchingMC. (Matching struct name JetSubstructureMatchingMcCh) [name/o2-task]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCCharged.cxx:52: error: Specified task name jet-substructure-matching-mc-ch produces device name jet-substructure-matching-mc-ch which does not match the device name charged-jet-substructure-matching-m-c from the struct name ChargedJetSubstructureMatchingMC. (Matching struct name JetSubstructureMatchingMcCh) [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17841,7 +17730,7 @@ PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCCharged.cxx:1
 #### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCD0Charged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCD0Charged.cxx:49: error: Specified task name jet-substructure-matching-mc-d0-ch produces device name jet-substructure-matching-mc-d0-ch which does not match the device name d0-charged-jet-substructure-matching-m-c from the struct name D0ChargedJetSubstructureMatchingMC. (Matching struct name JetSubstructureMatchingMcD0Ch) [name/o2-task]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCD0Charged.cxx:52: error: Specified task name jet-substructure-matching-mc-d0-ch produces device name jet-substructure-matching-mc-d0-ch which does not match the device name d0-charged-jet-substructure-matching-m-c from the struct name D0ChargedJetSubstructureMatchingMC. (Matching struct name JetSubstructureMatchingMcD0Ch) [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCD0Charged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCD0Charged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17849,7 +17738,7 @@ PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCD0Charged.cxx
 #### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDielectronCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDielectronCharged.cxx:49: error: Specified task name jet-substructure-matching-mc-dielectron-ch produces device name jet-substructure-matching-mc-dielectron-ch which does not match the device name dielectron-charged-jet-substructure-matching-m-c from the struct name DielectronChargedJetSubstructureMatchingMC. (Matching struct name JetSubstructureMatchingMcDielectronCh) [name/o2-task]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDielectronCharged.cxx:52: error: Specified task name jet-substructure-matching-mc-dielectron-ch produces device name jet-substructure-matching-mc-dielectron-ch which does not match the device name dielectron-charged-jet-substructure-matching-m-c from the struct name DielectronChargedJetSubstructureMatchingMC. (Matching struct name JetSubstructureMatchingMcDielectronCh) [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDielectronCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDielectronCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17857,7 +17746,7 @@ PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDielectronCha
 #### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDplusCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDplusCharged.cxx:49: error: Specified task name jet-substructure-matching-mc-dplus-ch produces device name jet-substructure-matching-mc-dplus-ch which does not match the device name dplus-charged-jet-substructure-matching-m-c from the struct name DplusChargedJetSubstructureMatchingMC. (Matching struct name JetSubstructureMatchingMcDplusCh) [name/o2-task]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDplusCharged.cxx:52: error: Specified task name jet-substructure-matching-mc-dplus-ch produces device name jet-substructure-matching-mc-dplus-ch which does not match the device name dplus-charged-jet-substructure-matching-m-c from the struct name DplusChargedJetSubstructureMatchingMC. (Matching struct name JetSubstructureMatchingMcDplusCh) [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDplusCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDplusCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17865,7 +17754,7 @@ PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDplusCharged.
 #### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDsCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDsCharged.cxx:49: error: Specified task name jet-substructure-matching-mc-ds-ch produces device name jet-substructure-matching-mc-ds-ch which does not match the device name ds-charged-jet-substructure-matching-m-c from the struct name DsChargedJetSubstructureMatchingMC. (Matching struct name JetSubstructureMatchingMcDsCh) [name/o2-task]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDsCharged.cxx:52: error: Specified task name jet-substructure-matching-mc-ds-ch produces device name jet-substructure-matching-mc-ds-ch which does not match the device name ds-charged-jet-substructure-matching-m-c from the struct name DsChargedJetSubstructureMatchingMC. (Matching struct name JetSubstructureMatchingMcDsCh) [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDsCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDsCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17873,7 +17762,7 @@ PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDsCharged.cxx
 #### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDstarCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDstarCharged.cxx:49: error: Specified task name jet-substructure-matching-mc-dstar-ch produces device name jet-substructure-matching-mc-dstar-ch which does not match the device name dstar-charged-jet-substructure-matching-m-c from the struct name DstarChargedJetSubstructureMatchingMC. (Matching struct name JetSubstructureMatchingMcDstarCh) [name/o2-task]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDstarCharged.cxx:52: error: Specified task name jet-substructure-matching-mc-dstar-ch produces device name jet-substructure-matching-mc-dstar-ch which does not match the device name dstar-charged-jet-substructure-matching-m-c from the struct name DstarChargedJetSubstructureMatchingMC. (Matching struct name JetSubstructureMatchingMcDstarCh) [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDstarCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDstarCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17881,7 +17770,7 @@ PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCDstarCharged.
 #### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCLcCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCLcCharged.cxx:49: error: Specified task name jet-substructure-matching-mc-lc-ch produces device name jet-substructure-matching-mc-lc-ch which does not match the device name lc-charged-jet-substructure-matching-m-c from the struct name LcChargedJetSubstructureMatchingMC. (Matching struct name JetSubstructureMatchingMcLcCh) [name/o2-task]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCLcCharged.cxx:52: error: Specified task name jet-substructure-matching-mc-lc-ch produces device name jet-substructure-matching-mc-lc-ch which does not match the device name lc-charged-jet-substructure-matching-m-c from the struct name LcChargedJetSubstructureMatchingMC. (Matching struct name JetSubstructureMatchingMcLcCh) [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCLcCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCLcCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17889,37 +17778,37 @@ PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCLcCharged.cxx
 #### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCXicToXiPiPiCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCXicToXiPiPiCharged.cxx:49: error: Specified task name jet-substructure-matching-mc-xictoxipipi-ch produces device name jet-substructure-matching-mc-xictoxipipi-ch which does not match the device name xic-to-xi-pi-pi-charged-jet-substructure-matching-m-c from the struct name XicToXiPiPiChargedJetSubstructureMatchingMC. (Matching struct name JetSubstructureMatchingMcXictoxipipiCh) [name/o2-task]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCXicToXiPiPiCharged.cxx:52: error: Specified task name jet-substructure-matching-mc-xictoxipipi-ch produces device name jet-substructure-matching-mc-xictoxipipi-ch which does not match the device name xic-to-xi-pi-pi-charged-jet-substructure-matching-m-c from the struct name XicToXiPiPiChargedJetSubstructureMatchingMC. (Matching struct name JetSubstructureMatchingMcXictoxipipiCh) [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCXicToXiPiPiCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingMCXicToXiPiPiCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
-#### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.cxx`
+#### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.h`
 
 ```text
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.cxx:160: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.cxx:182: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.cxx:185: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.cxx:196: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.cxx:207: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.cxx:236: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.cxx:240: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.cxx:243: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.cxx:246: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.cxx:251: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.cxx:255: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.cxx:258: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.cxx:261: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.cxx:266: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.cxx:268: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.cxx:273: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.cxx:275: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.h:159: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.h:181: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.h:184: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.h:195: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.h:206: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.h:235: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.h:239: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.h:242: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.h:245: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.h:250: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.h:254: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.h:257: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.h:260: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.h:265: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.h:267: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.h:272: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSub.h:274: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 ```
 
 #### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubB0Charged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubB0Charged.cxx:48: error: Specified task name jet-substructure-matching-sub-b0-ch produces device name jet-substructure-matching-sub-b0-ch which does not match the device name b0-charged-jet-substructure-matching-sub from the struct name B0ChargedJetSubstructureMatchingSub. (Matching struct name JetSubstructureMatchingSubB0Ch) [name/o2-task]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubB0Charged.cxx:51: error: Specified task name jet-substructure-matching-sub-b0-ch produces device name jet-substructure-matching-sub-b0-ch which does not match the device name b0-charged-jet-substructure-matching-sub from the struct name B0ChargedJetSubstructureMatchingSub. (Matching struct name JetSubstructureMatchingSubB0Ch) [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubB0Charged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubB0Charged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17927,7 +17816,7 @@ PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubB0Charged.cx
 #### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubBplusCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubBplusCharged.cxx:48: error: Specified task name jet-substructure-matching-sub-bplus-ch produces device name jet-substructure-matching-sub-bplus-ch which does not match the device name bplus-charged-jet-substructure-matching-sub from the struct name BplusChargedJetSubstructureMatchingSub. (Matching struct name JetSubstructureMatchingSubBplusCh) [name/o2-task]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubBplusCharged.cxx:51: error: Specified task name jet-substructure-matching-sub-bplus-ch produces device name jet-substructure-matching-sub-bplus-ch which does not match the device name bplus-charged-jet-substructure-matching-sub from the struct name BplusChargedJetSubstructureMatchingSub. (Matching struct name JetSubstructureMatchingSubBplusCh) [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubBplusCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubBplusCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17935,7 +17824,7 @@ PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubBplusCharged
 #### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubCharged.cxx:48: error: Specified task name jet-substructure-matching-sub-ch produces device name jet-substructure-matching-sub-ch which does not match the device name charged-jet-substructure-matching-sub from the struct name ChargedJetSubstructureMatchingSub. (Matching struct name JetSubstructureMatchingSubCh) [name/o2-task]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubCharged.cxx:51: error: Specified task name jet-substructure-matching-sub-ch produces device name jet-substructure-matching-sub-ch which does not match the device name charged-jet-substructure-matching-sub from the struct name ChargedJetSubstructureMatchingSub. (Matching struct name JetSubstructureMatchingSubCh) [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17943,7 +17832,7 @@ PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubCharged.cxx:
 #### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubD0Charged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubD0Charged.cxx:48: error: Specified task name jet-substructure-matching-sub-d0-ch produces device name jet-substructure-matching-sub-d0-ch which does not match the device name d0-charged-jet-substructure-matching-sub from the struct name D0ChargedJetSubstructureMatchingSub. (Matching struct name JetSubstructureMatchingSubD0Ch) [name/o2-task]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubD0Charged.cxx:51: error: Specified task name jet-substructure-matching-sub-d0-ch produces device name jet-substructure-matching-sub-d0-ch which does not match the device name d0-charged-jet-substructure-matching-sub from the struct name D0ChargedJetSubstructureMatchingSub. (Matching struct name JetSubstructureMatchingSubD0Ch) [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubD0Charged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubD0Charged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17951,7 +17840,7 @@ PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubD0Charged.cx
 #### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDielectronCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDielectronCharged.cxx:48: error: Specified task name jet-substructure-matching-sub-dielectron-ch produces device name jet-substructure-matching-sub-dielectron-ch which does not match the device name dielectron-charged-jet-substructure-matching-sub from the struct name DielectronChargedJetSubstructureMatchingSub. (Matching struct name JetSubstructureMatchingSubDielectronCh) [name/o2-task]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDielectronCharged.cxx:51: error: Specified task name jet-substructure-matching-sub-dielectron-ch produces device name jet-substructure-matching-sub-dielectron-ch which does not match the device name dielectron-charged-jet-substructure-matching-sub from the struct name DielectronChargedJetSubstructureMatchingSub. (Matching struct name JetSubstructureMatchingSubDielectronCh) [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDielectronCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDielectronCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17959,7 +17848,7 @@ PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDielectronCh
 #### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDplusCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDplusCharged.cxx:48: error: Specified task name jet-substructure-matching-sub-dplus-ch produces device name jet-substructure-matching-sub-dplus-ch which does not match the device name dplus-charged-jet-substructure-matching-sub from the struct name DplusChargedJetSubstructureMatchingSub. (Matching struct name JetSubstructureMatchingSubDplusCh) [name/o2-task]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDplusCharged.cxx:51: error: Specified task name jet-substructure-matching-sub-dplus-ch produces device name jet-substructure-matching-sub-dplus-ch which does not match the device name dplus-charged-jet-substructure-matching-sub from the struct name DplusChargedJetSubstructureMatchingSub. (Matching struct name JetSubstructureMatchingSubDplusCh) [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDplusCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDplusCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17967,7 +17856,7 @@ PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDplusCharged
 #### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDsCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDsCharged.cxx:48: error: Specified task name jet-substructure-matching-sub-ds-ch produces device name jet-substructure-matching-sub-ds-ch which does not match the device name ds-charged-jet-substructure-matching-sub from the struct name DsChargedJetSubstructureMatchingSub. (Matching struct name JetSubstructureMatchingSubDsCh) [name/o2-task]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDsCharged.cxx:51: error: Specified task name jet-substructure-matching-sub-ds-ch produces device name jet-substructure-matching-sub-ds-ch which does not match the device name ds-charged-jet-substructure-matching-sub from the struct name DsChargedJetSubstructureMatchingSub. (Matching struct name JetSubstructureMatchingSubDsCh) [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDsCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDsCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17975,7 +17864,7 @@ PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDsCharged.cx
 #### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDstarCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDstarCharged.cxx:48: error: Specified task name jet-substructure-matching-sub-dstar-ch produces device name jet-substructure-matching-sub-dstar-ch which does not match the device name dstar-charged-jet-substructure-matching-sub from the struct name DstarChargedJetSubstructureMatchingSub. (Matching struct name JetSubstructureMatchingSubDstarCh) [name/o2-task]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDstarCharged.cxx:51: error: Specified task name jet-substructure-matching-sub-dstar-ch produces device name jet-substructure-matching-sub-dstar-ch which does not match the device name dstar-charged-jet-substructure-matching-sub from the struct name DstarChargedJetSubstructureMatchingSub. (Matching struct name JetSubstructureMatchingSubDstarCh) [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDstarCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDstarCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17983,7 +17872,7 @@ PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubDstarCharged
 #### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubLcCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubLcCharged.cxx:48: error: Specified task name jet-substructure-matching-sub-lc-ch produces device name jet-substructure-matching-sub-lc-ch which does not match the device name lc-charged-jet-substructure-matching-sub from the struct name LcChargedJetSubstructureMatchingSub. (Matching struct name JetSubstructureMatchingSubLcCh) [name/o2-task]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubLcCharged.cxx:51: error: Specified task name jet-substructure-matching-sub-lc-ch produces device name jet-substructure-matching-sub-lc-ch which does not match the device name lc-charged-jet-substructure-matching-sub from the struct name LcChargedJetSubstructureMatchingSub. (Matching struct name JetSubstructureMatchingSubLcCh) [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubLcCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubLcCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -17991,21 +17880,15 @@ PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubLcCharged.cx
 #### `PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubXicToXiPiPiCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubXicToXiPiPiCharged.cxx:48: error: Specified task name jet-substructure-matching-sub-xictoxipipi-ch produces device name jet-substructure-matching-sub-xictoxipipi-ch which does not match the device name xic-to-xi-pi-pi-charged-jet-substructure-matching-sub from the struct name XicToXiPiPiChargedJetSubstructureMatchingSub. (Matching struct name JetSubstructureMatchingSubXictoxipipiCh) [name/o2-task]
+PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubXicToXiPiPiCharged.cxx:51: error: Specified task name jet-substructure-matching-sub-xictoxipipi-ch produces device name jet-substructure-matching-sub-xictoxipipi-ch which does not match the device name xic-to-xi-pi-pi-charged-jet-substructure-matching-sub from the struct name XicToXiPiPiChargedJetSubstructureMatchingSub. (Matching struct name JetSubstructureMatchingSubXictoxipipiCh) [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubXicToXiPiPiCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/Substructure/jetSubstructureMatchingSubXicToXiPiPiCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-```
-
-#### `PWGJE/TableProducer/Matching/jetMatchingMC.cxx`
-
-```text
-PWGJE/TableProducer/Matching/jetMatchingMC.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
 #### `PWGJE/TableProducer/Matching/jetMatchingMCB0Charged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCB0Charged.cxx:40: error: Specified task name jet-matching-mc-b0-ch produces device name jet-matching-mc-b0-ch which does not match the device name b0-charged-jet-matching-m-c from the struct name B0ChargedJetMatchingMC. (Matching struct name JetMatchingMcB0Ch) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCB0Charged.cxx:43: error: Specified task name jet-matching-mc-b0-ch produces device name jet-matching-mc-b0-ch which does not match the device name b0-charged-jet-matching-m-c from the struct name B0ChargedJetMatchingMC. (Matching struct name JetMatchingMcB0Ch) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCB0Charged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCB0Charged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18013,7 +17896,7 @@ PWGJE/TableProducer/Matching/jetMatchingMCB0Charged.cxx:1: error: Name of a work
 #### `PWGJE/TableProducer/Matching/jetMatchingMCBplusCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCBplusCharged.cxx:40: error: Specified task name jet-matching-mc-bplus-ch produces device name jet-matching-mc-bplus-ch which does not match the device name bplus-charged-jet-matching-m-c from the struct name BplusChargedJetMatchingMC. (Matching struct name JetMatchingMcBplusCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCBplusCharged.cxx:43: error: Specified task name jet-matching-mc-bplus-ch produces device name jet-matching-mc-bplus-ch which does not match the device name bplus-charged-jet-matching-m-c from the struct name BplusChargedJetMatchingMC. (Matching struct name JetMatchingMcBplusCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCBplusCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCBplusCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18021,7 +17904,7 @@ PWGJE/TableProducer/Matching/jetMatchingMCBplusCharged.cxx:1: error: Name of a w
 #### `PWGJE/TableProducer/Matching/jetMatchingMCCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCCharged.cxx:40: error: Specified task name jet-matching-mc-ch produces device name jet-matching-mc-ch which does not match the device name charged-jet-matching-m-c from the struct name ChargedJetMatchingMC. (Matching struct name JetMatchingMcCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCCharged.cxx:43: error: Specified task name jet-matching-mc-ch produces device name jet-matching-mc-ch which does not match the device name charged-jet-matching-m-c from the struct name ChargedJetMatchingMC. (Matching struct name JetMatchingMcCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18029,7 +17912,7 @@ PWGJE/TableProducer/Matching/jetMatchingMCCharged.cxx:1: error: Name of a workfl
 #### `PWGJE/TableProducer/Matching/jetMatchingMCD0Charged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCD0Charged.cxx:40: error: Specified task name jet-matching-mc-d0-ch produces device name jet-matching-mc-d0-ch which does not match the device name d0-charged-jet-matching-m-c from the struct name D0ChargedJetMatchingMC. (Matching struct name JetMatchingMcD0Ch) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCD0Charged.cxx:43: error: Specified task name jet-matching-mc-d0-ch produces device name jet-matching-mc-d0-ch which does not match the device name d0-charged-jet-matching-m-c from the struct name D0ChargedJetMatchingMC. (Matching struct name JetMatchingMcD0Ch) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCD0Charged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCD0Charged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18037,7 +17920,7 @@ PWGJE/TableProducer/Matching/jetMatchingMCD0Charged.cxx:1: error: Name of a work
 #### `PWGJE/TableProducer/Matching/jetMatchingMCDielectronCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCDielectronCharged.cxx:40: error: Specified task name jet-matching-mc-dielectron-ch produces device name jet-matching-mc-dielectron-ch which does not match the device name dielectron-charged-jet-matching-m-c from the struct name DielectronChargedJetMatchingMC. (Matching struct name JetMatchingMcDielectronCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCDielectronCharged.cxx:43: error: Specified task name jet-matching-mc-dielectron-ch produces device name jet-matching-mc-dielectron-ch which does not match the device name dielectron-charged-jet-matching-m-c from the struct name DielectronChargedJetMatchingMC. (Matching struct name JetMatchingMcDielectronCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCDielectronCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCDielectronCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18045,7 +17928,7 @@ PWGJE/TableProducer/Matching/jetMatchingMCDielectronCharged.cxx:1: error: Name o
 #### `PWGJE/TableProducer/Matching/jetMatchingMCDplusCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCDplusCharged.cxx:40: error: Specified task name jet-matching-mc-dplus-ch produces device name jet-matching-mc-dplus-ch which does not match the device name dplus-charged-jet-matching-m-c from the struct name DplusChargedJetMatchingMC. (Matching struct name JetMatchingMcDplusCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCDplusCharged.cxx:43: error: Specified task name jet-matching-mc-dplus-ch produces device name jet-matching-mc-dplus-ch which does not match the device name dplus-charged-jet-matching-m-c from the struct name DplusChargedJetMatchingMC. (Matching struct name JetMatchingMcDplusCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCDplusCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCDplusCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18053,7 +17936,7 @@ PWGJE/TableProducer/Matching/jetMatchingMCDplusCharged.cxx:1: error: Name of a w
 #### `PWGJE/TableProducer/Matching/jetMatchingMCDsCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCDsCharged.cxx:40: error: Specified task name jet-matching-mc-ds-ch produces device name jet-matching-mc-ds-ch which does not match the device name ds-charged-jet-matching-m-c from the struct name DsChargedJetMatchingMC. (Matching struct name JetMatchingMcDsCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCDsCharged.cxx:43: error: Specified task name jet-matching-mc-ds-ch produces device name jet-matching-mc-ds-ch which does not match the device name ds-charged-jet-matching-m-c from the struct name DsChargedJetMatchingMC. (Matching struct name JetMatchingMcDsCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCDsCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCDsCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18061,7 +17944,7 @@ PWGJE/TableProducer/Matching/jetMatchingMCDsCharged.cxx:1: error: Name of a work
 #### `PWGJE/TableProducer/Matching/jetMatchingMCDstarCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCDstarCharged.cxx:40: error: Specified task name jet-matching-mc-dstar-ch produces device name jet-matching-mc-dstar-ch which does not match the device name dstar-charged-jet-matching-m-c from the struct name DstarChargedJetMatchingMC. (Matching struct name JetMatchingMcDstarCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCDstarCharged.cxx:43: error: Specified task name jet-matching-mc-dstar-ch produces device name jet-matching-mc-dstar-ch which does not match the device name dstar-charged-jet-matching-m-c from the struct name DstarChargedJetMatchingMC. (Matching struct name JetMatchingMcDstarCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCDstarCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCDstarCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18069,7 +17952,7 @@ PWGJE/TableProducer/Matching/jetMatchingMCDstarCharged.cxx:1: error: Name of a w
 #### `PWGJE/TableProducer/Matching/jetMatchingMCFull.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCFull.cxx:40: error: Specified task name jet-matching-mc-full produces device name jet-matching-mc-full which does not match the device name full-jet-matching-m-c from the struct name FullJetMatchingMC. (Matching struct name JetMatchingMcFull) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCFull.cxx:43: error: Specified task name jet-matching-mc-full produces device name jet-matching-mc-full which does not match the device name full-jet-matching-m-c from the struct name FullJetMatchingMC. (Matching struct name JetMatchingMcFull) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCFull.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCFull.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18077,7 +17960,7 @@ PWGJE/TableProducer/Matching/jetMatchingMCFull.cxx:1: error: Name of a workflow 
 #### `PWGJE/TableProducer/Matching/jetMatchingMCLcCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCLcCharged.cxx:40: error: Specified task name jet-matching-mc-lc-ch produces device name jet-matching-mc-lc-ch which does not match the device name lc-charged-jet-matching-m-c from the struct name LcChargedJetMatchingMC. (Matching struct name JetMatchingMcLcCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCLcCharged.cxx:43: error: Specified task name jet-matching-mc-lc-ch produces device name jet-matching-mc-lc-ch which does not match the device name lc-charged-jet-matching-m-c from the struct name LcChargedJetMatchingMC. (Matching struct name JetMatchingMcLcCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCLcCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCLcCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18085,21 +17968,15 @@ PWGJE/TableProducer/Matching/jetMatchingMCLcCharged.cxx:1: error: Name of a work
 #### `PWGJE/TableProducer/Matching/jetMatchingMCNeutral.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCNeutral.cxx:40: error: Specified task name jet-matching-mc-neutral produces device name jet-matching-mc-neutral which does not match the device name neutral-jet-matching-m-c from the struct name NeutralJetMatchingMC. (Matching struct name JetMatchingMcNeutral) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCNeutral.cxx:43: error: Specified task name jet-matching-mc-neutral produces device name jet-matching-mc-neutral which does not match the device name neutral-jet-matching-m-c from the struct name NeutralJetMatchingMC. (Matching struct name JetMatchingMcNeutral) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCNeutral.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCNeutral.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-```
-
-#### `PWGJE/TableProducer/Matching/jetMatchingMCSub.cxx`
-
-```text
-PWGJE/TableProducer/Matching/jetMatchingMCSub.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
 #### `PWGJE/TableProducer/Matching/jetMatchingMCSubB0Charged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCSubB0Charged.cxx:37: error: Specified task name jet-matching-mc-sub-b0-ch produces device name jet-matching-mc-sub-b0-ch which does not match the device name b0-charged-jet-matching-m-c-sub from the struct name B0ChargedJetMatchingMCSub. (Matching struct name JetMatchingMcSubB0Ch) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCSubB0Charged.cxx:40: error: Specified task name jet-matching-mc-sub-b0-ch produces device name jet-matching-mc-sub-b0-ch which does not match the device name b0-charged-jet-matching-m-c-sub from the struct name B0ChargedJetMatchingMCSub. (Matching struct name JetMatchingMcSubB0Ch) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCSubB0Charged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCSubB0Charged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18107,7 +17984,7 @@ PWGJE/TableProducer/Matching/jetMatchingMCSubB0Charged.cxx:1: error: Name of a w
 #### `PWGJE/TableProducer/Matching/jetMatchingMCSubBplusCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCSubBplusCharged.cxx:37: error: Specified task name jet-matching-mc-sub-d0-ch produces device name jet-matching-mc-sub-d0-ch which does not match the device name d0-charged-jet-matching-m-c-sub from the struct name D0ChargedJetMatchingMCSub. (Matching struct name JetMatchingMcSubD0Ch) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCSubBplusCharged.cxx:40: error: Specified task name jet-matching-mc-sub-d0-ch produces device name jet-matching-mc-sub-d0-ch which does not match the device name d0-charged-jet-matching-m-c-sub from the struct name D0ChargedJetMatchingMCSub. (Matching struct name JetMatchingMcSubD0Ch) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCSubBplusCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCSubBplusCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18115,7 +17992,7 @@ PWGJE/TableProducer/Matching/jetMatchingMCSubBplusCharged.cxx:1: error: Name of 
 #### `PWGJE/TableProducer/Matching/jetMatchingMCSubCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCSubCharged.cxx:38: error: Specified task name jet-matching-mc-sub-ch produces device name jet-matching-mc-sub-ch which does not match the device name charged-jet-matching-m-c-sub from the struct name ChargedJetMatchingMCSub. (Matching struct name JetMatchingMcSubCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCSubCharged.cxx:41: error: Specified task name jet-matching-mc-sub-ch produces device name jet-matching-mc-sub-ch which does not match the device name charged-jet-matching-m-c-sub from the struct name ChargedJetMatchingMCSub. (Matching struct name JetMatchingMcSubCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCSubCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCSubCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18123,7 +18000,7 @@ PWGJE/TableProducer/Matching/jetMatchingMCSubCharged.cxx:1: error: Name of a wor
 #### `PWGJE/TableProducer/Matching/jetMatchingMCSubD0Charged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCSubD0Charged.cxx:37: error: Specified task name jet-matching-mc-sub-d0-ch produces device name jet-matching-mc-sub-d0-ch which does not match the device name d0-charged-jet-matching-m-c-sub from the struct name D0ChargedJetMatchingMCSub. (Matching struct name JetMatchingMcSubD0Ch) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCSubD0Charged.cxx:40: error: Specified task name jet-matching-mc-sub-d0-ch produces device name jet-matching-mc-sub-d0-ch which does not match the device name d0-charged-jet-matching-m-c-sub from the struct name D0ChargedJetMatchingMCSub. (Matching struct name JetMatchingMcSubD0Ch) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCSubD0Charged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCSubD0Charged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18131,7 +18008,7 @@ PWGJE/TableProducer/Matching/jetMatchingMCSubD0Charged.cxx:1: error: Name of a w
 #### `PWGJE/TableProducer/Matching/jetMatchingMCSubDielectronCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCSubDielectronCharged.cxx:37: error: Specified task name jet-matching-mc-sub-dielectron-ch produces device name jet-matching-mc-sub-dielectron-ch which does not match the device name dielectron-charged-jet-matching-m-c-sub from the struct name DielectronChargedJetMatchingMCSub. (Matching struct name JetMatchingMcSubDielectronCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCSubDielectronCharged.cxx:40: error: Specified task name jet-matching-mc-sub-dielectron-ch produces device name jet-matching-mc-sub-dielectron-ch which does not match the device name dielectron-charged-jet-matching-m-c-sub from the struct name DielectronChargedJetMatchingMCSub. (Matching struct name JetMatchingMcSubDielectronCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCSubDielectronCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCSubDielectronCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18139,7 +18016,7 @@ PWGJE/TableProducer/Matching/jetMatchingMCSubDielectronCharged.cxx:1: error: Nam
 #### `PWGJE/TableProducer/Matching/jetMatchingMCSubDplusCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCSubDplusCharged.cxx:37: error: Specified task name jet-matching-mc-sub-dplus-ch produces device name jet-matching-mc-sub-dplus-ch which does not match the device name dplus-charged-jet-matching-m-c-sub from the struct name DplusChargedJetMatchingMCSub. (Matching struct name JetMatchingMcSubDplusCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCSubDplusCharged.cxx:40: error: Specified task name jet-matching-mc-sub-dplus-ch produces device name jet-matching-mc-sub-dplus-ch which does not match the device name dplus-charged-jet-matching-m-c-sub from the struct name DplusChargedJetMatchingMCSub. (Matching struct name JetMatchingMcSubDplusCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCSubDplusCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCSubDplusCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18147,7 +18024,7 @@ PWGJE/TableProducer/Matching/jetMatchingMCSubDplusCharged.cxx:1: error: Name of 
 #### `PWGJE/TableProducer/Matching/jetMatchingMCSubDsCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCSubDsCharged.cxx:37: error: Specified task name jet-matching-mc-sub-ds-ch produces device name jet-matching-mc-sub-ds-ch which does not match the device name ds-charged-jet-matching-m-c-sub from the struct name DsChargedJetMatchingMCSub. (Matching struct name JetMatchingMcSubDsCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCSubDsCharged.cxx:40: error: Specified task name jet-matching-mc-sub-ds-ch produces device name jet-matching-mc-sub-ds-ch which does not match the device name ds-charged-jet-matching-m-c-sub from the struct name DsChargedJetMatchingMCSub. (Matching struct name JetMatchingMcSubDsCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCSubDsCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCSubDsCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18155,7 +18032,7 @@ PWGJE/TableProducer/Matching/jetMatchingMCSubDsCharged.cxx:1: error: Name of a w
 #### `PWGJE/TableProducer/Matching/jetMatchingMCSubDstarCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCSubDstarCharged.cxx:37: error: Specified task name jet-matching-mc-sub-dstar-ch produces device name jet-matching-mc-sub-dstar-ch which does not match the device name dstar-charged-jet-matching-m-c-sub from the struct name DstarChargedJetMatchingMCSub. (Matching struct name JetMatchingMcSubDstarCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCSubDstarCharged.cxx:40: error: Specified task name jet-matching-mc-sub-dstar-ch produces device name jet-matching-mc-sub-dstar-ch which does not match the device name dstar-charged-jet-matching-m-c-sub from the struct name DstarChargedJetMatchingMCSub. (Matching struct name JetMatchingMcSubDstarCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCSubDstarCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCSubDstarCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18163,7 +18040,7 @@ PWGJE/TableProducer/Matching/jetMatchingMCSubDstarCharged.cxx:1: error: Name of 
 #### `PWGJE/TableProducer/Matching/jetMatchingMCSubLcCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCSubLcCharged.cxx:37: error: Specified task name jet-matching-mc-sub-lc-ch produces device name jet-matching-mc-sub-lc-ch which does not match the device name lc-charged-jet-matching-m-c-sub from the struct name LcChargedJetMatchingMCSub. (Matching struct name JetMatchingMcSubLcCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCSubLcCharged.cxx:40: error: Specified task name jet-matching-mc-sub-lc-ch produces device name jet-matching-mc-sub-lc-ch which does not match the device name lc-charged-jet-matching-m-c-sub from the struct name LcChargedJetMatchingMCSub. (Matching struct name JetMatchingMcSubLcCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCSubLcCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCSubLcCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18171,7 +18048,7 @@ PWGJE/TableProducer/Matching/jetMatchingMCSubLcCharged.cxx:1: error: Name of a w
 #### `PWGJE/TableProducer/Matching/jetMatchingMCSubXicToXiPiPiCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCSubXicToXiPiPiCharged.cxx:37: error: Specified task name jet-matching-mc-sub-xictoxipipi-ch produces device name jet-matching-mc-sub-xictoxipipi-ch which does not match the device name xic-to-xi-pi-pi-charged-jet-matching-m-c-sub from the struct name XicToXiPiPiChargedJetMatchingMCSub. (Matching struct name JetMatchingMcSubXictoxipipiCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCSubXicToXiPiPiCharged.cxx:40: error: Specified task name jet-matching-mc-sub-xictoxipipi-ch produces device name jet-matching-mc-sub-xictoxipipi-ch which does not match the device name xic-to-xi-pi-pi-charged-jet-matching-m-c-sub from the struct name XicToXiPiPiChargedJetMatchingMCSub. (Matching struct name JetMatchingMcSubXictoxipipiCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCSubXicToXiPiPiCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCSubXicToXiPiPiCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18179,7 +18056,7 @@ PWGJE/TableProducer/Matching/jetMatchingMCSubXicToXiPiPiCharged.cxx:1: error: Na
 #### `PWGJE/TableProducer/Matching/jetMatchingMCV0Charged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCV0Charged.cxx:40: error: Specified task name jet-matching-mc-v0-ch produces device name jet-matching-mc-v0-ch which does not match the device name v0-charged-jet-matching-m-c from the struct name V0ChargedJetMatchingMC. (Matching struct name JetMatchingMcV0Ch) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCV0Charged.cxx:43: error: Specified task name jet-matching-mc-v0-ch produces device name jet-matching-mc-v0-ch which does not match the device name v0-charged-jet-matching-m-c from the struct name V0ChargedJetMatchingMC. (Matching struct name JetMatchingMcV0Ch) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCV0Charged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCV0Charged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18187,7 +18064,7 @@ PWGJE/TableProducer/Matching/jetMatchingMCV0Charged.cxx:1: error: Name of a work
 #### `PWGJE/TableProducer/Matching/jetMatchingMCXicToXiPiPiCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingMCXicToXiPiPiCharged.cxx:40: error: Specified task name jet-matching-mc-xictoxipipi-ch produces device name jet-matching-mc-xictoxipipi-ch which does not match the device name xic-to-xi-pi-pi-charged-jet-matching-m-c from the struct name XicToXiPiPiChargedJetMatchingMC. (Matching struct name JetMatchingMcXictoxipipiCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingMCXicToXiPiPiCharged.cxx:43: error: Specified task name jet-matching-mc-xictoxipipi-ch produces device name jet-matching-mc-xictoxipipi-ch which does not match the device name xic-to-xi-pi-pi-charged-jet-matching-m-c from the struct name XicToXiPiPiChargedJetMatchingMC. (Matching struct name JetMatchingMcXictoxipipiCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCXicToXiPiPiCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingMCXicToXiPiPiCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18195,7 +18072,7 @@ PWGJE/TableProducer/Matching/jetMatchingMCXicToXiPiPiCharged.cxx:1: error: Name 
 #### `PWGJE/TableProducer/Matching/jetMatchingSubB0Charged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingSubB0Charged.cxx:39: error: Specified task name jet-matching-sub-b0-ch produces device name jet-matching-sub-b0-ch which does not match the device name b0-charged-jet-matching-sub from the struct name B0ChargedJetMatchingSub. (Matching struct name JetMatchingSubB0Ch) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingSubB0Charged.cxx:42: error: Specified task name jet-matching-sub-b0-ch produces device name jet-matching-sub-b0-ch which does not match the device name b0-charged-jet-matching-sub from the struct name B0ChargedJetMatchingSub. (Matching struct name JetMatchingSubB0Ch) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingSubB0Charged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingSubB0Charged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18203,7 +18080,7 @@ PWGJE/TableProducer/Matching/jetMatchingSubB0Charged.cxx:1: error: Name of a wor
 #### `PWGJE/TableProducer/Matching/jetMatchingSubBplusCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingSubBplusCharged.cxx:39: error: Specified task name jet-matching-sub-bplus-ch produces device name jet-matching-sub-bplus-ch which does not match the device name bplus-charged-jet-matching-sub from the struct name BplusChargedJetMatchingSub. (Matching struct name JetMatchingSubBplusCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingSubBplusCharged.cxx:42: error: Specified task name jet-matching-sub-bplus-ch produces device name jet-matching-sub-bplus-ch which does not match the device name bplus-charged-jet-matching-sub from the struct name BplusChargedJetMatchingSub. (Matching struct name JetMatchingSubBplusCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingSubBplusCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingSubBplusCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18211,7 +18088,7 @@ PWGJE/TableProducer/Matching/jetMatchingSubBplusCharged.cxx:1: error: Name of a 
 #### `PWGJE/TableProducer/Matching/jetMatchingSubCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingSubCharged.cxx:40: error: Specified task name jet-matching-sub-ch produces device name jet-matching-sub-ch which does not match the device name charged-jet-matching-sub from the struct name ChargedJetMatchingSub. (Matching struct name JetMatchingSubCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingSubCharged.cxx:43: error: Specified task name jet-matching-sub-ch produces device name jet-matching-sub-ch which does not match the device name charged-jet-matching-sub from the struct name ChargedJetMatchingSub. (Matching struct name JetMatchingSubCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingSubCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingSubCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18219,7 +18096,7 @@ PWGJE/TableProducer/Matching/jetMatchingSubCharged.cxx:1: error: Name of a workf
 #### `PWGJE/TableProducer/Matching/jetMatchingSubD0Charged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingSubD0Charged.cxx:39: error: Specified task name jet-matching-sub-d0-ch produces device name jet-matching-sub-d0-ch which does not match the device name d0-charged-jet-matching-sub from the struct name D0ChargedJetMatchingSub. (Matching struct name JetMatchingSubD0Ch) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingSubD0Charged.cxx:42: error: Specified task name jet-matching-sub-d0-ch produces device name jet-matching-sub-d0-ch which does not match the device name d0-charged-jet-matching-sub from the struct name D0ChargedJetMatchingSub. (Matching struct name JetMatchingSubD0Ch) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingSubD0Charged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingSubD0Charged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18227,7 +18104,7 @@ PWGJE/TableProducer/Matching/jetMatchingSubD0Charged.cxx:1: error: Name of a wor
 #### `PWGJE/TableProducer/Matching/jetMatchingSubDielectronCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingSubDielectronCharged.cxx:39: error: Specified task name jet-matching-sub-dielectron-ch produces device name jet-matching-sub-dielectron-ch which does not match the device name dielectron-charged-jet-matching-sub from the struct name DielectronChargedJetMatchingSub. (Matching struct name JetMatchingSubDielectronCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingSubDielectronCharged.cxx:42: error: Specified task name jet-matching-sub-dielectron-ch produces device name jet-matching-sub-dielectron-ch which does not match the device name dielectron-charged-jet-matching-sub from the struct name DielectronChargedJetMatchingSub. (Matching struct name JetMatchingSubDielectronCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingSubDielectronCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingSubDielectronCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18235,7 +18112,7 @@ PWGJE/TableProducer/Matching/jetMatchingSubDielectronCharged.cxx:1: error: Name 
 #### `PWGJE/TableProducer/Matching/jetMatchingSubDplusCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingSubDplusCharged.cxx:39: error: Specified task name jet-matching-sub-dplus-ch produces device name jet-matching-sub-dplus-ch which does not match the device name dplus-charged-jet-matching-sub from the struct name DplusChargedJetMatchingSub. (Matching struct name JetMatchingSubDplusCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingSubDplusCharged.cxx:42: error: Specified task name jet-matching-sub-dplus-ch produces device name jet-matching-sub-dplus-ch which does not match the device name dplus-charged-jet-matching-sub from the struct name DplusChargedJetMatchingSub. (Matching struct name JetMatchingSubDplusCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingSubDplusCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingSubDplusCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18243,7 +18120,7 @@ PWGJE/TableProducer/Matching/jetMatchingSubDplusCharged.cxx:1: error: Name of a 
 #### `PWGJE/TableProducer/Matching/jetMatchingSubDsCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingSubDsCharged.cxx:39: error: Specified task name jet-matching-sub-ds-ch produces device name jet-matching-sub-ds-ch which does not match the device name ds-charged-jet-matching-sub from the struct name DsChargedJetMatchingSub. (Matching struct name JetMatchingSubDsCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingSubDsCharged.cxx:42: error: Specified task name jet-matching-sub-ds-ch produces device name jet-matching-sub-ds-ch which does not match the device name ds-charged-jet-matching-sub from the struct name DsChargedJetMatchingSub. (Matching struct name JetMatchingSubDsCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingSubDsCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingSubDsCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18251,7 +18128,7 @@ PWGJE/TableProducer/Matching/jetMatchingSubDsCharged.cxx:1: error: Name of a wor
 #### `PWGJE/TableProducer/Matching/jetMatchingSubDstarCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingSubDstarCharged.cxx:39: error: Specified task name jet-matching-sub-dstar-ch produces device name jet-matching-sub-dstar-ch which does not match the device name dstar-charged-jet-matching-sub from the struct name DstarChargedJetMatchingSub. (Matching struct name JetMatchingSubDstarCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingSubDstarCharged.cxx:42: error: Specified task name jet-matching-sub-dstar-ch produces device name jet-matching-sub-dstar-ch which does not match the device name dstar-charged-jet-matching-sub from the struct name DstarChargedJetMatchingSub. (Matching struct name JetMatchingSubDstarCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingSubDstarCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingSubDstarCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18259,7 +18136,7 @@ PWGJE/TableProducer/Matching/jetMatchingSubDstarCharged.cxx:1: error: Name of a 
 #### `PWGJE/TableProducer/Matching/jetMatchingSubLcCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingSubLcCharged.cxx:39: error: Specified task name jet-matching-sub-lc-ch produces device name jet-matching-sub-lc-ch which does not match the device name lc-charged-jet-matching-sub from the struct name LcChargedJetMatchingSub. (Matching struct name JetMatchingSubLcCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingSubLcCharged.cxx:42: error: Specified task name jet-matching-sub-lc-ch produces device name jet-matching-sub-lc-ch which does not match the device name lc-charged-jet-matching-sub from the struct name LcChargedJetMatchingSub. (Matching struct name JetMatchingSubLcCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingSubLcCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingSubLcCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18267,7 +18144,7 @@ PWGJE/TableProducer/Matching/jetMatchingSubLcCharged.cxx:1: error: Name of a wor
 #### `PWGJE/TableProducer/Matching/jetMatchingSubXicToXiPiPiCharged.cxx`
 
 ```text
-PWGJE/TableProducer/Matching/jetMatchingSubXicToXiPiPiCharged.cxx:39: error: Specified task name jet-matching-sub-xictoxipipi-ch produces device name jet-matching-sub-xictoxipipi-ch which does not match the device name xic-to-xi-pi-pi-charged-jet-matching-sub from the struct name XicToXiPiPiChargedJetMatchingSub. (Matching struct name JetMatchingSubXictoxipipiCh) [name/o2-task]
+PWGJE/TableProducer/Matching/jetMatchingSubXicToXiPiPiCharged.cxx:42: error: Specified task name jet-matching-sub-xictoxipipi-ch produces device name jet-matching-sub-xictoxipipi-ch which does not match the device name xic-to-xi-pi-pi-charged-jet-matching-sub from the struct name XicToXiPiPiChargedJetMatchingSub. (Matching struct name JetMatchingSubXictoxipipiCh) [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingSubXicToXiPiPiCharged.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/Matching/jetMatchingSubXicToXiPiPiCharged.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18275,26 +18152,25 @@ PWGJE/TableProducer/Matching/jetMatchingSubXicToXiPiPiCharged.cxx:1: error: Name
 #### `PWGJE/TableProducer/derivedDataProducer.cxx`
 
 ```text
-PWGJE/TableProducer/derivedDataProducer.cxx:435: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataProducer.cxx:442: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataProducer.cxx:458: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataProducer.cxx:498: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataProducer.cxx:793: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataProducer.cxx:800: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataProducer.cxx:847: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataProducer.cxx:854: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataProducer.cxx:875: error: Specified task name jet-deriveddata-producer produces device name jet-deriveddata-producer which does not match the device name jet-derived-data-producer-task from the struct name JetDerivedDataProducerTask. (Matching struct name JetDeriveddataProducer) [name/o2-task]
+PWGJE/TableProducer/derivedDataProducer.cxx:488: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataProducer.cxx:495: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataProducer.cxx:511: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataProducer.cxx:551: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataProducer.cxx:846: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataProducer.cxx:853: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataProducer.cxx:900: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataProducer.cxx:907: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataProducer.cxx:928: error: Specified task name jet-deriveddata-producer produces device name jet-deriveddata-producer which does not match the device name jet-derived-data-producer-task from the struct name JetDerivedDataProducerTask. (Matching struct name JetDeriveddataProducer) [name/o2-task]
 PWGJE/TableProducer/derivedDataProducer.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/derivedDataProducer.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGJE/TableProducer/derivedDataProducer.cxx:147: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGJE/TableProducer/derivedDataSelector.cxx`
 
 ```text
-PWGJE/TableProducer/derivedDataSelector.cxx:128: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataSelector.cxx:130: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataSelector.cxx:407: error: Device names jet-deriveddata-selector and jet-derived-data-selector generated from the specified task name jet-deriveddata-selector and from the struct name JetDerivedDataSelector, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to JetDeriveddataSelector and removing TaskName. [name/o2-task]
+PWGJE/TableProducer/derivedDataSelector.cxx:133: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataSelector.cxx:135: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataSelector.cxx:412: error: Device names jet-deriveddata-selector and jet-derived-data-selector generated from the specified task name jet-deriveddata-selector and from the struct name JetDerivedDataSelector, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to JetDeriveddataSelector and removing TaskName. [name/o2-task]
 PWGJE/TableProducer/derivedDataSelector.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/derivedDataSelector.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18310,11 +18186,11 @@ PWGJE/TableProducer/derivedDataTriggerProducer.cxx:1: error: Name of a workflow 
 #### `PWGJE/TableProducer/derivedDataWriter.cxx`
 
 ```text
-PWGJE/TableProducer/derivedDataWriter.cxx:662: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataWriter.cxx:666: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataWriter.cxx:673: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataWriter.cxx:679: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataWriter.cxx:1076: error: Device names jet-deriveddata-writer and jet-derived-data-writer generated from the specified task name jet-deriveddata-writer and from the struct name JetDerivedDataWriter, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to JetDeriveddataWriter and removing TaskName. [name/o2-task]
+PWGJE/TableProducer/derivedDataWriter.cxx:682: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataWriter.cxx:686: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataWriter.cxx:693: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataWriter.cxx:699: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataWriter.cxx:1096: error: Device names jet-deriveddata-writer and jet-derived-data-writer generated from the specified task name jet-deriveddata-writer and from the struct name JetDerivedDataWriter, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to JetDeriveddataWriter and removing TaskName. [name/o2-task]
 PWGJE/TableProducer/derivedDataWriter.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/derivedDataWriter.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18389,8 +18265,8 @@ PWGJE/TableProducer/jetEventWeightMCP.cxx:1: error: Specify task name only when 
 #### `PWGJE/TableProducer/jetTaggerHF.cxx`
 
 ```text
-PWGJE/TableProducer/jetTaggerHF.cxx:699: error: Specified task name jet-taggerhf-data-charged and the struct name JetTaggerhfDataCharged produce the same device name jet-taggerhf-data-charged. TaskName is redundant. [name/o2-task]
-PWGJE/TableProducer/jetTaggerHF.cxx:700: error: Device names jet-taggerhf-mcd-charged and jet-taggerhf-m-c-d-charged generated from the specified task name jet-taggerhf-mcd-charged and from the struct name JetTaggerhfMCDCharged, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to JetTaggerhfMcdCharged and removing TaskName. [name/o2-task]
+PWGJE/TableProducer/jetTaggerHF.cxx:700: error: Specified task name jet-taggerhf-data-charged and the struct name JetTaggerhfDataCharged produce the same device name jet-taggerhf-data-charged. TaskName is redundant. [name/o2-task]
+PWGJE/TableProducer/jetTaggerHF.cxx:701: error: Device names jet-taggerhf-mcd-charged and jet-taggerhf-m-c-d-charged generated from the specified task name jet-taggerhf-mcd-charged and from the struct name JetTaggerhfMCDCharged, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to JetTaggerhfMcdCharged and removing TaskName. [name/o2-task]
 PWGJE/TableProducer/jetTaggerHF.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 ```
 
@@ -18759,13 +18635,6 @@ PWGJE/Tasks/hfDebug.cxx:1: error: Specify task name only when it cannot be deriv
 PWGJE/Tasks/hfDebug.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
-#### `PWGJE/Tasks/jetBackgroundAnalysis.cxx`
-
-```text
-PWGJE/Tasks/jetBackgroundAnalysis.cxx:244: error: Specified task name jet-background-analysis produces device name jet-background-analysis which does not match the device name jet-background-analysis-task from the struct name JetBackgroundAnalysisTask. (Matching struct name JetBackgroundAnalysis) [name/o2-task]
-PWGJE/Tasks/jetBackgroundAnalysis.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
-```
-
 #### `PWGJE/Tasks/jetChCorr.cxx`
 
 ```text
@@ -18818,7 +18687,7 @@ PWGJE/Tasks/jetDebug.cxx:1: error: Specify task name only when it cannot be deri
 #### `PWGJE/Tasks/jetFinderB0QA.cxx`
 
 ```text
-PWGJE/Tasks/jetFinderB0QA.cxx:35: error: Specified task name jet-finder-charged-b0-qa produces device name jet-finder-charged-b0-qa which does not match the device name jet-finder-b0-q-a-task from the struct name JetFinderB0QATask. (Matching struct name JetFinderChargedB0Qa) [name/o2-task]
+PWGJE/Tasks/jetFinderB0QA.cxx:38: error: Specified task name jet-finder-charged-b0-qa produces device name jet-finder-charged-b0-qa which does not match the device name jet-finder-b0-q-a-task from the struct name JetFinderB0QATask. (Matching struct name JetFinderChargedB0Qa) [name/o2-task]
 PWGJE/Tasks/jetFinderB0QA.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetFinderB0QA.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18826,7 +18695,7 @@ PWGJE/Tasks/jetFinderB0QA.cxx:1: error: Name of a workflow file must match the n
 #### `PWGJE/Tasks/jetFinderBplusQA.cxx`
 
 ```text
-PWGJE/Tasks/jetFinderBplusQA.cxx:35: error: Specified task name jet-finder-charged-bplus-qa produces device name jet-finder-charged-bplus-qa which does not match the device name jet-finder-bplus-q-a-task from the struct name JetFinderBplusQATask. (Matching struct name JetFinderChargedBplusQa) [name/o2-task]
+PWGJE/Tasks/jetFinderBplusQA.cxx:38: error: Specified task name jet-finder-charged-bplus-qa produces device name jet-finder-charged-bplus-qa which does not match the device name jet-finder-bplus-q-a-task from the struct name JetFinderBplusQATask. (Matching struct name JetFinderChargedBplusQa) [name/o2-task]
 PWGJE/Tasks/jetFinderBplusQA.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetFinderBplusQA.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18834,7 +18703,7 @@ PWGJE/Tasks/jetFinderBplusQA.cxx:1: error: Name of a workflow file must match th
 #### `PWGJE/Tasks/jetFinderD0QA.cxx`
 
 ```text
-PWGJE/Tasks/jetFinderD0QA.cxx:35: error: Specified task name jet-finder-charged-d0-qa produces device name jet-finder-charged-d0-qa which does not match the device name jet-finder-d0-q-a-task from the struct name JetFinderD0QATask. (Matching struct name JetFinderChargedD0Qa) [name/o2-task]
+PWGJE/Tasks/jetFinderD0QA.cxx:38: error: Specified task name jet-finder-charged-d0-qa produces device name jet-finder-charged-d0-qa which does not match the device name jet-finder-d0-q-a-task from the struct name JetFinderD0QATask. (Matching struct name JetFinderChargedD0Qa) [name/o2-task]
 PWGJE/Tasks/jetFinderD0QA.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetFinderD0QA.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18842,7 +18711,7 @@ PWGJE/Tasks/jetFinderD0QA.cxx:1: error: Name of a workflow file must match the n
 #### `PWGJE/Tasks/jetFinderDielectronQA.cxx`
 
 ```text
-PWGJE/Tasks/jetFinderDielectronQA.cxx:35: error: Specified task name jet-finder-charged-dielectron-qa produces device name jet-finder-charged-dielectron-qa which does not match the device name jet-finder-dielectron-q-a-task from the struct name JetFinderDielectronQATask. (Matching struct name JetFinderChargedDielectronQa) [name/o2-task]
+PWGJE/Tasks/jetFinderDielectronQA.cxx:38: error: Specified task name jet-finder-charged-dielectron-qa produces device name jet-finder-charged-dielectron-qa which does not match the device name jet-finder-dielectron-q-a-task from the struct name JetFinderDielectronQATask. (Matching struct name JetFinderChargedDielectronQa) [name/o2-task]
 PWGJE/Tasks/jetFinderDielectronQA.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetFinderDielectronQA.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18850,7 +18719,7 @@ PWGJE/Tasks/jetFinderDielectronQA.cxx:1: error: Name of a workflow file must mat
 #### `PWGJE/Tasks/jetFinderDplusQA.cxx`
 
 ```text
-PWGJE/Tasks/jetFinderDplusQA.cxx:35: error: Specified task name jet-finder-charged-dplus-qa produces device name jet-finder-charged-dplus-qa which does not match the device name jet-finder-dplus-q-a-task from the struct name JetFinderDplusQATask. (Matching struct name JetFinderChargedDplusQa) [name/o2-task]
+PWGJE/Tasks/jetFinderDplusQA.cxx:38: error: Specified task name jet-finder-charged-dplus-qa produces device name jet-finder-charged-dplus-qa which does not match the device name jet-finder-dplus-q-a-task from the struct name JetFinderDplusQATask. (Matching struct name JetFinderChargedDplusQa) [name/o2-task]
 PWGJE/Tasks/jetFinderDplusQA.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetFinderDplusQA.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18858,7 +18727,7 @@ PWGJE/Tasks/jetFinderDplusQA.cxx:1: error: Name of a workflow file must match th
 #### `PWGJE/Tasks/jetFinderDsQA.cxx`
 
 ```text
-PWGJE/Tasks/jetFinderDsQA.cxx:35: error: Specified task name jet-finder-charged-ds-qa produces device name jet-finder-charged-ds-qa which does not match the device name jet-finder-ds-q-a-task from the struct name JetFinderDsQATask. (Matching struct name JetFinderChargedDsQa) [name/o2-task]
+PWGJE/Tasks/jetFinderDsQA.cxx:38: error: Specified task name jet-finder-charged-ds-qa produces device name jet-finder-charged-ds-qa which does not match the device name jet-finder-ds-q-a-task from the struct name JetFinderDsQATask. (Matching struct name JetFinderChargedDsQa) [name/o2-task]
 PWGJE/Tasks/jetFinderDsQA.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetFinderDsQA.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18866,7 +18735,7 @@ PWGJE/Tasks/jetFinderDsQA.cxx:1: error: Name of a workflow file must match the n
 #### `PWGJE/Tasks/jetFinderDstarQA.cxx`
 
 ```text
-PWGJE/Tasks/jetFinderDstarQA.cxx:35: error: Specified task name jet-finder-charged-dstar-qa produces device name jet-finder-charged-dstar-qa which does not match the device name jet-finder-dstar-q-a-task from the struct name JetFinderDstarQATask. (Matching struct name JetFinderChargedDstarQa) [name/o2-task]
+PWGJE/Tasks/jetFinderDstarQA.cxx:38: error: Specified task name jet-finder-charged-dstar-qa produces device name jet-finder-charged-dstar-qa which does not match the device name jet-finder-dstar-q-a-task from the struct name JetFinderDstarQATask. (Matching struct name JetFinderChargedDstarQa) [name/o2-task]
 PWGJE/Tasks/jetFinderDstarQA.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetFinderDstarQA.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18890,42 +18759,42 @@ PWGJE/Tasks/jetFinderFullQA.cxx:1: error: Specify task name only when it cannot 
 PWGJE/Tasks/jetFinderFullQA.cxx:71: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
-#### `PWGJE/Tasks/jetFinderHFQA.cxx`
+#### `PWGJE/Tasks/jetFinderHFQA.h`
 
 ```text
-PWGJE/Tasks/jetFinderHFQA.cxx:515: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:521: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:562: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:569: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:612: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:619: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:648: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:655: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:685: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:692: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:726: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:755: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:783: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:811: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:842: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:873: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:905: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:1226: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:1274: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:1295: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:1323: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:1407: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:1455: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderHFQA.cxx:119: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/jetFinderHFQA.cxx:124: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/jetFinderHFQA.cxx:508: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/jetFinderHFQA.cxx:513: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetFinderHFQA.h:513: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:519: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:560: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:567: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:610: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:617: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:646: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:653: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:683: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:690: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:724: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:753: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:781: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:809: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:840: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:871: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:903: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:1224: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:1272: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:1293: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:1321: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:1405: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:1453: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderHFQA.h:117: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetFinderHFQA.h:122: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetFinderHFQA.h:506: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetFinderHFQA.h:511: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGJE/Tasks/jetFinderLcQA.cxx`
 
 ```text
-PWGJE/Tasks/jetFinderLcQA.cxx:35: error: Specified task name jet-finder-charged-lc-qa produces device name jet-finder-charged-lc-qa which does not match the device name jet-finder-lc-q-a-task from the struct name JetFinderLcQATask. (Matching struct name JetFinderChargedLcQa) [name/o2-task]
+PWGJE/Tasks/jetFinderLcQA.cxx:38: error: Specified task name jet-finder-charged-lc-qa produces device name jet-finder-charged-lc-qa which does not match the device name jet-finder-lc-q-a-task from the struct name JetFinderLcQATask. (Matching struct name JetFinderChargedLcQa) [name/o2-task]
 PWGJE/Tasks/jetFinderLcQA.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetFinderLcQA.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18981,7 +18850,7 @@ PWGJE/Tasks/jetFinderV0QA.cxx:1: error: Specify task name only when it cannot be
 #### `PWGJE/Tasks/jetFinderXicToXiPiPiQA.cxx`
 
 ```text
-PWGJE/Tasks/jetFinderXicToXiPiPiQA.cxx:35: error: Specified task name jet-finder-charged-xictoxipipi-qa produces device name jet-finder-charged-xictoxipipi-qa which does not match the device name jet-finder-xic-to-xi-pi-pi-q-a-task from the struct name JetFinderXicToXiPiPiQATask. (Matching struct name JetFinderChargedXictoxipipiQa) [name/o2-task]
+PWGJE/Tasks/jetFinderXicToXiPiPiQA.cxx:38: error: Specified task name jet-finder-charged-xictoxipipi-qa produces device name jet-finder-charged-xictoxipipi-qa which does not match the device name jet-finder-xic-to-xi-pi-pi-q-a-task from the struct name JetFinderXicToXiPiPiQATask. (Matching struct name JetFinderChargedXictoxipipiQa) [name/o2-task]
 PWGJE/Tasks/jetFinderXicToXiPiPiQA.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetFinderXicToXiPiPiQA.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -19061,20 +18930,18 @@ PWGJE/Tasks/jetMatchingQA.cxx:1: error: Specify task name only when it cannot be
 #### `PWGJE/Tasks/jetOutlierQA.cxx`
 
 ```text
-PWGJE/Tasks/jetOutlierQA.cxx:610: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGJE/Tasks/jetOutlierQA.cxx:715: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGJE/Tasks/jetOutlierQA.cxx:311: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetOutlierQA.cxx:330: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetOutlierQA.cxx:484: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetOutlierQA.cxx:487: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetOutlierQA.cxx:105: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/jetOutlierQA.cxx:108: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/jetOutlierQA.cxx:262: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/jetOutlierQA.cxx:268: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/jetOutlierQA.cxx:269: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/jetOutlierQA.cxx:610: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/jetOutlierQA.cxx:715: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/jetOutlierQA.cxx:774: error: Specified task name jet-outlier-qa produces device name jet-outlier-qa which does not match the device name jet-outlier-q-a-task from the struct name JetOutlierQATask. (Matching struct name JetOutlierQa) [name/o2-task]
+PWGJE/Tasks/jetOutlierQA.cxx:313: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetOutlierQA.cxx:332: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetOutlierQA.cxx:486: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetOutlierQA.cxx:489: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetOutlierQA.cxx:107: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetOutlierQA.cxx:110: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetOutlierQA.cxx:264: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetOutlierQA.cxx:270: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetOutlierQA.cxx:271: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetOutlierQA.cxx:612: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetOutlierQA.cxx:717: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetOutlierQA.cxx:776: error: Specified task name jet-outlier-qa produces device name jet-outlier-qa which does not match the device name jet-outlier-q-a-task from the struct name JetOutlierQATask. (Matching struct name JetOutlierQa) [name/o2-task]
 PWGJE/Tasks/jetOutlierQA.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 ```
 
@@ -19093,18 +18960,18 @@ PWGJE/Tasks/jetPlanarFlow.cxx:1: error: Specify task name only when it cannot be
 #### `PWGJE/Tasks/jetSubstructure.cxx`
 
 ```text
-PWGJE/Tasks/jetSubstructure.cxx:339: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructure.cxx:352: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructure.cxx:392: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructure.cxx:135: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/jetSubstructure.cxx:408: error: Specified task name jet-substructure produces device name jet-substructure which does not match the device name jet-substructure-task from the struct name JetSubstructureTask. (Matching struct name JetSubstructure) [name/o2-task]
+PWGJE/Tasks/jetSubstructure.cxx:341: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructure.cxx:354: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructure.cxx:394: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructure.cxx:137: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetSubstructure.cxx:410: error: Specified task name jet-substructure produces device name jet-substructure which does not match the device name jet-substructure-task from the struct name JetSubstructureTask. (Matching struct name JetSubstructure) [name/o2-task]
 PWGJE/Tasks/jetSubstructure.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 ```
 
 #### `PWGJE/Tasks/jetSubstructureB0.cxx`
 
 ```text
-PWGJE/Tasks/jetSubstructureB0.cxx:37: error: Specified task name jet-substructure-b0 and the struct name JetSubstructureB0 produce the same device name jet-substructure-b0. TaskName is redundant. [name/o2-task]
+PWGJE/Tasks/jetSubstructureB0.cxx:40: error: Specified task name jet-substructure-b0 and the struct name JetSubstructureB0 produce the same device name jet-substructure-b0. TaskName is redundant. [name/o2-task]
 PWGJE/Tasks/jetSubstructureB0.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetSubstructureB0.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -19112,7 +18979,7 @@ PWGJE/Tasks/jetSubstructureB0.cxx:1: error: Name of a workflow file must match t
 #### `PWGJE/Tasks/jetSubstructureB0Output.cxx`
 
 ```text
-PWGJE/Tasks/jetSubstructureB0Output.cxx:36: error: Specified task name jet-substructure-b0-output produces device name jet-substructure-b0-output which does not match the device name jet-substructure-output-b0 from the struct name JetSubstructureOutputB0. (Matching struct name JetSubstructureB0Output) [name/o2-task]
+PWGJE/Tasks/jetSubstructureB0Output.cxx:39: error: Specified task name jet-substructure-b0-output produces device name jet-substructure-b0-output which does not match the device name jet-substructure-output-b0 from the struct name JetSubstructureOutputB0. (Matching struct name JetSubstructureB0Output) [name/o2-task]
 PWGJE/Tasks/jetSubstructureB0Output.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetSubstructureB0Output.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -19120,7 +18987,7 @@ PWGJE/Tasks/jetSubstructureB0Output.cxx:1: error: Name of a workflow file must m
 #### `PWGJE/Tasks/jetSubstructureBplus.cxx`
 
 ```text
-PWGJE/Tasks/jetSubstructureBplus.cxx:37: error: Specified task name jet-substructure-bplus and the struct name JetSubstructureBplus produce the same device name jet-substructure-bplus. TaskName is redundant. [name/o2-task]
+PWGJE/Tasks/jetSubstructureBplus.cxx:40: error: Specified task name jet-substructure-bplus and the struct name JetSubstructureBplus produce the same device name jet-substructure-bplus. TaskName is redundant. [name/o2-task]
 PWGJE/Tasks/jetSubstructureBplus.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetSubstructureBplus.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -19128,7 +18995,7 @@ PWGJE/Tasks/jetSubstructureBplus.cxx:1: error: Name of a workflow file must matc
 #### `PWGJE/Tasks/jetSubstructureBplusOutput.cxx`
 
 ```text
-PWGJE/Tasks/jetSubstructureBplusOutput.cxx:36: error: Specified task name jet-substructure-bplus-output produces device name jet-substructure-bplus-output which does not match the device name jet-substructure-output-bplus from the struct name JetSubstructureOutputBplus. (Matching struct name JetSubstructureBplusOutput) [name/o2-task]
+PWGJE/Tasks/jetSubstructureBplusOutput.cxx:39: error: Specified task name jet-substructure-bplus-output produces device name jet-substructure-bplus-output which does not match the device name jet-substructure-output-bplus from the struct name JetSubstructureOutputBplus. (Matching struct name JetSubstructureBplusOutput) [name/o2-task]
 PWGJE/Tasks/jetSubstructureBplusOutput.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetSubstructureBplusOutput.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -19136,7 +19003,7 @@ PWGJE/Tasks/jetSubstructureBplusOutput.cxx:1: error: Name of a workflow file mus
 #### `PWGJE/Tasks/jetSubstructureD0.cxx`
 
 ```text
-PWGJE/Tasks/jetSubstructureD0.cxx:37: error: Specified task name jet-substructure-d0 and the struct name JetSubstructureD0 produce the same device name jet-substructure-d0. TaskName is redundant. [name/o2-task]
+PWGJE/Tasks/jetSubstructureD0.cxx:40: error: Specified task name jet-substructure-d0 and the struct name JetSubstructureD0 produce the same device name jet-substructure-d0. TaskName is redundant. [name/o2-task]
 PWGJE/Tasks/jetSubstructureD0.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetSubstructureD0.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -19144,7 +19011,7 @@ PWGJE/Tasks/jetSubstructureD0.cxx:1: error: Name of a workflow file must match t
 #### `PWGJE/Tasks/jetSubstructureD0Output.cxx`
 
 ```text
-PWGJE/Tasks/jetSubstructureD0Output.cxx:37: error: Specified task name jet-substructure-d0-output produces device name jet-substructure-d0-output which does not match the device name jet-substructure-output-d0 from the struct name JetSubstructureOutputD0. (Matching struct name JetSubstructureD0Output) [name/o2-task]
+PWGJE/Tasks/jetSubstructureD0Output.cxx:40: error: Specified task name jet-substructure-d0-output produces device name jet-substructure-d0-output which does not match the device name jet-substructure-output-d0 from the struct name JetSubstructureOutputD0. (Matching struct name JetSubstructureD0Output) [name/o2-task]
 PWGJE/Tasks/jetSubstructureD0Output.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetSubstructureD0Output.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -19152,7 +19019,7 @@ PWGJE/Tasks/jetSubstructureD0Output.cxx:1: error: Name of a workflow file must m
 #### `PWGJE/Tasks/jetSubstructureDielectron.cxx`
 
 ```text
-PWGJE/Tasks/jetSubstructureDielectron.cxx:37: error: Specified task name jet-substructure-dielectron and the struct name JetSubstructureDielectron produce the same device name jet-substructure-dielectron. TaskName is redundant. [name/o2-task]
+PWGJE/Tasks/jetSubstructureDielectron.cxx:40: error: Specified task name jet-substructure-dielectron and the struct name JetSubstructureDielectron produce the same device name jet-substructure-dielectron. TaskName is redundant. [name/o2-task]
 PWGJE/Tasks/jetSubstructureDielectron.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetSubstructureDielectron.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -19160,7 +19027,7 @@ PWGJE/Tasks/jetSubstructureDielectron.cxx:1: error: Name of a workflow file must
 #### `PWGJE/Tasks/jetSubstructureDielectronOutput.cxx`
 
 ```text
-PWGJE/Tasks/jetSubstructureDielectronOutput.cxx:37: error: Specified task name jet-substructure-dielectron-output produces device name jet-substructure-dielectron-output which does not match the device name jet-substructure-output-dielectron from the struct name JetSubstructureOutputDielectron. (Matching struct name JetSubstructureDielectronOutput) [name/o2-task]
+PWGJE/Tasks/jetSubstructureDielectronOutput.cxx:40: error: Specified task name jet-substructure-dielectron-output produces device name jet-substructure-dielectron-output which does not match the device name jet-substructure-output-dielectron from the struct name JetSubstructureOutputDielectron. (Matching struct name JetSubstructureDielectronOutput) [name/o2-task]
 PWGJE/Tasks/jetSubstructureDielectronOutput.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetSubstructureDielectronOutput.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -19168,7 +19035,7 @@ PWGJE/Tasks/jetSubstructureDielectronOutput.cxx:1: error: Name of a workflow fil
 #### `PWGJE/Tasks/jetSubstructureDplus.cxx`
 
 ```text
-PWGJE/Tasks/jetSubstructureDplus.cxx:37: error: Specified task name jet-substructure-dplus and the struct name JetSubstructureDplus produce the same device name jet-substructure-dplus. TaskName is redundant. [name/o2-task]
+PWGJE/Tasks/jetSubstructureDplus.cxx:40: error: Specified task name jet-substructure-dplus and the struct name JetSubstructureDplus produce the same device name jet-substructure-dplus. TaskName is redundant. [name/o2-task]
 PWGJE/Tasks/jetSubstructureDplus.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetSubstructureDplus.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -19176,7 +19043,7 @@ PWGJE/Tasks/jetSubstructureDplus.cxx:1: error: Name of a workflow file must matc
 #### `PWGJE/Tasks/jetSubstructureDplusOutput.cxx`
 
 ```text
-PWGJE/Tasks/jetSubstructureDplusOutput.cxx:37: error: Specified task name jet-substructure-dplus-output produces device name jet-substructure-dplus-output which does not match the device name jet-substructure-output-dplus from the struct name JetSubstructureOutputDplus. (Matching struct name JetSubstructureDplusOutput) [name/o2-task]
+PWGJE/Tasks/jetSubstructureDplusOutput.cxx:40: error: Specified task name jet-substructure-dplus-output produces device name jet-substructure-dplus-output which does not match the device name jet-substructure-output-dplus from the struct name JetSubstructureOutputDplus. (Matching struct name JetSubstructureDplusOutput) [name/o2-task]
 PWGJE/Tasks/jetSubstructureDplusOutput.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetSubstructureDplusOutput.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -19184,7 +19051,7 @@ PWGJE/Tasks/jetSubstructureDplusOutput.cxx:1: error: Name of a workflow file mus
 #### `PWGJE/Tasks/jetSubstructureDs.cxx`
 
 ```text
-PWGJE/Tasks/jetSubstructureDs.cxx:37: error: Specified task name jet-substructure-ds and the struct name JetSubstructureDs produce the same device name jet-substructure-ds. TaskName is redundant. [name/o2-task]
+PWGJE/Tasks/jetSubstructureDs.cxx:40: error: Specified task name jet-substructure-ds and the struct name JetSubstructureDs produce the same device name jet-substructure-ds. TaskName is redundant. [name/o2-task]
 PWGJE/Tasks/jetSubstructureDs.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetSubstructureDs.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -19192,7 +19059,7 @@ PWGJE/Tasks/jetSubstructureDs.cxx:1: error: Name of a workflow file must match t
 #### `PWGJE/Tasks/jetSubstructureDsOutput.cxx`
 
 ```text
-PWGJE/Tasks/jetSubstructureDsOutput.cxx:37: error: Specified task name jet-substructure-ds-output produces device name jet-substructure-ds-output which does not match the device name jet-substructure-output-ds from the struct name JetSubstructureOutputDs. (Matching struct name JetSubstructureDsOutput) [name/o2-task]
+PWGJE/Tasks/jetSubstructureDsOutput.cxx:40: error: Specified task name jet-substructure-ds-output produces device name jet-substructure-ds-output which does not match the device name jet-substructure-output-ds from the struct name JetSubstructureOutputDs. (Matching struct name JetSubstructureDsOutput) [name/o2-task]
 PWGJE/Tasks/jetSubstructureDsOutput.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetSubstructureDsOutput.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -19200,7 +19067,7 @@ PWGJE/Tasks/jetSubstructureDsOutput.cxx:1: error: Name of a workflow file must m
 #### `PWGJE/Tasks/jetSubstructureDstar.cxx`
 
 ```text
-PWGJE/Tasks/jetSubstructureDstar.cxx:37: error: Specified task name jet-substructure-dstar and the struct name JetSubstructureDstar produce the same device name jet-substructure-dstar. TaskName is redundant. [name/o2-task]
+PWGJE/Tasks/jetSubstructureDstar.cxx:40: error: Specified task name jet-substructure-dstar and the struct name JetSubstructureDstar produce the same device name jet-substructure-dstar. TaskName is redundant. [name/o2-task]
 PWGJE/Tasks/jetSubstructureDstar.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetSubstructureDstar.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -19208,41 +19075,41 @@ PWGJE/Tasks/jetSubstructureDstar.cxx:1: error: Name of a workflow file must matc
 #### `PWGJE/Tasks/jetSubstructureDstarOutput.cxx`
 
 ```text
-PWGJE/Tasks/jetSubstructureDstarOutput.cxx:37: error: Specified task name jet-substructure-dstar-output produces device name jet-substructure-dstar-output which does not match the device name jet-substructure-output-dstar from the struct name JetSubstructureOutputDstar. (Matching struct name JetSubstructureDstarOutput) [name/o2-task]
+PWGJE/Tasks/jetSubstructureDstarOutput.cxx:40: error: Specified task name jet-substructure-dstar-output produces device name jet-substructure-dstar-output which does not match the device name jet-substructure-output-dstar from the struct name JetSubstructureOutputDstar. (Matching struct name JetSubstructureDstarOutput) [name/o2-task]
 PWGJE/Tasks/jetSubstructureDstarOutput.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetSubstructureDstarOutput.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
-#### `PWGJE/Tasks/jetSubstructureHF.cxx`
+#### `PWGJE/Tasks/jetSubstructureHF.h`
 
 ```text
-PWGJE/Tasks/jetSubstructureHF.cxx:206: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHF.cxx:276: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHF.cxx:282: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHF.cxx:359: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHF.cxx:443: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHF.cxx:449: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHF.cxx:462: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHF.cxx:465: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHF.cxx:504: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHF.cxx:507: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHF.cxx:141: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetSubstructureHF.h:206: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHF.h:276: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHF.h:282: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHF.h:359: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHF.h:443: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHF.h:449: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHF.h:462: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHF.h:465: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHF.h:504: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHF.h:507: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHF.h:141: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
-#### `PWGJE/Tasks/jetSubstructureHFOutput.cxx`
+#### `PWGJE/Tasks/jetSubstructureHFOutput.h`
 
 ```text
-PWGJE/Tasks/jetSubstructureHFOutput.cxx:443: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHFOutput.cxx:451: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHFOutput.cxx:459: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHFOutput.cxx:523: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHFOutput.cxx:588: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHFOutput.h:442: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHFOutput.h:450: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHFOutput.h:458: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHFOutput.h:522: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHFOutput.h:587: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 ```
 
 #### `PWGJE/Tasks/jetSubstructureLc.cxx`
 
 ```text
-PWGJE/Tasks/jetSubstructureLc.cxx:37: error: Specified task name jet-substructure-lc and the struct name JetSubstructureLc produce the same device name jet-substructure-lc. TaskName is redundant. [name/o2-task]
+PWGJE/Tasks/jetSubstructureLc.cxx:40: error: Specified task name jet-substructure-lc and the struct name JetSubstructureLc produce the same device name jet-substructure-lc. TaskName is redundant. [name/o2-task]
 PWGJE/Tasks/jetSubstructureLc.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetSubstructureLc.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -19250,7 +19117,7 @@ PWGJE/Tasks/jetSubstructureLc.cxx:1: error: Name of a workflow file must match t
 #### `PWGJE/Tasks/jetSubstructureLcOutput.cxx`
 
 ```text
-PWGJE/Tasks/jetSubstructureLcOutput.cxx:37: error: Specified task name jet-substructure-lc-output produces device name jet-substructure-lc-output which does not match the device name jet-substructure-output-lc from the struct name JetSubstructureOutputLc. (Matching struct name JetSubstructureLcOutput) [name/o2-task]
+PWGJE/Tasks/jetSubstructureLcOutput.cxx:40: error: Specified task name jet-substructure-lc-output produces device name jet-substructure-lc-output which does not match the device name jet-substructure-output-lc from the struct name JetSubstructureOutputLc. (Matching struct name JetSubstructureLcOutput) [name/o2-task]
 PWGJE/Tasks/jetSubstructureLcOutput.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetSubstructureLcOutput.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -19268,7 +19135,7 @@ PWGJE/Tasks/jetSubstructureOutput.cxx:1: error: Specify task name only when it c
 #### `PWGJE/Tasks/jetSubstructureXicToXiPiPi.cxx`
 
 ```text
-PWGJE/Tasks/jetSubstructureXicToXiPiPi.cxx:37: error: Device names jet-substructure-xictoxipipi and jet-substructure-xic-to-xi-pi-pi generated from the specified task name jet-substructure-xictoxipipi and from the struct name JetSubstructureXicToXiPiPi, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to JetSubstructureXictoxipipi and removing TaskName. [name/o2-task]
+PWGJE/Tasks/jetSubstructureXicToXiPiPi.cxx:40: error: Device names jet-substructure-xictoxipipi and jet-substructure-xic-to-xi-pi-pi generated from the specified task name jet-substructure-xictoxipipi and from the struct name JetSubstructureXicToXiPiPi, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to JetSubstructureXictoxipipi and removing TaskName. [name/o2-task]
 PWGJE/Tasks/jetSubstructureXicToXiPiPi.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetSubstructureXicToXiPiPi.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -19276,7 +19143,7 @@ PWGJE/Tasks/jetSubstructureXicToXiPiPi.cxx:1: error: Name of a workflow file mus
 #### `PWGJE/Tasks/jetSubstructureXicToXiPiPiOutput.cxx`
 
 ```text
-PWGJE/Tasks/jetSubstructureXicToXiPiPiOutput.cxx:37: error: Specified task name jet-substructure-xictoxipipi-output produces device name jet-substructure-xictoxipipi-output which does not match the device name jet-substructure-output-xic-to-xi-pi-pi from the struct name JetSubstructureOutputXicToXiPiPi. (Matching struct name JetSubstructureXictoxipipiOutput) [name/o2-task]
+PWGJE/Tasks/jetSubstructureXicToXiPiPiOutput.cxx:40: error: Specified task name jet-substructure-xictoxipipi-output produces device name jet-substructure-xictoxipipi-output which does not match the device name jet-substructure-output-xic-to-xi-pi-pi from the struct name JetSubstructureOutputXicToXiPiPi. (Matching struct name JetSubstructureXictoxipipiOutput) [name/o2-task]
 PWGJE/Tasks/jetSubstructureXicToXiPiPiOutput.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/jetSubstructureXicToXiPiPiOutput.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -19411,25 +19278,25 @@ PWGJE/Tasks/nsubjettiness.cxx:109: error: Use lowerCamelCase for names of config
 
 ```text
 PWGJE/Tasks/nucleiInJets.cxx:42: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
-PWGJE/Tasks/nucleiInJets.cxx:2567: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGJE/Tasks/nucleiInJets.cxx:2597: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGJE/Tasks/nucleiInJets.cxx:2604: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGJE/Tasks/nucleiInJets.cxx:1723: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/nucleiInJets.cxx:2095: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/nucleiInJets.cxx:1741: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/nucleiInJets.cxx:2087: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/nucleiInJets.cxx:2215: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/nucleiInJets.cxx:2283: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/nucleiInJets.cxx:2302: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/nucleiInJets.cxx:2373: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/nucleiInJets.cxx:2437: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/nucleiInJets.cxx:2483: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/nucleiInJets.cxx:2567: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/nucleiInJets.cxx:2597: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/nucleiInJets.cxx:2604: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/nucleiInJets.cxx:2689: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/nucleiInJets.cxx:2707: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/nucleiInJets.cxx:2765: error: Specified task name nuclei-in-jets and the struct name nucleiInJets produce the same device name nuclei-in-jets. TaskName is redundant. [name/o2-task]
+PWGJE/Tasks/nucleiInJets.cxx:2571: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGJE/Tasks/nucleiInJets.cxx:2601: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGJE/Tasks/nucleiInJets.cxx:2608: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGJE/Tasks/nucleiInJets.cxx:1727: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/nucleiInJets.cxx:2099: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/nucleiInJets.cxx:1745: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/nucleiInJets.cxx:2091: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/nucleiInJets.cxx:2219: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/nucleiInJets.cxx:2287: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/nucleiInJets.cxx:2306: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/nucleiInJets.cxx:2377: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/nucleiInJets.cxx:2441: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/nucleiInJets.cxx:2487: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/nucleiInJets.cxx:2571: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/nucleiInJets.cxx:2601: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/nucleiInJets.cxx:2608: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/nucleiInJets.cxx:2693: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/nucleiInJets.cxx:2711: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/nucleiInJets.cxx:2769: error: Specified task name nuclei-in-jets and the struct name nucleiInJets produce the same device name nuclei-in-jets. TaskName is redundant. [name/o2-task]
 PWGJE/Tasks/nucleiInJets.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/nucleiInJets.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 PWGJE/Tasks/nucleiInJets.cxx:133: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -20537,6 +20404,9 @@ PWGLF/DataModel/ReducedHeptaQuarkTables.h:68: error: Use UpperCamelCase for name
 PWGLF/DataModel/ReducedHeptaQuarkTables.h:69: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/ReducedHeptaQuarkTables.h:70: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/ReducedHeptaQuarkTables.h:71: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/ReducedHeptaQuarkTables.h:72: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/ReducedHeptaQuarkTables.h:73: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/ReducedHeptaQuarkTables.h:74: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
 #### `PWGLF/DataModel/ReducedLambdaLambdaTables.h`
@@ -20935,8 +20805,8 @@ PWGLF/DataModel/v0qaanalysis.h:74: error: Use UpperCamelCase for names of O2 col
 #### `PWGLF/TableProducer/Common/CMakeLists.txt`
 
 ```text
-PWGLF/TableProducer/Common/CMakeLists.txt:23: error: Workflow name tpcpid does not match its file name lfTPCPID.cxx. (Matches tpcpid.cxx.) [name/o2-workflow]
-PWGLF/TableProducer/Common/CMakeLists.txt:28: error: Workflow name zdcsp does not match its file name zdcSP.cxx. (Matches zdcsp.cxx.) [name/o2-workflow]
+PWGLF/TableProducer/Common/CMakeLists.txt:28: error: Workflow name tpcpid does not match its file name lfTPCPID.cxx. (Matches tpcpid.cxx.) [name/o2-workflow]
+PWGLF/TableProducer/Common/CMakeLists.txt:33: error: Workflow name zdcsp does not match its file name zdcSP.cxx. (Matches zdcsp.cxx.) [name/o2-workflow]
 PWGLF/TableProducer/Common/CMakeLists.txt:1: error: Use kebab-case for names of workflows and match the name of the workflow file. [name/o2-workflow]
 ```
 
@@ -21055,6 +20925,14 @@ PWGLF/TableProducer/Common/zdcSP.cxx:201: error: Avoid magic numbers in expressi
 PWGLF/TableProducer/Common/zdcSP.cxx:212: error: Device names zdc-sp and zdc-s-p generated from the specified task name zdc-sp and from the struct name zdcSP, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to ZdcSp and removing TaskName. [name/o2-task]
 PWGLF/TableProducer/Common/zdcSP.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGLF/TableProducer/Common/zdcSP.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
+```
+
+#### `PWGLF/TableProducer/Common/zdcvector.cxx`
+
+```text
+PWGLF/TableProducer/Common/zdcvector.cxx:253: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/zdcvector.cxx:296: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/zdcvector.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
 #### `PWGLF/TableProducer/Nuspex/CMakeLists.txt`
@@ -21201,8 +21079,9 @@ PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:255: error: Use lowerCamelCase for name
 
 ```text
 PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:52: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
-PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:639: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:661: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:483: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:651: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:673: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
@@ -21472,13 +21351,14 @@ PWGLF/TableProducer/QC/flowQC.cxx:106: error: Use lowerCamelCase for names of co
 #### `PWGLF/TableProducer/QC/nucleiQC.cxx`
 
 ```text
-PWGLF/TableProducer/QC/nucleiQC.cxx:149: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/QC/nucleiQC.cxx:185: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/QC/nucleiQC.cxx:186: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/QC/nucleiQC.cxx:187: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/QC/nucleiQC.cxx:188: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/QC/nucleiQC.cxx:163: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/QC/nucleiQC.cxx:226: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/QC/nucleiQC.cxx:227: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/QC/nucleiQC.cxx:228: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/QC/nucleiQC.cxx:229: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/TableProducer/QC/nucleiQC.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGLF/TableProducer/QC/nucleiQC.cxx:98: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/QC/nucleiQC.cxx:86: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/QC/nucleiQC.cxx:103: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGLF/TableProducer/QC/strangenessQC.cxx`
@@ -21532,14 +21412,14 @@ PWGLF/TableProducer/Resonances/CMakeLists.txt:1: error: Use kebab-case for names
 #### `PWGLF/TableProducer/Resonances/HeptaQuarktable.cxx`
 
 ```text
-PWGLF/TableProducer/Resonances/HeptaQuarktable.cxx:46: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-PWGLF/TableProducer/Resonances/HeptaQuarktable.cxx:263: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/TableProducer/Resonances/HeptaQuarktable.cxx:280: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/TableProducer/Resonances/HeptaQuarktable.cxx:344: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/TableProducer/Resonances/HeptaQuarktable.cxx:154: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Resonances/HeptaQuarktable.cxx:270: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Resonances/HeptaQuarktable.cxx:287: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Resonances/HeptaQuarktable.cxx:424: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Resonances/HeptaQuarktable.cxx:47: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+PWGLF/TableProducer/Resonances/HeptaQuarktable.cxx:266: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGLF/TableProducer/Resonances/HeptaQuarktable.cxx:283: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGLF/TableProducer/Resonances/HeptaQuarktable.cxx:350: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGLF/TableProducer/Resonances/HeptaQuarktable.cxx:155: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Resonances/HeptaQuarktable.cxx:273: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Resonances/HeptaQuarktable.cxx:290: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Resonances/HeptaQuarktable.cxx:433: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/TableProducer/Resonances/HeptaQuarktable.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
@@ -22321,14 +22201,13 @@ PWGLF/TableProducer/Strangeness/cascqaanalysis.cxx:695: error: Avoid magic numbe
 
 ```text
 PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:38: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
-PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:236: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:240: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:302: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:238: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:244: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:306: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:128: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:89: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:92: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:95: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:100: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
@@ -22728,11 +22607,15 @@ PWGLF/TableProducer/Strangeness/sigma0builder.cxx:240: error: Use lowerCamelCase
 #### `PWGLF/TableProducer/Strangeness/sigmaProtonCorr.cxx`
 
 ```text
+PWGLF/TableProducer/Strangeness/sigmaProtonCorr.cxx:30: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/TableProducer/Strangeness/sigmaProtonCorr.cxx:162: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/TableProducer/Strangeness/sigmaProtonCorr.cxx:165: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/TableProducer/Strangeness/sigmaProtonCorr.cxx:166: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGLF/TableProducer/Strangeness/sigmaProtonCorr.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGLF/TableProducer/Strangeness/sigmaProtonCorr.cxx:80: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Strangeness/sigmaProtonCorr.cxx:83: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Strangeness/sigmaProtonCorr.cxx:99: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Strangeness/sigmaProtonCorr.cxx:100: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Strangeness/sigmaProtonCorr.cxx:86: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Strangeness/sigmaProtonCorr.cxx:89: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Strangeness/sigmaProtonCorr.cxx:107: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Strangeness/sigmaProtonCorr.cxx:108: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/sigmaminustask.cxx`
@@ -23125,8 +23008,8 @@ PWGLF/Tasks/GlobalEventProperties/dndeta-mft-pp.cxx:91: error: Use lowerCamelCas
 #### `PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx`
 
 ```text
-PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:915: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:918: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:934: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:937: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGLF/Tasks/Nuspex/AntimatterAbsorptionHMPID.cxx`
@@ -27331,41 +27214,35 @@ PWGLF/Tasks/Strangeness/cascadeanalysisMC.cxx:241: error: Use lowerCamelCase for
 #### `PWGLF/Tasks/Strangeness/cascadecorrelations.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:43: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:689: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:690: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:853: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:936: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:1042: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:310: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:807: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:819: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:880: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:883: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:888: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:894: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:897: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:903: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:966: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:969: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:974: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:980: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:983: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:989: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:305: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:715: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:718: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:723: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:729: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:732: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:738: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:776: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:779: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:784: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:790: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:793: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:799: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:948: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:960: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:101: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:96: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:114: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:115: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:116: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:117: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:118: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:119: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:120: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:121: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:122: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:123: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:124: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:125: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:126: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:127: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:128: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:129: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:627: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:622: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGLF/Tasks/Strangeness/cascpolsp.cxx`
@@ -27926,20 +27803,22 @@ PWGLF/Tasks/Strangeness/lambdakzeroanalysisMC.cxx:476: error: Use lowerCamelCase
 #### `PWGLF/Tasks/Strangeness/lambdalambda.cxx`
 
 ```text
+PWGLF/Tasks/Strangeness/lambdalambda.cxx:418: error: Use std:: prefix for names from the std namespace. [std-prefix]
 PWGLF/Tasks/Strangeness/lambdalambda.cxx:45: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Strangeness/lambdalambda.cxx:389: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/lambdalambda.cxx:422: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/lambdalambda.cxx:553: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/lambdalambda.cxx:374: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdalambda.cxx:512: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdalambda.cxx:590: error: Specified task name lf-lambdalambda produces device name lf-lambdalambda which does not match the device name lambdalambda from the struct name lambdalambda. (Matching struct name LfLambdalambda) [name/o2-task]
+PWGLF/Tasks/Strangeness/lambdalambda.cxx:427: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGLF/Tasks/Strangeness/lambdalambda.cxx:460: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGLF/Tasks/Strangeness/lambdalambda.cxx:592: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGLF/Tasks/Strangeness/lambdalambda.cxx:382: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdalambda.cxx:408: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdalambda.cxx:551: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdalambda.cxx:629: error: Specified task name lf-lambdalambda produces device name lf-lambdalambda which does not match the device name lambdalambda from the struct name lambdalambda. (Matching struct name LfLambdalambda) [name/o2-task]
 PWGLF/Tasks/Strangeness/lambdalambda.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGLF/Tasks/Strangeness/lambdalambda.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 PWGLF/Tasks/Strangeness/lambdalambda.cxx:79: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Strangeness/lambdalambda.cxx:147: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Strangeness/lambdalambda.cxx:148: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/Tasks/Strangeness/lambdalambda.cxx:149: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/Tasks/Strangeness/lambdalambda.cxx:150: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdalambda.cxx:151: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdalambda.cxx:152: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGLF/Tasks/Strangeness/lambdapolarization.cxx`
@@ -28086,38 +27965,39 @@ PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:132: error: Use lowerCamelCase
 
 ```text
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:39: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:805: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:866: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:820: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:931: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:147: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:148: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:152: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:153: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:562: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:565: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:568: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:681: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:761: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:561: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:564: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:567: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:680: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:760: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:147: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:148: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:152: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:153: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:292: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:293: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:294: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:306: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:311: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:390: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:548: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:562: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:565: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:568: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:681: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:749: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:761: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:803: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:828: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:862: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:211: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:218: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:305: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:310: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:389: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:547: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:561: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:564: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:567: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:680: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:748: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:760: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:817: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:854: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:882: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:926: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:210: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:217: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGLF/Tasks/Strangeness/phik0shortanalysis.cxx`
@@ -28443,6 +28323,14 @@ PWGLF/Tasks/Strangeness/xiLambdaCorr.cxx:39: error: Use lowerCamelCase for names
 PWGLF/Tasks/Strangeness/xiLambdaCorr.cxx:48: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
+#### `PWGLF/Tasks/Strangeness/zdccalderived.cxx`
+
+```text
+PWGLF/Tasks/Strangeness/zdccalderived.cxx:407: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/zdccalderived.cxx:438: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/zdccalderived.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
+```
+
 #### `PWGLF/Utils/decay3bodyBuilderHelper.h`
 
 ```text
@@ -28469,11 +28357,7 @@ PWGLF/Utils/inelGt.h:149: error: Avoid magic numbers in expressions. Assign the 
 #### `PWGLF/Utils/nucleiUtils.h`
 
 ```text
-PWGLF/Utils/nucleiUtils.h:33: error: Do not put using directives at global scope in headers. [using-directive]
-PWGLF/Utils/nucleiUtils.h:34: error: Do not put using directives at global scope in headers. [using-directive]
-PWGLF/Utils/nucleiUtils.h:35: error: Do not put using directives at global scope in headers. [using-directive]
-PWGLF/Utils/nucleiUtils.h:36: error: Do not put using directives at global scope in headers. [using-directive]
-PWGLF/Utils/nucleiUtils.h:432: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Utils/nucleiUtils.h:448: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGLF/Utils/strangenessBuilderHelper.h`
@@ -28650,6 +28534,12 @@ PWGMM/Lumi/Tasks/lumi.cxx:252: error: Avoid magic numbers in expressions. Assign
 PWGMM/Lumi/Tasks/lumi.cxx:262: error: Specified task name lumi produces device name lumi which does not match the device name lumi-task from the struct name lumiTask. (Matching struct name Lumi) [name/o2-task]
 PWGMM/Lumi/Tasks/lumi.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGMM/Lumi/Tasks/lumi.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
+```
+
+#### `PWGMM/Lumi/Tasks/lumiStabilityLightIons.cxx`
+
+```text
+PWGMM/Lumi/Tasks/lumiStabilityLightIons.cxx:46: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
 #### `PWGMM/Lumi/macros/non_fac.C`
@@ -29578,14 +29468,6 @@ PWGUD/Core/UDHelpers.h:830: error: Avoid magic numbers in expressions. Assign th
 PWGUD/Core/UDHelpers.h:832: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
-#### `PWGUD/Core/UPCHelpers.h`
-
-```text
-PWGUD/Core/UPCHelpers.h:134: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGUD/Core/UPCHelpers.h:25: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGUD/Core/UPCHelpers.h:105: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
 #### `PWGUD/Core/UPCJpsiCentralBarrelCorrHelper.h`
 
 ```text
@@ -29788,7 +29670,6 @@ PWGUD/TableProducer/CMakeLists.txt:14: error: Workflow name dgcand-producer does
 PWGUD/TableProducer/CMakeLists.txt:19: error: Workflow name sgcand-producer does not match its file name SGCandProducer.cxx. (Matches sgcandProducer.cxx.) [name/o2-workflow]
 PWGUD/TableProducer/CMakeLists.txt:24: error: Workflow name dgbccand-producer does not match its file name DGBCCandProducer.cxx. (Matches dgbccandProducer.cxx.) [name/o2-workflow]
 PWGUD/TableProducer/CMakeLists.txt:29: error: Workflow name upccand-producer does not match its file name UPCCandidateProducer.cxx. (Matches upccandProducer.cxx.) [name/o2-workflow]
-PWGUD/TableProducer/CMakeLists.txt:44: error: Workflow name fwdtrack-propagation does not match its file name fwdTrackPropagation.cxx. (Matches fwdtrackPropagation.cxx.) [name/o2-workflow]
 PWGUD/TableProducer/CMakeLists.txt:49: error: Workflow name udmcparticles-to-udtracks does not match its file name udMcParticles2udTracks.cxx. (Matches udmcparticlesToUdtracks.cxx.) [name/o2-workflow]
 PWGUD/TableProducer/CMakeLists.txt:54: error: Workflow name udmccollisions-to-udcollisions does not match its file name udMcCollisions2udCollisions.cxx. (Matches udmccollisionsToUdcollisions.cxx.) [name/o2-workflow]
 PWGUD/TableProducer/CMakeLists.txt:1: error: Use kebab-case for names of workflows and match the name of the workflow file. [name/o2-workflow]
@@ -29925,14 +29806,6 @@ PWGUD/TableProducer/UPCCandidateProducer.cxx:101: error: Use lowerCamelCase for 
 PWGUD/TableProducer/UPCCandidateProducer.cxx:102: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGUD/TableProducer/UPCCandidateProducer.cxx:104: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGUD/TableProducer/UPCCandidateProducer.cxx:105: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-```
-
-#### `PWGUD/TableProducer/fwdTrackPropagation.cxx`
-
-```text
-PWGUD/TableProducer/fwdTrackPropagation.cxx:71: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGUD/TableProducer/fwdTrackPropagation.cxx:82: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGUD/TableProducer/fwdTrackPropagation.cxx:116: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGUD/TableProducer/tauEventTableProducer.cxx`
