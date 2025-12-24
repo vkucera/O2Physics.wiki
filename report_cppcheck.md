@@ -9,40 +9,38 @@ To access the full raw file, add `.md` in the URL.
 | category | issues |
 |---|---|
 | `accessMoved`                        | 4 |
-| `containerOutOfBounds`               | 6 |
+| `containerOutOfBounds`               | 4 |
 | `ctunullpointer`                     | 5 |
-| `derefInvalidIteratorRedundantCheck` | 1 |
+| `dangerousTypeCast`                  | 3 |
+| `derefInvalidIteratorRedundantCheck` | 2 |
 | `duplInheritedMember`                | 1 |
-| `duplicateAssignExpression`          | 5 |
-| `duplicateExpression`                | 4 |
-| `identicalConditionAfterEarlyExit`   | 6 |
-| `identicalInnerCondition`            | 4 |
-| `incorrectLogicOperator`             | 1 |
+| `identicalConditionAfterEarlyExit`   | 5 |
+| `identicalInnerCondition`            | 2 |
+| `incorrectLogicOperator`             | 2 |
 | `invalidscanf`                       | 4 |
-| `noCopyConstructor`                  | 2 |
-| `noOperatorEq`                       | 2 |
-| `nullPointerRedundantCheck`          | 33 |
+| `noCopyConstructor`                  | 8 |
+| `noOperatorEq`                       | 7 |
+| `nullPointerDefaultArg`              | 4 |
+| `nullPointerRedundantCheck`          | 34 |
 | `operatorEqVarError`                 | 4 |
-| `resourceLeak`                       | 7 |
+| `throwInEntryPoint`                  | 1 |
 | `uninitMemberVar`                    | 89 |
-| `virtualCallInConstructor`           | 6 |
-| total                                | 184 |
+| total                                | 179 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`ALICE3`](#alice3) | 17 | 1.14 |
-| [`Common`](#common) | 19 | 0.446 |
-| [`DPG`](#dpg)       | 1 | 0.0325 |
-| [`PWGCF`](#pwgcf)   | 58 | 0.375 |
-| [`PWGDQ`](#pwgdq)   | 4 | 0.0785 |
-| [`PWGEM`](#pwgem)   | 30 | 0.49 |
-| [`PWGHF`](#pwghf)   | 2 | 0.0193 |
-| [`PWGJE`](#pwgje)   | 6 | 0.0962 |
-| [`PWGLF`](#pwglf)   | 30 | 0.169 |
-| [`PWGUD`](#pwgud)   | 17 | 0.406 |
-| total               | 184 | 0.233 |
+| [`Common`](#common) | 20 | 0.469 |
+| [`PWGCF`](#pwgcf)   | 55 | 0.354 |
+| [`PWGDQ`](#pwgdq)   | 2 | 0.0392 |
+| [`PWGEM`](#pwgem)   | 31 | 0.508 |
+| [`PWGHF`](#pwghf)   | 4 | 0.0386 |
+| [`PWGJE`](#pwgje)   | 9 | 0.143 |
+| [`PWGLF`](#pwglf)   | 31 | 0.174 |
+| [`PWGUD`](#pwgud)   | 10 | 0.239 |
+| total               | 179 | 0.227 |
 
 ## Issues
 
@@ -64,8 +62,8 @@ ALICE3/Core/DetLayer.h:33:3: warning: Member variable 'DetLayer::mType' is not i
 #### `ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx`
 
 ```text
-ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:294:7: warning: Struct 'TOFLayerEfficiency' does not have a copy constructor which is recommended since it has dynamic memory/resource allocation(s). [noCopyConstructor]
-ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:294:7: warning: Struct 'TOFLayerEfficiency' does not have a operator= which is recommended since it has dynamic memory/resource allocation(s). [noOperatorEq]
+ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:294:7: warning: Struct 'TOFLayerEfficiency' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
+ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:294:7: warning: Struct 'TOFLayerEfficiency' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
 ```
 
 #### `ALICE3/TableProducer/OTF/onTheFlyTracker.cxx`
@@ -99,8 +97,8 @@ Common/TableProducer/PID/pidTPC.cxx:748:9: warning: Either the condition '!respo
 #### `Common/TableProducer/PID/pidTPCBase.h`
 
 ```text
-Common/TableProducer/PID/pidTPCBase.h:103:69: warning: Either the condition 'i>static_cast<int>(vec1.size())' is redundant or 'i' can have the value vec1.size(). Expression 'vec1[i]' cause access out of bounds. [containerOutOfBounds]
-Common/TableProducer/PID/pidTPCBase.h:104:69: warning: Either the condition 'j>static_cast<int>(vec2.size())' is redundant or 'j' can have the value vec2.size(). Expression 'vec2[j]' cause access out of bounds. [containerOutOfBounds]
+Common/TableProducer/PID/pidTPCBase.h:103:69: warning: Either the condition 'i>static_cast<int>(vec1.size())' is redundant or 'i' can have the value vec1.size(). Expression 'vec1[i]' causes access out of bounds. [containerOutOfBounds]
+Common/TableProducer/PID/pidTPCBase.h:104:69: warning: Either the condition 'j>static_cast<int>(vec2.size())' is redundant or 'j' can have the value vec2.size(). Expression 'vec2[j]' causes access out of bounds. [containerOutOfBounds]
 ```
 
 #### `Common/TableProducer/occupancyTableProducer.cxx`
@@ -121,38 +119,30 @@ Common/Tools/Multiplicity/macros/runGlauberFit.C:105:3: warning: Either the cond
 Common/Tools/Multiplicity/macros/runGlauberFit.C:112:25: warning: Either the condition '!hV0Mfine' is redundant or there is possible null pointer dereference: hV0Mfine. [nullPointerRedundantCheck]
 Common/Tools/Multiplicity/macros/runGlauberFit.C:113:25: warning: Either the condition '!hV0Mfine' is redundant or there is possible null pointer dereference: hV0Mfine. [nullPointerRedundantCheck]
 Common/Tools/Multiplicity/macros/runGlauberFit.C:114:23: warning: Either the condition '!hV0Mfine' is redundant or there is possible null pointer dereference: hV0Mfine. [nullPointerRedundantCheck]
+Common/Tools/Multiplicity/macros/runGlauberFit.C:114:47: warning: Either the condition '!hV0Mfine' is redundant or there is possible null pointer dereference: hV0Mfine. [nullPointerRedundantCheck]
 ```
 
 #### `Common/Tools/PID/pidTPCModule.h`
 
 ```text
 Common/Tools/PID/pidTPCModule.h:204:3: warning: Member variable 'pidTPCModule::response' is not initialized in the constructor. [uninitMemberVar]
-Common/Tools/PID/pidTPCModule.h:192:69: warning: Either the condition 'i>static_cast<int>(vec1.size())' is redundant or 'i' can have the value vec1.size(). Expression 'vec1[i]' cause access out of bounds. [containerOutOfBounds]
-Common/Tools/PID/pidTPCModule.h:193:69: warning: Either the condition 'j>static_cast<int>(vec2.size())' is redundant or 'j' can have the value vec2.size(). Expression 'vec2[j]' cause access out of bounds. [containerOutOfBounds]
-```
-
-### DPG
-
-#### `DPG/Tasks/FV0/qaFV0.cxx`
-
-```text
-DPG/Tasks/FV0/qaFV0.cxx:363:13: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
+Common/Tools/PID/pidTPCModule.h:192:69: warning: Either the condition 'i>static_cast<int>(vec1.size())' is redundant or 'i' can have the value vec1.size(). Expression 'vec1[i]' causes access out of bounds. [containerOutOfBounds]
+Common/Tools/PID/pidTPCModule.h:193:69: warning: Either the condition 'j>static_cast<int>(vec2.size())' is redundant or 'j' can have the value vec2.size(). Expression 'vec2[j]' causes access out of bounds. [containerOutOfBounds]
 ```
 
 ### PWGCF
 
-#### `PWGCF/EbyEFluctuations/Tasks/antiprotonCumulantsMc.cxx`
+#### `PWGCF/Core/CorrelationContainer.cxx`
 
 ```text
-PWGCF/EbyEFluctuations/Tasks/antiprotonCumulantsMc.cxx:1445:11: style: Same expression used in consecutive assignments of 'fQ112122_110' and 'fQ1141_11'. [duplicateAssignExpression]
-PWGCF/EbyEFluctuations/Tasks/antiprotonCumulantsMc.cxx:2375:11: style: Same expression used in consecutive assignments of 'fQ112122_110' and 'fQ1141_11'. [duplicateAssignExpression]
+PWGCF/Core/CorrelationContainer.cxx:1003:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+PWGCF/Core/CorrelationContainer.cxx:1013:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 ```
 
-#### `PWGCF/EbyEFluctuations/Tasks/netprotonCumulantsMc.cxx`
+#### `PWGCF/Femto/Core/mcBuilder.h`
 
 ```text
-PWGCF/EbyEFluctuations/Tasks/netprotonCumulantsMc.cxx:1444:11: style: Same expression used in consecutive assignments of 'fQ112122_110' and 'fQ1141_11'. [duplicateAssignExpression]
-PWGCF/EbyEFluctuations/Tasks/netprotonCumulantsMc.cxx:2374:11: style: Same expression used in consecutive assignments of 'fQ112122_110' and 'fQ1141_11'. [duplicateAssignExpression]
+PWGCF/Femto/Core/mcBuilder.h:124:42: warning: Either the condition 'it==mCollisionMap.end()' is redundant or there is possible dereference of an invalid iterator: it. [derefInvalidIteratorRedundantCheck]
 ```
 
 #### `PWGCF/Femto3D/Core/femto3dPairTask.h`
@@ -240,6 +230,20 @@ PWGCF/JCorran/Core/JFFlucAnalysis.cxx:36:17: warning: Member variable 'JFFlucAna
 PWGCF/JCorran/Core/JFFlucAnalysis.cxx:36:17: warning: Member variable 'JFFlucAnalysis::phs' is not initialized in the constructor. [uninitMemberVar]
 ```
 
+#### `PWGCF/JCorran/Tasks/jflucAnalysisTask.cxx`
+
+```text
+PWGCF/JCorran/Tasks/jflucAnalysisTask.cxx:53:14: warning: Struct 'jflucAnalysisTask' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
+PWGCF/JCorran/Tasks/jflucAnalysisTask.cxx:53:14: warning: Struct 'jflucAnalysisTask' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
+```
+
+#### `PWGCF/JCorran/Tasks/jflucWeightsLoader.cxx`
+
+```text
+PWGCF/JCorran/Tasks/jflucWeightsLoader.cxx:69:14: warning: Struct 'JflucWeightsLoader' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
+PWGCF/JCorran/Tasks/jflucWeightsLoader.cxx:69:14: warning: Struct 'JflucWeightsLoader' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
+```
+
 #### `PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h`
 
 ```text
@@ -263,24 +267,8 @@ PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:13854:3: warning: Nu
 #### `PWGCF/TableProducer/dptDptFilter.h`
 
 ```text
-PWGCF/TableProducer/dptDptFilter.h:556:5: warning: Struct 'DptDptTrackSelection' does not have a copy constructor which is recommended since it has dynamic memory/resource allocation(s). [noCopyConstructor]
-PWGCF/TableProducer/dptDptFilter.h:556:5: warning: Struct 'DptDptTrackSelection' does not have a operator= which is recommended since it has dynamic memory/resource allocation(s). [noOperatorEq]
-```
-
-#### `PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h`
-
-```text
-PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:106:7: style: Virtual function 'CalculateMaskLength' is called from constructor 'EventSelectionFilterAndAnalysis(const TString&,selmodes)' at line 110. Dynamic binding is not used. [virtualCallInConstructor]
-PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:106:7: style: Virtual function 'CalculateMaskLength' is called from constructor 'EventSelectionFilterAndAnalysis(const EventSelectionConfigurable&,selmodes)' at line 142. Dynamic binding is not used. [virtualCallInConstructor]
-PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:107:16: style: Virtual function 'StoreArmedMask' is called from constructor 'EventSelectionFilterAndAnalysis(const EventSelectionConfigurable&,selmodes)' at line 148. Dynamic binding is not used. [virtualCallInConstructor]
-```
-
-#### `PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.h`
-
-```text
-PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.h:132:15: style: Virtual function 'CalculateMaskLength' is called from constructor 'PIDSelectionFilterAndAnalysis(const TString&,selmodes)' at line 129. Dynamic binding is not used. [virtualCallInConstructor]
-PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.h:132:15: style: Virtual function 'CalculateMaskLength' is called from constructor 'PIDSelectionFilterAndAnalysis(const PIDSelectionConfigurable&pidsel,selmodes mode)' at line 178. Dynamic binding is not used. [virtualCallInConstructor]
-PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.h:133:16: style: Virtual function 'StoreArmedMask' is called from constructor 'PIDSelectionFilterAndAnalysis(const PIDSelectionConfigurable&pidsel,selmodes mode)' at line 184. Dynamic binding is not used. [virtualCallInConstructor]
+PWGCF/TableProducer/dptDptFilter.h:556:5: warning: Struct 'DptDptTrackSelection' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
+PWGCF/TableProducer/dptDptFilter.h:556:5: warning: Struct 'DptDptTrackSelection' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
 ```
 
 #### `PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h`
@@ -291,23 +279,16 @@ PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:451:3: warning: Th
 
 ### PWGDQ
 
+#### `PWGDQ/Core/AnalysisCompositeCut.h`
+
+```text
+PWGDQ/Core/AnalysisCompositeCut.h:36:36: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+```
+
 #### `PWGDQ/Core/MuonMatchingMlResponse.h`
 
 ```text
 PWGDQ/Core/MuonMatchingMlResponse.h:187:3: warning: Member variable 'MlResponseMFTMuonMatch::mCachedIndexBinning' is not initialized in the constructor. [uninitMemberVar]
-```
-
-#### `PWGDQ/Tasks/dqEfficiency.cxx`
-
-```text
-PWGDQ/Tasks/dqEfficiency.cxx:1266:129: style: Same expression 'TTrackFillMap&VarManager::ObjTypes::ReducedMuon' found multiple times in chain of '||' operators. [duplicateExpression]
-PWGDQ/Tasks/dqEfficiency.cxx:1207:44: error: Out of bounds access in expression 'trackGlobalIndexes.at(0)' because 'trackGlobalIndexes' is empty. [containerOutOfBounds]
-```
-
-#### `PWGDQ/Tasks/tableReader.cxx`
-
-```text
-PWGDQ/Tasks/tableReader.cxx:1969:44: error: Out of bounds access in expression 'trackGlobalIndexes.at(0)' because 'trackGlobalIndexes' is empty. [containerOutOfBounds]
 ```
 
 ### PWGEM
@@ -349,10 +330,11 @@ PWGEM/Dilepton/Utils/MomentumSmearer.h:138:21: warning: Null pointer dereference
 PWGEM/Dilepton/Utils/MomentumSmearer.h:151:17: warning: Null pointer dereference: hs_reso [ctunullpointer]
 ```
 
-#### `PWGEM/PhotonMeson/Core/EMCPhotonCut.h`
+#### `PWGEM/PhotonMeson/Core/PhotonHBT.h`
 
 ```text
-PWGEM/PhotonMeson/Core/EMCPhotonCut.h:101:26: warning: Identical condition 'requires', second condition is always false [identicalConditionAfterEarlyExit]
+PWGEM/PhotonMeson/Core/PhotonHBT.h:170:12: warning: Struct 'PhotonHBT' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
+PWGEM/PhotonMeson/Core/PhotonHBT.h:170:12: warning: Struct 'PhotonHBT' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
 ```
 
 #### `PWGEM/Tasks/phosAlign.cxx`
@@ -386,6 +368,18 @@ PWGHF/D2H/Macros/HFInvMassFitter.cxx:60:18: warning: Member variable 'HFInvMassF
 PWGHF/D2H/Macros/HFInvMassFitter.cxx:133:18: warning: Member variable 'HFInvMassFitter::mRatioFrame' is not initialized in the constructor. [uninitMemberVar]
 ```
 
+#### `PWGHF/D2H/Macros/runMassFitter.C`
+
+```text
+PWGHF/D2H/Macros/runMassFitter.C:685:5: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
+```
+
+#### `PWGHF/HFC/Macros/DhCorrelationFitter.cxx`
+
+```text
+PWGHF/HFC/Macros/DhCorrelationFitter.cxx:125:12: warning: Class 'DhCorrelationFitter' has dynamic memory/resource allocation(s). The copy constructor is explicitly defaulted but the default copy constructor does not work well. It is recommended to define or delete the copy constructor. [noCopyConstructor]
+```
+
 ### PWGJE
 
 #### `PWGJE/DataModel/EMCALClusterDefinition.h`
@@ -403,10 +397,13 @@ PWGJE/TableProducer/secondaryVertexReconstruction.cxx:266:26: warning: Access of
 PWGJE/TableProducer/secondaryVertexReconstruction.cxx:275:26: warning: Access of moved variable 'arrayMomenta'. [accessMoved]
 ```
 
-#### `PWGJE/Tasks/jetTaggerHFQA.cxx`
+#### `PWGJE/Tasks/emcalGammaGammaBcWise.cxx`
 
 ```text
-PWGJE/Tasks/jetTaggerHFQA.cxx:762:9: style: Same expression used in consecutive assignments of 'varImpXY' and 'varSigmaImpXY'. [duplicateAssignExpression]
+PWGJE/Tasks/emcalGammaGammaBcWise.cxx:78:38: warning: Possible null pointer dereference if the default parameter value is used: emcalGeom [nullPointerDefaultArg]
+PWGJE/Tasks/emcalGammaGammaBcWise.cxx:79:23: warning: Possible null pointer dereference if the default parameter value is used: emcalGeom [nullPointerDefaultArg]
+PWGJE/Tasks/emcalGammaGammaBcWise.cxx:83:7: warning: Possible null pointer dereference if the default parameter value is used: emcalGeom [nullPointerDefaultArg]
+PWGJE/Tasks/emcalGammaGammaBcWise.cxx:105:14: warning: Possible null pointer dereference if the default parameter value is used: emcalGeom [nullPointerDefaultArg]
 ```
 
 ### PWGLF
@@ -436,6 +433,8 @@ PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:232:3: warning: Member variable 'Da
 PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:61:3: warning: Member variable 'HyperNucleus::cent' is not initialized in the constructor. [uninitMemberVar]
 PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:61:3: warning: Member variable 'HyperNucleus::occu' is not initialized in the constructor. [uninitMemberVar]
 PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:61:3: warning: Member variable 'HyperNucleus::runNumber' is not initialized in the constructor. [uninitMemberVar]
+PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:77:14: warning: Struct 'HyperNucleus' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
+PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:77:14: warning: Struct 'HyperNucleus' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
 ```
 
 #### `PWGLF/Tasks/GlobalEventProperties/dndeta-mft-pp.cxx`
@@ -444,22 +443,16 @@ PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:61:3: warning: Member variable '
 PWGLF/Tasks/GlobalEventProperties/dndeta-mft-pp.cxx:850:45: warning: Logical disjunction always evaluates to true: retrack.ambDegree() > 1 || retrack.ambDegree() <= 1. [incorrectLogicOperator]
 ```
 
-#### `PWGLF/Tasks/Nuspex/nucleiEbye.cxx`
-
-```text
-PWGLF/Tasks/Nuspex/nucleiEbye.cxx:539:139: style: Same expression 'candidateV0s[0].globalIndexPos==-999' found multiple times in chain of '&&' operators. [duplicateExpression]
-```
-
 #### `PWGLF/Tasks/Nuspex/spectraTOF.cxx`
 
 ```text
 PWGLF/Tasks/Nuspex/spectraTOF.cxx:2086:15: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
 ```
 
-#### `PWGLF/Tasks/Strangeness/strangeCascTrack.cxx`
+#### `PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/strangeCascTrack.cxx:514:25: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:756:42: warning: Logical conjunction always evaluates to false: std::abs(deltaphi) > 1 && std::abs(deltaphi) < 2. [incorrectLogicOperator]
 ```
 
 #### `PWGLF/Utils/decay3bodyBuilderHelper.h`
@@ -503,12 +496,11 @@ PWGLF/Utils/svPoolCreator.h:49:3: warning: Member variable 'svPoolCreator::trFor
 
 ### PWGUD
 
-#### `PWGUD/Core/UDGoodRunSelector.cxx`
+#### `PWGUD/Core/DGSelector.h`
 
 ```text
-PWGUD/Core/UDGoodRunSelector.cxx:122:5: error: Resource leak: fjson [resourceLeak]
-PWGUD/Core/UDGoodRunSelector.cxx:132:5: error: Resource leak: fjson [resourceLeak]
-PWGUD/Core/UDGoodRunSelector.cxx:138:5: error: Resource leak: fjson [resourceLeak]
+PWGUD/Core/DGSelector.h:32:26: warning: Class 'DGSelector' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
+PWGUD/Core/DGSelector.h:32:26: warning: Class 'DGSelector' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
 ```
 
 #### `PWGUD/Core/decayTree.cxx`
@@ -522,15 +514,4 @@ PWGUD/Core/decayTree.cxx:222:12: warning: Member variable 'decayTree::fdBCMin' i
 PWGUD/Core/decayTree.cxx:222:12: warning: Member variable 'decayTree::fdBCMax' is not initialized in the constructor. [uninitMemberVar]
 PWGUD/Core/decayTree.cxx:222:12: warning: Member variable 'decayTree::fChargeState' is not initialized in the constructor. [uninitMemberVar]
 PWGUD/Core/decayTree.cxx:222:12: warning: Member variable 'decayTree::fnFinals' is not initialized in the constructor. [uninitMemberVar]
-PWGUD/Core/decayTree.cxx:252:5: error: Resource leak: fjson [resourceLeak]
-PWGUD/Core/decayTree.cxx:259:5: error: Resource leak: fjson [resourceLeak]
-PWGUD/Core/decayTree.cxx:275:5: error: Resource leak: fjson [resourceLeak]
-PWGUD/Core/decayTree.cxx:279:5: error: Resource leak: fjson [resourceLeak]
-```
-
-#### `PWGUD/Tasks/upcTauTau13topo.cxx`
-
-```text
-PWGUD/Tasks/upcTauTau13topo.cxx:4642:48: style: Same expression 'flagEl[i]' found multiple times in chain of '&&' operators. [duplicateExpression]
-PWGUD/Tasks/upcTauTau13topo.cxx:4887:44: style: Same expression 'trkHasTof[matchedElIndexToData]' found multiple times in chain of '&&' operators. [duplicateExpression]
 ```

@@ -37,12 +37,12 @@ To access the full raw file, add `.md` in the URL.
 | [`Common`](#common)                 | 57 | 1.34 |
 | [`DPG`](#dpg)                       | 34 | 1.11 |
 | [`EventFiltering`](#eventfiltering) | 33 | 2.17 |
-| [`PWGCF`](#pwgcf)                   | 317 | 2.05 |
+| [`PWGCF`](#pwgcf)                   | 317 | 2.04 |
 | [`PWGDQ`](#pwgdq)                   | 58 | 1.14 |
-| [`PWGEM`](#pwgem)                   | 42 | 0.686 |
+| [`PWGEM`](#pwgem)                   | 42 | 0.688 |
 | [`PWGHF`](#pwghf)                   | 2 | 0.0193 |
-| [`PWGJE`](#pwgje)                   | 37 | 0.593 |
-| [`PWGLF`](#pwglf)                   | 179 | 1.01 |
+| [`PWGJE`](#pwgje)                   | 37 | 0.587 |
+| [`PWGLF`](#pwglf)                   | 179 | 1 |
 | [`PWGMM`](#pwgmm)                   | 34 | 2.03 |
 | [`PWGUD`](#pwgud)                   | 46 | 1.1 |
 | [`Tools`](#tools)                   | 4 | 0.785 |

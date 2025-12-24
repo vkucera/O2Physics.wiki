@@ -8,12 +8,12 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `const-ref-in-for-loop`     | 2531 |
-| `const-ref-in-process`      | 463 |
+| `const-ref-in-for-loop`     | 2534 |
+| `const-ref-in-process`      | 460 |
 | `import-std-name`           | 5 |
 | `include-iostream`          | 114 |
 | `logging`                   | 361 |
-| `magic-number`              | 7462 |
+| `magic-number`              | 7459 |
 | `name/configurable`         | 6645 |
 | `name/o2-column`            | 2354 |
 | `name/o2-table`             | 95 |
@@ -22,16 +22,16 @@ To access the full raw file, add `.md` in the URL.
 | `name/workflow-file`        | 791 |
 | `o2-workflow-options`       | 17 |
 | `pdg/database`              | 196 |
-| `pdg/explicit-code`         | 1453 |
+| `pdg/explicit-code`         | 1450 |
 | `pdg/explicit-mass`         | 150 |
 | `pdg/known-mass`            | 46 |
 | `pwghf/name/struct-class`   | 6 |
 | `pwghf/struct-member-order` | 33 |
-| `root/lorentz-vector`       | 823 |
+| `root/lorentz-vector`       | 822 |
 | `std-prefix`                | 1115 |
 | `two-pi-add-subtract`       | 131 |
 | `using-directive`           | 145 |
-| total                       | 26405 |
+| total                       | 26398 |
 
 ### Per directory, per line
 
@@ -41,17 +41,17 @@ To access the full raw file, add `.md` in the URL.
 | [`Common`](#common)                 | 1222 | 28.7 |
 | [`DPG`](#dpg)                       | 954 | 31 |
 | [`EventFiltering`](#eventfiltering) | 549 | 36.1 |
-| [`PWGCF`](#pwgcf)                   | 3751 | 24.2 |
+| [`PWGCF`](#pwgcf)                   | 3747 | 24.1 |
 | [`PWGDQ`](#pwgdq)                   | 2506 | 49.2 |
-| [`PWGEM`](#pwgem)                   | 3676 | 60.1 |
+| [`PWGEM`](#pwgem)                   | 3674 | 60.2 |
 | [`PWGHF`](#pwghf)                   | 233 | 2.25 |
-| [`PWGJE`](#pwgje)                   | 1664 | 26.7 |
-| [`PWGLF`](#pwglf)                   | 7405 | 41.6 |
+| [`PWGJE`](#pwgje)                   | 1674 | 26.5 |
+| [`PWGLF`](#pwglf)                   | 7394 | 41.5 |
 | [`PWGMM`](#pwgmm)                   | 562 | 33.5 |
 | [`PWGUD`](#pwgud)                   | 2156 | 51.4 |
 | [`Tools`](#tools)                   | 239 | 46.9 |
 | [`Tutorials`](#tutorials)           | 1021 | 101 |
-| total                               | 26405 | 33.5 |
+| total                               | 26398 | 33.4 |
 
 ## Issues
 
@@ -4705,10 +4705,10 @@ PWGCF/DataModel/FemtoDerived.h:224: error: Use UpperCamelCase for names of O2 co
 PWGCF/DataModel/FemtoDerived.h:262: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGCF/DataModel/FemtoDerived.h:263: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGCF/DataModel/FemtoDerived.h:264: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGCF/DataModel/FemtoDerived.h:276: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGCF/DataModel/FemtoDerived.h:688: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGCF/DataModel/FemtoDerived.h:709: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGCF/DataModel/FemtoDerived.h:715: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGCF/DataModel/FemtoDerived.h:277: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGCF/DataModel/FemtoDerived.h:698: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGCF/DataModel/FemtoDerived.h:719: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGCF/DataModel/FemtoDerived.h:725: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
 #### `PWGCF/EbyEFluctuations/Tasks/CMakeLists.txt`
@@ -5107,10 +5107,10 @@ PWGCF/Femto/FemtoNuclei/TableProducer/CMakeLists.txt:1: error: Use kebab-case fo
 #### `PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx`
 
 ```text
-PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:502: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:553: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:629: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:1101: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:506: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:557: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:633: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:1107: error: Use std:: prefix for names from the std namespace. [std-prefix]
 ```
 
 #### `PWGCF/Femto3D/Core/femto3dPairTask.h`
@@ -6730,11 +6730,11 @@ PWGCF/FemtoUniverse/Core/FemtoUniverseCollisionSelection.h:192: error: Avoid mag
 
 ```text
 PWGCF/FemtoUniverse/Core/FemtoUniverseContainer.h:38: error: Do not put using directives at global scope in headers. [using-directive]
-PWGCF/FemtoUniverse/Core/FemtoUniverseContainer.h:182: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
-PWGCF/FemtoUniverse/Core/FemtoUniverseContainer.h:185: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
+PWGCF/FemtoUniverse/Core/FemtoUniverseContainer.h:183: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
+PWGCF/FemtoUniverse/Core/FemtoUniverseContainer.h:186: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
 PWGCF/FemtoUniverse/Core/FemtoUniverseContainer.h:32: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
-PWGCF/FemtoUniverse/Core/FemtoUniverseContainer.h:162: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
 PWGCF/FemtoUniverse/Core/FemtoUniverseContainer.h:163: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
+PWGCF/FemtoUniverse/Core/FemtoUniverseContainer.h:164: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
 ```
 
 #### `PWGCF/FemtoUniverse/Core/FemtoUniverseCutculator.h`
@@ -7430,34 +7430,30 @@ PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackMC.cxx:163: error: Use 
 #### `PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx`
 
 ```text
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:287: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:288: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:293: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:294: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:299: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:305: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:306: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:313: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:314: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:379: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:493: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:503: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:606: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:625: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:653: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:672: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:854: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:856: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:863: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:865: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:983: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:992: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:1031: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:1271: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:1280: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:1289: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:290: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:291: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:296: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:297: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:302: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:308: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:309: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:316: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:317: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:382: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:500: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:510: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:610: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:842: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:844: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:851: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:853: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:967: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:980: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:1257: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:1266: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:1275: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:175: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:181: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Helicity.cxx`
@@ -12087,43 +12083,46 @@ PWGEM/Dilepton/Core/Dilepton.h:68: error: Do not put using directives at global 
 PWGEM/Dilepton/Core/Dilepton.h:69: error: Do not put using directives at global scope in headers. [using-directive]
 PWGEM/Dilepton/Core/Dilepton.h:70: error: Do not put using directives at global scope in headers. [using-directive]
 PWGEM/Dilepton/Core/Dilepton.h:71: error: Do not put using directives at global scope in headers. [using-directive]
-PWGEM/Dilepton/Core/Dilepton.h:454: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/Dilepton.h:457: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/Dilepton.h:537: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/Dilepton.h:636: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/Dilepton.h:638: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/Dilepton.h:779: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/Dilepton.h:789: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/Dilepton.h:885: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/Dilepton.h:912: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/Dilepton.h:924: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/Dilepton.h:936: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/Dilepton.h:1190: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/Dilepton.h:1192: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/Dilepton.h:1213: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/Dilepton.h:1215: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/Dilepton.h:1261: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/Dilepton.h:1268: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/Dilepton.h:1275: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/Dilepton.h:1290: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/Dilepton.h:1601: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/Dilepton.h:96: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:100: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:106: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:449: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/Dilepton.h:452: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/Dilepton.h:541: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/Dilepton.h:640: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/Dilepton.h:642: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/Dilepton.h:783: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/Dilepton.h:793: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/Dilepton.h:889: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/Dilepton.h:916: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/Dilepton.h:928: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/Dilepton.h:940: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/Dilepton.h:1189: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/Dilepton.h:1191: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/Dilepton.h:1218: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/Dilepton.h:1220: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/Dilepton.h:1266: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/Dilepton.h:1273: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/Dilepton.h:1280: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/Dilepton.h:1295: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/Dilepton.h:1586: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/Dilepton.h:93: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:97: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:103: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:111: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:112: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:113: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:114: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:115: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:116: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:117: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:118: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:119: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:127: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:128: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:129: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:123: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:124: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:125: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:126: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:130: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:134: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:135: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:136: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:137: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:131: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:132: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:133: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:170: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:171: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:172: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:173: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:174: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:175: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:176: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -12139,14 +12138,14 @@ PWGEM/Dilepton/Core/Dilepton.h:185: error: Use lowerCamelCase for names of confi
 PWGEM/Dilepton/Core/Dilepton.h:186: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:187: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:188: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:189: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:190: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:191: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:192: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:193: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:194: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:195: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:196: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:197: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:198: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:199: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:200: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:201: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:202: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -12166,26 +12165,26 @@ PWGEM/Dilepton/Core/Dilepton.h:215: error: Use lowerCamelCase for names of confi
 PWGEM/Dilepton/Core/Dilepton.h:216: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:217: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:218: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:219: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:220: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:221: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:222: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:223: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:224: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:225: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:227: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:228: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:229: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:230: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:231: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:232: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:233: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:234: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:235: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:236: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:237: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:238: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:239: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:240: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:241: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:244: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:257: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:258: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:259: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:260: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:261: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:262: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:263: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -12193,10 +12192,10 @@ PWGEM/Dilepton/Core/Dilepton.h:264: error: Use lowerCamelCase for names of confi
 PWGEM/Dilepton/Core/Dilepton.h:265: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:266: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:267: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:268: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:269: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:270: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:271: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:272: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:273: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:274: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:275: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -12209,13 +12208,10 @@ PWGEM/Dilepton/Core/Dilepton.h:281: error: Use lowerCamelCase for names of confi
 PWGEM/Dilepton/Core/Dilepton.h:282: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:283: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:284: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:285: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:286: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:287: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/Dilepton.h:288: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:290: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:291: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/Dilepton.h:292: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/Dilepton.h:295: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/Dilepton/Core/DileptonHadronMPC.h`
@@ -12229,32 +12225,35 @@ PWGEM/Dilepton/Core/DileptonHadronMPC.h:69: error: Do not put using directives a
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:70: error: Do not put using directives at global scope in headers. [using-directive]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:71: error: Do not put using directives at global scope in headers. [using-directive]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:72: error: Do not put using directives at global scope in headers. [using-directive]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:880: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:1108: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:412: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:415: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:486: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:685: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:755: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:889: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:1125: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:887: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:1115: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:417: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:420: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:493: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:692: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:762: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:896: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:1132: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:1149: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:98: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:102: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:1139: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:1156: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:95: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:99: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:107: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:108: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:109: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:110: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:111: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:112: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:113: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:114: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:115: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:116: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:122: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:123: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:124: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:128: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:129: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:130: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:119: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:120: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:121: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:125: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:126: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:127: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:167: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:168: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:169: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:170: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:171: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:172: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -12269,13 +12268,13 @@ PWGEM/Dilepton/Core/DileptonHadronMPC.h:180: error: Use lowerCamelCase for names
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:181: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:182: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:183: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:184: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:185: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:186: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:188: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:189: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:191: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:192: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:193: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:194: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:195: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:196: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -12290,9 +12289,9 @@ PWGEM/Dilepton/Core/DileptonHadronMPC.h:204: error: Use lowerCamelCase for names
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:205: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:206: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:207: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:208: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:209: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:210: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:211: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:212: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:213: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:214: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:215: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -12303,9 +12302,9 @@ PWGEM/Dilepton/Core/DileptonHadronMPC.h:219: error: Use lowerCamelCase for names
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:220: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:221: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:222: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:223: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:224: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:225: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:240: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:241: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:242: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:243: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:244: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:245: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -12314,9 +12313,9 @@ PWGEM/Dilepton/Core/DileptonHadronMPC.h:247: error: Use lowerCamelCase for names
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:248: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:249: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:250: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:251: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:252: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:253: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:254: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:255: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:256: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:257: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -12330,17 +12329,15 @@ PWGEM/Dilepton/Core/DileptonHadronMPC.h:264: error: Use lowerCamelCase for names
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:265: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:266: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:267: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:268: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:269: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:270: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:272: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:273: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:274: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:271: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:279: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:280: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:281: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/DileptonHadronMPC.h:282: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:283: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:284: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:285: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/DileptonHadronMPC.h:290: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:287: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/DileptonHadronMPC.h:292: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/Dilepton/Core/DileptonMC.h`
@@ -12752,23 +12749,25 @@ PWGEM/Dilepton/Core/EMTrackCut.h:34: error: Do not put using directives at globa
 #### `PWGEM/Dilepton/Core/SingleTrackQC.h`
 
 ```text
-PWGEM/Dilepton/Core/SingleTrackQC.h:49: error: Do not put using directives at global scope in headers. [using-directive]
 PWGEM/Dilepton/Core/SingleTrackQC.h:50: error: Do not put using directives at global scope in headers. [using-directive]
 PWGEM/Dilepton/Core/SingleTrackQC.h:51: error: Do not put using directives at global scope in headers. [using-directive]
 PWGEM/Dilepton/Core/SingleTrackQC.h:52: error: Do not put using directives at global scope in headers. [using-directive]
 PWGEM/Dilepton/Core/SingleTrackQC.h:53: error: Do not put using directives at global scope in headers. [using-directive]
 PWGEM/Dilepton/Core/SingleTrackQC.h:54: error: Do not put using directives at global scope in headers. [using-directive]
+PWGEM/Dilepton/Core/SingleTrackQC.h:55: error: Do not put using directives at global scope in headers. [using-directive]
+PWGEM/Dilepton/Core/SingleTrackQC.h:353: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGEM/Dilepton/Core/SingleTrackQC.h:356: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/SingleTrackQC.h:359: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/SingleTrackQC.h:506: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/SingleTrackQC.h:906: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/SingleTrackQC.h:76: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/SingleTrackQC.h:80: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/SingleTrackQC.h:85: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/SingleTrackQC.h:511: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/SingleTrackQC.h:894: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/SingleTrackQC.h:74: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/SingleTrackQC.h:78: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/SingleTrackQC.h:83: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/SingleTrackQC.h:88: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/SingleTrackQC.h:89: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:90: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:91: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/SingleTrackQC.h:92: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/SingleTrackQC.h:93: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/SingleTrackQC.h:129: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/SingleTrackQC.h:130: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:131: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:132: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:133: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -12790,13 +12789,13 @@ PWGEM/Dilepton/Core/SingleTrackQC.h:148: error: Use lowerCamelCase for names of 
 PWGEM/Dilepton/Core/SingleTrackQC.h:149: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:150: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:151: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/SingleTrackQC.h:152: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:153: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/SingleTrackQC.h:155: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/SingleTrackQC.h:154: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:156: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/SingleTrackQC.h:157: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:158: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/SingleTrackQC.h:159: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/SingleTrackQC.h:160: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/SingleTrackQC.h:161: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/SingleTrackQC.h:162: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:163: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:164: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:165: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -12805,9 +12804,9 @@ PWGEM/Dilepton/Core/SingleTrackQC.h:167: error: Use lowerCamelCase for names of 
 PWGEM/Dilepton/Core/SingleTrackQC.h:168: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:169: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:170: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/SingleTrackQC.h:171: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/SingleTrackQC.h:172: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/SingleTrackQC.h:175: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/SingleTrackQC.h:173: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/SingleTrackQC.h:191: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/SingleTrackQC.h:192: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:193: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:194: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:195: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -12822,11 +12821,10 @@ PWGEM/Dilepton/Core/SingleTrackQC.h:203: error: Use lowerCamelCase for names of 
 PWGEM/Dilepton/Core/SingleTrackQC.h:204: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:205: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:206: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/SingleTrackQC.h:207: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:208: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/SingleTrackQC.h:209: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:210: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/SingleTrackQC.h:211: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Core/SingleTrackQC.h:212: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Core/SingleTrackQC.h:217: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/Dilepton/Core/SingleTrackQCMC.h`
@@ -13225,9 +13223,9 @@ PWGEM/Dilepton/TableProducer/associateMCinfoDilepton.cxx:66: error: Use lowerCam
 #### `PWGEM/Dilepton/TableProducer/createEMEventDilepton.cxx`
 
 ```text
-PWGEM/Dilepton/TableProducer/createEMEventDilepton.cxx:184: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/TableProducer/createEMEventDilepton.cxx:381: error: Device names create-emevent-dilepton and create-e-m-event-dilepton generated from the specified task name create-emevent-dilepton and from the struct name CreateEMEventDilepton, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to CreateEmeventDilepton and removing TaskName. [name/o2-task]
-PWGEM/Dilepton/TableProducer/createEMEventDilepton.cxx:382: error: Device names associate-dilepton-to-emevent and associate-dilepton-to-e-m-event generated from the specified task name associate-dilepton-to-emevent and from the struct name AssociateDileptonToEMEvent, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to AssociateDileptonToEmevent and removing TaskName. [name/o2-task]
+PWGEM/Dilepton/TableProducer/createEMEventDilepton.cxx:182: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/TableProducer/createEMEventDilepton.cxx:328: error: Device names create-emevent-dilepton and create-e-m-event-dilepton generated from the specified task name create-emevent-dilepton and from the struct name CreateEMEventDilepton, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to CreateEmeventDilepton and removing TaskName. [name/o2-task]
+PWGEM/Dilepton/TableProducer/createEMEventDilepton.cxx:329: error: Device names associate-dilepton-to-emevent and associate-dilepton-to-e-m-event generated from the specified task name associate-dilepton-to-emevent and from the struct name AssociateDileptonToEMEvent, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to AssociateDileptonToEmevent and removing TaskName. [name/o2-task]
 PWGEM/Dilepton/TableProducer/createEMEventDilepton.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 ```
 
@@ -13275,11 +13273,11 @@ PWGEM/Dilepton/TableProducer/qVectorDummyOTF.cxx:1: error: Name of a workflow fi
 #### `PWGEM/Dilepton/TableProducer/skimmerOTS.cxx`
 
 ```text
-PWGEM/Dilepton/TableProducer/skimmerOTS.cxx:184: error: Device names skimmer-ots and skimmer-o-t-s generated from the specified task name skimmer-ots and from the struct name skimmerOTS, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to SkimmerOts and removing TaskName. [name/o2-task]
+PWGEM/Dilepton/TableProducer/skimmerOTS.cxx:181: error: Device names skimmer-ots and skimmer-o-t-s generated from the specified task name skimmer-ots and from the struct name skimmerOTS, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to SkimmerOts and removing TaskName. [name/o2-task]
 PWGEM/Dilepton/TableProducer/skimmerOTS.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGEM/Dilepton/TableProducer/skimmerOTS.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGEM/Dilepton/TableProducer/skimmerOTS.cxx:45: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/TableProducer/skimmerOTS.cxx:46: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/TableProducer/skimmerOTS.cxx:42: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/TableProducer/skimmerOTS.cxx:43: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/Dilepton/TableProducer/skimmerPrimaryElectron.cxx`
@@ -14143,40 +14141,39 @@ PWGEM/Dilepton/Tasks/mcParticlePredictionsOTF.cxx:1: error: Name of a workflow f
 #### `PWGEM/Dilepton/Tasks/prefilterDielectron.cxx`
 
 ```text
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:198: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:358: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:362: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:374: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:377: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:385: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:419: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:443: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:469: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:475: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:488: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:509: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:530: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:195: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:198: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:568: error: Specified task name prefilter-dielectron and the struct name prefilterDielectron produce the same device name prefilter-dielectron. TaskName is redundant. [name/o2-task]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:199: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:359: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:363: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:375: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:378: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:386: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:420: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:444: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:470: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:476: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:489: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:510: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:531: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:196: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:199: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:569: error: Specified task name prefilter-dielectron and the struct name prefilterDielectron produce the same device name prefilter-dielectron. TaskName is redundant. [name/o2-task]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:63: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:67: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:94: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:95: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:98: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:96: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:99: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:100: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:101: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:102: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:105: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:103: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:106: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:107: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:108: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:109: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:110: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:112: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:111: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:113: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:114: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:115: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -14197,10 +14194,10 @@ PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:129: error: Use lowerCamelCase for 
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:130: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:131: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:132: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:135: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:133: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:136: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:137: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:140: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:138: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:141: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:142: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:143: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -14208,7 +14205,8 @@ PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:144: error: Use lowerCamelCase for 
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:145: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:146: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:147: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:150: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:148: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Tasks/prefilterDielectron.cxx:151: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/Dilepton/Tasks/singleElectronQC.cxx`
@@ -15381,14 +15379,10 @@ PWGEM/PhotonMeson/TableProducer/bcWiseClusterSkimmer.cxx:1: error: Name of a wor
 #### `PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx`
 
 ```text
-PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:121: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:124: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:244: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:426: error: Device names create-emevent-photon and create-e-m-event-photon generated from the specified task name create-emevent-photon and from the struct name CreateEMEventPhoton, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to CreateEmeventPhoton and removing TaskName. [name/o2-task]
-PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:427: error: Device names associate-photon-to-emevent and associate-photon-to-e-m-event generated from the specified task name associate-photon-to-emevent and from the struct name AssociatePhotonToEMEvent, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to AssociatePhotonToEmevent and removing TaskName. [name/o2-task]
+PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:245: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:427: error: Device names create-emevent-photon and create-e-m-event-photon generated from the specified task name create-emevent-photon and from the struct name CreateEMEventPhoton, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to CreateEmeventPhoton and removing TaskName. [name/o2-task]
+PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:428: error: Device names associate-photon-to-emevent and associate-photon-to-e-m-event generated from the specified task name associate-photon-to-emevent and from the struct name AssociatePhotonToEMEvent, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to AssociatePhotonToEmevent and removing TaskName. [name/o2-task]
 PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
-PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:87: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:91: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/PhotonMeson/TableProducer/createPCM.cxx`
@@ -17015,9 +17009,9 @@ PWGJE/Core/JetTaggingUtilities.h:985: error: Avoid magic numbers in expressions.
 #### `PWGJE/Core/MlResponseHfTagging.h`
 
 ```text
-PWGJE/Core/MlResponseHfTagging.h:211: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Core/MlResponseHfTagging.h:411: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Core/MlResponseHfTagging.h:457: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Core/MlResponseHfTagging.h:212: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Core/MlResponseHfTagging.h:412: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Core/MlResponseHfTagging.h:458: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 ```
 
 #### `PWGJE/DataModel/EMCALClusters.h`
@@ -18152,15 +18146,15 @@ PWGJE/TableProducer/Matching/jetMatchingSubXicToXiPiPiCharged.cxx:1: error: Name
 #### `PWGJE/TableProducer/derivedDataProducer.cxx`
 
 ```text
-PWGJE/TableProducer/derivedDataProducer.cxx:488: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataProducer.cxx:495: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataProducer.cxx:511: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataProducer.cxx:551: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataProducer.cxx:846: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataProducer.cxx:853: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataProducer.cxx:900: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataProducer.cxx:907: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataProducer.cxx:928: error: Specified task name jet-deriveddata-producer produces device name jet-deriveddata-producer which does not match the device name jet-derived-data-producer-task from the struct name JetDerivedDataProducerTask. (Matching struct name JetDeriveddataProducer) [name/o2-task]
+PWGJE/TableProducer/derivedDataProducer.cxx:512: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataProducer.cxx:519: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataProducer.cxx:535: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataProducer.cxx:575: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataProducer.cxx:870: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataProducer.cxx:877: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataProducer.cxx:924: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataProducer.cxx:931: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataProducer.cxx:952: error: Specified task name jet-deriveddata-producer produces device name jet-deriveddata-producer which does not match the device name jet-derived-data-producer-task from the struct name JetDerivedDataProducerTask. (Matching struct name JetDeriveddataProducer) [name/o2-task]
 PWGJE/TableProducer/derivedDataProducer.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/derivedDataProducer.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18168,9 +18162,9 @@ PWGJE/TableProducer/derivedDataProducer.cxx:1: error: Name of a workflow file mu
 #### `PWGJE/TableProducer/derivedDataSelector.cxx`
 
 ```text
-PWGJE/TableProducer/derivedDataSelector.cxx:133: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataSelector.cxx:135: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/TableProducer/derivedDataSelector.cxx:412: error: Device names jet-deriveddata-selector and jet-derived-data-selector generated from the specified task name jet-deriveddata-selector and from the struct name JetDerivedDataSelector, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to JetDeriveddataSelector and removing TaskName. [name/o2-task]
+PWGJE/TableProducer/derivedDataSelector.cxx:155: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataSelector.cxx:157: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/TableProducer/derivedDataSelector.cxx:501: error: Device names jet-deriveddata-selector and jet-derived-data-selector generated from the specified task name jet-deriveddata-selector and from the struct name JetDerivedDataSelector, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to JetDeriveddataSelector and removing TaskName. [name/o2-task]
 PWGJE/TableProducer/derivedDataSelector.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/TableProducer/derivedDataSelector.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -18265,8 +18259,8 @@ PWGJE/TableProducer/jetEventWeightMCP.cxx:1: error: Specify task name only when 
 #### `PWGJE/TableProducer/jetTaggerHF.cxx`
 
 ```text
-PWGJE/TableProducer/jetTaggerHF.cxx:700: error: Specified task name jet-taggerhf-data-charged and the struct name JetTaggerhfDataCharged produce the same device name jet-taggerhf-data-charged. TaskName is redundant. [name/o2-task]
-PWGJE/TableProducer/jetTaggerHF.cxx:701: error: Device names jet-taggerhf-mcd-charged and jet-taggerhf-m-c-d-charged generated from the specified task name jet-taggerhf-mcd-charged and from the struct name JetTaggerhfMCDCharged, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to JetTaggerhfMcdCharged and removing TaskName. [name/o2-task]
+PWGJE/TableProducer/jetTaggerHF.cxx:706: error: Specified task name jet-taggerhf-data-charged and the struct name JetTaggerhfDataCharged produce the same device name jet-taggerhf-data-charged. TaskName is redundant. [name/o2-task]
+PWGJE/TableProducer/jetTaggerHF.cxx:707: error: Device names jet-taggerhf-mcd-charged and jet-taggerhf-m-c-d-charged generated from the specified task name jet-taggerhf-mcd-charged and from the struct name JetTaggerhfMCDCharged, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to JetTaggerhfMcdCharged and removing TaskName. [name/o2-task]
 PWGJE/TableProducer/jetTaggerHF.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 ```
 
@@ -18353,6 +18347,15 @@ PWGJE/Tasks/CMakeLists.txt:45: error: Workflow name photon-isolation-qa does not
 PWGJE/Tasks/CMakeLists.txt:1: error: Use kebab-case for names of workflows and match the name of the workflow file. [name/o2-workflow]
 ```
 
+#### `PWGJE/Tasks/bjetTaggingGnn.cxx`
+
+```text
+PWGJE/Tasks/bjetTaggingGnn.cxx:419: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/bjetTaggingGnn.cxx:425: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/bjetTaggingGnn.cxx:426: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/bjetTaggingGnn.cxx:549: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
 #### `PWGJE/Tasks/bjetTaggingML.cxx`
 
 ```text
@@ -18365,8 +18368,11 @@ PWGJE/Tasks/bjetTaggingML.cxx:1: error: Name of a workflow file must match the n
 #### `PWGJE/Tasks/bjetTreeCreator.cxx`
 
 ```text
-PWGJE/Tasks/bjetTreeCreator.cxx:607: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/bjetTreeCreator.cxx:686: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/bjetTreeCreator.cxx:455: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/bjetTreeCreator.cxx:461: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/bjetTreeCreator.cxx:462: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/bjetTreeCreator.cxx:647: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/bjetTreeCreator.cxx:726: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGJE/Tasks/bjetTreeCreator.cxx:61: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGJE/Tasks/bjetTreeCreator.cxx:62: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGJE/Tasks/bjetTreeCreator.cxx:63: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
@@ -18415,7 +18421,7 @@ PWGJE/Tasks/bjetTreeCreator.cxx:118: error: Use UpperCamelCase for names of O2 t
 PWGJE/Tasks/bjetTreeCreator.cxx:136: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
 PWGJE/Tasks/bjetTreeCreator.cxx:167: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
 PWGJE/Tasks/bjetTreeCreator.cxx:192: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
-PWGJE/Tasks/bjetTreeCreator.cxx:851: error: Device names bjet-tree-creator and b-jet-tree-creator generated from the specified task name bjet-tree-creator and from the struct name BJetTreeCreator, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to BjetTreeCreator and removing TaskName. [name/o2-task]
+PWGJE/Tasks/bjetTreeCreator.cxx:882: error: Device names bjet-tree-creator and b-jet-tree-creator generated from the specified task name bjet-tree-creator and from the struct name BJetTreeCreator, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to BjetTreeCreator and removing TaskName. [name/o2-task]
 PWGJE/Tasks/bjetTreeCreator.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/bjetTreeCreator.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -19083,27 +19089,30 @@ PWGJE/Tasks/jetSubstructureDstarOutput.cxx:1: error: Name of a workflow file mus
 #### `PWGJE/Tasks/jetSubstructureHF.h`
 
 ```text
-PWGJE/Tasks/jetSubstructureHF.h:206: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHF.h:276: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHF.h:282: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHF.h:359: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHF.h:443: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHF.h:449: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHF.h:462: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHF.h:465: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHF.h:504: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHF.h:507: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHF.h:141: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetSubstructureHF.h:211: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHF.h:281: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHF.h:287: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHF.h:364: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHF.h:448: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHF.h:454: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHF.h:467: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHF.h:470: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHF.h:522: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHF.h:525: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHF.h:146: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGJE/Tasks/jetSubstructureHFOutput.h`
 
 ```text
-PWGJE/Tasks/jetSubstructureHFOutput.h:442: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHFOutput.h:450: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHFOutput.h:458: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHFOutput.h:522: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetSubstructureHFOutput.h:587: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHFOutput.h:519: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHFOutput.h:527: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHFOutput.h:535: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHFOutput.h:577: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHFOutput.h:585: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHFOutput.h:593: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHFOutput.h:652: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetSubstructureHFOutput.h:728: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 ```
 
 #### `PWGJE/Tasks/jetSubstructureLc.cxx`
@@ -22203,7 +22212,7 @@ PWGLF/TableProducer/Strangeness/cascqaanalysis.cxx:695: error: Avoid magic numbe
 PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:38: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
 PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:238: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:244: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:306: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:308: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:128: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:89: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -25338,15 +25347,13 @@ PWGLF/Tasks/Resonances/doublephimeson.cxx:70: error: Use lowerCamelCase for name
 #### `PWGLF/Tasks/Resonances/f0980analysis.cxx`
 
 ```text
-PWGLF/Tasks/Resonances/f0980analysis.cxx:34: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/f0980analysis.cxx:264: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGLF/Tasks/Resonances/f0980analysis.cxx:300: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGLF/Tasks/Resonances/f0980analysis.cxx:264: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/f0980analysis.cxx:300: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/f0980analysis.cxx:324: error: Specified task name lf-f0980analysis produces device name lf-f0980analysis which does not match the device name f0980analysis from the struct name f0980analysis. (Matching struct name LfF0980analysis) [name/o2-task]
+PWGLF/Tasks/Resonances/f0980analysis.cxx:330: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGLF/Tasks/Resonances/f0980analysis.cxx:372: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGLF/Tasks/Resonances/f0980analysis.cxx:330: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/f0980analysis.cxx:372: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/f0980analysis.cxx:411: error: Specified task name lf-f0980analysis produces device name lf-f0980analysis which does not match the device name f0980analysis from the struct name f0980analysis. (Matching struct name LfF0980analysis) [name/o2-task]
 PWGLF/Tasks/Resonances/f0980analysis.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGLF/Tasks/Resonances/f0980analysis.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGLF/Tasks/Resonances/f0980analysis.cxx:80: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGLF/Tasks/Resonances/f1protoncorrelation.cxx`
@@ -26599,19 +26606,10 @@ PWGLF/Tasks/Resonances/phianalysisrun3.cxx:68: error: Use lowerCamelCase for nam
 ```text
 PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:49: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:43: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:1918: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:1928: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:1931: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:1191: error: Argument aod::McParticles& mcParticles is not const&. [const-ref-in-process]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:1605: error: Argument aod::McParticles& mcParticles is not const&. [const-ref-in-process]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:1: error: Use constant references for table subscriptions in process functions. [const-ref-in-process]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:1915: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:1918: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:1928: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:1931: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:1956: error: Specified task name phianalysisrun3_PbPb produces an invalid device name phianalysisrun3_-pb-pb. [name/o2-task]
+PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:2091: error: Specified task name phianalysisrun3_PbPb produces an invalid device name phianalysisrun3_-pb-pb. [name/o2-task]
 PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
+PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:132: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGLF/Tasks/Resonances/phipbpb.cxx`
@@ -28134,7 +28132,7 @@ PWGLF/Tasks/Strangeness/sjetTreeCreator.cxx:147: error: Use UpperCamelCase for n
 #### `PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:1349: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:1362: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGLF/Tasks/Strangeness/strangenessderivedbinnedinfo.cxx`
