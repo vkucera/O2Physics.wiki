@@ -11,14 +11,13 @@ To access the full raw file, add `.md` in the URL.
 | `build/c++17`                   | 1 |
 | `build/header_guard`            | 87 |
 | `build/include`                 | 9 |
-| `build/include_what_you_use`    | 310 |
+| `build/include_what_you_use`    | 288 |
 | `build/storage_class`           | 1 |
 | `readability/alt_tokens`        | 90 |
 | `readability/braces`            | 34 |
-| `readability/casting`           | 224 |
+| `readability/casting`           | 223 |
 | `readability/inheritance`       | 41 |
 | `readability/multiline_comment` | 4 |
-| `readability/namespace`         | 1 |
 | `runtime/arrays`                | 12 |
 | `runtime/explicit`              | 13 |
 | `runtime/int`                   | 33 |
@@ -27,27 +26,27 @@ To access the full raw file, add `.md` in the URL.
 | `whitespace/ending_newline`     | 7 |
 | `whitespace/newline`            | 15 |
 | `whitespace/parens`             | 28 |
-| total                           | 925 |
+| total                           | 901 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 25 | 1.68 |
+| [`ALICE3`](#alice3)                 | 25 | 1.66 |
 | [`Common`](#common)                 | 57 | 1.34 |
 | [`DPG`](#dpg)                       | 34 | 1.11 |
 | [`EventFiltering`](#eventfiltering) | 33 | 2.17 |
-| [`PWGCF`](#pwgcf)                   | 317 | 2.04 |
-| [`PWGDQ`](#pwgdq)                   | 58 | 1.14 |
+| [`PWGCF`](#pwgcf)                   | 317 | 2.01 |
+| [`PWGDQ`](#pwgdq)                   | 32 | 0.619 |
 | [`PWGEM`](#pwgem)                   | 42 | 0.688 |
-| [`PWGHF`](#pwghf)                   | 2 | 0.0193 |
-| [`PWGJE`](#pwgje)                   | 37 | 0.587 |
-| [`PWGLF`](#pwglf)                   | 179 | 1 |
+| [`PWGHF`](#pwghf)                   | 2 | 0.0189 |
+| [`PWGJE`](#pwgje)                   | 39 | 0.613 |
+| [`PWGLF`](#pwglf)                   | 179 | 0.992 |
 | [`PWGMM`](#pwgmm)                   | 34 | 2.03 |
 | [`PWGUD`](#pwgud)                   | 46 | 1.1 |
 | [`Tools`](#tools)                   | 4 | 0.785 |
-| [`Tutorials`](#tutorials)           | 57 | 5.61 |
-| total                               | 925 | 1.17 |
+| [`Tutorials`](#tutorials)           | 57 | 5.59 |
+| total                               | 901 | 1.13 |
 
 ## Issues
 
@@ -1108,12 +1107,6 @@ PWGDQ/Core/AnalysisCompositeCut.h:27:  Constructors callable with one argument s
 PWGDQ/Core/AnalysisCompositeCut.h:36:  Using C-style cast.  Use reinterpret_cast<AnalysisCompositeCut*>(...) instead  [readability/casting] [4]
 ```
 
-#### `PWGDQ/Core/AnalysisCut.cxx`
-
-```text
-PWGDQ/Core/AnalysisCut.cxx:20:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
 #### `PWGDQ/Core/AnalysisCut.h`
 
 ```text
@@ -1130,32 +1123,10 @@ PWGDQ/Core/AnalysisCut.h:58:  Use int16_t/int64_t/etc, rather than the C type sh
 PWGDQ/Core/MCSignal.h:333:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
 ```
 
-#### `PWGDQ/Core/MCSignalLibrary.h`
-
-```text
-PWGDQ/Core/MCSignalLibrary.h:39:  Namespace should be terminated with "// namespace dqmcsignals"  [readability/namespace] [5]
-PWGDQ/Core/MCSignalLibrary.h:29:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
 #### `PWGDQ/Core/MixingHandler.cxx`
 
 ```text
 PWGDQ/Core/MixingHandler.cxx:135:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGDQ/Core/MixingHandler.h`
-
-```text
-PWGDQ/Core/MixingHandler.h:17:  #ifndef header guard has wrong style, please use: PWGDQ_CORE_MIXINGHANDLER_H_  [build/header_guard] [5]
-PWGDQ/Core/MixingHandler.h:64:  #endif line should be "#endif  // PWGDQ_CORE_MIXINGHANDLER_H_"  [build/header_guard] [5]
-PWGDQ/Core/MixingHandler.h:59:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGDQ/Core/MixingLibrary.cxx`
-
-```text
-PWGDQ/Core/MixingLibrary.cxx:18:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGDQ/Core/MixingLibrary.cxx:196:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGDQ/Core/MixingLibrary.h`
@@ -1210,36 +1181,6 @@ PWGDQ/Macros/fit_library/VWGPdf.h:48:  #endif line should be "#endif  // PWGDQ_M
 PWGDQ/Macros/fit_library/VWGPdf.h:26:  You don't need a ; after a }  [readability/braces] [4]
 ```
 
-#### `PWGDQ/TableProducer/generatedQuarkoniaMC.cxx`
-
-```text
-PWGDQ/TableProducer/generatedQuarkoniaMC.cxx:241:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGDQ/TableProducer/generatedQuarkoniaMC.cxx:241:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGDQ/TableProducer/tableMakerJpsiHf.cxx`
-
-```text
-PWGDQ/TableProducer/tableMakerJpsiHf.cxx:171:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
-PWGDQ/TableProducer/tableMakerJpsiHf.cxx:298:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGDQ/Tasks/DalitzSelection.cxx`
-
-```text
-PWGDQ/Tasks/DalitzSelection.cxx:79:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGDQ/Tasks/DalitzSelection.cxx:91:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-PWGDQ/Tasks/DalitzSelection.cxx:95:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-PWGDQ/Tasks/DalitzSelection.cxx:156:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGDQ/Tasks/dqCorrelation.cxx`
-
-```text
-PWGDQ/Tasks/dqCorrelation.cxx:146:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGDQ/Tasks/dqCorrelation.cxx:217:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
-```
-
 #### `PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx`
 
 ```text
@@ -1247,34 +1188,6 @@ PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2244:  Complex multi-line /*...*/-
 PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2254:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
 PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2308:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
 PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2308:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-```
-
-#### `PWGDQ/Tasks/muonDCA.cxx`
-
-```text
-PWGDQ/Tasks/muonDCA.cxx:48:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
-#### `PWGDQ/Tasks/taskFwdTrackPid.cxx`
-
-```text
-PWGDQ/Tasks/taskFwdTrackPid.cxx:153:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-PWGDQ/Tasks/taskFwdTrackPid.cxx:78:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGDQ/Tasks/taskFwdTrackPid.cxx:256:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGDQ/Tasks/taskJpsiHf.cxx`
-
-```text
-PWGDQ/Tasks/taskJpsiHf.cxx:64:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-PWGDQ/Tasks/taskJpsiHf.cxx:76:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGDQ/Tasks/taskMuonMchTrkEfficiency.cxx`
-
-```text
-PWGDQ/Tasks/taskMuonMchTrkEfficiency.cxx:46:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGDQ/Tasks/taskMuonMchTrkEfficiency.cxx:83:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 ### PWGEM
@@ -1389,6 +1302,13 @@ PWGJE/DataModel/JetReducedDataDQ.h:101:  Controlled statements inside brackets o
 PWGJE/DataModel/JetReducedDataV0.h:89:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 PWGJE/DataModel/JetReducedDataV0.h:91:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 PWGJE/DataModel/JetReducedDataV0.h:93:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+```
+
+#### `PWGJE/JetFinders/jetFinderHFHFBar.h`
+
+```text
+PWGJE/JetFinders/jetFinderHFHFBar.h:17:  #ifndef header guard has wrong style, please use: PWGJE_JETFINDERS_JETFINDERHFHFBAR_H_  [build/header_guard] [5]
+PWGJE/JetFinders/jetFinderHFHFBar.h:320:  #endif line should be "#endif  // PWGJE_JETFINDERS_JETFINDERHFHFBAR_H_"  [build/header_guard] [5]
 ```
 
 #### `PWGJE/TableProducer/mcOutlierRejector.cxx`

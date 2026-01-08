@@ -31,16 +31,16 @@ To access the full raw file, add `.md` in the URL.
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3) | 17 | 1.14 |
+| [`ALICE3`](#alice3) | 17 | 1.13 |
 | [`Common`](#common) | 20 | 0.469 |
-| [`PWGCF`](#pwgcf)   | 55 | 0.354 |
-| [`PWGDQ`](#pwgdq)   | 2 | 0.0392 |
+| [`PWGCF`](#pwgcf)   | 55 | 0.349 |
+| [`PWGDQ`](#pwgdq)   | 2 | 0.0387 |
 | [`PWGEM`](#pwgem)   | 31 | 0.508 |
-| [`PWGHF`](#pwghf)   | 4 | 0.0386 |
-| [`PWGJE`](#pwgje)   | 9 | 0.143 |
-| [`PWGLF`](#pwglf)   | 31 | 0.174 |
+| [`PWGHF`](#pwghf)   | 4 | 0.0378 |
+| [`PWGJE`](#pwgje)   | 9 | 0.141 |
+| [`PWGLF`](#pwglf)   | 31 | 0.172 |
 | [`PWGUD`](#pwgud)   | 10 | 0.239 |
-| total               | 179 | 0.227 |
+| total               | 179 | 0.224 |
 
 ## Issues
 
@@ -62,19 +62,19 @@ ALICE3/Core/DetLayer.h:33:3: warning: Member variable 'DetLayer::mType' is not i
 #### `ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx`
 
 ```text
-ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:294:7: warning: Struct 'TOFLayerEfficiency' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
-ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:294:7: warning: Struct 'TOFLayerEfficiency' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
+ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:323:7: warning: Struct 'TOFLayerEfficiency' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
+ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:323:7: warning: Struct 'TOFLayerEfficiency' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
 ```
 
 #### `ALICE3/TableProducer/OTF/onTheFlyTracker.cxx`
 
 ```text
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:209:5: warning: Member variable 'TrackAlice3::mcLabel' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:209:5: warning: Member variable 'TrackAlice3::isDecayDau' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:209:5: warning: Member variable 'TrackAlice3::isWeakDecayDau' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:209:5: warning: Member variable 'TrackAlice3::isUsedInCascading' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:209:5: warning: Member variable 'TrackAlice3::nSiliconHits' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:209:5: warning: Member variable 'TrackAlice3::nTPCHits' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:197:5: warning: Member variable 'TrackAlice3::mcLabel' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:197:5: warning: Member variable 'TrackAlice3::isDecayDau' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:197:5: warning: Member variable 'TrackAlice3::isWeakDecayDau' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:197:5: warning: Member variable 'TrackAlice3::isUsedInCascading' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:197:5: warning: Member variable 'TrackAlice3::nSiliconHits' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:197:5: warning: Member variable 'TrackAlice3::nTPCHits' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `ALICE3/Tasks/alice3-dilepton.cxx`
@@ -142,7 +142,7 @@ PWGCF/Core/CorrelationContainer.cxx:1013:14: warning: Potentially invalid type c
 #### `PWGCF/Femto/Core/mcBuilder.h`
 
 ```text
-PWGCF/Femto/Core/mcBuilder.h:124:42: warning: Either the condition 'it==mCollisionMap.end()' is redundant or there is possible dereference of an invalid iterator: it. [derefInvalidIteratorRedundantCheck]
+PWGCF/Femto/Core/mcBuilder.h:126:42: warning: Either the condition 'it==mCollisionMap.end()' is redundant or there is possible dereference of an invalid iterator: it. [derefInvalidIteratorRedundantCheck]
 ```
 
 #### `PWGCF/Femto3D/Core/femto3dPairTask.h`
@@ -446,7 +446,7 @@ PWGLF/Tasks/GlobalEventProperties/dndeta-mft-pp.cxx:850:45: warning: Logical dis
 #### `PWGLF/Tasks/Nuspex/spectraTOF.cxx`
 
 ```text
-PWGLF/Tasks/Nuspex/spectraTOF.cxx:2086:15: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
+PWGLF/Tasks/Nuspex/spectraTOF.cxx:2095:15: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
 ```
 
 #### `PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx`

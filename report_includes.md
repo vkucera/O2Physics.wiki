@@ -8,31 +8,31 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `incomplete-path`      | 164 |
+| `incomplete-path`      | 161 |
 | `relative-path`        | 10 |
-| `wrong-style-external` | 7046 |
+| `wrong-style-external` | 7058 |
 | `wrong-style-local`    | 23 |
-| total                  | 7243 |
+| total                  | 7252 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 153 | 10.3 |
+| [`ALICE3`](#alice3)                 | 138 | 9.16 |
 | [`Common`](#common)                 | 61 | 1.43 |
 | [`DPG`](#dpg)                       | 252 | 8.2 |
 | [`EventFiltering`](#eventfiltering) | 152 | 10 |
-| [`PWGCF`](#pwgcf)                   | 1717 | 11.1 |
-| [`PWGDQ`](#pwgdq)                   | 390 | 7.65 |
+| [`PWGCF`](#pwgcf)                   | 1716 | 10.9 |
+| [`PWGDQ`](#pwgdq)                   | 390 | 7.55 |
 | [`PWGEM`](#pwgem)                   | 695 | 11.4 |
-| [`PWGHF`](#pwghf)                   | 4 | 0.0386 |
-| [`PWGJE`](#pwgje)                   | 332 | 5.26 |
-| [`PWGLF`](#pwglf)                   | 2275 | 12.8 |
+| [`PWGHF`](#pwghf)                   | 4 | 0.0378 |
+| [`PWGJE`](#pwgje)                   | 332 | 5.22 |
+| [`PWGLF`](#pwglf)                   | 2298 | 12.7 |
 | [`PWGMM`](#pwgmm)                   | 285 | 17 |
 | [`PWGUD`](#pwgud)                   | 494 | 11.8 |
 | [`Tools`](#tools)                   | 54 | 10.6 |
-| [`Tutorials`](#tutorials)           | 379 | 37.3 |
-| total                               | 7243 | 9.17 |
+| [`Tutorials`](#tutorials)           | 381 | 37.3 |
+| total                               | 7252 | 9.09 |
 
 ## Issues
 
@@ -55,16 +55,6 @@ ALICE3/Core/DelphesO2LutWriter.cxx:40: Wrong include style for external header f
 ```text
 ALICE3/Core/DelphesO2LutWriter.h:26: Wrong include style for external header ReconstructionDataFormats/PID.h [wrong-style-external]
 ALICE3/Core/DelphesO2LutWriter.h:28: Wrong include style for external header TGraph.h [wrong-style-external]
-```
-
-#### `ALICE3/Core/FastTracker.cxx`
-
-```text
-ALICE3/Core/FastTracker.cxx:14: Wrong include style for external header ReconstructionDataFormats/TrackParametrization.h [wrong-style-external]
-ALICE3/Core/FastTracker.cxx:16: Wrong include style for external header TMath.h [wrong-style-external]
-ALICE3/Core/FastTracker.cxx:17: Wrong include style for external header TMatrixD.h [wrong-style-external]
-ALICE3/Core/FastTracker.cxx:18: Wrong include style for external header TMatrixDSymEigen.h [wrong-style-external]
-ALICE3/Core/FastTracker.cxx:19: Wrong include style for external header TRandom.h [wrong-style-external]
 ```
 
 #### `ALICE3/Core/TOFResoALICE3.h`
@@ -161,24 +151,6 @@ ALICE3/DataModel/collisionAlice3.h:23: Wrong include style for external header F
 
 ```text
 ALICE3/DataModel/tracksAlice3.h:23: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-```
-
-#### `ALICE3/TableProducer/OTF/onTheFlyRichPid.cxx`
-
-```text
-ALICE3/TableProducer/OTF/onTheFlyRichPid.cxx:33: Incomplete path TableHelper.h to Common/Core/TableHelper.h [incomplete-path]
-```
-
-#### `ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx`
-
-```text
-ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:27: Incomplete path TableHelper.h to Common/Core/TableHelper.h [incomplete-path]
-```
-
-#### `ALICE3/TableProducer/OTF/onTheFlyTrackerPid.cxx`
-
-```text
-ALICE3/TableProducer/OTF/onTheFlyTrackerPid.cxx:23: Incomplete path TableHelper.h to Common/Core/TableHelper.h [incomplete-path]
 ```
 
 #### `ALICE3/TableProducer/alice3-centrality.cxx`
@@ -350,18 +322,6 @@ ALICE3/Tasks/alice3PidEvaluation.cxx:37: Wrong include style for external header
 ALICE3/Tasks/alice3PidEvaluation.cxx:38: Wrong include style for external header TH2F.h [wrong-style-external]
 ALICE3/Tasks/alice3PidEvaluation.cxx:39: Wrong include style for external header TProfile.h [wrong-style-external]
 ALICE3/Tasks/alice3PidEvaluation.cxx:40: Wrong include style for external header TVector3.h [wrong-style-external]
-```
-
-#### `ALICE3/Tasks/alice3SeparationPower.cxx`
-
-```text
-ALICE3/Tasks/alice3SeparationPower.cxx:25: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-ALICE3/Tasks/alice3SeparationPower.cxx:26: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-ALICE3/Tasks/alice3SeparationPower.cxx:27: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-ALICE3/Tasks/alice3SeparationPower.cxx:28: Wrong include style for external header Framework/RunningWorkflowInfo.h [wrong-style-external]
-ALICE3/Tasks/alice3SeparationPower.cxx:29: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
-ALICE3/Tasks/alice3SeparationPower.cxx:30: Wrong include style for external header TProfile2D.h [wrong-style-external]
-ALICE3/Tasks/alice3SeparationPower.cxx:31: Wrong include style for external header THashList.h [wrong-style-external]
 ```
 
 #### `ALICE3/Tasks/alice3TrackingPerformance.cxx`
@@ -794,7 +754,7 @@ DPG/Tasks/AOTTrack/qaEventTrackLite.cxx:24: Wrong include style for external hea
 DPG/Tasks/AOTTrack/qaEventTrackLite.cxx:25: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 DPG/Tasks/AOTTrack/qaEventTrackLite.cxx:26: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
 DPG/Tasks/AOTTrack/qaEventTrackLite.cxx:27: Wrong include style for external header ReconstructionDataFormats/DCA.h [wrong-style-external]
-DPG/Tasks/AOTTrack/qaEventTrackLite.cxx:33: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+DPG/Tasks/AOTTrack/qaEventTrackLite.cxx:33: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 DPG/Tasks/AOTTrack/qaEventTrackLite.cxx:34: Wrong include style for external header ReconstructionDataFormats/PID.h [wrong-style-external]
 DPG/Tasks/AOTTrack/qaEventTrackLite.cxx:36: Wrong include style for external header TF1.h [wrong-style-external]
 ```
@@ -1092,7 +1052,7 @@ EventFiltering/PWGLF/filterdoublephi.cxx:17: Incomplete path ../filterTables.h t
 EventFiltering/PWGLF/filterdoublephi.cxx:29: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
 EventFiltering/PWGLF/filterdoublephi.cxx:30: Wrong include style for external header CCDB/CcdbApi.h [wrong-style-external]
 EventFiltering/PWGLF/filterdoublephi.cxx:31: Wrong include style for external header CommonConstants/MathConstants.h [wrong-style-external]
-EventFiltering/PWGLF/filterdoublephi.cxx:32: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+EventFiltering/PWGLF/filterdoublephi.cxx:32: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 EventFiltering/PWGLF/filterdoublephi.cxx:33: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
 EventFiltering/PWGLF/filterdoublephi.cxx:34: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
 EventFiltering/PWGLF/filterdoublephi.cxx:35: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
@@ -1111,7 +1071,7 @@ EventFiltering/PWGLF/filterf1proton.cxx:34: Wrong include style for external hea
 EventFiltering/PWGLF/filterf1proton.cxx:35: Wrong include style for external header CommonConstants/PhysicsConstants.h [wrong-style-external]
 EventFiltering/PWGLF/filterf1proton.cxx:36: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
 EventFiltering/PWGLF/filterf1proton.cxx:37: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-EventFiltering/PWGLF/filterf1proton.cxx:38: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+EventFiltering/PWGLF/filterf1proton.cxx:38: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 EventFiltering/PWGLF/filterf1proton.cxx:39: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
 EventFiltering/PWGLF/filterf1proton.cxx:40: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
 EventFiltering/PWGLF/filterf1proton.cxx:41: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
@@ -1131,7 +1091,7 @@ EventFiltering/PWGLF/nucleiFilter.cxx:28: Wrong include style for external heade
 EventFiltering/PWGLF/nucleiFilter.cxx:29: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
 EventFiltering/PWGLF/nucleiFilter.cxx:30: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
 EventFiltering/PWGLF/nucleiFilter.cxx:31: Wrong include style for external header DataFormatsTOF/ParameterContainers.h [wrong-style-external]
-EventFiltering/PWGLF/nucleiFilter.cxx:32: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+EventFiltering/PWGLF/nucleiFilter.cxx:32: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 EventFiltering/PWGLF/nucleiFilter.cxx:33: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
 EventFiltering/PWGLF/nucleiFilter.cxx:34: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
 EventFiltering/PWGLF/nucleiFilter.cxx:35: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
@@ -1613,10 +1573,9 @@ PWGCF/Femto/Core/histManager.h:19: Wrong include style for external header Frame
 
 ```text
 PWGCF/Femto/Core/kinkBuilder.h:29: Wrong include style for external header CommonConstants/MathConstants.h [wrong-style-external]
-PWGCF/Femto/Core/kinkBuilder.h:30: Wrong include style for external header CommonConstants/PhysicsConstants.h [wrong-style-external]
-PWGCF/Femto/Core/kinkBuilder.h:31: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
-PWGCF/Femto/Core/kinkBuilder.h:32: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
-PWGCF/Femto/Core/kinkBuilder.h:34: Wrong include style for external header fairlogger/Logger.h [wrong-style-external]
+PWGCF/Femto/Core/kinkBuilder.h:30: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
+PWGCF/Femto/Core/kinkBuilder.h:31: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
+PWGCF/Femto/Core/kinkBuilder.h:33: Wrong include style for external header fairlogger/Logger.h [wrong-style-external]
 ```
 
 #### `PWGCF/Femto/Core/kinkHistManager.h`
@@ -1631,10 +1590,9 @@ PWGCF/Femto/Core/kinkHistManager.h:27: Wrong include style for external header F
 #### `PWGCF/Femto/Core/mcBuilder.h`
 
 ```text
-PWGCF/Femto/Core/mcBuilder.h:24: Wrong include style for external header CommonConstants/MathConstants.h [wrong-style-external]
-PWGCF/Femto/Core/mcBuilder.h:25: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
-PWGCF/Femto/Core/mcBuilder.h:26: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
-PWGCF/Femto/Core/mcBuilder.h:28: Wrong include style for external header fairlogger/Logger.h [wrong-style-external]
+PWGCF/Femto/Core/mcBuilder.h:24: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
+PWGCF/Femto/Core/mcBuilder.h:25: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
+PWGCF/Femto/Core/mcBuilder.h:27: Wrong include style for external header fairlogger/Logger.h [wrong-style-external]
 ```
 
 #### `PWGCF/Femto/Core/pairBuilder.h`
@@ -1643,6 +1601,12 @@ PWGCF/Femto/Core/mcBuilder.h:28: Wrong include style for external header fairlog
 PWGCF/Femto/Core/pairBuilder.h:32: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
 PWGCF/Femto/Core/pairBuilder.h:33: Wrong include style for external header Framework/HistogramSpec.h [wrong-style-external]
 PWGCF/Femto/Core/pairBuilder.h:35: Wrong include style for external header fairlogger/Logger.h [wrong-style-external]
+```
+
+#### `PWGCF/Femto/Core/pairCleaner.h`
+
+```text
+PWGCF/Femto/Core/pairCleaner.h:21: Wrong include style for external header fairlogger/Logger.h [wrong-style-external]
 ```
 
 #### `PWGCF/Femto/Core/pairHistManager.h`
@@ -1747,7 +1711,7 @@ PWGCF/Femto/FemtoNuclei/DataModel/HadronNucleiTables.h:19: Wrong include style f
 PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:40: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
 PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:41: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
 PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:42: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:43: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:43: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:44: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
 PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:45: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
 PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:46: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
@@ -2306,15 +2270,15 @@ PWGCF/FemtoDream/Tasks/femtoDreamDebugTrack.cxx:23: Wrong include style for exte
 #### `PWGCF/FemtoDream/Tasks/femtoDreamDebugV0.cxx`
 
 ```text
-PWGCF/FemtoDream/Tasks/femtoDreamDebugV0.cxx:20: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGCF/FemtoDream/Tasks/femtoDreamDebugV0.cxx:21: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
-PWGCF/FemtoDream/Tasks/femtoDreamDebugV0.cxx:22: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGCF/FemtoDream/Tasks/femtoDreamDebugV0.cxx:23: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
-PWGCF/FemtoDream/Tasks/femtoDreamDebugV0.cxx:24: Wrong include style for external header Framework/RunningWorkflowInfo.h [wrong-style-external]
-PWGCF/FemtoDream/Tasks/femtoDreamDebugV0.cxx:25: Wrong include style for external header Framework/StepTHn.h [wrong-style-external]
-PWGCF/FemtoDream/Tasks/femtoDreamDebugV0.cxx:26: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-PWGCF/FemtoDream/Tasks/femtoDreamDebugV0.cxx:28: Wrong include style for external header TVector3.h [wrong-style-external]
-PWGCF/FemtoDream/Tasks/femtoDreamDebugV0.cxx:30: Wrong include style for external header fairlogger/Logger.h [wrong-style-external]
+PWGCF/FemtoDream/Tasks/femtoDreamDebugV0.cxx:22: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
+PWGCF/FemtoDream/Tasks/femtoDreamDebugV0.cxx:23: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
+PWGCF/FemtoDream/Tasks/femtoDreamDebugV0.cxx:24: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGCF/FemtoDream/Tasks/femtoDreamDebugV0.cxx:25: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGCF/FemtoDream/Tasks/femtoDreamDebugV0.cxx:26: Wrong include style for external header Framework/RunningWorkflowInfo.h [wrong-style-external]
+PWGCF/FemtoDream/Tasks/femtoDreamDebugV0.cxx:27: Wrong include style for external header Framework/StepTHn.h [wrong-style-external]
+PWGCF/FemtoDream/Tasks/femtoDreamDebugV0.cxx:28: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGCF/FemtoDream/Tasks/femtoDreamDebugV0.cxx:30: Wrong include style for external header TVector3.h [wrong-style-external]
+PWGCF/FemtoDream/Tasks/femtoDreamDebugV0.cxx:32: Wrong include style for external header fairlogger/Logger.h [wrong-style-external]
 ```
 
 #### `PWGCF/FemtoDream/Tasks/femtoDreamHashTask.cxx`
@@ -3247,7 +3211,7 @@ PWGCF/Flow/Tasks/flowEfficiencyCasc.cxx:31: Wrong include style for external hea
 
 ```text
 PWGCF/Flow/Tasks/flowEsePHe3.cxx:43: Wrong include style for external header CommonConstants/PhysicsConstants.h [wrong-style-external]
-PWGCF/Flow/Tasks/flowEsePHe3.cxx:44: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGCF/Flow/Tasks/flowEsePHe3.cxx:44: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGCF/Flow/Tasks/flowEsePHe3.cxx:45: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
 PWGCF/Flow/Tasks/flowEsePHe3.cxx:46: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
 PWGCF/Flow/Tasks/flowEsePHe3.cxx:47: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
@@ -4366,7 +4330,7 @@ PWGDQ/Core/MCSignalLibrary.cxx:21: Wrong include style for external header Frame
 #### `PWGDQ/Core/MCSignalLibrary.h`
 
 ```text
-PWGDQ/Core/MCSignalLibrary.h:19: Wrong include style for external header rapidjson/document.h [wrong-style-external]
+PWGDQ/Core/MCSignalLibrary.h:21: Wrong include style for external header rapidjson/document.h [wrong-style-external]
 ```
 
 #### `PWGDQ/DataModel/MchTrkEffTables.h`
@@ -4541,10 +4505,10 @@ PWGDQ/TableProducer/tableMaker.cxx:69: Wrong include style for external header T
 #### `PWGDQ/TableProducer/tableMakerJpsiHf.cxx`
 
 ```text
-PWGDQ/TableProducer/tableMakerJpsiHf.cxx:19: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGDQ/TableProducer/tableMakerJpsiHf.cxx:20: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-PWGDQ/TableProducer/tableMakerJpsiHf.cxx:21: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
-PWGDQ/TableProducer/tableMakerJpsiHf.cxx:22: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGDQ/TableProducer/tableMakerJpsiHf.cxx:28: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGDQ/TableProducer/tableMakerJpsiHf.cxx:29: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGDQ/TableProducer/tableMakerJpsiHf.cxx:30: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGDQ/TableProducer/tableMakerJpsiHf.cxx:31: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
 #### `PWGDQ/TableProducer/tableMakerMC.cxx`
@@ -4920,35 +4884,35 @@ PWGDQ/Tasks/tableReader_withAssoc.cxx:44: Wrong include style for external heade
 #### `PWGDQ/Tasks/taskFwdTrackPid.cxx`
 
 ```text
-PWGDQ/Tasks/taskFwdTrackPid.cxx:24: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
-PWGDQ/Tasks/taskFwdTrackPid.cxx:25: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGDQ/Tasks/taskFwdTrackPid.cxx:26: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-PWGDQ/Tasks/taskFwdTrackPid.cxx:27: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGDQ/Tasks/taskFwdTrackPid.cxx:28: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-PWGDQ/Tasks/taskFwdTrackPid.cxx:29: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
-PWGDQ/Tasks/taskFwdTrackPid.cxx:41: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
-PWGDQ/Tasks/taskFwdTrackPid.cxx:42: Wrong include style for external header Field/MagneticField.h [wrong-style-external]
-PWGDQ/Tasks/taskFwdTrackPid.cxx:43: Wrong include style for external header TGeoGlobalMagField.h [wrong-style-external]
-PWGDQ/Tasks/taskFwdTrackPid.cxx:44: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
-PWGDQ/Tasks/taskFwdTrackPid.cxx:45: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
-PWGDQ/Tasks/taskFwdTrackPid.cxx:46: Wrong include style for external header ITSMFTBase/DPLAlpideParam.h [wrong-style-external]
+PWGDQ/Tasks/taskFwdTrackPid.cxx:30: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
+PWGDQ/Tasks/taskFwdTrackPid.cxx:31: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
+PWGDQ/Tasks/taskFwdTrackPid.cxx:32: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
+PWGDQ/Tasks/taskFwdTrackPid.cxx:33: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
+PWGDQ/Tasks/taskFwdTrackPid.cxx:34: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
+PWGDQ/Tasks/taskFwdTrackPid.cxx:35: Wrong include style for external header Field/MagneticField.h [wrong-style-external]
+PWGDQ/Tasks/taskFwdTrackPid.cxx:36: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
+PWGDQ/Tasks/taskFwdTrackPid.cxx:37: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGDQ/Tasks/taskFwdTrackPid.cxx:38: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGDQ/Tasks/taskFwdTrackPid.cxx:39: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGDQ/Tasks/taskFwdTrackPid.cxx:40: Wrong include style for external header ITSMFTBase/DPLAlpideParam.h [wrong-style-external]
+PWGDQ/Tasks/taskFwdTrackPid.cxx:42: Wrong include style for external header TGeoGlobalMagField.h [wrong-style-external]
 ```
 
 #### `PWGDQ/Tasks/taskJpsiHf.cxx`
 
 ```text
-PWGDQ/Tasks/taskJpsiHf.cxx:19: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGDQ/Tasks/taskJpsiHf.cxx:20: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-PWGDQ/Tasks/taskJpsiHf.cxx:21: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
-PWGDQ/Tasks/taskJpsiHf.cxx:22: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGDQ/Tasks/taskJpsiHf.cxx:25: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGDQ/Tasks/taskJpsiHf.cxx:26: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGDQ/Tasks/taskJpsiHf.cxx:27: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGDQ/Tasks/taskJpsiHf.cxx:28: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
 #### `PWGDQ/Tasks/taskMuonMchTrkEfficiency.cxx`
 
 ```text
-PWGDQ/Tasks/taskMuonMchTrkEfficiency.cxx:22: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGDQ/Tasks/taskMuonMchTrkEfficiency.cxx:23: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
-PWGDQ/Tasks/taskMuonMchTrkEfficiency.cxx:24: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGDQ/Tasks/taskMuonMchTrkEfficiency.cxx:24: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGDQ/Tasks/taskMuonMchTrkEfficiency.cxx:25: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGDQ/Tasks/taskMuonMchTrkEfficiency.cxx:26: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
 #### `PWGDQ/Tasks/v0selector.cxx`
@@ -7310,7 +7274,7 @@ PWGLF/TableProducer/Common/lfTPCPID.cxx:34: Wrong include style for external hea
 PWGLF/TableProducer/Common/lfTPCPID.cxx:35: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
 PWGLF/TableProducer/Common/lfTPCPID.cxx:36: Wrong include style for external header Framework/RunningWorkflowInfo.h [wrong-style-external]
 PWGLF/TableProducer/Common/lfTPCPID.cxx:37: Wrong include style for external header Framework/StaticFor.h [wrong-style-external]
-PWGLF/TableProducer/Common/lfTPCPID.cxx:38: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/TableProducer/Common/lfTPCPID.cxx:38: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/TableProducer/Common/lfTPCPID.cxx:39: Incomplete path TableHelper.h to Common/Core/TableHelper.h [incomplete-path]
 ```
 
@@ -7384,7 +7348,7 @@ PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:31: Wrong include style for external he
 PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:32: Wrong include style for external header DCAFitter/DCAFitterN.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:33: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:34: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:35: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:35: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:36: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:37: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:38: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
@@ -7401,7 +7365,7 @@ PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:44: Wrong include style for external he
 PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:38: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:39: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:40: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:41: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:41: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:42: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:43: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:44: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
@@ -7439,7 +7403,7 @@ PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:32: Wrong include style for externa
 PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:33: Wrong include style for external header DCAFitter/DCAFitterN.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:34: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:35: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:36: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:36: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:37: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:38: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:39: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
@@ -7464,7 +7428,7 @@ PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:26: Wrong include style for exte
 PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:27: Wrong include style for external header DCAFitter/DCAFitterN.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:28: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:29: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:30: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:30: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:31: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:32: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:33: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
@@ -7481,7 +7445,7 @@ PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:29: Wrong include style for externa
 PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:30: Wrong include style for external header DCAFitter/DCAFitterN.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:31: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:32: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:33: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:33: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:34: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:35: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:36: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
@@ -7514,7 +7478,7 @@ PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:28: Wrong include style for external 
 PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:29: Wrong include style for external header DCAFitter/DCAFitterN.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:30: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:31: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:32: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:32: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:33: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:34: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:35: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
@@ -7537,7 +7501,7 @@ PWGLF/TableProducer/Nuspex/nucleiAntineutronCex.cxx:20: Wrong include style for 
 PWGLF/TableProducer/Nuspex/nucleiFlowTree.cxx:43: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/nucleiFlowTree.cxx:44: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/nucleiFlowTree.cxx:45: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGLF/TableProducer/Nuspex/nucleiFlowTree.cxx:46: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/TableProducer/Nuspex/nucleiFlowTree.cxx:46: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/nucleiFlowTree.cxx:47: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/nucleiFlowTree.cxx:48: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/nucleiFlowTree.cxx:49: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
@@ -7556,7 +7520,7 @@ PWGLF/TableProducer/Nuspex/nucleiFlowTree.cxx:57: Wrong include style for extern
 PWGLF/TableProducer/Nuspex/nucleiSpectra.cxx:41: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/nucleiSpectra.cxx:42: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/nucleiSpectra.cxx:43: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGLF/TableProducer/Nuspex/nucleiSpectra.cxx:44: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/TableProducer/Nuspex/nucleiSpectra.cxx:44: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/nucleiSpectra.cxx:45: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/nucleiSpectra.cxx:46: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
 PWGLF/TableProducer/Nuspex/nucleiSpectra.cxx:47: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
@@ -7651,7 +7615,7 @@ PWGLF/TableProducer/Nuspex/trHeAnalysis.cxx:39: Wrong include style for external
 PWGLF/TableProducer/QC/flowQC.cxx:31: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
 PWGLF/TableProducer/QC/flowQC.cxx:32: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
 PWGLF/TableProducer/QC/flowQC.cxx:33: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGLF/TableProducer/QC/flowQC.cxx:34: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/TableProducer/QC/flowQC.cxx:34: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/TableProducer/QC/flowQC.cxx:35: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
 PWGLF/TableProducer/QC/flowQC.cxx:36: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
 PWGLF/TableProducer/QC/flowQC.cxx:37: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
@@ -7669,7 +7633,7 @@ PWGLF/TableProducer/QC/flowQC.cxx:44: Wrong include style for external header TR
 PWGLF/TableProducer/QC/nucleiQC.cxx:39: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
 PWGLF/TableProducer/QC/nucleiQC.cxx:40: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
 PWGLF/TableProducer/QC/nucleiQC.cxx:41: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGLF/TableProducer/QC/nucleiQC.cxx:42: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/TableProducer/QC/nucleiQC.cxx:42: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/TableProducer/QC/nucleiQC.cxx:43: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
 PWGLF/TableProducer/QC/nucleiQC.cxx:44: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
 PWGLF/TableProducer/QC/nucleiQC.cxx:45: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
@@ -7729,7 +7693,7 @@ PWGLF/TableProducer/Resonances/cksspinalignment.cxx:47: Wrong include style for 
 PWGLF/TableProducer/Resonances/doublephitable.cxx:29: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
 PWGLF/TableProducer/Resonances/doublephitable.cxx:30: Wrong include style for external header CCDB/CcdbApi.h [wrong-style-external]
 PWGLF/TableProducer/Resonances/doublephitable.cxx:31: Wrong include style for external header CommonConstants/MathConstants.h [wrong-style-external]
-PWGLF/TableProducer/Resonances/doublephitable.cxx:32: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/TableProducer/Resonances/doublephitable.cxx:32: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/TableProducer/Resonances/doublephitable.cxx:33: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
 PWGLF/TableProducer/Resonances/doublephitable.cxx:34: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
 PWGLF/TableProducer/Resonances/doublephitable.cxx:35: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
@@ -7754,7 +7718,7 @@ PWGLF/TableProducer/Resonances/f1protonInitializer.cxx:33: Wrong include style f
 PWGLF/TableProducer/Resonances/f1protonreducedtable.cxx:30: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
 PWGLF/TableProducer/Resonances/f1protonreducedtable.cxx:31: Wrong include style for external header CCDB/CcdbApi.h [wrong-style-external]
 PWGLF/TableProducer/Resonances/f1protonreducedtable.cxx:32: Wrong include style for external header CommonConstants/MathConstants.h [wrong-style-external]
-PWGLF/TableProducer/Resonances/f1protonreducedtable.cxx:33: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/TableProducer/Resonances/f1protonreducedtable.cxx:33: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/TableProducer/Resonances/f1protonreducedtable.cxx:34: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
 PWGLF/TableProducer/Resonances/f1protonreducedtable.cxx:35: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
 PWGLF/TableProducer/Resonances/f1protonreducedtable.cxx:36: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
@@ -7769,7 +7733,7 @@ PWGLF/TableProducer/Resonances/filterf1proton.cxx:27: Wrong include style for ex
 PWGLF/TableProducer/Resonances/filterf1proton.cxx:28: Wrong include style for external header CCDB/CcdbApi.h [wrong-style-external]
 PWGLF/TableProducer/Resonances/filterf1proton.cxx:29: Wrong include style for external header CommonConstants/MathConstants.h [wrong-style-external]
 PWGLF/TableProducer/Resonances/filterf1proton.cxx:30: Wrong include style for external header CommonConstants/PhysicsConstants.h [wrong-style-external]
-PWGLF/TableProducer/Resonances/filterf1proton.cxx:31: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/TableProducer/Resonances/filterf1proton.cxx:31: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/TableProducer/Resonances/filterf1proton.cxx:32: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
 PWGLF/TableProducer/Resonances/filterf1proton.cxx:33: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
 PWGLF/TableProducer/Resonances/filterf1proton.cxx:34: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
@@ -8488,6 +8452,21 @@ PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:39: Wrong include sty
 PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:40: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
 ```
 
+#### `PWGLF/Tasks/GlobalEventProperties/ptmultCorr.cxx`
+
+```text
+PWGLF/Tasks/GlobalEventProperties/ptmultCorr.cxx:30: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
+PWGLF/Tasks/GlobalEventProperties/ptmultCorr.cxx:31: Wrong include style for external header CommonConstants/MathConstants.h [wrong-style-external]
+PWGLF/Tasks/GlobalEventProperties/ptmultCorr.cxx:32: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
+PWGLF/Tasks/GlobalEventProperties/ptmultCorr.cxx:33: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGLF/Tasks/GlobalEventProperties/ptmultCorr.cxx:34: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGLF/Tasks/GlobalEventProperties/ptmultCorr.cxx:35: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
+PWGLF/Tasks/GlobalEventProperties/ptmultCorr.cxx:36: Wrong include style for external header Framework/O2DatabasePDGPlugin.h [wrong-style-external]
+PWGLF/Tasks/GlobalEventProperties/ptmultCorr.cxx:37: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGLF/Tasks/GlobalEventProperties/ptmultCorr.cxx:38: Wrong include style for external header ReconstructionDataFormats/GlobalTrackID.h [wrong-style-external]
+PWGLF/Tasks/GlobalEventProperties/ptmultCorr.cxx:39: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
+```
+
 #### `PWGLF/Tasks/GlobalEventProperties/studyPnch.cxx`
 
 ```text
@@ -8522,7 +8501,7 @@ PWGLF/Tasks/GlobalEventProperties/uccZdc.cxx:38: Wrong include style for externa
 #### `PWGLF/Tasks/Nuspex/AntiNucleiTask.cxx`
 
 ```text
-PWGLF/Tasks/Nuspex/AntiNucleiTask.cxx:24: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/AntiNucleiTask.cxx:24: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/Tasks/Nuspex/AntiNucleiTask.cxx:25: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
 PWGLF/Tasks/Nuspex/AntiNucleiTask.cxx:26: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
 PWGLF/Tasks/Nuspex/AntiNucleiTask.cxx:27: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
@@ -8640,7 +8619,7 @@ PWGLF/Tasks/Nuspex/angularCorrelationsInJets.cxx:41: Wrong include style for ext
 ```text
 PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:35: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
 PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:36: Wrong include style for external header CCDB/CcdbApi.h [wrong-style-external]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:37: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:37: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:38: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
 PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:39: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
 PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:40: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
@@ -8781,6 +8760,17 @@ PWGLF/Tasks/Nuspex/mcspectraefficiency.cxx:20: Wrong include style for external 
 PWGLF/Tasks/Nuspex/mcspectraefficiency.cxx:35: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
+#### `PWGLF/Tasks/Nuspex/neutronSkin.cxx`
+
+```text
+PWGLF/Tasks/Nuspex/neutronSkin.cxx:30: Wrong include style for external header CommonConstants/MathConstants.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/neutronSkin.cxx:31: Wrong include style for external header CommonConstants/PhysicsConstants.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/neutronSkin.cxx:32: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/neutronSkin.cxx:33: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/neutronSkin.cxx:34: Wrong include style for external header Framework/O2DatabasePDGPlugin.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/neutronSkin.cxx:35: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+```
+
 #### `PWGLF/Tasks/Nuspex/nucleiEbye.cxx`
 
 ```text
@@ -8833,7 +8823,7 @@ PWGLF/Tasks/Nuspex/nuclei_in_toward_transv_regions.cxx:33: Wrong include style f
 PWGLF/Tasks/Nuspex/nucleitpcpbpb.cxx:29: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
 PWGLF/Tasks/Nuspex/nucleitpcpbpb.cxx:30: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
 PWGLF/Tasks/Nuspex/nucleitpcpbpb.cxx:31: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGLF/Tasks/Nuspex/nucleitpcpbpb.cxx:32: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/Tasks/Nuspex/nucleitpcpbpb.cxx:32: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/Tasks/Nuspex/nucleitpcpbpb.cxx:33: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
 PWGLF/Tasks/Nuspex/nucleitpcpbpb.cxx:34: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
 PWGLF/Tasks/Nuspex/nucleitpcpbpb.cxx:35: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
@@ -9019,7 +9009,7 @@ PWGLF/Tasks/QC/kfStrangenessStudy.cxx:37: Wrong include style for external heade
 #### `PWGLF/Tasks/QC/lfITSTPCMatchingQA.cxx`
 
 ```text
-PWGLF/Tasks/QC/lfITSTPCMatchingQA.cxx:21: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/Tasks/QC/lfITSTPCMatchingQA.cxx:21: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/Tasks/QC/lfITSTPCMatchingQA.cxx:22: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
 PWGLF/Tasks/QC/lfITSTPCMatchingQA.cxx:23: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
 PWGLF/Tasks/QC/lfITSTPCMatchingQA.cxx:24: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
@@ -9076,7 +9066,7 @@ PWGLF/Tasks/QC/mcParticlePrediction.cxx:32: Wrong include style for external hea
 #### `PWGLF/Tasks/QC/mcSignalLoss.cxx`
 
 ```text
-PWGLF/Tasks/QC/mcSignalLoss.cxx:37: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/Tasks/QC/mcSignalLoss.cxx:37: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/Tasks/QC/mcSignalLoss.cxx:38: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
 PWGLF/Tasks/QC/mcSignalLoss.cxx:39: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
 PWGLF/Tasks/QC/mcSignalLoss.cxx:40: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
@@ -9159,7 +9149,7 @@ PWGLF/Tasks/QC/strangenessTrackingQC.cxx:19: Wrong include style for external he
 PWGLF/Tasks/QC/strangenessTrackingQC.cxx:20: Wrong include style for external header DCAFitter/DCAFitterN.h [wrong-style-external]
 PWGLF/Tasks/QC/strangenessTrackingQC.cxx:21: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
 PWGLF/Tasks/QC/strangenessTrackingQC.cxx:22: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGLF/Tasks/QC/strangenessTrackingQC.cxx:23: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/Tasks/QC/strangenessTrackingQC.cxx:23: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/Tasks/QC/strangenessTrackingQC.cxx:24: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
 PWGLF/Tasks/QC/strangenessTrackingQC.cxx:25: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
 PWGLF/Tasks/QC/strangenessTrackingQC.cxx:26: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
@@ -9300,30 +9290,30 @@ PWGLF/Tasks/Resonances/chargedkstaranalysis.cxx:53: Wrong include style for exte
 #### `PWGLF/Tasks/Resonances/chk892Flow.cxx`
 
 ```text
-PWGLF/Tasks/Resonances/chk892Flow.cxx:31: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:32: Wrong include style for external header CCDB/CcdbApi.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:33: Wrong include style for external header CommonConstants/MathConstants.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:34: Wrong include style for external header CommonConstants/PhysicsConstants.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:35: Wrong include style for external header DCAFitter/DCAFitterN.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:36: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:37: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:38: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:39: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:40: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:41: Wrong include style for external header Framework/EndOfStreamContext.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:42: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:43: Wrong include style for external header Framework/O2DatabasePDGPlugin.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:44: Wrong include style for external header Framework/StaticFor.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:45: Wrong include style for external header Framework/StepTHn.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:46: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:47: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:49: Wrong include style for external header Math/GenVector/Boost.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:50: Wrong include style for external header Math/RotationZ.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:51: Wrong include style for external header Math/Vector3D.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:52: Wrong include style for external header Math/Vector4D.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:53: Wrong include style for external header TF1.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:54: Wrong include style for external header TRandom3.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892Flow.cxx:55: Wrong include style for external header TVector2.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:30: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:31: Wrong include style for external header CCDB/CcdbApi.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:32: Wrong include style for external header CommonConstants/MathConstants.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:33: Wrong include style for external header CommonConstants/PhysicsConstants.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:34: Wrong include style for external header DCAFitter/DCAFitterN.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:35: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:36: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:37: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:38: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:39: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:40: Wrong include style for external header Framework/EndOfStreamContext.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:41: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:42: Wrong include style for external header Framework/O2DatabasePDGPlugin.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:43: Wrong include style for external header Framework/StaticFor.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:44: Wrong include style for external header Framework/StepTHn.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:45: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:46: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:48: Wrong include style for external header Math/GenVector/Boost.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:49: Wrong include style for external header Math/RotationZ.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:50: Wrong include style for external header Math/Vector3D.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:51: Wrong include style for external header Math/Vector4D.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:52: Wrong include style for external header TF1.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:53: Wrong include style for external header TRandom3.h [wrong-style-external]
+PWGLF/Tasks/Resonances/chk892Flow.cxx:54: Wrong include style for external header TVector2.h [wrong-style-external]
 ```
 
 #### `PWGLF/Tasks/Resonances/chk892flow_pp.cxx`
@@ -9399,7 +9389,7 @@ PWGLF/Tasks/Resonances/cksspinalignder.cxx:52: Wrong include style for external 
 
 ```text
 PWGLF/Tasks/Resonances/deltaanalysis.cxx:27: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
-PWGLF/Tasks/Resonances/deltaanalysis.cxx:28: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/Tasks/Resonances/deltaanalysis.cxx:28: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/Tasks/Resonances/deltaanalysis.cxx:29: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
 PWGLF/Tasks/Resonances/deltaanalysis.cxx:30: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
 PWGLF/Tasks/Resonances/deltaanalysis.cxx:31: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
@@ -10485,7 +10475,7 @@ PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:23: Wrong include style for externa
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:24: Wrong include style for external header DCAFitter/DCAFitterN.h [wrong-style-external]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:25: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:26: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:27: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:27: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:28: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:29: Wrong include style for external header DetectorsVertexing/PVertexer.h [wrong-style-external]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:30: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
@@ -10640,8 +10630,25 @@ PWGLF/Tasks/Strangeness/zdccalderived.cxx:28: Wrong include style for external h
 #### `PWGLF/Utils/collisionCuts.h`
 
 ```text
-PWGLF/Utils/collisionCuts.h:26: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
-PWGLF/Utils/collisionCuts.h:27: Wrong include style for external header Framework/Logger.h [wrong-style-external]
+PWGLF/Utils/collisionCuts.h:28: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGLF/Utils/collisionCuts.h:29: Wrong include style for external header Framework/Logger.h [wrong-style-external]
+PWGLF/Utils/collisionCuts.h:506: Wrong include style for external header PWGLF/Utils/EventSelectionFlagsMapping.def [wrong-style-external]
+```
+
+#### `PWGLF/Utils/collisionCutsGroup.cxx`
+
+```text
+PWGLF/Utils/collisionCutsGroup.cxx:25: Wrong include style for external header Framework/Logger.h [wrong-style-external]
+PWGLF/Utils/collisionCutsGroup.cxx:36: Wrong include style for external header EventSelectionFlagsMapping.def [wrong-style-external]
+PWGLF/Utils/collisionCutsGroup.cxx:50: Wrong include style for external header EventSelectionFlagsMapping.def [wrong-style-external]
+PWGLF/Utils/collisionCutsGroup.cxx:78: Wrong include style for external header EventSelectionFlagsMapping.def [wrong-style-external]
+```
+
+#### `PWGLF/Utils/collisionCutsGroup.h`
+
+```text
+PWGLF/Utils/collisionCutsGroup.h:80: Wrong include style for external header EventSelectionFlagsMapping.def [wrong-style-external]
+PWGLF/Utils/collisionCutsGroup.h:101: Wrong include style for external header EventSelectionFlagsMapping.def [wrong-style-external]
 ```
 
 #### `PWGLF/Utils/decay3bodyBuilderHelper.h`
@@ -10669,7 +10676,7 @@ PWGLF/Utils/mcParticle.h:26: Wrong include style for external header Reconstruct
 #### `PWGLF/Utils/nucleiUtils.h`
 
 ```text
-PWGLF/Utils/nucleiUtils.h:21: Wrong include style for external header DataFormatsTPC/BetheBlochAleph.h [wrong-style-external]
+PWGLF/Utils/nucleiUtils.h:21: Wrong include style for external header MathUtils/BetheBlochAleph.h [wrong-style-external]
 PWGLF/Utils/nucleiUtils.h:22: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
 PWGLF/Utils/nucleiUtils.h:23: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
 PWGLF/Utils/nucleiUtils.h:24: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
@@ -12555,6 +12562,13 @@ Tutorials/PWGLF/Strangeness/Original/strangeness_step3.cxx:21: Wrong include sty
 ```text
 Tutorials/PWGLF/Strangeness/Original/strangeness_step4.cxx:20: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
 Tutorials/PWGLF/Strangeness/Original/strangeness_step4.cxx:21: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+```
+
+#### `Tutorials/PWGLF/Utils/collisionCutsTutorial.cxx`
+
+```text
+Tutorials/PWGLF/Utils/collisionCutsTutorial.cxx:23: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+Tutorials/PWGLF/Utils/collisionCutsTutorial.cxx:24: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
 #### `Tutorials/PWGMM/myExampleTask.cxx`
