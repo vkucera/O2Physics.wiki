@@ -11,11 +11,11 @@ To access the full raw file, add `.md` in the URL.
 | `build/c++17`                   | 1 |
 | `build/header_guard`            | 87 |
 | `build/include`                 | 9 |
-| `build/include_what_you_use`    | 288 |
+| `build/include_what_you_use`    | 290 |
 | `build/storage_class`           | 1 |
 | `readability/alt_tokens`        | 90 |
 | `readability/braces`            | 34 |
-| `readability/casting`           | 223 |
+| `readability/casting`           | 225 |
 | `readability/inheritance`       | 41 |
 | `readability/multiline_comment` | 4 |
 | `runtime/arrays`                | 12 |
@@ -26,7 +26,7 @@ To access the full raw file, add `.md` in the URL.
 | `whitespace/ending_newline`     | 7 |
 | `whitespace/newline`            | 15 |
 | `whitespace/parens`             | 28 |
-| total                           | 901 |
+| total                           | 905 |
 
 ### Per directory, per line
 
@@ -37,16 +37,16 @@ To access the full raw file, add `.md` in the URL.
 | [`DPG`](#dpg)                       | 34 | 1.11 |
 | [`EventFiltering`](#eventfiltering) | 33 | 2.17 |
 | [`PWGCF`](#pwgcf)                   | 317 | 2.01 |
-| [`PWGDQ`](#pwgdq)                   | 32 | 0.619 |
+| [`PWGDQ`](#pwgdq)                   | 32 | 0.618 |
 | [`PWGEM`](#pwgem)                   | 42 | 0.688 |
 | [`PWGHF`](#pwghf)                   | 2 | 0.0189 |
-| [`PWGJE`](#pwgje)                   | 39 | 0.613 |
-| [`PWGLF`](#pwglf)                   | 179 | 0.992 |
-| [`PWGMM`](#pwgmm)                   | 34 | 2.03 |
+| [`PWGJE`](#pwgje)                   | 39 | 0.61 |
+| [`PWGLF`](#pwglf)                   | 182 | 1 |
+| [`PWGMM`](#pwgmm)                   | 35 | 2.07 |
 | [`PWGUD`](#pwgud)                   | 46 | 1.1 |
 | [`Tools`](#tools)                   | 4 | 0.785 |
 | [`Tutorials`](#tutorials)           | 57 | 5.59 |
-| total                               | 901 | 1.13 |
+| total                               | 905 | 1.13 |
 
 ## Issues
 
@@ -1754,6 +1754,14 @@ PWGLF/Tasks/Resonances/highmasslambdasvx.cxx:94:  Add #include <string> for stri
 PWGLF/Tasks/Resonances/highmasslambdasvx.cxx:443:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
+#### `PWGLF/Tasks/Resonances/k892hadronphoton.cxx`
+
+```text
+PWGLF/Tasks/Resonances/k892hadronphoton.cxx:1004:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Resonances/k892hadronphoton.cxx:1012:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Resonances/k892hadronphoton.cxx:1208:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+```
+
 #### `PWGLF/Tasks/Resonances/lambda1520analysisinOO.cxx`
 
 ```text
@@ -1878,6 +1886,12 @@ PWGMM/Lumi/Tasks/LumiFDDFT0.cxx:455:  Add #include <map> for map<>  [build/inclu
 ```text
 PWGMM/Lumi/Tasks/fitLumi.cxx:122:  Add #include <map> for map<>  [build/include_what_you_use] [4]
 PWGMM/Lumi/Tasks/fitLumi.cxx:147:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+```
+
+#### `PWGMM/Lumi/Tasks/lumiStabilityPP.cxx`
+
+```text
+PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:126:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGMM/Lumi/macros/non_fac.C`

@@ -10,29 +10,29 @@ To access the full raw file, add `.md` in the URL.
 |---|---|
 | `incomplete-path`      | 161 |
 | `relative-path`        | 10 |
-| `wrong-style-external` | 7058 |
+| `wrong-style-external` | 7070 |
 | `wrong-style-local`    | 23 |
-| total                  | 7252 |
+| total                  | 7264 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 138 | 9.16 |
+| [`ALICE3`](#alice3)                 | 138 | 9.17 |
 | [`Common`](#common)                 | 61 | 1.43 |
 | [`DPG`](#dpg)                       | 252 | 8.2 |
 | [`EventFiltering`](#eventfiltering) | 152 | 10 |
 | [`PWGCF`](#pwgcf)                   | 1716 | 10.9 |
-| [`PWGDQ`](#pwgdq)                   | 390 | 7.55 |
+| [`PWGDQ`](#pwgdq)                   | 391 | 7.55 |
 | [`PWGEM`](#pwgem)                   | 695 | 11.4 |
 | [`PWGHF`](#pwghf)                   | 4 | 0.0378 |
-| [`PWGJE`](#pwgje)                   | 332 | 5.22 |
-| [`PWGLF`](#pwglf)                   | 2298 | 12.7 |
-| [`PWGMM`](#pwgmm)                   | 285 | 17 |
+| [`PWGJE`](#pwgje)                   | 332 | 5.19 |
+| [`PWGLF`](#pwglf)                   | 2305 | 12.7 |
+| [`PWGMM`](#pwgmm)                   | 289 | 17.1 |
 | [`PWGUD`](#pwgud)                   | 494 | 11.8 |
 | [`Tools`](#tools)                   | 54 | 10.6 |
 | [`Tutorials`](#tutorials)           | 381 | 37.3 |
-| total                               | 7252 | 9.09 |
+| total                               | 7264 | 9.07 |
 
 ## Issues
 
@@ -4565,28 +4565,29 @@ PWGDQ/TableProducer/tableMakerMuonMchTrkEfficiency.cxx:42: Wrong include style f
 #### `PWGDQ/TableProducer/tableMaker_withAssoc.cxx`
 
 ```text
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:50: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:51: Wrong include style for external header CommonDataFormat/InteractionRecord.h [wrong-style-external]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:52: Wrong include style for external header DataFormatsGlobalTracking/RecoContainer.h [wrong-style-external]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:53: Wrong include style for external header DataFormatsGlobalTracking/RecoContainerCreateTracksVariadic.h [wrong-style-external]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:54: Wrong include style for external header DataFormatsITSMFT/ROFRecord.h [wrong-style-external]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:55: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:56: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:57: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:58: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:59: Wrong include style for external header DetectorsVertexing/PVertexerParams.h [wrong-style-external]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:60: Wrong include style for external header DetectorsVertexing/VertexTrackMatcher.h [wrong-style-external]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:61: Wrong include style for external header Field/MagneticField.h [wrong-style-external]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:62: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:63: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:64: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:65: Wrong include style for external header Framework/DataTypes.h [wrong-style-external]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:66: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:67: Wrong include style for external header MathUtils/Primitive2D.h [wrong-style-external]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:68: Wrong include style for external header ReconstructionDataFormats/PrimaryVertex.h [wrong-style-external]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:69: Wrong include style for external header ReconstructionDataFormats/VtxTrackIndex.h [wrong-style-external]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:70: Wrong include style for external header ReconstructionDataFormats/VtxTrackRef.h [wrong-style-external]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:72: Wrong include style for external header TGeoGlobalMagField.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:51: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:52: Wrong include style for external header CommonDataFormat/InteractionRecord.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:53: Wrong include style for external header DataFormatsGlobalTracking/RecoContainer.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:54: Wrong include style for external header DataFormatsGlobalTracking/RecoContainerCreateTracksVariadic.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:55: Wrong include style for external header DataFormatsITSMFT/ROFRecord.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:56: Wrong include style for external header DataFormatsParameters/GRPLHCIFData.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:57: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:58: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:59: Wrong include style for external header DetectorsBase/GeometryManager.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:60: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:61: Wrong include style for external header DetectorsVertexing/PVertexerParams.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:62: Wrong include style for external header DetectorsVertexing/VertexTrackMatcher.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:63: Wrong include style for external header Field/MagneticField.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:64: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:65: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:66: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:67: Wrong include style for external header Framework/DataTypes.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:68: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:69: Wrong include style for external header MathUtils/Primitive2D.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:70: Wrong include style for external header ReconstructionDataFormats/PrimaryVertex.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:71: Wrong include style for external header ReconstructionDataFormats/VtxTrackIndex.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:72: Wrong include style for external header ReconstructionDataFormats/VtxTrackRef.h [wrong-style-external]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:74: Wrong include style for external header TGeoGlobalMagField.h [wrong-style-external]
 ```
 
 #### `PWGDQ/Tasks/DalitzSelection.cxx`
@@ -9617,6 +9618,18 @@ PWGLF/Tasks/Resonances/k892analysispbpb.cxx:32: Wrong include style for external
 PWGLF/Tasks/Resonances/k892analysispbpb.cxx:33: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
 ```
 
+#### `PWGLF/Tasks/Resonances/k892hadronphoton.cxx`
+
+```text
+PWGLF/Tasks/Resonances/k892hadronphoton.cxx:36: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
+PWGLF/Tasks/Resonances/k892hadronphoton.cxx:37: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
+PWGLF/Tasks/Resonances/k892hadronphoton.cxx:38: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
+PWGLF/Tasks/Resonances/k892hadronphoton.cxx:39: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGLF/Tasks/Resonances/k892hadronphoton.cxx:40: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGLF/Tasks/Resonances/k892hadronphoton.cxx:41: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGLF/Tasks/Resonances/k892hadronphoton.cxx:42: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
+```
+
 #### `PWGLF/Tasks/Resonances/k892pmanalysis.cxx`
 
 ```text
@@ -10842,6 +10855,19 @@ PWGMM/Lumi/Tasks/lumiStabilityLightIons.cxx:27: Wrong include style for external
 PWGMM/Lumi/Tasks/lumiStabilityLightIons.cxx:28: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
+#### `PWGMM/Lumi/Tasks/lumiStabilityPP.cxx`
+
+```text
+PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:23: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
+PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:24: Wrong include style for external header DataFormatsFT0/Digit.h [wrong-style-external]
+PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:25: Wrong include style for external header DataFormatsParameters/AggregatedRunInfo.h [wrong-style-external]
+PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:26: Wrong include style for external header DataFormatsParameters/GRPLHCIFData.h [wrong-style-external]
+PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:27: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
+PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:28: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:29: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:30: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+```
+
 #### `PWGMM/Mult/Core/include/Axes.h`
 
 ```text
@@ -11195,15 +11221,11 @@ PWGMM/UE/Tasks/ue-zdc-analysys.cxx:30: Wrong include style for external header T
 #### `PWGMM/UE/Tasks/uecharged.cxx`
 
 ```text
-PWGMM/UE/Tasks/uecharged.cxx:28: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
-PWGMM/UE/Tasks/uecharged.cxx:29: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGMM/UE/Tasks/uecharged.cxx:29: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
 PWGMM/UE/Tasks/uecharged.cxx:30: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
 PWGMM/UE/Tasks/uecharged.cxx:31: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
-PWGMM/UE/Tasks/uecharged.cxx:32: Wrong include style for external header Framework/O2DatabasePDGPlugin.h [wrong-style-external]
-PWGMM/UE/Tasks/uecharged.cxx:33: Wrong include style for external header Framework/StaticFor.h [wrong-style-external]
-PWGMM/UE/Tasks/uecharged.cxx:34: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-PWGMM/UE/Tasks/uecharged.cxx:35: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
-PWGMM/UE/Tasks/uecharged.cxx:37: Wrong include style for external header TPDGCode.h [wrong-style-external]
+PWGMM/UE/Tasks/uecharged.cxx:32: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGMM/UE/Tasks/uecharged.cxx:33: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
 ```
 
 ### PWGUD

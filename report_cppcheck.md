@@ -33,12 +33,12 @@ To access the full raw file, add `.md` in the URL.
 |---|---|---|
 | [`ALICE3`](#alice3) | 17 | 1.13 |
 | [`Common`](#common) | 20 | 0.469 |
-| [`PWGCF`](#pwgcf)   | 55 | 0.349 |
-| [`PWGDQ`](#pwgdq)   | 2 | 0.0387 |
+| [`PWGCF`](#pwgcf)   | 55 | 0.348 |
+| [`PWGDQ`](#pwgdq)   | 2 | 0.0386 |
 | [`PWGEM`](#pwgem)   | 31 | 0.508 |
 | [`PWGHF`](#pwghf)   | 4 | 0.0378 |
 | [`PWGJE`](#pwgje)   | 9 | 0.141 |
-| [`PWGLF`](#pwglf)   | 31 | 0.172 |
+| [`PWGLF`](#pwglf)   | 31 | 0.17 |
 | [`PWGUD`](#pwgud)   | 10 | 0.239 |
 | total               | 179 | 0.224 |
 
