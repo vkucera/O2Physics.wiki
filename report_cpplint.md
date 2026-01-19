@@ -10,7 +10,7 @@ To access the full raw file, add `.md` in the URL.
 |---|---|
 | `build/c++17`                   | 1 |
 | `build/header_guard`            | 87 |
-| `build/include`                 | 9 |
+| `build/include`                 | 6 |
 | `build/include_what_you_use`    | 290 |
 | `build/storage_class`           | 1 |
 | `readability/alt_tokens`        | 90 |
@@ -20,33 +20,33 @@ To access the full raw file, add `.md` in the URL.
 | `readability/multiline_comment` | 4 |
 | `runtime/arrays`                | 12 |
 | `runtime/explicit`              | 13 |
-| `runtime/int`                   | 33 |
+| `runtime/int`                   | 32 |
 | `runtime/string`                | 12 |
 | `whitespace/empty_if_body`      | 3 |
 | `whitespace/ending_newline`     | 7 |
-| `whitespace/newline`            | 15 |
+| `whitespace/newline`            | 14 |
 | `whitespace/parens`             | 28 |
-| total                           | 905 |
+| total                           | 900 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 25 | 1.66 |
-| [`Common`](#common)                 | 57 | 1.34 |
+| [`ALICE3`](#alice3)                 | 22 | 1.36 |
+| [`Common`](#common)                 | 56 | 1.35 |
 | [`DPG`](#dpg)                       | 34 | 1.11 |
-| [`EventFiltering`](#eventfiltering) | 33 | 2.17 |
-| [`PWGCF`](#pwgcf)                   | 317 | 2.01 |
-| [`PWGDQ`](#pwgdq)                   | 32 | 0.618 |
-| [`PWGEM`](#pwgem)                   | 42 | 0.688 |
+| [`EventFiltering`](#eventfiltering) | 33 | 2.09 |
+| [`PWGCF`](#pwgcf)                   | 317 | 1.98 |
+| [`PWGDQ`](#pwgdq)                   | 32 | 0.616 |
+| [`PWGEM`](#pwgem)                   | 42 | 0.681 |
 | [`PWGHF`](#pwghf)                   | 2 | 0.0189 |
-| [`PWGJE`](#pwgje)                   | 39 | 0.61 |
-| [`PWGLF`](#pwglf)                   | 182 | 1 |
-| [`PWGMM`](#pwgmm)                   | 35 | 2.07 |
+| [`PWGJE`](#pwgje)                   | 39 | 0.607 |
+| [`PWGLF`](#pwglf)                   | 182 | 0.994 |
+| [`PWGMM`](#pwgmm)                   | 34 | 1.96 |
 | [`PWGUD`](#pwgud)                   | 46 | 1.1 |
 | [`Tools`](#tools)                   | 4 | 0.785 |
 | [`Tutorials`](#tutorials)           | 57 | 5.59 |
-| total                               | 905 | 1.13 |
+| total                               | 900 | 1.12 |
 
 ## Issues
 
@@ -113,6 +113,12 @@ ALICE3/TableProducer/alice3-centrality.cxx:42:  Using C-style cast.  Use static_
 ALICE3/TableProducer/alice3-centrality.cxx:35:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
+#### `ALICE3/TableProducer/alice3-decayfinder.cxx`
+
+```text
+ALICE3/TableProducer/alice3-decayfinder.cxx:82:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
 #### `ALICE3/Tasks/alice3-lutmaker.cxx`
 
 ```text
@@ -124,15 +130,6 @@ ALICE3/Tasks/alice3-lutmaker.cxx:206:  Add #include <vector> for vector<>  [buil
 
 ```text
 ALICE3/Tasks/alice3-qa-multiplicity.cxx:34:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-```
-
-#### `ALICE3/Tasks/alice3-strangeness.cxx`
-
-```text
-ALICE3/Tasks/alice3-strangeness.cxx:35:  "Framework/AnalysisDataModel.h" already included at ./ALICE3/Tasks/alice3-strangeness.cxx:24  [build/include] [4]
-ALICE3/Tasks/alice3-strangeness.cxx:36:  "Framework/AnalysisTask.h" already included at ./ALICE3/Tasks/alice3-strangeness.cxx:25  [build/include] [4]
-ALICE3/Tasks/alice3-strangeness.cxx:39:  "Framework/runDataProcessing.h" already included at ./ALICE3/Tasks/alice3-strangeness.cxx:26  [build/include] [4]
-ALICE3/Tasks/alice3-strangeness.cxx:72:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
 #### `ALICE3/Tasks/pidRICHqa.cxx`
@@ -274,12 +271,6 @@ Common/Tasks/flowTest.cxx:103:  Use int16_t/int64_t/etc, rather than the C type 
 Common/Tasks/multiplicityQa.cxx:293:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Common/Tasks/multiplicityQa.cxx:294:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Common/Tasks/multiplicityQa.cxx:350:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `Common/Tools/EventSelectionModule.h`
-
-```text
-Common/Tools/EventSelectionModule.h:1048:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 ```
 
 #### `Common/Tools/Multiplicity/MultModule.h`
@@ -1184,10 +1175,10 @@ PWGDQ/Macros/fit_library/VWGPdf.h:26:  You don't need a ; after a }  [readabilit
 #### `PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx`
 
 ```text
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2244:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2254:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2308:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2308:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2245:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2255:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2309:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2309:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 ```
 
 ### PWGEM
@@ -1291,9 +1282,9 @@ PWGJE/DataModel/JetReducedData.h:384:  Controlled statements inside brackets of 
 #### `PWGJE/DataModel/JetReducedDataDQ.h`
 
 ```text
-PWGJE/DataModel/JetReducedDataDQ.h:97:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-PWGJE/DataModel/JetReducedDataDQ.h:99:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 PWGJE/DataModel/JetReducedDataDQ.h:101:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+PWGJE/DataModel/JetReducedDataDQ.h:103:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+PWGJE/DataModel/JetReducedDataDQ.h:105:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 ```
 
 #### `PWGJE/DataModel/JetReducedDataV0.h`
@@ -1487,12 +1478,12 @@ PWGLF/TableProducer/Strangeness/cascadefinder.cxx:316:  Using C-style cast.  Use
 #### `PWGLF/TableProducer/Strangeness/cascadeflow.cxx`
 
 ```text
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1253:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1567:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1991:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2007:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2185:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2335:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1258:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1572:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1996:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2012:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2190:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2340:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/cascademcbuilder.cxx`
@@ -1886,12 +1877,6 @@ PWGMM/Lumi/Tasks/LumiFDDFT0.cxx:455:  Add #include <map> for map<>  [build/inclu
 ```text
 PWGMM/Lumi/Tasks/fitLumi.cxx:122:  Add #include <map> for map<>  [build/include_what_you_use] [4]
 PWGMM/Lumi/Tasks/fitLumi.cxx:147:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGMM/Lumi/Tasks/lumiStabilityPP.cxx`
-
-```text
-PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:126:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGMM/Lumi/macros/non_fac.C`

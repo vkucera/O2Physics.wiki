@@ -9,7 +9,6 @@ To access the full raw file, add `.md` in the URL.
 | category | issues |
 |---|---|
 | `accessMoved`                        | 4 |
-| `containerOutOfBounds`               | 4 |
 | `ctunullpointer`                     | 5 |
 | `dangerousTypeCast`                  | 3 |
 | `derefInvalidIteratorRedundantCheck` | 2 |
@@ -24,27 +23,33 @@ To access the full raw file, add `.md` in the URL.
 | `nullPointerRedundantCheck`          | 34 |
 | `operatorEqVarError`                 | 4 |
 | `throwInEntryPoint`                  | 1 |
-| `uninitMemberVar`                    | 89 |
-| total                                | 179 |
+| `uninitMemberVar`                    | 87 |
+| total                                | 173 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3) | 17 | 1.13 |
-| [`Common`](#common) | 20 | 0.469 |
-| [`PWGCF`](#pwgcf)   | 55 | 0.348 |
-| [`PWGDQ`](#pwgdq)   | 2 | 0.0386 |
-| [`PWGEM`](#pwgem)   | 31 | 0.508 |
-| [`PWGHF`](#pwghf)   | 4 | 0.0378 |
-| [`PWGJE`](#pwgje)   | 9 | 0.141 |
-| [`PWGLF`](#pwglf)   | 31 | 0.17 |
+| [`ALICE3`](#alice3) | 18 | 1.12 |
+| [`Common`](#common) | 15 | 0.362 |
+| [`PWGCF`](#pwgcf)   | 55 | 0.343 |
+| [`PWGDQ`](#pwgdq)   | 2 | 0.0385 |
+| [`PWGEM`](#pwgem)   | 31 | 0.503 |
+| [`PWGHF`](#pwghf)   | 2 | 0.0189 |
+| [`PWGJE`](#pwgje)   | 9 | 0.14 |
+| [`PWGLF`](#pwglf)   | 31 | 0.169 |
 | [`PWGUD`](#pwgud)   | 10 | 0.239 |
-| total               | 179 | 0.224 |
+| total               | 173 | 0.215 |
 
 ## Issues
 
 ### ALICE3
+
+#### `ALICE3/Core/Decayer.h`
+
+```text
+ALICE3/Core/Decayer.h:47:3: warning: Member variable 'Decayer::mBz' is not initialized in the constructor. [uninitMemberVar]
+```
 
 #### `ALICE3/Core/DetLayer.h`
 
@@ -94,13 +99,6 @@ Common/TableProducer/PID/pidTPC.cxx:665:9: warning: Either the condition '!respo
 Common/TableProducer/PID/pidTPC.cxx:748:9: warning: Either the condition '!response' is redundant or there is possible null pointer dereference: response. [nullPointerRedundantCheck]
 ```
 
-#### `Common/TableProducer/PID/pidTPCBase.h`
-
-```text
-Common/TableProducer/PID/pidTPCBase.h:103:69: warning: Either the condition 'i>static_cast<int>(vec1.size())' is redundant or 'i' can have the value vec1.size(). Expression 'vec1[i]' causes access out of bounds. [containerOutOfBounds]
-Common/TableProducer/PID/pidTPCBase.h:104:69: warning: Either the condition 'j>static_cast<int>(vec2.size())' is redundant or 'j' can have the value vec2.size(). Expression 'vec2[j]' causes access out of bounds. [containerOutOfBounds]
-```
-
 #### `Common/TableProducer/occupancyTableProducer.cxx`
 
 ```text
@@ -122,14 +120,6 @@ Common/Tools/Multiplicity/macros/runGlauberFit.C:114:23: warning: Either the con
 Common/Tools/Multiplicity/macros/runGlauberFit.C:114:47: warning: Either the condition '!hV0Mfine' is redundant or there is possible null pointer dereference: hV0Mfine. [nullPointerRedundantCheck]
 ```
 
-#### `Common/Tools/PID/pidTPCModule.h`
-
-```text
-Common/Tools/PID/pidTPCModule.h:204:3: warning: Member variable 'pidTPCModule::response' is not initialized in the constructor. [uninitMemberVar]
-Common/Tools/PID/pidTPCModule.h:192:69: warning: Either the condition 'i>static_cast<int>(vec1.size())' is redundant or 'i' can have the value vec1.size(). Expression 'vec1[i]' causes access out of bounds. [containerOutOfBounds]
-Common/Tools/PID/pidTPCModule.h:193:69: warning: Either the condition 'j>static_cast<int>(vec2.size())' is redundant or 'j' can have the value vec2.size(). Expression 'vec2[j]' causes access out of bounds. [containerOutOfBounds]
-```
-
 ### PWGCF
 
 #### `PWGCF/Core/CorrelationContainer.cxx`
@@ -142,7 +132,7 @@ PWGCF/Core/CorrelationContainer.cxx:1013:14: warning: Potentially invalid type c
 #### `PWGCF/Femto/Core/mcBuilder.h`
 
 ```text
-PWGCF/Femto/Core/mcBuilder.h:126:42: warning: Either the condition 'it==mCollisionMap.end()' is redundant or there is possible dereference of an invalid iterator: it. [derefInvalidIteratorRedundantCheck]
+PWGCF/Femto/Core/mcBuilder.h:137:42: warning: Either the condition 'it==mCollisionMap.end()' is redundant or there is possible dereference of an invalid iterator: it. [derefInvalidIteratorRedundantCheck]
 ```
 
 #### `PWGCF/Femto3D/Core/femto3dPairTask.h`
@@ -361,17 +351,10 @@ PWGEM/Tasks/phosNonlin.cxx:101:5: warning: Member variable 'Photon::mod' is not 
 
 ### PWGHF
 
-#### `PWGHF/D2H/Macros/HFInvMassFitter.cxx`
-
-```text
-PWGHF/D2H/Macros/HFInvMassFitter.cxx:60:18: warning: Member variable 'HFInvMassFitter::mRatioFrame' is not initialized in the constructor. [uninitMemberVar]
-PWGHF/D2H/Macros/HFInvMassFitter.cxx:133:18: warning: Member variable 'HFInvMassFitter::mRatioFrame' is not initialized in the constructor. [uninitMemberVar]
-```
-
 #### `PWGHF/D2H/Macros/runMassFitter.C`
 
 ```text
-PWGHF/D2H/Macros/runMassFitter.C:685:5: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
+PWGHF/D2H/Macros/runMassFitter.C:642:3: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
 ```
 
 #### `PWGHF/HFC/Macros/DhCorrelationFitter.cxx`
@@ -488,10 +471,10 @@ PWGLF/Utils/strangenessBuilderModule.h:381:3: warning: Member variable 'BuilderM
 #### `PWGLF/Utils/svPoolCreator.h`
 
 ```text
-PWGLF/Utils/svPoolCreator.h:48:3: warning: Member variable 'svPoolCreator::track0Pdg' is not initialized in the constructor. [uninitMemberVar]
-PWGLF/Utils/svPoolCreator.h:48:3: warning: Member variable 'svPoolCreator::track1Pdg' is not initialized in the constructor. [uninitMemberVar]
-PWGLF/Utils/svPoolCreator.h:48:3: warning: Member variable 'svPoolCreator::trForpool' is not initialized in the constructor. [uninitMemberVar]
-PWGLF/Utils/svPoolCreator.h:49:3: warning: Member variable 'svPoolCreator::trForpool' is not initialized in the constructor. [uninitMemberVar]
+PWGLF/Utils/svPoolCreator.h:43:3: warning: Member variable 'svPoolCreator::track0Pdg' is not initialized in the constructor. [uninitMemberVar]
+PWGLF/Utils/svPoolCreator.h:43:3: warning: Member variable 'svPoolCreator::track1Pdg' is not initialized in the constructor. [uninitMemberVar]
+PWGLF/Utils/svPoolCreator.h:43:3: warning: Member variable 'svPoolCreator::trForpool' is not initialized in the constructor. [uninitMemberVar]
+PWGLF/Utils/svPoolCreator.h:44:3: warning: Member variable 'svPoolCreator::trForpool' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 ### PWGUD

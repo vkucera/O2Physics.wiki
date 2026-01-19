@@ -10,33 +10,39 @@ To access the full raw file, add `.md` in the URL.
 |---|---|
 | `incomplete-path`      | 161 |
 | `relative-path`        | 10 |
-| `wrong-style-external` | 7070 |
+| `wrong-style-external` | 7123 |
 | `wrong-style-local`    | 23 |
-| total                  | 7264 |
+| total                  | 7317 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 138 | 9.17 |
-| [`Common`](#common)                 | 61 | 1.43 |
+| [`ALICE3`](#alice3)                 | 150 | 9.3 |
+| [`Common`](#common)                 | 61 | 1.47 |
 | [`DPG`](#dpg)                       | 252 | 8.2 |
-| [`EventFiltering`](#eventfiltering) | 152 | 10 |
-| [`PWGCF`](#pwgcf)                   | 1716 | 10.9 |
-| [`PWGDQ`](#pwgdq)                   | 391 | 7.55 |
-| [`PWGEM`](#pwgem)                   | 695 | 11.4 |
+| [`EventFiltering`](#eventfiltering) | 167 | 10.6 |
+| [`PWGCF`](#pwgcf)                   | 1733 | 10.8 |
+| [`PWGDQ`](#pwgdq)                   | 391 | 7.52 |
+| [`PWGEM`](#pwgem)                   | 695 | 11.3 |
 | [`PWGHF`](#pwghf)                   | 4 | 0.0378 |
-| [`PWGJE`](#pwgje)                   | 332 | 5.19 |
-| [`PWGLF`](#pwglf)                   | 2305 | 12.7 |
-| [`PWGMM`](#pwgmm)                   | 289 | 17.1 |
+| [`PWGJE`](#pwgje)                   | 332 | 5.17 |
+| [`PWGLF`](#pwglf)                   | 2306 | 12.6 |
+| [`PWGMM`](#pwgmm)                   | 297 | 17.1 |
 | [`PWGUD`](#pwgud)                   | 494 | 11.8 |
 | [`Tools`](#tools)                   | 54 | 10.6 |
 | [`Tutorials`](#tutorials)           | 381 | 37.3 |
-| total                               | 7264 | 9.07 |
+| total                               | 7317 | 9.08 |
 
 ## Issues
 
 ### ALICE3
+
+#### `ALICE3/Core/Decayer.h`
+
+```text
+ALICE3/Core/Decayer.h:24: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
+```
 
 #### `ALICE3/Core/DelphesO2LutWriter.cxx`
 
@@ -98,6 +104,12 @@ ALICE3/DataModel/FTOF.h:23: Wrong include style for external header Framework/An
 ALICE3/DataModel/MID.h:23: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
 ```
 
+#### `ALICE3/DataModel/OTFMCParticle.h`
+
+```text
+ALICE3/DataModel/OTFMCParticle.h:23: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+```
+
 #### `ALICE3/DataModel/OTFMulticharm.h`
 
 ```text
@@ -119,7 +131,7 @@ ALICE3/DataModel/OTFRICH.h:23: Wrong include style for external header Framework
 #### `ALICE3/DataModel/OTFStrangeness.h`
 
 ```text
-ALICE3/DataModel/OTFStrangeness.h:23: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+ALICE3/DataModel/OTFStrangeness.h:25: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
 ```
 
 #### `ALICE3/DataModel/OTFTOF.h`
@@ -223,6 +235,16 @@ ALICE3/TableProducer/alice3-trackselection.cxx:17: Wrong include style for exter
 ALICE3/TableProducer/alice3-trackselection.cxx:18: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
+#### `ALICE3/TableProducer/alice3strangenessFinder.cxx`
+
+```text
+ALICE3/TableProducer/alice3strangenessFinder.cxx:30: Wrong include style for external header DCAFitter/DCAFitterN.h [wrong-style-external]
+ALICE3/TableProducer/alice3strangenessFinder.cxx:31: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+ALICE3/TableProducer/alice3strangenessFinder.cxx:32: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+ALICE3/TableProducer/alice3strangenessFinder.cxx:33: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+ALICE3/TableProducer/alice3strangenessFinder.cxx:34: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
+```
+
 #### `ALICE3/Tasks/ECALqa.cxx`
 
 ```text
@@ -280,20 +302,22 @@ ALICE3/Tasks/alice3-qa-multiplicity.cxx:14: Wrong include style for external hea
 ALICE3/Tasks/alice3-qa-multiplicity.cxx:15: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
-#### `ALICE3/Tasks/alice3-strangeness.cxx`
-
-```text
-ALICE3/Tasks/alice3-strangeness.cxx:24: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-ALICE3/Tasks/alice3-strangeness.cxx:25: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-ALICE3/Tasks/alice3-strangeness.cxx:26: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-```
-
 #### `ALICE3/Tasks/alice3-taskcorrelationDDbar.cxx`
 
 ```text
 ALICE3/Tasks/alice3-taskcorrelationDDbar.cxx:19: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
 ALICE3/Tasks/alice3-taskcorrelationDDbar.cxx:20: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
 ALICE3/Tasks/alice3-taskcorrelationDDbar.cxx:21: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+```
+
+#### `ALICE3/Tasks/alice3DecayerQA.cxx`
+
+```text
+ALICE3/Tasks/alice3DecayerQA.cxx:22: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
+ALICE3/Tasks/alice3DecayerQA.cxx:23: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+ALICE3/Tasks/alice3DecayerQA.cxx:24: Wrong include style for external header Framework/ConfigParamRegistry.h [wrong-style-external]
+ALICE3/Tasks/alice3DecayerQA.cxx:25: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+ALICE3/Tasks/alice3DecayerQA.cxx:26: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
 #### `ALICE3/Tasks/alice3Efficiency.cxx`
@@ -322,6 +346,14 @@ ALICE3/Tasks/alice3PidEvaluation.cxx:37: Wrong include style for external header
 ALICE3/Tasks/alice3PidEvaluation.cxx:38: Wrong include style for external header TH2F.h [wrong-style-external]
 ALICE3/Tasks/alice3PidEvaluation.cxx:39: Wrong include style for external header TProfile.h [wrong-style-external]
 ALICE3/Tasks/alice3PidEvaluation.cxx:40: Wrong include style for external header TVector3.h [wrong-style-external]
+```
+
+#### `ALICE3/Tasks/alice3Strangeness.cxx`
+
+```text
+ALICE3/Tasks/alice3Strangeness.cxx:25: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+ALICE3/Tasks/alice3Strangeness.cxx:26: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+ALICE3/Tasks/alice3Strangeness.cxx:27: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
 #### `ALICE3/Tasks/alice3TrackingPerformance.cxx`
@@ -999,6 +1031,26 @@ EventFiltering/PWGEM/EMPhotonFilterQC.cxx:21: Wrong include style for external h
 EventFiltering/PWGEM/EMPhotonFilterQC.cxx:26: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
 ```
 
+#### `EventFiltering/PWGEM/globalDimuonFilter.cxx`
+
+```text
+EventFiltering/PWGEM/globalDimuonFilter.cxx:21: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
+EventFiltering/PWGEM/globalDimuonFilter.cxx:22: Wrong include style for external header CommonConstants/PhysicsConstants.h [wrong-style-external]
+EventFiltering/PWGEM/globalDimuonFilter.cxx:23: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
+EventFiltering/PWGEM/globalDimuonFilter.cxx:24: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
+EventFiltering/PWGEM/globalDimuonFilter.cxx:25: Wrong include style for external header Field/MagneticField.h [wrong-style-external]
+EventFiltering/PWGEM/globalDimuonFilter.cxx:26: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+EventFiltering/PWGEM/globalDimuonFilter.cxx:27: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+EventFiltering/PWGEM/globalDimuonFilter.cxx:28: Wrong include style for external header Framework/DataTypes.h [wrong-style-external]
+EventFiltering/PWGEM/globalDimuonFilter.cxx:29: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+EventFiltering/PWGEM/globalDimuonFilter.cxx:30: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+EventFiltering/PWGEM/globalDimuonFilter.cxx:31: Wrong include style for external header GlobalTracking/MatchGlobalFwd.h [wrong-style-external]
+EventFiltering/PWGEM/globalDimuonFilter.cxx:32: Wrong include style for external header MCHTracking/TrackExtrap.h [wrong-style-external]
+EventFiltering/PWGEM/globalDimuonFilter.cxx:33: Wrong include style for external header MCHTracking/TrackParam.h [wrong-style-external]
+EventFiltering/PWGEM/globalDimuonFilter.cxx:34: Wrong include style for external header ReconstructionDataFormats/TrackFwd.h [wrong-style-external]
+EventFiltering/PWGEM/globalDimuonFilter.cxx:36: Wrong include style for external header Math/Vector4D.h [wrong-style-external]
+```
+
 #### `EventFiltering/PWGJE/fullJetFilter.cxx`
 
 ```text
@@ -1280,14 +1332,14 @@ PWGCF/EbyEFluctuations/Tasks/Diff_pT_fluct_PID.cxx:42: Wrong include style for e
 #### `PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx`
 
 ```text
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:15: Wrong include style for external header TRandom.h [wrong-style-external]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:26: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:27: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:28: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:29: Wrong include style for external header Framework/O2DatabasePDGPlugin.h [wrong-style-external]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:30: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:31: Wrong include style for external header ReconstructionDataFormats/GlobalTrackID.h [wrong-style-external]
-PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:32: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
+PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:16: Wrong include style for external header TRandom.h [wrong-style-external]
+PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:27: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
+PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:28: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:29: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:30: Wrong include style for external header Framework/O2DatabasePDGPlugin.h [wrong-style-external]
+PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:31: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:32: Wrong include style for external header ReconstructionDataFormats/GlobalTrackID.h [wrong-style-external]
+PWGCF/EbyEFluctuations/Tasks/FactorialMomentsTask.cxx:33: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
 ```
 
 #### `PWGCF/EbyEFluctuations/Tasks/MeanptFluctuations.cxx`
@@ -1535,6 +1587,13 @@ PWGCF/Femto/Core/closePairRejection.h:25: Wrong include style for external heade
 PWGCF/Femto/Core/closePairRejection.h:26: Wrong include style for external header Framework/HistogramSpec.h [wrong-style-external]
 ```
 
+#### `PWGCF/Femto/Core/closeTripletRejection.h`
+
+```text
+PWGCF/Femto/Core/closeTripletRejection.h:21: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGCF/Femto/Core/closeTripletRejection.h:22: Wrong include style for external header Framework/HistogramSpec.h [wrong-style-external]
+```
+
 #### `PWGCF/Femto/Core/collisionBuilder.h`
 
 ```text
@@ -1555,12 +1614,10 @@ PWGCF/Femto/Core/collisionHistManager.h:24: Wrong include style for external hea
 #### `PWGCF/Femto/Core/femtoUtils.h`
 
 ```text
-PWGCF/Femto/Core/femtoUtils.h:19: Incomplete path RecoDecay.h to Common/Core/RecoDecay.h [incomplete-path]
-PWGCF/Femto/Core/femtoUtils.h:23: Wrong include style for external header CommonConstants/MathConstants.h [wrong-style-external]
-PWGCF/Femto/Core/femtoUtils.h:24: Wrong include style for external header CommonConstants/PhysicsConstants.h [wrong-style-external]
-PWGCF/Femto/Core/femtoUtils.h:25: Wrong include style for external header Framework/InitContext.h [wrong-style-external]
-PWGCF/Femto/Core/femtoUtils.h:27: Wrong include style for external header TPDGCode.h [wrong-style-external]
-PWGCF/Femto/Core/femtoUtils.h:29: Wrong include style for external header fairlogger/Logger.h [wrong-style-external]
+PWGCF/Femto/Core/femtoUtils.h:21: Wrong include style for external header CommonConstants/PhysicsConstants.h [wrong-style-external]
+PWGCF/Femto/Core/femtoUtils.h:22: Wrong include style for external header Framework/InitContext.h [wrong-style-external]
+PWGCF/Femto/Core/femtoUtils.h:24: Wrong include style for external header TPDGCode.h [wrong-style-external]
+PWGCF/Femto/Core/femtoUtils.h:26: Wrong include style for external header fairlogger/Logger.h [wrong-style-external]
 ```
 
 #### `PWGCF/Femto/Core/histManager.h`
@@ -1598,9 +1655,9 @@ PWGCF/Femto/Core/mcBuilder.h:27: Wrong include style for external header fairlog
 #### `PWGCF/Femto/Core/pairBuilder.h`
 
 ```text
-PWGCF/Femto/Core/pairBuilder.h:32: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
-PWGCF/Femto/Core/pairBuilder.h:33: Wrong include style for external header Framework/HistogramSpec.h [wrong-style-external]
-PWGCF/Femto/Core/pairBuilder.h:35: Wrong include style for external header fairlogger/Logger.h [wrong-style-external]
+PWGCF/Femto/Core/pairBuilder.h:33: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGCF/Femto/Core/pairBuilder.h:34: Wrong include style for external header Framework/HistogramSpec.h [wrong-style-external]
+PWGCF/Femto/Core/pairBuilder.h:36: Wrong include style for external header fairlogger/Logger.h [wrong-style-external]
 ```
 
 #### `PWGCF/Femto/Core/pairCleaner.h`
@@ -1620,8 +1677,13 @@ PWGCF/Femto/Core/pairHistManager.h:25: Wrong include style for external header F
 #### `PWGCF/Femto/Core/pairProcessHelpers.h`
 
 ```text
-PWGCF/Femto/Core/pairProcessHelpers.h:22: Wrong include style for external header CommonConstants/MathConstants.h [wrong-style-external]
-PWGCF/Femto/Core/pairProcessHelpers.h:23: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
+PWGCF/Femto/Core/pairProcessHelpers.h:22: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
+```
+
+#### `PWGCF/Femto/Core/particleCleaner.h`
+
+```text
+PWGCF/Femto/Core/particleCleaner.h:19: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
 ```
 
 #### `PWGCF/Femto/Core/selectionContainer.h`
@@ -1649,6 +1711,28 @@ PWGCF/Femto/Core/trackHistManager.h:24: Wrong include style for external header 
 PWGCF/Femto/Core/trackHistManager.h:25: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
 PWGCF/Femto/Core/trackHistManager.h:26: Wrong include style for external header Framework/HistogramSpec.h [wrong-style-external]
 PWGCF/Femto/Core/trackHistManager.h:28: Wrong include style for external header TH1.h [wrong-style-external]
+```
+
+#### `PWGCF/Femto/Core/tripletBuilder.h`
+
+```text
+PWGCF/Femto/Core/tripletBuilder.h:28: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGCF/Femto/Core/tripletBuilder.h:29: Wrong include style for external header Framework/HistogramSpec.h [wrong-style-external]
+PWGCF/Femto/Core/tripletBuilder.h:31: Wrong include style for external header fairlogger/Logger.h [wrong-style-external]
+```
+
+#### `PWGCF/Femto/Core/tripletHistManager.h`
+
+```text
+PWGCF/Femto/Core/tripletHistManager.h:23: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
+PWGCF/Femto/Core/tripletHistManager.h:24: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGCF/Femto/Core/tripletHistManager.h:25: Wrong include style for external header Framework/HistogramSpec.h [wrong-style-external]
+```
+
+#### `PWGCF/Femto/Core/tripletProcessHelpers.h`
+
+```text
+PWGCF/Femto/Core/tripletProcessHelpers.h:22: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
 ```
 
 #### `PWGCF/Femto/Core/twoTrackResonanceBuilder.h`
@@ -1728,17 +1812,16 @@ PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:55: Wrong include style
 #### `PWGCF/Femto/TableProducer/femtoProducer.cxx`
 
 ```text
-PWGCF/Femto/TableProducer/femtoProducer.cxx:36: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
-PWGCF/Femto/TableProducer/femtoProducer.cxx:37: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-PWGCF/Femto/TableProducer/femtoProducer.cxx:38: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
-PWGCF/Femto/TableProducer/femtoProducer.cxx:39: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGCF/Femto/TableProducer/femtoProducer.cxx:40: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
-PWGCF/Femto/TableProducer/femtoProducer.cxx:41: Wrong include style for external header Framework/Expressions.h [wrong-style-external]
-PWGCF/Femto/TableProducer/femtoProducer.cxx:42: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
-PWGCF/Femto/TableProducer/femtoProducer.cxx:43: Wrong include style for external header Framework/InitContext.h [wrong-style-external]
-PWGCF/Femto/TableProducer/femtoProducer.cxx:44: Wrong include style for external header Framework/OutputObjHeader.h [wrong-style-external]
-PWGCF/Femto/TableProducer/femtoProducer.cxx:45: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-PWGCF/Femto/TableProducer/femtoProducer.cxx:47: Wrong include style for external header fairlogger/Logger.h [wrong-style-external]
+PWGCF/Femto/TableProducer/femtoProducer.cxx:35: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
+PWGCF/Femto/TableProducer/femtoProducer.cxx:36: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGCF/Femto/TableProducer/femtoProducer.cxx:37: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
+PWGCF/Femto/TableProducer/femtoProducer.cxx:38: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGCF/Femto/TableProducer/femtoProducer.cxx:39: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
+PWGCF/Femto/TableProducer/femtoProducer.cxx:40: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGCF/Femto/TableProducer/femtoProducer.cxx:41: Wrong include style for external header Framework/InitContext.h [wrong-style-external]
+PWGCF/Femto/TableProducer/femtoProducer.cxx:42: Wrong include style for external header Framework/OutputObjHeader.h [wrong-style-external]
+PWGCF/Femto/TableProducer/femtoProducer.cxx:43: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGCF/Femto/TableProducer/femtoProducer.cxx:45: Wrong include style for external header fairlogger/Logger.h [wrong-style-external]
 ```
 
 #### `PWGCF/Femto/TableProducer/femtoProducerDerivedToDerived.cxx`
@@ -1756,74 +1839,74 @@ PWGCF/Femto/TableProducer/femtoProducerDerivedToDerived.cxx:28: Wrong include st
 #### `PWGCF/Femto/Tasks/femtoCascadeQa.cxx`
 
 ```text
-PWGCF/Femto/Tasks/femtoCascadeQa.cxx:25: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoCascadeQa.cxx:26: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoCascadeQa.cxx:27: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoCascadeQa.cxx:28: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoCascadeQa.cxx:29: Wrong include style for external header Framework/Expressions.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoCascadeQa.cxx:30: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoCascadeQa.cxx:31: Wrong include style for external header Framework/InitContext.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoCascadeQa.cxx:32: Wrong include style for external header Framework/OutputObjHeader.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoCascadeQa.cxx:33: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoCascadeQa.cxx:26: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoCascadeQa.cxx:27: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoCascadeQa.cxx:28: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoCascadeQa.cxx:29: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoCascadeQa.cxx:30: Wrong include style for external header Framework/Expressions.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoCascadeQa.cxx:31: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoCascadeQa.cxx:32: Wrong include style for external header Framework/InitContext.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoCascadeQa.cxx:33: Wrong include style for external header Framework/OutputObjHeader.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoCascadeQa.cxx:34: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
 #### `PWGCF/Femto/Tasks/femtoKinkQa.cxx`
 
 ```text
-PWGCF/Femto/Tasks/femtoKinkQa.cxx:27: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoKinkQa.cxx:28: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoKinkQa.cxx:29: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoKinkQa.cxx:30: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoKinkQa.cxx:31: Wrong include style for external header Framework/Expressions.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoKinkQa.cxx:32: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoKinkQa.cxx:33: Wrong include style for external header Framework/InitContext.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoKinkQa.cxx:34: Wrong include style for external header Framework/OutputObjHeader.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoKinkQa.cxx:35: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoKinkQa.cxx:28: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoKinkQa.cxx:29: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoKinkQa.cxx:30: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoKinkQa.cxx:31: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoKinkQa.cxx:32: Wrong include style for external header Framework/Expressions.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoKinkQa.cxx:33: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoKinkQa.cxx:34: Wrong include style for external header Framework/InitContext.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoKinkQa.cxx:35: Wrong include style for external header Framework/OutputObjHeader.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoKinkQa.cxx:36: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
 #### `PWGCF/Femto/Tasks/femtoPairTrackCascade.cxx`
 
 ```text
-PWGCF/Femto/Tasks/femtoPairTrackCascade.cxx:29: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackCascade.cxx:30: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackCascade.cxx:31: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackCascade.cxx:32: Wrong include style for external header Framework/BinningPolicy.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackCascade.cxx:33: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackCascade.cxx:34: Wrong include style for external header Framework/Expressions.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackCascade.cxx:35: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackCascade.cxx:36: Wrong include style for external header Framework/InitContext.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackCascade.cxx:37: Wrong include style for external header Framework/OutputObjHeader.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackCascade.cxx:38: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackCascade.cxx:30: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackCascade.cxx:31: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackCascade.cxx:32: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackCascade.cxx:33: Wrong include style for external header Framework/BinningPolicy.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackCascade.cxx:34: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackCascade.cxx:35: Wrong include style for external header Framework/Expressions.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackCascade.cxx:36: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackCascade.cxx:37: Wrong include style for external header Framework/InitContext.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackCascade.cxx:38: Wrong include style for external header Framework/OutputObjHeader.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackCascade.cxx:39: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
 #### `PWGCF/Femto/Tasks/femtoPairTrackKink.cxx`
 
 ```text
-PWGCF/Femto/Tasks/femtoPairTrackKink.cxx:30: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackKink.cxx:31: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackKink.cxx:32: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackKink.cxx:33: Wrong include style for external header Framework/BinningPolicy.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackKink.cxx:34: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackKink.cxx:35: Wrong include style for external header Framework/Expressions.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackKink.cxx:36: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackKink.cxx:37: Wrong include style for external header Framework/InitContext.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackKink.cxx:38: Wrong include style for external header Framework/OutputObjHeader.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackKink.cxx:39: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackKink.cxx:31: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackKink.cxx:32: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackKink.cxx:33: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackKink.cxx:34: Wrong include style for external header Framework/BinningPolicy.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackKink.cxx:35: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackKink.cxx:36: Wrong include style for external header Framework/Expressions.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackKink.cxx:37: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackKink.cxx:38: Wrong include style for external header Framework/InitContext.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackKink.cxx:39: Wrong include style for external header Framework/OutputObjHeader.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackKink.cxx:40: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
 #### `PWGCF/Femto/Tasks/femtoPairTrackTrack.cxx`
 
 ```text
-PWGCF/Femto/Tasks/femtoPairTrackTrack.cxx:27: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackTrack.cxx:28: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackTrack.cxx:29: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackTrack.cxx:30: Wrong include style for external header Framework/BinningPolicy.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackTrack.cxx:31: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackTrack.cxx:32: Wrong include style for external header Framework/Expressions.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackTrack.cxx:33: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackTrack.cxx:34: Wrong include style for external header Framework/InitContext.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackTrack.cxx:35: Wrong include style for external header Framework/OutputObjHeader.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackTrack.cxx:36: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackTrack.cxx:28: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackTrack.cxx:29: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackTrack.cxx:30: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackTrack.cxx:31: Wrong include style for external header Framework/BinningPolicy.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackTrack.cxx:32: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackTrack.cxx:33: Wrong include style for external header Framework/Expressions.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackTrack.cxx:34: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackTrack.cxx:35: Wrong include style for external header Framework/InitContext.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackTrack.cxx:36: Wrong include style for external header Framework/OutputObjHeader.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackTrack.cxx:37: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
 #### `PWGCF/Femto/Tasks/femtoPairTrackTwoTrackResonance.cxx`
@@ -1844,16 +1927,16 @@ PWGCF/Femto/Tasks/femtoPairTrackTwoTrackResonance.cxx:38: Wrong include style fo
 #### `PWGCF/Femto/Tasks/femtoPairTrackV0.cxx`
 
 ```text
-PWGCF/Femto/Tasks/femtoPairTrackV0.cxx:29: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackV0.cxx:30: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackV0.cxx:31: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackV0.cxx:32: Wrong include style for external header Framework/BinningPolicy.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackV0.cxx:33: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackV0.cxx:34: Wrong include style for external header Framework/Expressions.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackV0.cxx:35: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackV0.cxx:36: Wrong include style for external header Framework/InitContext.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackV0.cxx:37: Wrong include style for external header Framework/OutputObjHeader.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoPairTrackV0.cxx:38: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackV0.cxx:30: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackV0.cxx:31: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackV0.cxx:32: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackV0.cxx:33: Wrong include style for external header Framework/BinningPolicy.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackV0.cxx:34: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackV0.cxx:35: Wrong include style for external header Framework/Expressions.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackV0.cxx:36: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackV0.cxx:37: Wrong include style for external header Framework/InitContext.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackV0.cxx:38: Wrong include style for external header Framework/OutputObjHeader.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoPairTrackV0.cxx:39: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
 #### `PWGCF/Femto/Tasks/femtoPairV0V0.cxx`
@@ -1874,14 +1957,29 @@ PWGCF/Femto/Tasks/femtoPairV0V0.cxx:38: Wrong include style for external header 
 #### `PWGCF/Femto/Tasks/femtoTrackQa.cxx`
 
 ```text
-PWGCF/Femto/Tasks/femtoTrackQa.cxx:24: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoTrackQa.cxx:25: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoTrackQa.cxx:26: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoTrackQa.cxx:27: Wrong include style for external header Framework/Expressions.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoTrackQa.cxx:28: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoTrackQa.cxx:29: Wrong include style for external header Framework/InitContext.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoTrackQa.cxx:30: Wrong include style for external header Framework/OutputObjHeader.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoTrackQa.cxx:31: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoTrackQa.cxx:25: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoTrackQa.cxx:26: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoTrackQa.cxx:27: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoTrackQa.cxx:28: Wrong include style for external header Framework/Expressions.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoTrackQa.cxx:29: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoTrackQa.cxx:30: Wrong include style for external header Framework/InitContext.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoTrackQa.cxx:31: Wrong include style for external header Framework/OutputObjHeader.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoTrackQa.cxx:32: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+```
+
+#### `PWGCF/Femto/Tasks/femtoTripletTrackTrackTrack.cxx`
+
+```text
+PWGCF/Femto/Tasks/femtoTripletTrackTrackTrack.cxx:27: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoTripletTrackTrackTrack.cxx:28: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoTripletTrackTrackTrack.cxx:29: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoTripletTrackTrackTrack.cxx:30: Wrong include style for external header Framework/BinningPolicy.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoTripletTrackTrackTrack.cxx:31: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoTripletTrackTrackTrack.cxx:32: Wrong include style for external header Framework/Expressions.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoTripletTrackTrackTrack.cxx:33: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoTripletTrackTrackTrack.cxx:34: Wrong include style for external header Framework/InitContext.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoTripletTrackTrackTrack.cxx:35: Wrong include style for external header Framework/OutputObjHeader.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoTripletTrackTrackTrack.cxx:36: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
 #### `PWGCF/Femto/Tasks/femtoTwotrackresonanceQa.cxx`
@@ -1901,15 +1999,15 @@ PWGCF/Femto/Tasks/femtoTwotrackresonanceQa.cxx:33: Wrong include style for exter
 #### `PWGCF/Femto/Tasks/femtoV0Qa.cxx`
 
 ```text
-PWGCF/Femto/Tasks/femtoV0Qa.cxx:25: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoV0Qa.cxx:26: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoV0Qa.cxx:27: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoV0Qa.cxx:28: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoV0Qa.cxx:29: Wrong include style for external header Framework/Expressions.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoV0Qa.cxx:30: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoV0Qa.cxx:31: Wrong include style for external header Framework/InitContext.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoV0Qa.cxx:32: Wrong include style for external header Framework/OutputObjHeader.h [wrong-style-external]
-PWGCF/Femto/Tasks/femtoV0Qa.cxx:33: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoV0Qa.cxx:26: Wrong include style for external header Framework/ASoA.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoV0Qa.cxx:27: Wrong include style for external header Framework/AnalysisHelpers.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoV0Qa.cxx:28: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoV0Qa.cxx:29: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoV0Qa.cxx:30: Wrong include style for external header Framework/Expressions.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoV0Qa.cxx:31: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoV0Qa.cxx:32: Wrong include style for external header Framework/InitContext.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoV0Qa.cxx:33: Wrong include style for external header Framework/OutputObjHeader.h [wrong-style-external]
+PWGCF/Femto/Tasks/femtoV0Qa.cxx:34: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
 ```
 
 #### `PWGCF/Femto3D/Core/femto3dPairTask.h`
@@ -3460,18 +3558,19 @@ PWGCF/Flow/Tasks/flowZdcTask.cxx:31: Wrong include style for external header TLi
 #### `PWGCF/Flow/Tasks/pidFlowPtCorr.cxx`
 
 ```text
-PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:17: Incomplete path GFW.h to PWGCF/GenericFramework/Core/GFW.h [incomplete-path]
-PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:18: Incomplete path GFWCumulant.h to PWGCF/GenericFramework/Core/GFWCumulant.h [incomplete-path]
-PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:19: Incomplete path GFWPowerArray.h to PWGCF/GenericFramework/Core/GFWPowerArray.h [incomplete-path]
-PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:20: Incomplete path GFWWeights.h to PWGCF/GenericFramework/Core/GFWWeights.h [incomplete-path]
-PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:37: Wrong include style for external header CommonConstants/PhysicsConstants.h [wrong-style-external]
-PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:38: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
-PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:39: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:40: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
-PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:41: Wrong include style for external header Framework/RunningWorkflowInfo.h [wrong-style-external]
-PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:42: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:43: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
-PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:46: Wrong include style for external header TList.h [wrong-style-external]
+PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:17: Incomplete path FlowContainer.h to PWGCF/GenericFramework/Core/FlowContainer.h [incomplete-path]
+PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:18: Incomplete path GFW.h to PWGCF/GenericFramework/Core/GFW.h [incomplete-path]
+PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:19: Incomplete path GFWCumulant.h to PWGCF/GenericFramework/Core/GFWCumulant.h [incomplete-path]
+PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:20: Incomplete path GFWPowerArray.h to PWGCF/GenericFramework/Core/GFWPowerArray.h [incomplete-path]
+PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:21: Incomplete path GFWWeights.h to PWGCF/GenericFramework/Core/GFWWeights.h [incomplete-path]
+PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:38: Wrong include style for external header CommonConstants/PhysicsConstants.h [wrong-style-external]
+PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:39: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
+PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:40: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:41: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:42: Wrong include style for external header Framework/RunningWorkflowInfo.h [wrong-style-external]
+PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:43: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:44: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
+PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:47: Wrong include style for external header TList.h [wrong-style-external]
 ```
 
 #### `PWGCF/Flow/Tasks/resonancesGfwFlow.cxx`
@@ -7047,6 +7146,13 @@ PWGLF/DataModel/LFParticleIdentification.h:26: Wrong include style for external 
 PWGLF/DataModel/LFParticleIdentification.h:27: Wrong include style for external header Framework/Logger.h [wrong-style-external]
 ```
 
+#### `PWGLF/DataModel/LFPhiStrangeCorrelationTables.h`
+
+```text
+PWGLF/DataModel/LFPhiStrangeCorrelationTables.h:19: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
+PWGLF/DataModel/LFPhiStrangeCorrelationTables.h:20: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+```
+
 #### `PWGLF/DataModel/LFResonanceTables.h`
 
 ```text
@@ -8256,6 +8362,20 @@ PWGLF/TableProducer/Strangeness/lambdaspincorrelation.cxx:44: Wrong include styl
 PWGLF/TableProducer/Strangeness/lambdaspincorrelation.cxx:45: Wrong include style for external header Math/Vector4D.h [wrong-style-external]
 ```
 
+#### `PWGLF/TableProducer/Strangeness/phiStrangeCorrelator.cxx`
+
+```text
+PWGLF/TableProducer/Strangeness/phiStrangeCorrelator.cxx:31: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
+PWGLF/TableProducer/Strangeness/phiStrangeCorrelator.cxx:32: Wrong include style for external header CommonConstants/PhysicsConstants.h [wrong-style-external]
+PWGLF/TableProducer/Strangeness/phiStrangeCorrelator.cxx:33: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
+PWGLF/TableProducer/Strangeness/phiStrangeCorrelator.cxx:34: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGLF/TableProducer/Strangeness/phiStrangeCorrelator.cxx:35: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGLF/TableProducer/Strangeness/phiStrangeCorrelator.cxx:36: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGLF/TableProducer/Strangeness/phiStrangeCorrelator.cxx:37: Wrong include style for external header Framework/O2DatabasePDGPlugin.h [wrong-style-external]
+PWGLF/TableProducer/Strangeness/phiStrangeCorrelator.cxx:38: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGLF/TableProducer/Strangeness/phiStrangeCorrelator.cxx:39: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
+```
+
 #### `PWGLF/TableProducer/Strangeness/sigma0builder.cxx`
 
 ```text
@@ -9317,32 +9437,6 @@ PWGLF/Tasks/Resonances/chk892Flow.cxx:53: Wrong include style for external heade
 PWGLF/Tasks/Resonances/chk892Flow.cxx:54: Wrong include style for external header TVector2.h [wrong-style-external]
 ```
 
-#### `PWGLF/Tasks/Resonances/chk892flow_pp.cxx`
-
-```text
-PWGLF/Tasks/Resonances/chk892flow_pp.cxx:31: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892flow_pp.cxx:32: Wrong include style for external header CCDB/CcdbApi.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892flow_pp.cxx:33: Wrong include style for external header CommonConstants/PhysicsConstants.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892flow_pp.cxx:34: Wrong include style for external header DCAFitter/DCAFitterN.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892flow_pp.cxx:35: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892flow_pp.cxx:36: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892flow_pp.cxx:37: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892flow_pp.cxx:38: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892flow_pp.cxx:39: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892flow_pp.cxx:40: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892flow_pp.cxx:41: Wrong include style for external header Framework/O2DatabasePDGPlugin.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892flow_pp.cxx:42: Wrong include style for external header Framework/StaticFor.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892flow_pp.cxx:43: Wrong include style for external header Framework/StepTHn.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892flow_pp.cxx:44: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892flow_pp.cxx:45: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892flow_pp.cxx:47: Wrong include style for external header Math/GenVector/Boost.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892flow_pp.cxx:48: Wrong include style for external header Math/Vector3D.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892flow_pp.cxx:49: Wrong include style for external header Math/Vector4D.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892flow_pp.cxx:50: Wrong include style for external header TF1.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892flow_pp.cxx:51: Wrong include style for external header TRandom3.h [wrong-style-external]
-PWGLF/Tasks/Resonances/chk892flow_pp.cxx:52: Wrong include style for external header TVector2.h [wrong-style-external]
-```
-
 #### `PWGLF/Tasks/Resonances/chk892pp.cxx`
 
 ```text
@@ -9382,8 +9476,8 @@ PWGLF/Tasks/Resonances/cksspinalignder.cxx:25: Wrong include style for external 
 PWGLF/Tasks/Resonances/cksspinalignder.cxx:26: Wrong include style for external header Framework/BinningPolicy.h [wrong-style-external]
 PWGLF/Tasks/Resonances/cksspinalignder.cxx:27: Wrong include style for external header Framework/StepTHn.h [wrong-style-external]
 PWGLF/Tasks/Resonances/cksspinalignder.cxx:28: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-PWGLF/Tasks/Resonances/cksspinalignder.cxx:51: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
-PWGLF/Tasks/Resonances/cksspinalignder.cxx:52: Wrong include style for external header CCDB/CcdbApi.h [wrong-style-external]
+PWGLF/Tasks/Resonances/cksspinalignder.cxx:54: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
+PWGLF/Tasks/Resonances/cksspinalignder.cxx:55: Wrong include style for external header CCDB/CcdbApi.h [wrong-style-external]
 ```
 
 #### `PWGLF/Tasks/Resonances/deltaanalysis.cxx`
@@ -9490,18 +9584,18 @@ PWGLF/Tasks/Resonances/heptaquark.cxx:35: Wrong include style for external heade
 #### `PWGLF/Tasks/Resonances/higherMassResonances.cxx`
 
 ```text
-PWGLF/Tasks/Resonances/higherMassResonances.cxx:29: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
-PWGLF/Tasks/Resonances/higherMassResonances.cxx:30: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-PWGLF/Tasks/Resonances/higherMassResonances.cxx:31: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGLF/Tasks/Resonances/higherMassResonances.cxx:32: Wrong include style for external header Framework/O2DatabasePDGPlugin.h [wrong-style-external]
-PWGLF/Tasks/Resonances/higherMassResonances.cxx:33: Wrong include style for external header Framework/StepTHn.h [wrong-style-external]
-PWGLF/Tasks/Resonances/higherMassResonances.cxx:34: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-PWGLF/Tasks/Resonances/higherMassResonances.cxx:35: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
-PWGLF/Tasks/Resonances/higherMassResonances.cxx:37: Wrong include style for external header Math/GenVector/Boost.h [wrong-style-external]
-PWGLF/Tasks/Resonances/higherMassResonances.cxx:38: Wrong include style for external header Math/Vector3D.h [wrong-style-external]
-PWGLF/Tasks/Resonances/higherMassResonances.cxx:39: Wrong include style for external header Math/Vector4D.h [wrong-style-external]
-PWGLF/Tasks/Resonances/higherMassResonances.cxx:40: Wrong include style for external header TF1.h [wrong-style-external]
-PWGLF/Tasks/Resonances/higherMassResonances.cxx:41: Wrong include style for external header TRandom3.h [wrong-style-external]
+PWGLF/Tasks/Resonances/higherMassResonances.cxx:31: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
+PWGLF/Tasks/Resonances/higherMassResonances.cxx:32: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGLF/Tasks/Resonances/higherMassResonances.cxx:33: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGLF/Tasks/Resonances/higherMassResonances.cxx:34: Wrong include style for external header Framework/O2DatabasePDGPlugin.h [wrong-style-external]
+PWGLF/Tasks/Resonances/higherMassResonances.cxx:35: Wrong include style for external header Framework/StepTHn.h [wrong-style-external]
+PWGLF/Tasks/Resonances/higherMassResonances.cxx:36: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGLF/Tasks/Resonances/higherMassResonances.cxx:37: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
+PWGLF/Tasks/Resonances/higherMassResonances.cxx:39: Wrong include style for external header Math/GenVector/Boost.h [wrong-style-external]
+PWGLF/Tasks/Resonances/higherMassResonances.cxx:40: Wrong include style for external header Math/Vector3D.h [wrong-style-external]
+PWGLF/Tasks/Resonances/higherMassResonances.cxx:41: Wrong include style for external header Math/Vector4D.h [wrong-style-external]
+PWGLF/Tasks/Resonances/higherMassResonances.cxx:42: Wrong include style for external header TF1.h [wrong-style-external]
+PWGLF/Tasks/Resonances/higherMassResonances.cxx:43: Wrong include style for external header TRandom3.h [wrong-style-external]
 ```
 
 #### `PWGLF/Tasks/Resonances/highmasslambda.cxx`
@@ -10069,12 +10163,13 @@ PWGLF/Tasks/Resonances/phitutorial_step3.cxx:25: Wrong include style for externa
 #### `PWGLF/Tasks/Resonances/rho770analysis.cxx`
 
 ```text
-PWGLF/Tasks/Resonances/rho770analysis.cxx:22: Wrong include style for external header CommonConstants/PhysicsConstants.h [wrong-style-external]
-PWGLF/Tasks/Resonances/rho770analysis.cxx:23: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
-PWGLF/Tasks/Resonances/rho770analysis.cxx:24: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
-PWGLF/Tasks/Resonances/rho770analysis.cxx:25: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGLF/Tasks/Resonances/rho770analysis.cxx:26: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-PWGLF/Tasks/Resonances/rho770analysis.cxx:29: Wrong include style for external header TVector2.h [wrong-style-external]
+PWGLF/Tasks/Resonances/rho770analysis.cxx:26: Wrong include style for external header CommonConstants/PhysicsConstants.h [wrong-style-external]
+PWGLF/Tasks/Resonances/rho770analysis.cxx:27: Wrong include style for external header DataFormatsParameters/GRPObject.h [wrong-style-external]
+PWGLF/Tasks/Resonances/rho770analysis.cxx:28: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
+PWGLF/Tasks/Resonances/rho770analysis.cxx:29: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGLF/Tasks/Resonances/rho770analysis.cxx:30: Wrong include style for external header Framework/O2DatabasePDGPlugin.h [wrong-style-external]
+PWGLF/Tasks/Resonances/rho770analysis.cxx:31: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGLF/Tasks/Resonances/rho770analysis.cxx:34: Wrong include style for external header Math/Vector4D.h [wrong-style-external]
 ```
 
 #### `PWGLF/Tasks/Resonances/rhoanalysis.cxx`
@@ -10505,6 +10600,21 @@ PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:41: Wrong include style for externa
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:42: Wrong include style for external header TTree.h [wrong-style-external]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:52: Wrong include style for external header ReconstructionDataFormats/DCA.h [wrong-style-external]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:53: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
+```
+
+#### `PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx`
+
+```text
+PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx:32: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
+PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx:33: Wrong include style for external header CommonConstants/PhysicsConstants.h [wrong-style-external]
+PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx:34: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
+PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx:35: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx:36: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx:37: Wrong include style for external header Framework/HistogramRegistry.h [wrong-style-external]
+PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx:38: Wrong include style for external header Framework/O2DatabasePDGPlugin.h [wrong-style-external]
+PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx:39: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx:40: Wrong include style for external header ReconstructionDataFormats/PID.h [wrong-style-external]
+PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx:41: Wrong include style for external header ReconstructionDataFormats/Track.h [wrong-style-external]
 ```
 
 #### `PWGLF/Tasks/Strangeness/phik0shortanalysis.cxx`
@@ -11021,18 +11131,26 @@ PWGMM/Mult/Tasks/dndeta.cxx:26: Incomplete path bestCollisionTable.h to PWGMM/Mu
 PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:19: Incomplete path Index.h to PWGMM/Mult/DataModel/Index.h [incomplete-path]
 PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:20: Incomplete path bestCollisionTable.h to PWGMM/Mult/DataModel/bestCollisionTable.h [incomplete-path]
 PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:29: Wrong include style for external header CCDB/BasicCCDBManager.h [wrong-style-external]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:30: Wrong include style for external header CommonConstants/MathConstants.h [wrong-style-external]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:31: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:32: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:33: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:34: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:35: Wrong include style for external header Framework/O2DatabasePDGPlugin.h [wrong-style-external]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:36: Wrong include style for external header Framework/RuntimeError.h [wrong-style-external]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:37: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:38: Wrong include style for external header MathUtils/Utils.h [wrong-style-external]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:39: Wrong include style for external header ReconstructionDataFormats/GlobalTrackID.h [wrong-style-external]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:41: Wrong include style for external header TMCProcess.h [wrong-style-external]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:42: Wrong include style for external header TPDGCode.h [wrong-style-external]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:30: Wrong include style for external header CommonConstants/GeomConstants.h [wrong-style-external]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:31: Wrong include style for external header CommonConstants/MathConstants.h [wrong-style-external]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:32: Wrong include style for external header DataFormatsParameters/GRPMagField.h [wrong-style-external]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:33: Wrong include style for external header DetectorsBase/Propagator.h [wrong-style-external]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:34: Wrong include style for external header Field/MagneticField.h [wrong-style-external]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:35: Wrong include style for external header Framework/ASoAHelpers.h [wrong-style-external]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:36: Wrong include style for external header Framework/AnalysisDataModel.h [wrong-style-external]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:37: Wrong include style for external header Framework/AnalysisTask.h [wrong-style-external]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:38: Wrong include style for external header Framework/Configurable.h [wrong-style-external]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:39: Wrong include style for external header Framework/O2DatabasePDGPlugin.h [wrong-style-external]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:40: Wrong include style for external header Framework/RuntimeError.h [wrong-style-external]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:41: Wrong include style for external header Framework/runDataProcessing.h [wrong-style-external]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:42: Wrong include style for external header MathUtils/Utils.h [wrong-style-external]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:43: Wrong include style for external header ReconstructionDataFormats/GlobalTrackID.h [wrong-style-external]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:44: Wrong include style for external header ReconstructionDataFormats/TrackFwd.h [wrong-style-external]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:46: Wrong include style for external header Math/MatrixFunctions.h [wrong-style-external]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:47: Wrong include style for external header Math/SMatrix.h [wrong-style-external]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:48: Wrong include style for external header TGeoGlobalMagField.h [wrong-style-external]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:49: Wrong include style for external header TMCProcess.h [wrong-style-external]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:50: Wrong include style for external header TPDGCode.h [wrong-style-external]
 ```
 
 #### `PWGMM/Mult/Tasks/effpt-mft.cxx`

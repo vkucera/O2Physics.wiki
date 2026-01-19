@@ -8,26 +8,17 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `none` | 2 |
-| total  | 2 |
+| `none` | 1 |
+| total  | 1 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`PWGLF`](#pwglf) | 1 | 0.00549 |
-| [`PWGMM`](#pwgmm) | 1 | 0.0593 |
-| total             | 2 | 0.0025 |
+| [`PWGMM`](#pwgmm) | 1 | 0.0576 |
+| total             | 1 | 0.00124 |
 
 ## Issues
-
-### PWGLF
-
-#### `PWGLF/Tasks/Resonances/chk892flow_pp.cxx`
-
-```text
-PWGLF/Tasks/Resonances/chk892flow_pp.cxx
-```
 
 ### PWGMM
 
