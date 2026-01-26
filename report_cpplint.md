@@ -8,10 +8,9 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `build/c++17`                   | 1 |
 | `build/header_guard`            | 87 |
-| `build/include`                 | 6 |
-| `build/include_what_you_use`    | 290 |
+| `build/include`                 | 5 |
+| `build/include_what_you_use`    | 286 |
 | `build/storage_class`           | 1 |
 | `readability/alt_tokens`        | 90 |
 | `readability/braces`            | 34 |
@@ -22,31 +21,31 @@ To access the full raw file, add `.md` in the URL.
 | `runtime/explicit`              | 13 |
 | `runtime/int`                   | 32 |
 | `runtime/string`                | 12 |
-| `whitespace/empty_if_body`      | 3 |
+| `whitespace/empty_if_body`      | 2 |
 | `whitespace/ending_newline`     | 7 |
 | `whitespace/newline`            | 14 |
 | `whitespace/parens`             | 28 |
-| total                           | 900 |
+| total                           | 893 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 22 | 1.36 |
+| [`ALICE3`](#alice3)                 | 22 | 1.15 |
 | [`Common`](#common)                 | 56 | 1.35 |
 | [`DPG`](#dpg)                       | 34 | 1.11 |
-| [`EventFiltering`](#eventfiltering) | 33 | 2.09 |
-| [`PWGCF`](#pwgcf)                   | 317 | 1.98 |
-| [`PWGDQ`](#pwgdq)                   | 32 | 0.616 |
-| [`PWGEM`](#pwgem)                   | 42 | 0.681 |
-| [`PWGHF`](#pwghf)                   | 2 | 0.0189 |
-| [`PWGJE`](#pwgje)                   | 39 | 0.607 |
-| [`PWGLF`](#pwglf)                   | 182 | 0.994 |
-| [`PWGMM`](#pwgmm)                   | 34 | 1.96 |
-| [`PWGUD`](#pwgud)                   | 46 | 1.1 |
+| [`EventFiltering`](#eventfiltering) | 33 | 2.04 |
+| [`PWGCF`](#pwgcf)                   | 311 | 1.91 |
+| [`PWGDQ`](#pwgdq)                   | 32 | 0.596 |
+| [`PWGEM`](#pwgem)                   | 42 | 0.676 |
+| [`PWGHF`](#pwghf)                   | 2 | 0.0187 |
+| [`PWGJE`](#pwgje)                   | 39 | 0.608 |
+| [`PWGLF`](#pwglf)                   | 182 | 0.986 |
+| [`PWGMM`](#pwgmm)                   | 34 | 2.01 |
+| [`PWGUD`](#pwgud)                   | 46 | 1.09 |
 | [`Tools`](#tools)                   | 4 | 0.785 |
-| [`Tutorials`](#tutorials)           | 57 | 5.59 |
-| total                               | 900 | 1.12 |
+| [`Tutorials`](#tutorials)           | 56 | 5.49 |
+| total                               | 893 | 1.09 |
 
 ## Issues
 
@@ -389,7 +388,7 @@ DPG/Tasks/TOF/tofOfflineCalib.cxx:64:  Add #include <memory> for shared_ptr<>  [
 #### `DPG/Tasks/TOF/tofSkimsTableCreator.h`
 
 ```text
-DPG/Tasks/TOF/tofSkimsTableCreator.h:46:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+DPG/Tasks/TOF/tofSkimsTableCreator.h:47:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 ```
 
 #### `DPG/Tasks/TPC/tpcTreeCreatorLight.cxx`
@@ -566,32 +565,6 @@ PWGCF/Femto3D/Tools/checkPacking.cxx:51:  Add #include <vector> for vector<>  [b
 PWGCF/FemtoDream/Tasks/femtoDreamHashTask.cxx:32:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
-#### `PWGCF/FemtoUniverse/Tasks/femtoUniverseCutCulator.cxx`
-
-```text
-PWGCF/FemtoUniverse/Tasks/femtoUniverseCutCulator.cxx:17:  <filesystem> is an unapproved C++17 header.  [build/c++17] [5]
-PWGCF/FemtoUniverse/Tasks/femtoUniverseCutCulator.cxx:68:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
-#### `PWGCF/FemtoUniverse/Tasks/femtoUniverseDebugTrack.cxx`
-
-```text
-PWGCF/FemtoUniverse/Tasks/femtoUniverseDebugTrack.cxx:40:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGCF/FemtoUniverse/Tasks/femtoUniverseDebugTrack.cxx:91:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGCF/FemtoUniverse/Tasks/femtoUniverseHashTask.cxx`
-
-```text
-PWGCF/FemtoUniverse/Tasks/femtoUniverseHashTask.cxx:32:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrack.cxx`
-
-```text
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrack.cxx:49:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
 #### `PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackMC.cxx`
 
 ```text
@@ -627,10 +600,10 @@ PWGCF/FemtoWorld/Core/FemtoWorldSelection.h:118:  #endif line should be "#endif 
 
 ```text
 PWGCF/FemtoWorld/Core/FemtoWorldTrackSelection.h:18:  #ifndef header guard has wrong style, please use: PWGCF_FEMTOWORLD_CORE_FEMTOWORLDTRACKSELECTION_H_  [build/header_guard] [5]
-PWGCF/FemtoWorld/Core/FemtoWorldTrackSelection.h:577:  #endif line should be "#endif  // PWGCF_FEMTOWORLD_CORE_FEMTOWORLDTRACKSELECTION_H_"  [build/header_guard] [5]
-PWGCF/FemtoWorld/Core/FemtoWorldTrackSelection.h:91:  You don't need a ; after a }  [readability/braces] [4]
-PWGCF/FemtoWorld/Core/FemtoWorldTrackSelection.h:288:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGCF/FemtoWorld/Core/FemtoWorldTrackSelection.h:470:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+PWGCF/FemtoWorld/Core/FemtoWorldTrackSelection.h:581:  #endif line should be "#endif  // PWGCF_FEMTOWORLD_CORE_FEMTOWORLDTRACKSELECTION_H_"  [build/header_guard] [5]
+PWGCF/FemtoWorld/Core/FemtoWorldTrackSelection.h:95:  You don't need a ; after a }  [readability/braces] [4]
+PWGCF/FemtoWorld/Core/FemtoWorldTrackSelection.h:292:  Add #include <string> for string  [build/include_what_you_use] [4]
+PWGCF/FemtoWorld/Core/FemtoWorldTrackSelection.h:474:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGCF/FemtoWorld/Core/FemtoWorldUtils.h`
@@ -1175,10 +1148,10 @@ PWGDQ/Macros/fit_library/VWGPdf.h:26:  You don't need a ; after a }  [readabilit
 #### `PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx`
 
 ```text
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2245:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2255:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2309:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2309:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2246:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2256:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2310:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2310:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 ```
 
 ### PWGEM
@@ -1330,9 +1303,9 @@ PWGJE/Tasks/jetDebug.cxx:124:  Add #include <string> for string  [build/include_
 #### `PWGJE/Tasks/jetFormationTimeReclustering.cxx`
 
 ```text
-PWGJE/Tasks/jetFormationTimeReclustering.cxx:195:  "Framework/ASoA.h" already included at ./PWGJE/Tasks/jetFormationTimeReclustering.cxx:32  [build/include] [4]
-PWGJE/Tasks/jetFormationTimeReclustering.cxx:211:  "cmath" already included at ./PWGJE/Tasks/jetFormationTimeReclustering.cxx:34  [build/include] [4]
-PWGJE/Tasks/jetFormationTimeReclustering.cxx:212:  "cstdint" already included at ./PWGJE/Tasks/jetFormationTimeReclustering.cxx:35  [build/include] [4]
+PWGJE/Tasks/jetFormationTimeReclustering.cxx:80:  "Framework/ASoA.h" already included at ./PWGJE/Tasks/jetFormationTimeReclustering.cxx:33  [build/include] [4]
+PWGJE/Tasks/jetFormationTimeReclustering.cxx:96:  "cmath" already included at ./PWGJE/Tasks/jetFormationTimeReclustering.cxx:35  [build/include] [4]
+PWGJE/Tasks/jetFormationTimeReclustering.cxx:97:  "cstdint" already included at ./PWGJE/Tasks/jetFormationTimeReclustering.cxx:36  [build/include] [4]
 ```
 
 #### `PWGJE/Tasks/jetOutlierQA.cxx`
@@ -1478,12 +1451,12 @@ PWGLF/TableProducer/Strangeness/cascadefinder.cxx:316:  Using C-style cast.  Use
 #### `PWGLF/TableProducer/Strangeness/cascadeflow.cxx`
 
 ```text
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1258:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1572:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1996:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2012:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2190:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2340:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1281:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1595:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2019:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2040:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2218:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2368:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/cascademcbuilder.cxx`
@@ -1511,6 +1484,12 @@ PWGLF/TableProducer/Strangeness/cascademlselection.cxx:235:  Add #include <vecto
 
 ```text
 PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:89:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `PWGLF/TableProducer/Strangeness/hStrangeCorrelationFilter.cxx`
+
+```text
+PWGLF/TableProducer/Strangeness/hStrangeCorrelationFilter.cxx:257:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/lambdakzeroMLSelectionTreeCreator.cxx`
@@ -1568,12 +1547,6 @@ PWGLF/TableProducer/Strangeness/strangenessbuilder.cxx:835:  Add #include <utili
 
 ```text
 PWGLF/Tasks/Nuspex/AntimatterAbsorptionHMPID.cxx:91:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
-#### `PWGLF/Tasks/Nuspex/LFNucleiBATask.cxx`
-
-```text
-PWGLF/Tasks/Nuspex/LFNucleiBATask.cxx:3790:  If statement had no body and no else clause  [whitespace/empty_if_body] [4]
 ```
 
 #### `PWGLF/Tasks/Nuspex/he3LambdaDerivedAnalysis.cxx`
@@ -1734,8 +1707,8 @@ PWGLF/Tasks/QC/v0cascadesqa.cxx:267:  Add #include <vector> for vector<>  [build
 #### `PWGLF/Tasks/Resonances/doublephimeson.cxx`
 
 ```text
-PWGLF/Tasks/Resonances/doublephimeson.cxx:982:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1067:  Add #include <utility> for move  [build/include_what_you_use] [4]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1189:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1274:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `PWGLF/Tasks/Resonances/highmasslambdasvx.cxx`
@@ -2188,8 +2161,8 @@ Tutorials/ML/applyOnnxModel.cxx:40:  Add #include <vector> for vector<>  [build/
 #### `Tutorials/OpenData/flowAnalysis.cxx`
 
 ```text
-Tutorials/OpenData/flowAnalysis.cxx:74:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-Tutorials/OpenData/flowAnalysis.cxx:273:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Tutorials/OpenData/flowAnalysis.cxx:77:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Tutorials/OpenData/flowAnalysis.cxx:276:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
 #### `Tutorials/PWGCF/FlowGenericFramework/src/flowGFWTutorial.cxx`
@@ -2208,13 +2181,13 @@ Tutorials/PWGEM/Cocktail/plotLFCocktail.C:75:  Could not find a newline characte
 #### `Tutorials/PWGUD/UDTutorial_03a.cxx`
 
 ```text
-Tutorials/PWGUD/UDTutorial_03a.cxx:224:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Tutorials/PWGUD/UDTutorial_03a.cxx:226:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Tutorials/PWGUD/UDTutorial_03b.cxx`
 
 ```text
-Tutorials/PWGUD/UDTutorial_03b.cxx:253:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Tutorials/PWGUD/UDTutorial_03b.cxx:255:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Tutorials/PWGUD/UDTutorial_04.cxx`
@@ -2260,7 +2233,7 @@ Tutorials/Skimming/DataModel/JEDerived.h:72:  #endif line should be "#endif  // 
 
 ```text
 Tutorials/Skimming/DataModel/LFDerived.h:13:  #ifndef header guard has wrong style, please use: TUTORIALS_SKIMMING_DATAMODEL_LFDERIVED_H_  [build/header_guard] [5]
-Tutorials/Skimming/DataModel/LFDerived.h:95:  #endif line should be "#endif  // TUTORIALS_SKIMMING_DATAMODEL_LFDERIVED_H_"  [build/header_guard] [5]
+Tutorials/Skimming/DataModel/LFDerived.h:98:  #endif line should be "#endif  // TUTORIALS_SKIMMING_DATAMODEL_LFDERIVED_H_"  [build/header_guard] [5]
 ```
 
 #### `Tutorials/Skimming/DataModel/UDDerived.h`
@@ -2279,22 +2252,21 @@ Tutorials/Skimming/jetSpectraAnalyser.cxx:58:  Could not find a newline characte
 #### `Tutorials/Skimming/spectraNucleiReference.cxx`
 
 ```text
-Tutorials/Skimming/spectraNucleiReference.cxx:22:  "Common/DataModel/TrackSelectionTables.h" already included at ./Tutorials/Skimming/spectraNucleiReference.cxx:19  [build/include] [4]
-Tutorials/Skimming/spectraNucleiReference.cxx:41:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Tutorials/Skimming/spectraNucleiReference.cxx:40:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Tutorials/Skimming/spectraTPCAnalyser.cxx`
 
 ```text
-Tutorials/Skimming/spectraTPCAnalyser.cxx:27:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Tutorials/Skimming/spectraTPCAnalyser.cxx:29:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Tutorials/Skimming/spectraTPCAnalyser.cxx:28:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Tutorials/Skimming/spectraTPCAnalyser.cxx:30:  Add #include <utility> for swap  [build/include_what_you_use] [4]
 ```
 
 #### `Tutorials/Skimming/spectraTPCReference.cxx`
 
 ```text
-Tutorials/Skimming/spectraTPCReference.cxx:26:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Tutorials/Skimming/spectraTPCReference.cxx:28:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Tutorials/Skimming/spectraTPCReference.cxx:27:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Tutorials/Skimming/spectraTPCReference.cxx:29:  Add #include <utility> for swap  [build/include_what_you_use] [4]
 ```
 
 #### `Tutorials/include/configurableCut.h`

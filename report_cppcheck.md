@@ -15,7 +15,7 @@ To access the full raw file, add `.md` in the URL.
 | `duplInheritedMember`                | 1 |
 | `identicalConditionAfterEarlyExit`   | 5 |
 | `identicalInnerCondition`            | 2 |
-| `incorrectLogicOperator`             | 2 |
+| `incorrectLogicOperator`             | 1 |
 | `invalidscanf`                       | 4 |
 | `noCopyConstructor`                  | 8 |
 | `noOperatorEq`                       | 7 |
@@ -24,22 +24,22 @@ To access the full raw file, add `.md` in the URL.
 | `operatorEqVarError`                 | 4 |
 | `throwInEntryPoint`                  | 1 |
 | `uninitMemberVar`                    | 87 |
-| total                                | 173 |
+| total                                | 172 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3) | 18 | 1.12 |
+| [`ALICE3`](#alice3) | 18 | 0.94 |
 | [`Common`](#common) | 15 | 0.362 |
-| [`PWGCF`](#pwgcf)   | 55 | 0.343 |
-| [`PWGDQ`](#pwgdq)   | 2 | 0.0385 |
-| [`PWGEM`](#pwgem)   | 31 | 0.503 |
-| [`PWGHF`](#pwghf)   | 2 | 0.0189 |
+| [`PWGCF`](#pwgcf)   | 55 | 0.338 |
+| [`PWGDQ`](#pwgdq)   | 2 | 0.0372 |
+| [`PWGEM`](#pwgem)   | 31 | 0.499 |
+| [`PWGHF`](#pwghf)   | 2 | 0.0187 |
 | [`PWGJE`](#pwgje)   | 9 | 0.14 |
-| [`PWGLF`](#pwglf)   | 31 | 0.169 |
-| [`PWGUD`](#pwgud)   | 10 | 0.239 |
-| total               | 173 | 0.215 |
+| [`PWGLF`](#pwglf)   | 30 | 0.162 |
+| [`PWGUD`](#pwgud)   | 10 | 0.238 |
+| total               | 172 | 0.211 |
 
 ## Issues
 
@@ -74,12 +74,12 @@ ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:323:7: warning: Struct 'TOFLayerEffi
 #### `ALICE3/TableProducer/OTF/onTheFlyTracker.cxx`
 
 ```text
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:197:5: warning: Member variable 'TrackAlice3::mcLabel' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:197:5: warning: Member variable 'TrackAlice3::isDecayDau' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:197:5: warning: Member variable 'TrackAlice3::isWeakDecayDau' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:197:5: warning: Member variable 'TrackAlice3::isUsedInCascading' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:197:5: warning: Member variable 'TrackAlice3::nSiliconHits' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:197:5: warning: Member variable 'TrackAlice3::nTPCHits' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:198:5: warning: Member variable 'TrackAlice3::mcLabel' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:198:5: warning: Member variable 'TrackAlice3::isDecayDau' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:198:5: warning: Member variable 'TrackAlice3::isWeakDecayDau' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:198:5: warning: Member variable 'TrackAlice3::isUsedInCascading' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:198:5: warning: Member variable 'TrackAlice3::nSiliconHits' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:198:5: warning: Member variable 'TrackAlice3::nTPCHits' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `ALICE3/Tasks/alice3-dilepton.cxx`
@@ -156,16 +156,16 @@ PWGCF/FemtoDream/Core/femtoDreamContainerThreeBody.h:196:5: warning: Either the 
 #### `PWGCF/FemtoDream/Core/femtoDreamTrackSelection.h`
 
 ```text
-PWGCF/FemtoDream/Core/femtoDreamTrackSelection.h:72:3: warning: Member variable 'FemtoDreamTrackSelection::nITSclsMin' is not initialized in the constructor. [uninitMemberVar]
-PWGCF/FemtoDream/Core/femtoDreamTrackSelection.h:72:3: warning: Member variable 'FemtoDreamTrackSelection::nITSclsIbMin' is not initialized in the constructor. [uninitMemberVar]
+PWGCF/FemtoDream/Core/femtoDreamTrackSelection.h:71:3: warning: Member variable 'FemtoDreamTrackSelection::nITSclsMin' is not initialized in the constructor. [uninitMemberVar]
+PWGCF/FemtoDream/Core/femtoDreamTrackSelection.h:71:3: warning: Member variable 'FemtoDreamTrackSelection::nITSclsIbMin' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `PWGCF/FemtoUniverse/Core/FemtoUniverseTrackSelection.h`
 
 ```text
-PWGCF/FemtoUniverse/Core/FemtoUniverseTrackSelection.h:71:3: warning: Member variable 'FemtoUniverseTrackSelection::nTPCsFracMaxSel' is not initialized in the constructor. [uninitMemberVar]
-PWGCF/FemtoUniverse/Core/FemtoUniverseTrackSelection.h:71:3: warning: Member variable 'FemtoUniverseTrackSelection::nITSclsMin' is not initialized in the constructor. [uninitMemberVar]
-PWGCF/FemtoUniverse/Core/FemtoUniverseTrackSelection.h:71:3: warning: Member variable 'FemtoUniverseTrackSelection::nITSclsIbMin' is not initialized in the constructor. [uninitMemberVar]
+PWGCF/FemtoUniverse/Core/FemtoUniverseTrackSelection.h:73:3: warning: Member variable 'FemtoUniverseTrackSelection::nTPCsFracMaxSel' is not initialized in the constructor. [uninitMemberVar]
+PWGCF/FemtoUniverse/Core/FemtoUniverseTrackSelection.h:73:3: warning: Member variable 'FemtoUniverseTrackSelection::nITSclsMin' is not initialized in the constructor. [uninitMemberVar]
+PWGCF/FemtoUniverse/Core/FemtoUniverseTrackSelection.h:73:3: warning: Member variable 'FemtoUniverseTrackSelection::nITSclsIbMin' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `PWGCF/FemtoUniverse/Core/femtoUtils.h`
@@ -177,8 +177,8 @@ PWGCF/FemtoUniverse/Core/femtoUtils.h:44:108: warning: Either the condition 'it=
 #### `PWGCF/FemtoWorld/Core/FemtoWorldTrackSelection.h`
 
 ```text
-PWGCF/FemtoWorld/Core/FemtoWorldTrackSelection.h:67:3: warning: Member variable 'FemtoWorldTrackSelection::nITSclsMin' is not initialized in the constructor. [uninitMemberVar]
-PWGCF/FemtoWorld/Core/FemtoWorldTrackSelection.h:67:3: warning: Member variable 'FemtoWorldTrackSelection::nITSclsIbMin' is not initialized in the constructor. [uninitMemberVar]
+PWGCF/FemtoWorld/Core/FemtoWorldTrackSelection.h:71:3: warning: Member variable 'FemtoWorldTrackSelection::nITSclsMin' is not initialized in the constructor. [uninitMemberVar]
+PWGCF/FemtoWorld/Core/FemtoWorldTrackSelection.h:71:3: warning: Member variable 'FemtoWorldTrackSelection::nITSclsIbMin' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `PWGCF/GenericFramework/Core/FlowContainer.cxx`
@@ -430,12 +430,6 @@ PWGLF/Tasks/GlobalEventProperties/dndeta-mft-pp.cxx:850:45: warning: Logical dis
 
 ```text
 PWGLF/Tasks/Nuspex/spectraTOF.cxx:2095:15: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
-```
-
-#### `PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx`
-
-```text
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:756:42: warning: Logical conjunction always evaluates to false: std::abs(deltaphi) > 1 && std::abs(deltaphi) < 2. [incorrectLogicOperator]
 ```
 
 #### `PWGLF/Utils/decay3bodyBuilderHelper.h`
