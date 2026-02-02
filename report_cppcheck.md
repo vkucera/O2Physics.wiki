@@ -13,7 +13,7 @@ To access the full raw file, add `.md` in the URL.
 | `dangerousTypeCast`                  | 3 |
 | `derefInvalidIteratorRedundantCheck` | 2 |
 | `duplInheritedMember`                | 1 |
-| `identicalConditionAfterEarlyExit`   | 5 |
+| `identicalConditionAfterEarlyExit`   | 6 |
 | `identicalInnerCondition`            | 2 |
 | `incorrectLogicOperator`             | 1 |
 | `invalidscanf`                       | 4 |
@@ -24,22 +24,22 @@ To access the full raw file, add `.md` in the URL.
 | `operatorEqVarError`                 | 4 |
 | `throwInEntryPoint`                  | 1 |
 | `uninitMemberVar`                    | 87 |
-| total                                | 172 |
+| total                                | 173 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3) | 18 | 0.94 |
-| [`Common`](#common) | 15 | 0.362 |
-| [`PWGCF`](#pwgcf)   | 55 | 0.338 |
-| [`PWGDQ`](#pwgdq)   | 2 | 0.0372 |
-| [`PWGEM`](#pwgem)   | 31 | 0.499 |
+| [`ALICE3`](#alice3) | 18 | 0.939 |
+| [`Common`](#common) | 15 | 0.361 |
+| [`PWGCF`](#pwgcf)   | 55 | 0.335 |
+| [`PWGDQ`](#pwgdq)   | 2 | 0.0368 |
+| [`PWGEM`](#pwgem)   | 31 | 0.488 |
 | [`PWGHF`](#pwghf)   | 2 | 0.0187 |
-| [`PWGJE`](#pwgje)   | 9 | 0.14 |
-| [`PWGLF`](#pwglf)   | 30 | 0.162 |
-| [`PWGUD`](#pwgud)   | 10 | 0.238 |
-| total               | 172 | 0.211 |
+| [`PWGJE`](#pwgje)   | 9 | 0.139 |
+| [`PWGLF`](#pwglf)   | 31 | 0.166 |
+| [`PWGUD`](#pwgud)   | 10 | 0.237 |
+| total               | 173 | 0.21 |
 
 ## Issues
 
@@ -67,8 +67,8 @@ ALICE3/Core/DetLayer.h:33:3: warning: Member variable 'DetLayer::mType' is not i
 #### `ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx`
 
 ```text
-ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:323:7: warning: Struct 'TOFLayerEfficiency' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
-ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:323:7: warning: Struct 'TOFLayerEfficiency' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
+ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:324:7: warning: Struct 'TOFLayerEfficiency' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
+ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:324:7: warning: Struct 'TOFLayerEfficiency' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
 ```
 
 #### `ALICE3/TableProducer/OTF/onTheFlyTracker.cxx`
@@ -430,6 +430,12 @@ PWGLF/Tasks/GlobalEventProperties/dndeta-mft-pp.cxx:850:45: warning: Logical dis
 
 ```text
 PWGLF/Tasks/Nuspex/spectraTOF.cxx:2095:15: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
+```
+
+#### `PWGLF/Tasks/Strangeness/lambdaJetpolarization.cxx`
+
+```text
+PWGLF/Tasks/Strangeness/lambdaJetpolarization.cxx:2494:27: warning: Identical condition 'pdgMother==3312', second condition is always false [identicalConditionAfterEarlyExit]
 ```
 
 #### `PWGLF/Utils/decay3bodyBuilderHelper.h`

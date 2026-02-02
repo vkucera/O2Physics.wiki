@@ -10,11 +10,11 @@ To access the full raw file, add `.md` in the URL.
 |---|---|
 | `build/header_guard`            | 87 |
 | `build/include`                 | 5 |
-| `build/include_what_you_use`    | 286 |
+| `build/include_what_you_use`    | 287 |
 | `build/storage_class`           | 1 |
 | `readability/alt_tokens`        | 90 |
 | `readability/braces`            | 34 |
-| `readability/casting`           | 225 |
+| `readability/casting`           | 234 |
 | `readability/inheritance`       | 41 |
 | `readability/multiline_comment` | 4 |
 | `runtime/arrays`                | 12 |
@@ -25,7 +25,7 @@ To access the full raw file, add `.md` in the URL.
 | `whitespace/ending_newline`     | 7 |
 | `whitespace/newline`            | 14 |
 | `whitespace/parens`             | 28 |
-| total                           | 893 |
+| total                           | 903 |
 
 ### Per directory, per line
 
@@ -35,17 +35,17 @@ To access the full raw file, add `.md` in the URL.
 | [`Common`](#common)                 | 56 | 1.35 |
 | [`DPG`](#dpg)                       | 34 | 1.11 |
 | [`EventFiltering`](#eventfiltering) | 33 | 2.04 |
-| [`PWGCF`](#pwgcf)                   | 311 | 1.91 |
-| [`PWGDQ`](#pwgdq)                   | 32 | 0.596 |
-| [`PWGEM`](#pwgem)                   | 42 | 0.676 |
+| [`PWGCF`](#pwgcf)                   | 311 | 1.9 |
+| [`PWGDQ`](#pwgdq)                   | 32 | 0.589 |
+| [`PWGEM`](#pwgem)                   | 42 | 0.661 |
 | [`PWGHF`](#pwghf)                   | 2 | 0.0187 |
-| [`PWGJE`](#pwgje)                   | 39 | 0.608 |
-| [`PWGLF`](#pwglf)                   | 182 | 0.986 |
+| [`PWGJE`](#pwgje)                   | 41 | 0.632 |
+| [`PWGLF`](#pwglf)                   | 190 | 1.02 |
 | [`PWGMM`](#pwgmm)                   | 34 | 2.01 |
 | [`PWGUD`](#pwgud)                   | 46 | 1.09 |
 | [`Tools`](#tools)                   | 4 | 0.785 |
 | [`Tutorials`](#tutorials)           | 56 | 5.49 |
-| total                               | 893 | 1.09 |
+| total                               | 903 | 1.1 |
 
 ## Issues
 
@@ -422,9 +422,9 @@ EventFiltering/PWGLF/filterf1proton.cxx:445:  Add #include <map> for map<>  [bui
 #### `EventFiltering/PWGLF/strangenessFilter.cxx`
 
 ```text
-EventFiltering/PWGLF/strangenessFilter.cxx:166:  Add #include <string> for string  [build/include_what_you_use] [4]
-EventFiltering/PWGLF/strangenessFilter.cxx:688:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-EventFiltering/PWGLF/strangenessFilter.cxx:1140:  Add #include <set> for set<>  [build/include_what_you_use] [4]
+EventFiltering/PWGLF/strangenessFilter.cxx:167:  Add #include <string> for string  [build/include_what_you_use] [4]
+EventFiltering/PWGLF/strangenessFilter.cxx:692:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+EventFiltering/PWGLF/strangenessFilter.cxx:1144:  Add #include <set> for set<>  [build/include_what_you_use] [4]
 ```
 
 #### `EventFiltering/PWGMM/multFilter.cxx`
@@ -1148,10 +1148,10 @@ PWGDQ/Macros/fit_library/VWGPdf.h:26:  You don't need a ; after a }  [readabilit
 #### `PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx`
 
 ```text
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2246:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2256:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2310:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2310:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2249:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2259:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2313:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2313:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 ```
 
 ### PWGEM
@@ -1159,9 +1159,9 @@ PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2310:  If an else has a brace on o
 #### `PWGEM/Dilepton/DataModel/dileptonTables.h`
 
 ```text
-PWGEM/Dilepton/DataModel/dileptonTables.h:924:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGEM/Dilepton/DataModel/dileptonTables.h:970:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGEM/Dilepton/DataModel/dileptonTables.h:976:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:925:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:971:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:977:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 ```
 
 #### `PWGEM/Dilepton/DataModel/lmeeMLTables.h`
@@ -1244,6 +1244,12 @@ PWGHF/HFC/Macros/FitCorrel.C:132:  Do not use variable-length arrays.  Use an ap
 
 ### PWGJE
 
+#### `PWGJE/DataModel/GammaJetAnalysisTree.h`
+
+```text
+PWGJE/DataModel/GammaJetAnalysisTree.h:149:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+```
+
 #### `PWGJE/DataModel/JetReducedData.h`
 
 ```text
@@ -1279,6 +1285,12 @@ PWGJE/JetFinders/jetFinderHFHFBar.h:320:  #endif line should be "#endif  // PWGJ
 
 ```text
 PWGJE/TableProducer/mcOutlierRejector.cxx:46:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `PWGJE/Tasks/gammaJetTreeProducer.cxx`
+
+```text
+PWGJE/Tasks/gammaJetTreeProducer.cxx:1221:  Add #include <utility> for swap  [build/include_what_you_use] [4]
 ```
 
 #### `PWGJE/Tasks/hfDebug.cxx`
@@ -1395,12 +1407,6 @@ PWGLF/TableProducer/Nuspex/threebodymcfinder.cxx:121:  Add #include <vector> for
 PWGLF/TableProducer/QC/flowQC.cxx:78:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 PWGLF/TableProducer/QC/flowQC.cxx:88:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
 PWGLF/TableProducer/QC/flowQC.cxx:172:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
-#### `PWGLF/TableProducer/Resonances/f1protonreducedtable.cxx`
-
-```text
-PWGLF/TableProducer/Resonances/f1protonreducedtable.cxx:406:  Add #include <map> for map<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGLF/TableProducer/Resonances/filterf1proton.cxx`
@@ -1707,8 +1713,22 @@ PWGLF/Tasks/QC/v0cascadesqa.cxx:267:  Add #include <vector> for vector<>  [build
 #### `PWGLF/Tasks/Resonances/doublephimeson.cxx`
 
 ```text
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1189:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1274:  Add #include <utility> for move  [build/include_what_you_use] [4]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1208:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1293:  Add #include <utility> for move  [build/include_what_you_use] [4]
+```
+
+#### `PWGLF/Tasks/Resonances/f1protoncorrelation.cxx`
+
+```text
+PWGLF/Tasks/Resonances/f1protoncorrelation.cxx:215:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Resonances/f1protoncorrelation.cxx:216:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Resonances/f1protoncorrelation.cxx:223:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Resonances/f1protoncorrelation.cxx:235:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Resonances/f1protoncorrelation.cxx:237:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Resonances/f1protoncorrelation.cxx:382:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Resonances/f1protoncorrelation.cxx:384:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Resonances/f1protoncorrelation.cxx:973:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Resonances/f1protoncorrelation.cxx:1117:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGLF/Tasks/Resonances/highmasslambdasvx.cxx`
