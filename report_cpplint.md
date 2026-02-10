@@ -10,11 +10,11 @@ To access the full raw file, add `.md` in the URL.
 |---|---|
 | `build/header_guard`            | 87 |
 | `build/include`                 | 5 |
-| `build/include_what_you_use`    | 287 |
+| `build/include_what_you_use`    | 284 |
 | `build/storage_class`           | 1 |
 | `readability/alt_tokens`        | 90 |
 | `readability/braces`            | 34 |
-| `readability/casting`           | 234 |
+| `readability/casting`           | 233 |
 | `readability/inheritance`       | 41 |
 | `readability/multiline_comment` | 4 |
 | `runtime/arrays`                | 12 |
@@ -25,27 +25,27 @@ To access the full raw file, add `.md` in the URL.
 | `whitespace/ending_newline`     | 7 |
 | `whitespace/newline`            | 14 |
 | `whitespace/parens`             | 28 |
-| total                           | 903 |
+| total                           | 899 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 22 | 1.15 |
+| [`ALICE3`](#alice3)                 | 22 | 1.14 |
 | [`Common`](#common)                 | 56 | 1.35 |
 | [`DPG`](#dpg)                       | 34 | 1.11 |
-| [`EventFiltering`](#eventfiltering) | 33 | 2.04 |
-| [`PWGCF`](#pwgcf)                   | 311 | 1.9 |
-| [`PWGDQ`](#pwgdq)                   | 32 | 0.589 |
-| [`PWGEM`](#pwgem)                   | 42 | 0.661 |
-| [`PWGHF`](#pwghf)                   | 2 | 0.0187 |
-| [`PWGJE`](#pwgje)                   | 41 | 0.632 |
-| [`PWGLF`](#pwglf)                   | 190 | 1.02 |
+| [`EventFiltering`](#eventfiltering) | 33 | 1.98 |
+| [`PWGCF`](#pwgcf)                   | 310 | 1.89 |
+| [`PWGDQ`](#pwgdq)                   | 32 | 0.58 |
+| [`PWGEM`](#pwgem)                   | 42 | 0.624 |
+| [`PWGHF`](#pwghf)                   | 2 | 0.0188 |
+| [`PWGJE`](#pwgje)                   | 42 | 0.643 |
+| [`PWGLF`](#pwglf)                   | 186 | 0.984 |
 | [`PWGMM`](#pwgmm)                   | 34 | 2.01 |
 | [`PWGUD`](#pwgud)                   | 46 | 1.09 |
 | [`Tools`](#tools)                   | 4 | 0.785 |
 | [`Tutorials`](#tutorials)           | 56 | 5.49 |
-| total                               | 903 | 1.1 |
+| total                               | 899 | 1.08 |
 
 ## Issues
 
@@ -422,9 +422,9 @@ EventFiltering/PWGLF/filterf1proton.cxx:445:  Add #include <map> for map<>  [bui
 #### `EventFiltering/PWGLF/strangenessFilter.cxx`
 
 ```text
-EventFiltering/PWGLF/strangenessFilter.cxx:167:  Add #include <string> for string  [build/include_what_you_use] [4]
-EventFiltering/PWGLF/strangenessFilter.cxx:692:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-EventFiltering/PWGLF/strangenessFilter.cxx:1144:  Add #include <set> for set<>  [build/include_what_you_use] [4]
+EventFiltering/PWGLF/strangenessFilter.cxx:180:  Add #include <string> for string  [build/include_what_you_use] [4]
+EventFiltering/PWGLF/strangenessFilter.cxx:802:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+EventFiltering/PWGLF/strangenessFilter.cxx:1254:  Add #include <set> for set<>  [build/include_what_you_use] [4]
 ```
 
 #### `EventFiltering/PWGMM/multFilter.cxx`
@@ -539,12 +539,6 @@ PWGCF/Core/CorrelationContainer.h:40:  Add #include <vector> for vector<>  [buil
 ```text
 PWGCF/Core/PairCuts.h:12:  #ifndef header guard has wrong style, please use: PWGCF_CORE_PAIRCUTS_H_  [build/header_guard] [5]
 PWGCF/Core/PairCuts.h:342:  #endif line should be "#endif  // PWGCF_CORE_PAIRCUTS_H_"  [build/header_guard] [5]
-```
-
-#### `PWGCF/EbyEFluctuations/Tasks/Diff_pT_fluct_PID.cxx`
-
-```text
-PWGCF/EbyEFluctuations/Tasks/Diff_pT_fluct_PID.cxx:108:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `PWGCF/EbyEFluctuations/Tasks/NetProtonCumulants.cxx`
@@ -1159,9 +1153,9 @@ PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2313:  If an else has a brace on o
 #### `PWGEM/Dilepton/DataModel/dileptonTables.h`
 
 ```text
-PWGEM/Dilepton/DataModel/dileptonTables.h:925:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGEM/Dilepton/DataModel/dileptonTables.h:971:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGEM/Dilepton/DataModel/dileptonTables.h:977:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:929:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:975:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:981:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 ```
 
 #### `PWGEM/Dilepton/DataModel/lmeeMLTables.h`
@@ -1243,6 +1237,12 @@ PWGHF/HFC/Macros/FitCorrel.C:132:  Do not use variable-length arrays.  Use an ap
 ```
 
 ### PWGJE
+
+#### `PWGJE/Core/JetBkgSubUtils.cxx`
+
+```text
+PWGJE/Core/JetBkgSubUtils.cxx:152:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+```
 
 #### `PWGJE/DataModel/GammaJetAnalysisTree.h`
 
@@ -1777,13 +1777,6 @@ PWGLF/Tasks/Resonances/rsnanalysis.cxx:565:  Add #include <vector> for vector<> 
 PWGLF/Tasks/Resonances/sigma.cxx:278:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
-#### `PWGLF/Tasks/Strangeness/cascadeAnalysisLightIonsDerivedData.cxx`
-
-```text
-PWGLF/Tasks/Strangeness/cascadeAnalysisLightIonsDerivedData.cxx:72:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGLF/Tasks/Strangeness/cascadeAnalysisLightIonsDerivedData.cxx:1049:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
 #### `PWGLF/Tasks/Strangeness/lambdakzeroanalysisMC.cxx`
 
 ```text
@@ -1793,10 +1786,8 @@ PWGLF/Tasks/Strangeness/lambdakzeroanalysisMC.cxx:480:  Add #include <vector> fo
 #### `PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:729:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:808:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1005:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1003:  Add #include <unordered_set> for unordered_set<>  [build/include_what_you_use] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:733:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:812:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGLF/Tasks/Strangeness/nonPromptCascade.cxx`

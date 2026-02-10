@@ -23,23 +23,23 @@ To access the full raw file, add `.md` in the URL.
 | `nullPointerRedundantCheck`          | 34 |
 | `operatorEqVarError`                 | 4 |
 | `throwInEntryPoint`                  | 1 |
-| `uninitMemberVar`                    | 87 |
-| total                                | 173 |
+| `uninitMemberVar`                    | 109 |
+| total                                | 195 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3) | 18 | 0.939 |
+| [`ALICE3`](#alice3) | 40 | 2.07 |
 | [`Common`](#common) | 15 | 0.361 |
-| [`PWGCF`](#pwgcf)   | 55 | 0.335 |
-| [`PWGDQ`](#pwgdq)   | 2 | 0.0368 |
-| [`PWGEM`](#pwgem)   | 31 | 0.488 |
-| [`PWGHF`](#pwghf)   | 2 | 0.0187 |
-| [`PWGJE`](#pwgje)   | 9 | 0.139 |
-| [`PWGLF`](#pwglf)   | 31 | 0.166 |
-| [`PWGUD`](#pwgud)   | 10 | 0.237 |
-| total               | 173 | 0.21 |
+| [`PWGCF`](#pwgcf)   | 55 | 0.336 |
+| [`PWGDQ`](#pwgdq)   | 2 | 0.0362 |
+| [`PWGEM`](#pwgem)   | 31 | 0.46 |
+| [`PWGHF`](#pwghf)   | 2 | 0.0188 |
+| [`PWGJE`](#pwgje)   | 9 | 0.138 |
+| [`PWGLF`](#pwglf)   | 31 | 0.164 |
+| [`PWGUD`](#pwgud)   | 10 | 0.236 |
+| total               | 195 | 0.235 |
 
 ## Issues
 
@@ -62,6 +62,33 @@ ALICE3/Core/DetLayer.h:33:3: warning: Member variable 'DetLayer::mResRPhi' is no
 ALICE3/Core/DetLayer.h:33:3: warning: Member variable 'DetLayer::mResZ' is not initialized in the constructor. [uninitMemberVar]
 ALICE3/Core/DetLayer.h:33:3: warning: Member variable 'DetLayer::mEff' is not initialized in the constructor. [uninitMemberVar]
 ALICE3/Core/DetLayer.h:33:3: warning: Member variable 'DetLayer::mType' is not initialized in the constructor. [uninitMemberVar]
+```
+
+#### `ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx`
+
+```text
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::collisionId' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::pdgCode' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::statusCode' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::flags' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::mothersIds' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::daughtersIdSlice' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::weight' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::px' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::py' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::pz' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::e' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::vx' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::vy' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::vz' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::vt' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::phi' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::eta' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::pt' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::p' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::y' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::isAlive' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::isPrimary' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx`
