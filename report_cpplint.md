@@ -8,13 +8,13 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `build/header_guard`            | 87 |
+| `build/header_guard`            | 85 |
 | `build/include`                 | 5 |
-| `build/include_what_you_use`    | 284 |
+| `build/include_what_you_use`    | 283 |
 | `build/storage_class`           | 1 |
 | `readability/alt_tokens`        | 90 |
 | `readability/braces`            | 34 |
-| `readability/casting`           | 233 |
+| `readability/casting`           | 232 |
 | `readability/inheritance`       | 41 |
 | `readability/multiline_comment` | 4 |
 | `runtime/arrays`                | 12 |
@@ -25,27 +25,27 @@ To access the full raw file, add `.md` in the URL.
 | `whitespace/ending_newline`     | 7 |
 | `whitespace/newline`            | 14 |
 | `whitespace/parens`             | 28 |
-| total                           | 899 |
+| total                           | 895 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 22 | 1.14 |
+| [`ALICE3`](#alice3)                 | 21 | 1.07 |
 | [`Common`](#common)                 | 56 | 1.35 |
 | [`DPG`](#dpg)                       | 34 | 1.11 |
-| [`EventFiltering`](#eventfiltering) | 33 | 1.98 |
-| [`PWGCF`](#pwgcf)                   | 310 | 1.89 |
-| [`PWGDQ`](#pwgdq)                   | 32 | 0.58 |
-| [`PWGEM`](#pwgem)                   | 42 | 0.624 |
-| [`PWGHF`](#pwghf)                   | 2 | 0.0188 |
-| [`PWGJE`](#pwgje)                   | 42 | 0.643 |
-| [`PWGLF`](#pwglf)                   | 186 | 0.984 |
-| [`PWGMM`](#pwgmm)                   | 34 | 2.01 |
+| [`EventFiltering`](#eventfiltering) | 33 | 1.96 |
+| [`PWGCF`](#pwgcf)                   | 310 | 1.88 |
+| [`PWGDQ`](#pwgdq)                   | 32 | 0.559 |
+| [`PWGEM`](#pwgem)                   | 42 | 0.615 |
+| [`PWGHF`](#pwghf)                   | 2 | 0.0187 |
+| [`PWGJE`](#pwgje)                   | 40 | 0.61 |
+| [`PWGLF`](#pwglf)                   | 186 | 0.982 |
+| [`PWGMM`](#pwgmm)                   | 34 | 1.99 |
 | [`PWGUD`](#pwgud)                   | 46 | 1.09 |
-| [`Tools`](#tools)                   | 4 | 0.785 |
+| [`Tools`](#tools)                   | 3 | 0.589 |
 | [`Tutorials`](#tutorials)           | 56 | 5.49 |
-| total                               | 899 | 1.08 |
+| total                               | 895 | 1.07 |
 
 ## Issues
 
@@ -121,8 +121,7 @@ ALICE3/TableProducer/alice3-decayfinder.cxx:82:  Add #include <string> for strin
 #### `ALICE3/Tasks/alice3-lutmaker.cxx`
 
 ```text
-ALICE3/Tasks/alice3-lutmaker.cxx:36:  Add #include <utility> for swap  [build/include_what_you_use] [4]
-ALICE3/Tasks/alice3-lutmaker.cxx:206:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+ALICE3/Tasks/alice3-lutmaker.cxx:216:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `ALICE3/Tasks/alice3-qa-multiplicity.cxx`
@@ -422,9 +421,9 @@ EventFiltering/PWGLF/filterf1proton.cxx:445:  Add #include <map> for map<>  [bui
 #### `EventFiltering/PWGLF/strangenessFilter.cxx`
 
 ```text
-EventFiltering/PWGLF/strangenessFilter.cxx:180:  Add #include <string> for string  [build/include_what_you_use] [4]
-EventFiltering/PWGLF/strangenessFilter.cxx:802:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-EventFiltering/PWGLF/strangenessFilter.cxx:1254:  Add #include <set> for set<>  [build/include_what_you_use] [4]
+EventFiltering/PWGLF/strangenessFilter.cxx:185:  Add #include <string> for string  [build/include_what_you_use] [4]
+EventFiltering/PWGLF/strangenessFilter.cxx:821:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+EventFiltering/PWGLF/strangenessFilter.cxx:1273:  Add #include <set> for set<>  [build/include_what_you_use] [4]
 ```
 
 #### `EventFiltering/PWGMM/multFilter.cxx`
@@ -1142,10 +1141,10 @@ PWGDQ/Macros/fit_library/VWGPdf.h:26:  You don't need a ; after a }  [readabilit
 #### `PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx`
 
 ```text
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2249:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2259:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2313:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2313:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2325:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2335:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2389:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2389:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 ```
 
 ### PWGEM
@@ -1253,9 +1252,9 @@ PWGJE/DataModel/GammaJetAnalysisTree.h:149:  Add #include <vector> for vector<> 
 #### `PWGJE/DataModel/JetReducedData.h`
 
 ```text
-PWGJE/DataModel/JetReducedData.h:380:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-PWGJE/DataModel/JetReducedData.h:382:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-PWGJE/DataModel/JetReducedData.h:384:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+PWGJE/DataModel/JetReducedData.h:386:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+PWGJE/DataModel/JetReducedData.h:388:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+PWGJE/DataModel/JetReducedData.h:390:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 ```
 
 #### `PWGJE/DataModel/JetReducedDataDQ.h`
@@ -1272,13 +1271,6 @@ PWGJE/DataModel/JetReducedDataDQ.h:105:  Controlled statements inside brackets o
 PWGJE/DataModel/JetReducedDataV0.h:89:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 PWGJE/DataModel/JetReducedDataV0.h:91:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 PWGJE/DataModel/JetReducedDataV0.h:93:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-```
-
-#### `PWGJE/JetFinders/jetFinderHFHFBar.h`
-
-```text
-PWGJE/JetFinders/jetFinderHFHFBar.h:17:  #ifndef header guard has wrong style, please use: PWGJE_JETFINDERS_JETFINDERHFHFBAR_H_  [build/header_guard] [5]
-PWGJE/JetFinders/jetFinderHFHFBar.h:320:  #endif line should be "#endif  // PWGJE_JETFINDERS_JETFINDERHFHFBAR_H_"  [build/header_guard] [5]
 ```
 
 #### `PWGJE/TableProducer/mcOutlierRejector.cxx`
@@ -1315,9 +1307,9 @@ PWGJE/Tasks/jetDebug.cxx:124:  Add #include <string> for string  [build/include_
 #### `PWGJE/Tasks/jetFormationTimeReclustering.cxx`
 
 ```text
-PWGJE/Tasks/jetFormationTimeReclustering.cxx:80:  "Framework/ASoA.h" already included at ./PWGJE/Tasks/jetFormationTimeReclustering.cxx:33  [build/include] [4]
-PWGJE/Tasks/jetFormationTimeReclustering.cxx:96:  "cmath" already included at ./PWGJE/Tasks/jetFormationTimeReclustering.cxx:35  [build/include] [4]
-PWGJE/Tasks/jetFormationTimeReclustering.cxx:97:  "cstdint" already included at ./PWGJE/Tasks/jetFormationTimeReclustering.cxx:36  [build/include] [4]
+PWGJE/Tasks/jetFormationTimeReclustering.cxx:83:  "Framework/ASoA.h" already included at ./PWGJE/Tasks/jetFormationTimeReclustering.cxx:33  [build/include] [4]
+PWGJE/Tasks/jetFormationTimeReclustering.cxx:99:  "cmath" already included at ./PWGJE/Tasks/jetFormationTimeReclustering.cxx:35  [build/include] [4]
+PWGJE/Tasks/jetFormationTimeReclustering.cxx:100:  "cstdint" already included at ./PWGJE/Tasks/jetFormationTimeReclustering.cxx:36  [build/include] [4]
 ```
 
 #### `PWGJE/Tasks/jetOutlierQA.cxx`
@@ -2139,12 +2131,6 @@ PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx:552:  Using C-style cast.  Use reinter
 ```text
 Tools/KFparticle/qaKFEventTrack.cxx:255:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
 Tools/KFparticle/qaKFEventTrack.cxx:637:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-```
-
-#### `Tools/KFparticle/qaKFParticle.cxx`
-
-```text
-Tools/KFparticle/qaKFParticle.cxx:601:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
 ```
 
 #### `Tools/KFparticle/qaKFParticleLc.cxx`

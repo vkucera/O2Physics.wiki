@@ -30,16 +30,16 @@ To access the full raw file, add `.md` in the URL.
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3) | 40 | 2.07 |
+| [`ALICE3`](#alice3) | 40 | 2.04 |
 | [`Common`](#common) | 15 | 0.361 |
-| [`PWGCF`](#pwgcf)   | 55 | 0.336 |
-| [`PWGDQ`](#pwgdq)   | 2 | 0.0362 |
-| [`PWGEM`](#pwgem)   | 31 | 0.46 |
-| [`PWGHF`](#pwghf)   | 2 | 0.0188 |
-| [`PWGJE`](#pwgje)   | 9 | 0.138 |
+| [`PWGCF`](#pwgcf)   | 55 | 0.333 |
+| [`PWGDQ`](#pwgdq)   | 2 | 0.0349 |
+| [`PWGEM`](#pwgem)   | 31 | 0.454 |
+| [`PWGHF`](#pwghf)   | 2 | 0.0187 |
+| [`PWGJE`](#pwgje)   | 9 | 0.137 |
 | [`PWGLF`](#pwglf)   | 31 | 0.164 |
 | [`PWGUD`](#pwgud)   | 10 | 0.236 |
-| total               | 195 | 0.235 |
+| total               | 195 | 0.233 |
 
 ## Issues
 
@@ -94,19 +94,19 @@ ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McP
 #### `ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx`
 
 ```text
-ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:324:7: warning: Struct 'TOFLayerEfficiency' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
-ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:324:7: warning: Struct 'TOFLayerEfficiency' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
+ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:322:7: warning: Struct 'TOFLayerEfficiency' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
+ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:322:7: warning: Struct 'TOFLayerEfficiency' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
 ```
 
 #### `ALICE3/TableProducer/OTF/onTheFlyTracker.cxx`
 
 ```text
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:198:5: warning: Member variable 'TrackAlice3::mcLabel' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:198:5: warning: Member variable 'TrackAlice3::isDecayDau' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:198:5: warning: Member variable 'TrackAlice3::isWeakDecayDau' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:198:5: warning: Member variable 'TrackAlice3::isUsedInCascading' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:198:5: warning: Member variable 'TrackAlice3::nSiliconHits' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:198:5: warning: Member variable 'TrackAlice3::nTPCHits' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:201:5: warning: Member variable 'TrackAlice3::mcLabel' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:201:5: warning: Member variable 'TrackAlice3::isDecayDau' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:201:5: warning: Member variable 'TrackAlice3::isWeakDecayDau' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:201:5: warning: Member variable 'TrackAlice3::isUsedInCascading' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:201:5: warning: Member variable 'TrackAlice3::nSiliconHits' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:201:5: warning: Member variable 'TrackAlice3::nTPCHits' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `ALICE3/Tasks/alice3-dilepton.cxx`
@@ -159,7 +159,7 @@ PWGCF/Core/CorrelationContainer.cxx:1013:14: warning: Potentially invalid type c
 #### `PWGCF/Femto/Core/mcBuilder.h`
 
 ```text
-PWGCF/Femto/Core/mcBuilder.h:137:42: warning: Either the condition 'it==mCollisionMap.end()' is redundant or there is possible dereference of an invalid iterator: it. [derefInvalidIteratorRedundantCheck]
+PWGCF/Femto/Core/mcBuilder.h:139:42: warning: Either the condition 'it==mCollisionMap.end()' is redundant or there is possible dereference of an invalid iterator: it. [derefInvalidIteratorRedundantCheck]
 ```
 
 #### `PWGCF/Femto3D/Core/femto3dPairTask.h`
@@ -264,21 +264,21 @@ PWGCF/JCorran/Tasks/jflucWeightsLoader.cxx:69:14: warning: Struct 'JflucWeightsL
 #### `PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h`
 
 ```text
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:1133:18: warning: Either the condition '!oa' is redundant or there is possible null pointer dereference: oa. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:1310:58: warning: Either the condition '!oa' is redundant or there is possible null pointer dereference: oa. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:1950:18: warning: Either the condition '!oa' is redundant or there is possible null pointer dereference: oa. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14099:5: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14100:5: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14130:29: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14134:20: warning: Either the condition '!oa' is redundant or there is possible null pointer dereference: oa. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14178:45: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14402:3: warning: Either the condition '!sparseHist' is redundant or there is possible null pointer dereference: sparseHist. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14456:63: warning: Either the condition '!sparseHist' is redundant or there is possible null pointer dereference: sparseHist. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14659:3: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14660:3: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:13712:3: warning: Null pointer dereference: hist [ctunullpointer]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:13757:3: warning: Null pointer dereference: hist [ctunullpointer]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:13854:3: warning: Null pointer dereference: hist [ctunullpointer]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:1154:18: warning: Either the condition '!oa' is redundant or there is possible null pointer dereference: oa. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:1333:58: warning: Either the condition '!oa' is redundant or there is possible null pointer dereference: oa. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:1973:18: warning: Either the condition '!oa' is redundant or there is possible null pointer dereference: oa. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14273:5: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14274:5: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14304:29: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14308:20: warning: Either the condition '!oa' is redundant or there is possible null pointer dereference: oa. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14352:45: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14575:3: warning: Either the condition '!sparseHist' is redundant or there is possible null pointer dereference: sparseHist. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14629:63: warning: Either the condition '!sparseHist' is redundant or there is possible null pointer dereference: sparseHist. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14832:3: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14833:3: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:13886:3: warning: Null pointer dereference: hist [ctunullpointer]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:13931:3: warning: Null pointer dereference: hist [ctunullpointer]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14028:3: warning: Null pointer dereference: hist [ctunullpointer]
 ```
 
 #### `PWGCF/TableProducer/dptDptFilter.h`
@@ -319,7 +319,7 @@ PWGEM/Dilepton/Utils/MlResponseDielectronSingleTrack.h:217:3: warning: Member va
 #### `PWGEM/Dilepton/Utils/MlResponseO2Track.h`
 
 ```text
-PWGEM/Dilepton/Utils/MlResponseO2Track.h:190:3: warning: Member variable 'MlResponseO2Track::mCachedIndexBinning' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/Dilepton/Utils/MlResponseO2Track.h:189:3: warning: Member variable 'MlResponseO2Track::mCachedIndexBinning' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `PWGEM/Dilepton/Utils/MomentumSmearer.h`
@@ -381,7 +381,7 @@ PWGEM/Tasks/phosNonlin.cxx:101:5: warning: Member variable 'Photon::mod' is not 
 #### `PWGHF/D2H/Macros/runMassFitter.C`
 
 ```text
-PWGHF/D2H/Macros/runMassFitter.C:642:3: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
+PWGHF/D2H/Macros/runMassFitter.C:641:3: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
 ```
 
 #### `PWGHF/HFC/Macros/DhCorrelationFitter.cxx`
@@ -456,7 +456,7 @@ PWGLF/Tasks/GlobalEventProperties/dndeta-mft-pp.cxx:850:45: warning: Logical dis
 #### `PWGLF/Tasks/Nuspex/spectraTOF.cxx`
 
 ```text
-PWGLF/Tasks/Nuspex/spectraTOF.cxx:2095:15: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
+PWGLF/Tasks/Nuspex/spectraTOF.cxx:2133:15: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
 ```
 
 #### `PWGLF/Tasks/Strangeness/lambdaJetpolarization.cxx`

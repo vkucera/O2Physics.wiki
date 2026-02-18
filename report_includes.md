@@ -9,31 +9,31 @@ To access the full raw file, add `.md` in the URL.
 | category | issues |
 |---|---|
 | `explicit-relative-path`   | 11 |
-| `incomplete-absolute-path` | 155 |
+| `incomplete-absolute-path` | 154 |
 | `incomplete-relative-path` | 7 |
-| `wrong-format-external`    | 7328 |
-| `wrong-format-local`       | 25 |
-| total                      | 7526 |
+| `wrong-format-external`    | 7283 |
+| `wrong-format-local`       | 27 |
+| total                      | 7482 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 183 | 9.47 |
+| [`ALICE3`](#alice3)                 | 161 | 8.22 |
 | [`Common`](#common)                 | 104 | 2.5 |
 | [`DPG`](#dpg)                       | 252 | 8.21 |
 | [`EventFiltering`](#eventfiltering) | 186 | 11.1 |
-| [`PWGCF`](#pwgcf)                   | 1722 | 10.5 |
-| [`PWGDQ`](#pwgdq)                   | 422 | 7.64 |
-| [`PWGEM`](#pwgem)                   | 767 | 11.4 |
-| [`PWGHF`](#pwghf)                   | 4 | 0.0375 |
-| [`PWGJE`](#pwgje)                   | 339 | 5.19 |
+| [`PWGCF`](#pwgcf)                   | 1725 | 10.4 |
+| [`PWGDQ`](#pwgdq)                   | 436 | 7.61 |
+| [`PWGEM`](#pwgem)                   | 746 | 10.9 |
+| [`PWGHF`](#pwghf)                   | 2 | 0.0187 |
+| [`PWGJE`](#pwgje)                   | 339 | 5.17 |
 | [`PWGLF`](#pwglf)                   | 2328 | 12.3 |
-| [`PWGMM`](#pwgmm)                   | 292 | 17.2 |
+| [`PWGMM`](#pwgmm)                   | 292 | 17.1 |
 | [`PWGUD`](#pwgud)                   | 491 | 11.6 |
-| [`Tools`](#tools)                   | 54 | 10.6 |
+| [`Tools`](#tools)                   | 38 | 7.46 |
 | [`Tutorials`](#tutorials)           | 382 | 37.5 |
-| total                               | 7526 | 9.07 |
+| total                               | 7482 | 8.95 |
 
 ## Issues
 
@@ -210,27 +210,14 @@ ALICE3/TableProducer/alice3-decayfinder.cxx:43: Wrong include format for externa
 #### `ALICE3/TableProducer/alice3-dq-table-maker.cxx`
 
 ```text
-ALICE3/TableProducer/alice3-dq-table-maker.cxx:42: Wrong include format for external header CommonDataFormat/InteractionRecord.h [wrong-format-external]
-ALICE3/TableProducer/alice3-dq-table-maker.cxx:43: Wrong include format for external header DataFormatsGlobalTracking/RecoContainer.h [wrong-format-external]
-ALICE3/TableProducer/alice3-dq-table-maker.cxx:44: Wrong include format for external header DataFormatsGlobalTracking/RecoContainerCreateTracksVariadic.h [wrong-format-external]
-ALICE3/TableProducer/alice3-dq-table-maker.cxx:45: Wrong include format for external header DataFormatsITSMFT/ROFRecord.h [wrong-format-external]
-ALICE3/TableProducer/alice3-dq-table-maker.cxx:46: Wrong include format for external header DataFormatsParameters/GRPObject.h [wrong-format-external]
-ALICE3/TableProducer/alice3-dq-table-maker.cxx:47: Wrong include format for external header DetectorsBase/GeometryManager.h [wrong-format-external]
-ALICE3/TableProducer/alice3-dq-table-maker.cxx:48: Wrong include format for external header DetectorsBase/Propagator.h [wrong-format-external]
-ALICE3/TableProducer/alice3-dq-table-maker.cxx:49: Wrong include format for external header DetectorsVertexing/PVertexerParams.h [wrong-format-external]
-ALICE3/TableProducer/alice3-dq-table-maker.cxx:50: Wrong include format for external header DetectorsVertexing/VertexTrackMatcher.h [wrong-format-external]
-ALICE3/TableProducer/alice3-dq-table-maker.cxx:51: Wrong include format for external header Framework/ASoA.h [wrong-format-external]
-ALICE3/TableProducer/alice3-dq-table-maker.cxx:52: Wrong include format for external header Framework/ASoAHelpers.h [wrong-format-external]
-ALICE3/TableProducer/alice3-dq-table-maker.cxx:53: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
-ALICE3/TableProducer/alice3-dq-table-maker.cxx:54: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-ALICE3/TableProducer/alice3-dq-table-maker.cxx:55: Wrong include format for external header Framework/DataTypes.h [wrong-format-external]
-ALICE3/TableProducer/alice3-dq-table-maker.cxx:56: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
-ALICE3/TableProducer/alice3-dq-table-maker.cxx:57: Wrong include format for external header MathUtils/Primitive2D.h [wrong-format-external]
-ALICE3/TableProducer/alice3-dq-table-maker.cxx:58: Wrong include format for external header ReconstructionDataFormats/PrimaryVertex.h [wrong-format-external]
-ALICE3/TableProducer/alice3-dq-table-maker.cxx:59: Wrong include format for external header ReconstructionDataFormats/VtxTrackIndex.h [wrong-format-external]
-ALICE3/TableProducer/alice3-dq-table-maker.cxx:60: Wrong include format for external header ReconstructionDataFormats/VtxTrackRef.h [wrong-format-external]
-ALICE3/TableProducer/alice3-dq-table-maker.cxx:62: Wrong include format for external header THashList.h [wrong-format-external]
-ALICE3/TableProducer/alice3-dq-table-maker.cxx:63: Wrong include format for external header TList.h [wrong-format-external]
+ALICE3/TableProducer/alice3-dq-table-maker.cxx:39: Wrong include format for external header Framework/ASoA.h [wrong-format-external]
+ALICE3/TableProducer/alice3-dq-table-maker.cxx:40: Wrong include format for external header Framework/ASoAHelpers.h [wrong-format-external]
+ALICE3/TableProducer/alice3-dq-table-maker.cxx:41: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
+ALICE3/TableProducer/alice3-dq-table-maker.cxx:42: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+ALICE3/TableProducer/alice3-dq-table-maker.cxx:43: Wrong include format for external header Framework/DataTypes.h [wrong-format-external]
+ALICE3/TableProducer/alice3-dq-table-maker.cxx:44: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
+ALICE3/TableProducer/alice3-dq-table-maker.cxx:46: Wrong include format for external header THashList.h [wrong-format-external]
+ALICE3/TableProducer/alice3-dq-table-maker.cxx:47: Wrong include format for external header TList.h [wrong-format-external]
 ```
 
 #### `ALICE3/TableProducer/alice3-trackextension.cxx`
@@ -272,11 +259,11 @@ ALICE3/TableProducer/alice3MulticharmFinder.cxx:50: Wrong include format for ext
 #### `ALICE3/TableProducer/alice3strangenessFinder.cxx`
 
 ```text
-ALICE3/TableProducer/alice3strangenessFinder.cxx:30: Wrong include format for external header DCAFitter/DCAFitterN.h [wrong-format-external]
-ALICE3/TableProducer/alice3strangenessFinder.cxx:31: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
-ALICE3/TableProducer/alice3strangenessFinder.cxx:32: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-ALICE3/TableProducer/alice3strangenessFinder.cxx:33: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
-ALICE3/TableProducer/alice3strangenessFinder.cxx:34: Wrong include format for external header ReconstructionDataFormats/Track.h [wrong-format-external]
+ALICE3/TableProducer/alice3strangenessFinder.cxx:32: Wrong include format for external header DCAFitter/DCAFitterN.h [wrong-format-external]
+ALICE3/TableProducer/alice3strangenessFinder.cxx:33: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
+ALICE3/TableProducer/alice3strangenessFinder.cxx:34: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+ALICE3/TableProducer/alice3strangenessFinder.cxx:35: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
+ALICE3/TableProducer/alice3strangenessFinder.cxx:36: Wrong include format for external header ReconstructionDataFormats/Track.h [wrong-format-external]
 ```
 
 #### `ALICE3/Tasks/ECALqa.cxx`
@@ -302,25 +289,11 @@ ALICE3/Tasks/alice3-cdeuteron.cxx:26: Wrong include format for external header T
 #### `ALICE3/Tasks/alice3-dq-efficiency.cxx`
 
 ```text
-ALICE3/Tasks/alice3-dq-efficiency.cxx:36: Wrong include format for external header DataFormatsParameters/GRPMagField.h [wrong-format-external]
-ALICE3/Tasks/alice3-dq-efficiency.cxx:37: Wrong include format for external header DataFormatsParameters/GRPObject.h [wrong-format-external]
-ALICE3/Tasks/alice3-dq-efficiency.cxx:38: Wrong include format for external header DetectorsBase/GeometryManager.h [wrong-format-external]
-ALICE3/Tasks/alice3-dq-efficiency.cxx:39: Wrong include format for external header DetectorsBase/Propagator.h [wrong-format-external]
-ALICE3/Tasks/alice3-dq-efficiency.cxx:40: Wrong include format for external header Field/MagneticField.h [wrong-format-external]
-ALICE3/Tasks/alice3-dq-efficiency.cxx:41: Wrong include format for external header Framework/ASoAHelpers.h [wrong-format-external]
-ALICE3/Tasks/alice3-dq-efficiency.cxx:42: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
-ALICE3/Tasks/alice3-dq-efficiency.cxx:43: Wrong include format for external header Framework/AnalysisHelpers.h [wrong-format-external]
-ALICE3/Tasks/alice3-dq-efficiency.cxx:44: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-ALICE3/Tasks/alice3-dq-efficiency.cxx:45: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
-```
-
-#### `ALICE3/Tasks/alice3-lutmaker.cxx`
-
-```text
-ALICE3/Tasks/alice3-lutmaker.cxx:17: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-ALICE3/Tasks/alice3-lutmaker.cxx:18: Wrong include format for external header ReconstructionDataFormats/Track.h [wrong-format-external]
-ALICE3/Tasks/alice3-lutmaker.cxx:19: Wrong include format for external header SimulationDataFormat/MCUtils.h [wrong-format-external]
-ALICE3/Tasks/alice3-lutmaker.cxx:39: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
+ALICE3/Tasks/alice3-dq-efficiency.cxx:35: Wrong include format for external header Framework/ASoAHelpers.h [wrong-format-external]
+ALICE3/Tasks/alice3-dq-efficiency.cxx:36: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
+ALICE3/Tasks/alice3-dq-efficiency.cxx:37: Wrong include format for external header Framework/AnalysisHelpers.h [wrong-format-external]
+ALICE3/Tasks/alice3-dq-efficiency.cxx:38: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+ALICE3/Tasks/alice3-dq-efficiency.cxx:39: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
 ```
 
 #### `ALICE3/Tasks/alice3-qa-multiplicity.cxx`
@@ -400,9 +373,9 @@ ALICE3/Tasks/alice3PidEvaluation.cxx:40: Wrong include format for external heade
 #### `ALICE3/Tasks/alice3Strangeness.cxx`
 
 ```text
-ALICE3/Tasks/alice3Strangeness.cxx:25: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
-ALICE3/Tasks/alice3Strangeness.cxx:26: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-ALICE3/Tasks/alice3Strangeness.cxx:27: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
+ALICE3/Tasks/alice3Strangeness.cxx:27: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
+ALICE3/Tasks/alice3Strangeness.cxx:28: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+ALICE3/Tasks/alice3Strangeness.cxx:29: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
 ```
 
 #### `ALICE3/Tasks/alice3TrackingPerformance.cxx`
@@ -1969,6 +1942,14 @@ PWGCF/Femto/TableProducer/femtoProducerDerivedToDerived.cxx:27: Wrong include fo
 PWGCF/Femto/TableProducer/femtoProducerDerivedToDerived.cxx:28: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
 ```
 
+#### `PWGCF/Femto/TableProducer/femtoProducerKinkPtConverter.cxx`
+
+```text
+PWGCF/Femto/TableProducer/femtoProducerKinkPtConverter.cxx:19: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
+PWGCF/Femto/TableProducer/femtoProducerKinkPtConverter.cxx:20: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+PWGCF/Femto/TableProducer/femtoProducerKinkPtConverter.cxx:21: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
+```
+
 #### `PWGCF/Femto/Tasks/femtoCascadeQa.cxx`
 
 ```text
@@ -2972,13 +2953,14 @@ PWGCF/FemtoUniverse/Tasks/femtoUniverseHashTask.cxx:23: Wrong include format for
 #### `PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackCascadeExtended.cxx`
 
 ```text
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackCascadeExtended.cxx:25: Wrong include format for external header Framework/ASoAHelpers.h [wrong-format-external]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackCascadeExtended.cxx:26: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackCascadeExtended.cxx:27: Wrong include format for external header Framework/HistogramRegistry.h [wrong-format-external]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackCascadeExtended.cxx:28: Wrong include format for external header Framework/O2DatabasePDGPlugin.h [wrong-format-external]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackCascadeExtended.cxx:29: Wrong include format for external header Framework/RunningWorkflowInfo.h [wrong-format-external]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackCascadeExtended.cxx:30: Wrong include format for external header Framework/StepTHn.h [wrong-format-external]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackCascadeExtended.cxx:31: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackCascadeExtended.cxx:25: Wrong include format for external header CCDB/BasicCCDBManager.h [wrong-format-external]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackCascadeExtended.cxx:26: Wrong include format for external header Framework/ASoAHelpers.h [wrong-format-external]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackCascadeExtended.cxx:27: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackCascadeExtended.cxx:28: Wrong include format for external header Framework/HistogramRegistry.h [wrong-format-external]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackCascadeExtended.cxx:29: Wrong include format for external header Framework/O2DatabasePDGPlugin.h [wrong-format-external]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackCascadeExtended.cxx:30: Wrong include format for external header Framework/RunningWorkflowInfo.h [wrong-format-external]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackCascadeExtended.cxx:31: Wrong include format for external header Framework/StepTHn.h [wrong-format-external]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackCascadeExtended.cxx:32: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
 ```
 
 #### `PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackD0.cxx`
@@ -3108,11 +3090,12 @@ PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.
 #### `PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx`
 
 ```text
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx:25: Wrong include format for external header Framework/ASoAHelpers.h [wrong-format-external]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx:26: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx:27: Wrong include format for external header Framework/HistogramRegistry.h [wrong-format-external]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx:28: Wrong include format for external header Framework/O2DatabasePDGPlugin.h [wrong-format-external]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx:29: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx:25: Wrong include format for external header CCDB/BasicCCDBManager.h [wrong-format-external]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx:26: Wrong include format for external header Framework/ASoAHelpers.h [wrong-format-external]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx:27: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx:28: Wrong include format for external header Framework/HistogramRegistry.h [wrong-format-external]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx:29: Wrong include format for external header Framework/O2DatabasePDGPlugin.h [wrong-format-external]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx:30: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
 ```
 
 #### `PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Helicity.cxx`
@@ -3695,12 +3678,10 @@ PWGCF/Flow/Tasks/flowTask.cxx:41: Wrong include format for external header TList
 
 ```text
 PWGCF/Flow/Tasks/flowZdcTask.cxx:23: Wrong include format for external header CommonConstants/MathConstants.h [wrong-format-external]
-PWGCF/Flow/Tasks/flowZdcTask.cxx:24: Wrong include format for external header Framework/ASoAHelpers.h [wrong-format-external]
-PWGCF/Flow/Tasks/flowZdcTask.cxx:25: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-PWGCF/Flow/Tasks/flowZdcTask.cxx:26: Wrong include format for external header Framework/HistogramRegistry.h [wrong-format-external]
-PWGCF/Flow/Tasks/flowZdcTask.cxx:27: Wrong include format for external header Framework/RunningWorkflowInfo.h [wrong-format-external]
-PWGCF/Flow/Tasks/flowZdcTask.cxx:28: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
-PWGCF/Flow/Tasks/flowZdcTask.cxx:31: Wrong include format for external header TList.h [wrong-format-external]
+PWGCF/Flow/Tasks/flowZdcTask.cxx:24: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+PWGCF/Flow/Tasks/flowZdcTask.cxx:25: Wrong include format for external header Framework/HistogramRegistry.h [wrong-format-external]
+PWGCF/Flow/Tasks/flowZdcTask.cxx:26: Wrong include format for external header Framework/RunningWorkflowInfo.h [wrong-format-external]
+PWGCF/Flow/Tasks/flowZdcTask.cxx:27: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
 ```
 
 #### `PWGCF/Flow/Tasks/pidFlowPtCorr.cxx`
@@ -4995,18 +4976,19 @@ PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:41: Wrong include format for external hea
 #### `PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx`
 
 ```text
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:35: Wrong include format for external header CCDB/BasicCCDBManager.h [wrong-format-external]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:36: Wrong include format for external header DataFormatsParameters/GRPMagField.h [wrong-format-external]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:37: Wrong include format for external header DataFormatsParameters/GRPObject.h [wrong-format-external]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:38: Wrong include format for external header DetectorsBase/GeometryManager.h [wrong-format-external]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:39: Wrong include format for external header DetectorsBase/Propagator.h [wrong-format-external]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:40: Wrong include format for external header Field/MagneticField.h [wrong-format-external]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:41: Wrong include format for external header Framework/ASoAHelpers.h [wrong-format-external]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:42: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:43: Wrong include format for external header Framework/AnalysisHelpers.h [wrong-format-external]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:44: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:45: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:47: Wrong include format for external header TGeoGlobalMagField.h [wrong-format-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:34: Wrong include format for project header Common/Core/trackUtilities.h [wrong-format-local]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:36: Wrong include format for external header CCDB/BasicCCDBManager.h [wrong-format-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:37: Wrong include format for external header DataFormatsParameters/GRPMagField.h [wrong-format-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:38: Wrong include format for external header DataFormatsParameters/GRPObject.h [wrong-format-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:39: Wrong include format for external header DetectorsBase/GeometryManager.h [wrong-format-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:40: Wrong include format for external header DetectorsBase/Propagator.h [wrong-format-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:41: Wrong include format for external header Field/MagneticField.h [wrong-format-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:42: Wrong include format for external header Framework/ASoAHelpers.h [wrong-format-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:43: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:44: Wrong include format for external header Framework/AnalysisHelpers.h [wrong-format-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:45: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:46: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:50: Wrong include format for external header TGeoGlobalMagField.h [wrong-format-external]
 ```
 
 #### `PWGDQ/Tasks/dqFlow.cxx`
@@ -5195,6 +5177,24 @@ PWGDQ/Tasks/tableReader_withAssoc.cxx:40: Wrong include format for external head
 PWGDQ/Tasks/tableReader_withAssoc.cxx:41: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:42: Wrong include format for external header ITSMFTBase/DPLAlpideParam.h [wrong-format-external]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:44: Wrong include format for external header TGeoGlobalMagField.h [wrong-format-external]
+```
+
+#### `PWGDQ/Tasks/tableReader_withAssoc_direct.cxx`
+
+```text
+PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:32: Wrong include format for project header Common/Core/trackUtilities.h [wrong-format-local]
+PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:34: Wrong include format for external header CCDB/BasicCCDBManager.h [wrong-format-external]
+PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:35: Wrong include format for external header DataFormatsParameters/GRPMagField.h [wrong-format-external]
+PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:36: Wrong include format for external header DataFormatsParameters/GRPObject.h [wrong-format-external]
+PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:37: Wrong include format for external header DetectorsBase/GeometryManager.h [wrong-format-external]
+PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:38: Wrong include format for external header DetectorsBase/Propagator.h [wrong-format-external]
+PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:39: Wrong include format for external header Field/MagneticField.h [wrong-format-external]
+PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:40: Wrong include format for external header Framework/ASoAHelpers.h [wrong-format-external]
+PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:41: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
+PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:42: Wrong include format for external header Framework/AnalysisHelpers.h [wrong-format-external]
+PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:43: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:44: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
+PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:48: Wrong include format for external header TGeoGlobalMagField.h [wrong-format-external]
 ```
 
 #### `PWGDQ/Tasks/taskFwdTrackPid.cxx`
@@ -5591,17 +5591,17 @@ PWGEM/Dilepton/TableProducer/skimmerPrimaryElectron.cxx:38: Wrong include format
 #### `PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx`
 
 ```text
-PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:27: Wrong include format for external header CCDB/BasicCCDBManager.h [wrong-format-external]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:28: Wrong include format for external header CommonConstants/PhysicsConstants.h [wrong-format-external]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:29: Wrong include format for external header DataFormatsCalibration/MeanVertexObject.h [wrong-format-external]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:30: Wrong include format for external header DataFormatsParameters/GRPMagField.h [wrong-format-external]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:31: Wrong include format for external header DataFormatsParameters/GRPObject.h [wrong-format-external]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:32: Wrong include format for external header DetectorsBase/GeometryManager.h [wrong-format-external]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:33: Wrong include format for external header DetectorsBase/Propagator.h [wrong-format-external]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:34: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:35: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:36: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:38: Wrong include format for external header Math/Vector4D.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:25: Wrong include format for external header CCDB/BasicCCDBManager.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:26: Wrong include format for external header CommonConstants/PhysicsConstants.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:27: Wrong include format for external header DataFormatsCalibration/MeanVertexObject.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:28: Wrong include format for external header DataFormatsParameters/GRPMagField.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:29: Wrong include format for external header DataFormatsParameters/GRPObject.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:30: Wrong include format for external header DetectorsBase/GeometryManager.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:31: Wrong include format for external header DetectorsBase/Propagator.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:32: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:33: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:34: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:36: Wrong include format for external header Math/Vector4D.h [wrong-format-external]
 ```
 
 #### `PWGEM/Dilepton/TableProducer/skimmerPrimaryMFTTrack.cxx`
@@ -5680,20 +5680,21 @@ PWGEM/Dilepton/TableProducer/treeCreatorElectronML.cxx:43: Wrong include format 
 #### `PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx`
 
 ```text
-PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:34: Wrong include format for external header CCDB/BasicCCDBManager.h [wrong-format-external]
-PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:35: Wrong include format for external header CommonConstants/PhysicsConstants.h [wrong-format-external]
-PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:36: Wrong include format for external header DCAFitter/DCAFitterN.h [wrong-format-external]
-PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:37: Wrong include format for external header DataFormatsCalibration/MeanVertexObject.h [wrong-format-external]
-PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:38: Wrong include format for external header DataFormatsParameters/GRPMagField.h [wrong-format-external]
-PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:39: Wrong include format for external header DataFormatsParameters/GRPObject.h [wrong-format-external]
-PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:40: Wrong include format for external header DetectorsBase/GeometryManager.h [wrong-format-external]
-PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:41: Wrong include format for external header DetectorsBase/Propagator.h [wrong-format-external]
-PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:42: Wrong include format for external header Framework/ASoAHelpers.h [wrong-format-external]
-PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:43: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
-PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:44: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:45: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:32: Wrong include format for external header CCDB/BasicCCDBManager.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:33: Wrong include format for external header CommonConstants/PhysicsConstants.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:34: Wrong include format for external header DCAFitter/DCAFitterN.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:35: Wrong include format for external header DataFormatsCalibration/MeanVertexObject.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:36: Wrong include format for external header DataFormatsParameters/GRPLHCIFData.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:37: Wrong include format for external header DataFormatsParameters/GRPMagField.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:38: Wrong include format for external header DataFormatsParameters/GRPObject.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:39: Wrong include format for external header DetectorsBase/GeometryManager.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:40: Wrong include format for external header DetectorsBase/Propagator.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:41: Wrong include format for external header Framework/ASoAHelpers.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:42: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:43: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:44: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
+PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:45: Wrong include format for external header ReconstructionDataFormats/PID.h [wrong-format-external]
 PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:46: Wrong include format for external header ReconstructionDataFormats/Track.h [wrong-format-external]
-PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:48: Wrong include format for external header Math/Vector4D.h [wrong-format-external]
 ```
 
 #### `PWGEM/Dilepton/TableProducer/treeCreatorMuonML.cxx`
@@ -6182,27 +6183,6 @@ PWGEM/PhotonMeson/DataModel/bcWiseTables.h:22: Wrong include format for external
 PWGEM/PhotonMeson/DataModel/mcV0Tables.h:18: Wrong include format for external header Framework/ASoA.h [wrong-format-external]
 ```
 
-#### `PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx`
-
-```text
-PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:22: Wrong include format for external header Framework/ASoAHelpers.h [wrong-format-external]
-PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:23: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
-PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:24: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:25: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
-PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:26: Wrong include format for external header ReconstructionDataFormats/Track.h [wrong-format-external]
-```
-
-#### `PWGEM/PhotonMeson/TableProducer/bcWiseClusterSkimmer.cxx`
-
-```text
-PWGEM/PhotonMeson/TableProducer/bcWiseClusterSkimmer.cxx:27: Wrong include format for external header CCDB/BasicCCDBManager.h [wrong-format-external]
-PWGEM/PhotonMeson/TableProducer/bcWiseClusterSkimmer.cxx:28: Wrong include format for external header DataFormatsParameters/GRPLHCIFData.h [wrong-format-external]
-PWGEM/PhotonMeson/TableProducer/bcWiseClusterSkimmer.cxx:29: Wrong include format for external header DetectorsBase/GeometryManager.h [wrong-format-external]
-PWGEM/PhotonMeson/TableProducer/bcWiseClusterSkimmer.cxx:30: Wrong include format for external header EMCALBase/Geometry.h [wrong-format-external]
-PWGEM/PhotonMeson/TableProducer/bcWiseClusterSkimmer.cxx:31: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-PWGEM/PhotonMeson/TableProducer/bcWiseClusterSkimmer.cxx:32: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
-```
-
 #### `PWGEM/PhotonMeson/TableProducer/skimmerGammaConversion.cxx`
 
 ```text
@@ -6387,22 +6367,6 @@ PWGEM/PhotonMeson/Tasks/diphotonHadronMPCPCMPCM.cxx:21: Wrong include format for
 PWGEM/PhotonMeson/Tasks/diphotonHadronMPCPCMPCM.cxx:22: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
 PWGEM/PhotonMeson/Tasks/diphotonHadronMPCPCMPCM.cxx:23: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
 PWGEM/PhotonMeson/Tasks/diphotonHadronMPCPCMPCM.cxx:24: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
-```
-
-#### `PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx`
-
-```text
-PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:22: Wrong include format for external header CommonConstants/MathConstants.h [wrong-format-external]
-PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:23: Wrong include format for external header EMCALBase/Geometry.h [wrong-format-external]
-PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:24: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:25: Wrong include format for external header Framework/HistogramRegistry.h [wrong-format-external]
-PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:26: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
-PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:28: Wrong include format for external header Math/AxisAngle.h [wrong-format-external]
-PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:29: Wrong include format for external header Math/LorentzRotation.h [wrong-format-external]
-PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:30: Wrong include format for external header Math/Rotation3D.h [wrong-format-external]
-PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:31: Wrong include format for external header Math/Vector3D.h [wrong-format-external]
-PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:32: Wrong include format for external header Math/Vector4D.h [wrong-format-external]
-PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:33: Wrong include format for external header TString.h [wrong-format-external]
 ```
 
 #### `PWGEM/PhotonMeson/Tasks/mcGeneratorStudies.cxx`
@@ -6619,13 +6583,6 @@ PWGEM/Tasks/phosTrigQA.cxx:32: Wrong include format for external header CommonDa
 ```text
 PWGHF/TableProducer/mcPidTof.cxx:43: Incomplete absolute path PID/PIDTOF.h to Common/Core/PID/PIDTOF.h [incomplete-absolute-path]
 PWGHF/TableProducer/mcPidTof.cxx:43: Wrong include format for project header PID/PIDTOF.h [wrong-format-local]
-```
-
-#### `PWGHF/Utils/utilsEvSelHf.h`
-
-```text
-PWGHF/Utils/utilsEvSelHf.h:33: Wrong include format for external header CCDB/BasicCCDBManager.h [wrong-format-external]
-PWGHF/Utils/utilsEvSelHf.h:34: Wrong include format for external header DataFormatsParameters/GRPLHCIFData.h [wrong-format-external]
 ```
 
 ### PWGJE
@@ -7047,12 +7004,12 @@ PWGJE/Tasks/jetFinderV0QA.cxx:23: Wrong include format for external header Frame
 #### `PWGJE/Tasks/jetFormationTimeReclustering.cxx`
 
 ```text
-PWGJE/Tasks/jetFormationTimeReclustering.cxx:80: Wrong include format for external header Framework/ASoA.h [wrong-format-external]
-PWGJE/Tasks/jetFormationTimeReclustering.cxx:81: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-PWGJE/Tasks/jetFormationTimeReclustering.cxx:82: Wrong include format for external header Framework/HistogramRegistry.h [wrong-format-external]
-PWGJE/Tasks/jetFormationTimeReclustering.cxx:83: Wrong include format for external header Framework/O2DatabasePDGPlugin.h [wrong-format-external]
-PWGJE/Tasks/jetFormationTimeReclustering.cxx:92: Wrong include format for external header fastjet/ClusterSequenceArea.hh [wrong-format-external]
-PWGJE/Tasks/jetFormationTimeReclustering.cxx:93: Wrong include format for external header fastjet/PseudoJet.hh [wrong-format-external]
+PWGJE/Tasks/jetFormationTimeReclustering.cxx:83: Wrong include format for external header Framework/ASoA.h [wrong-format-external]
+PWGJE/Tasks/jetFormationTimeReclustering.cxx:84: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+PWGJE/Tasks/jetFormationTimeReclustering.cxx:85: Wrong include format for external header Framework/HistogramRegistry.h [wrong-format-external]
+PWGJE/Tasks/jetFormationTimeReclustering.cxx:86: Wrong include format for external header Framework/O2DatabasePDGPlugin.h [wrong-format-external]
+PWGJE/Tasks/jetFormationTimeReclustering.cxx:95: Wrong include format for external header fastjet/ClusterSequenceArea.hh [wrong-format-external]
+PWGJE/Tasks/jetFormationTimeReclustering.cxx:96: Wrong include format for external header fastjet/PseudoJet.hh [wrong-format-external]
 ```
 
 #### `PWGJE/Tasks/jetFragmentation.cxx`
@@ -7064,12 +7021,12 @@ PWGJE/Tasks/jetFragmentation.cxx:17: Incomplete absolute path JetDerivedDataUtil
 #### `PWGJE/Tasks/jetHadronRecoil.cxx`
 
 ```text
-PWGJE/Tasks/jetHadronRecoil.cxx:25: Wrong include format for external header CommonConstants/MathConstants.h [wrong-format-external]
-PWGJE/Tasks/jetHadronRecoil.cxx:26: Wrong include format for external header Framework/ASoA.h [wrong-format-external]
-PWGJE/Tasks/jetHadronRecoil.cxx:27: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-PWGJE/Tasks/jetHadronRecoil.cxx:28: Wrong include format for external header Framework/HistogramRegistry.h [wrong-format-external]
-PWGJE/Tasks/jetHadronRecoil.cxx:29: Wrong include format for external header Framework/O2DatabasePDGPlugin.h [wrong-format-external]
-PWGJE/Tasks/jetHadronRecoil.cxx:37: Wrong include format for external header TRandom3.h [wrong-format-external]
+PWGJE/Tasks/jetHadronRecoil.cxx:26: Wrong include format for external header CommonConstants/MathConstants.h [wrong-format-external]
+PWGJE/Tasks/jetHadronRecoil.cxx:27: Wrong include format for external header Framework/ASoA.h [wrong-format-external]
+PWGJE/Tasks/jetHadronRecoil.cxx:28: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+PWGJE/Tasks/jetHadronRecoil.cxx:29: Wrong include format for external header Framework/HistogramRegistry.h [wrong-format-external]
+PWGJE/Tasks/jetHadronRecoil.cxx:30: Wrong include format for external header Framework/O2DatabasePDGPlugin.h [wrong-format-external]
+PWGJE/Tasks/jetHadronRecoil.cxx:38: Wrong include format for external header TRandom3.h [wrong-format-external]
 ```
 
 #### `PWGJE/Tasks/jetLundReclustering.cxx`
@@ -11330,14 +11287,14 @@ PWGMM/Lumi/Tasks/lumiStabilityLightIons.cxx:28: Wrong include format for externa
 #### `PWGMM/Lumi/Tasks/lumiStabilityPP.cxx`
 
 ```text
-PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:23: Wrong include format for external header CCDB/BasicCCDBManager.h [wrong-format-external]
-PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:24: Wrong include format for external header DataFormatsFT0/Digit.h [wrong-format-external]
-PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:25: Wrong include format for external header DataFormatsParameters/AggregatedRunInfo.h [wrong-format-external]
-PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:26: Wrong include format for external header DataFormatsParameters/GRPLHCIFData.h [wrong-format-external]
-PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:27: Wrong include format for external header Framework/ASoA.h [wrong-format-external]
-PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:28: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
-PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:29: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:30: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
+PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:24: Wrong include format for external header CCDB/BasicCCDBManager.h [wrong-format-external]
+PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:25: Wrong include format for external header DataFormatsFT0/Digit.h [wrong-format-external]
+PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:26: Wrong include format for external header DataFormatsParameters/AggregatedRunInfo.h [wrong-format-external]
+PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:27: Wrong include format for external header DataFormatsParameters/GRPLHCIFData.h [wrong-format-external]
+PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:28: Wrong include format for external header Framework/ASoA.h [wrong-format-external]
+PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:29: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
+PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:30: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+PWGMM/Lumi/Tasks/lumiStabilityPP.cxx:31: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
 ```
 
 #### `PWGMM/Mult/Core/include/Axes.h`
@@ -12242,16 +12199,16 @@ PWGUD/Tasks/exclusiveTwoProtonsSG.cxx:18: Wrong include format for external head
 #### `PWGUD/Tasks/flowCorrelationsUpc.cxx`
 
 ```text
-PWGUD/Tasks/flowCorrelationsUpc.cxx:29: Wrong include format for external header CCDB/BasicCCDBManager.h [wrong-format-external]
-PWGUD/Tasks/flowCorrelationsUpc.cxx:30: Wrong include format for external header CommonConstants/MathConstants.h [wrong-format-external]
-PWGUD/Tasks/flowCorrelationsUpc.cxx:31: Wrong include format for external header Framework/ASoA.h [wrong-format-external]
-PWGUD/Tasks/flowCorrelationsUpc.cxx:32: Wrong include format for external header Framework/ASoAHelpers.h [wrong-format-external]
-PWGUD/Tasks/flowCorrelationsUpc.cxx:33: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
-PWGUD/Tasks/flowCorrelationsUpc.cxx:34: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-PWGUD/Tasks/flowCorrelationsUpc.cxx:35: Wrong include format for external header Framework/HistogramRegistry.h [wrong-format-external]
-PWGUD/Tasks/flowCorrelationsUpc.cxx:36: Wrong include format for external header Framework/RunningWorkflowInfo.h [wrong-format-external]
-PWGUD/Tasks/flowCorrelationsUpc.cxx:37: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
-PWGUD/Tasks/flowCorrelationsUpc.cxx:39: Wrong include format for external header TRandom3.h [wrong-format-external]
+PWGUD/Tasks/flowCorrelationsUpc.cxx:30: Wrong include format for external header CCDB/BasicCCDBManager.h [wrong-format-external]
+PWGUD/Tasks/flowCorrelationsUpc.cxx:31: Wrong include format for external header CommonConstants/MathConstants.h [wrong-format-external]
+PWGUD/Tasks/flowCorrelationsUpc.cxx:32: Wrong include format for external header Framework/ASoA.h [wrong-format-external]
+PWGUD/Tasks/flowCorrelationsUpc.cxx:33: Wrong include format for external header Framework/ASoAHelpers.h [wrong-format-external]
+PWGUD/Tasks/flowCorrelationsUpc.cxx:34: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
+PWGUD/Tasks/flowCorrelationsUpc.cxx:35: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+PWGUD/Tasks/flowCorrelationsUpc.cxx:36: Wrong include format for external header Framework/HistogramRegistry.h [wrong-format-external]
+PWGUD/Tasks/flowCorrelationsUpc.cxx:37: Wrong include format for external header Framework/RunningWorkflowInfo.h [wrong-format-external]
+PWGUD/Tasks/flowCorrelationsUpc.cxx:38: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
+PWGUD/Tasks/flowCorrelationsUpc.cxx:40: Wrong include format for external header TRandom3.h [wrong-format-external]
 ```
 
 #### `PWGUD/Tasks/flowCumulantsUpc.cxx`
@@ -12262,13 +12219,13 @@ PWGUD/Tasks/flowCumulantsUpc.cxx:18: Incomplete absolute path GFW.h to PWGCF/Gen
 PWGUD/Tasks/flowCumulantsUpc.cxx:19: Incomplete absolute path GFWCumulant.h to PWGCF/GenericFramework/Core/GFWCumulant.h [incomplete-absolute-path]
 PWGUD/Tasks/flowCumulantsUpc.cxx:20: Incomplete absolute path GFWPowerArray.h to PWGCF/GenericFramework/Core/GFWPowerArray.h [incomplete-absolute-path]
 PWGUD/Tasks/flowCumulantsUpc.cxx:21: Incomplete absolute path GFWWeights.h to PWGCF/GenericFramework/Core/GFWWeights.h [incomplete-absolute-path]
-PWGUD/Tasks/flowCumulantsUpc.cxx:35: Wrong include format for external header Framework/ASoAHelpers.h [wrong-format-external]
-PWGUD/Tasks/flowCumulantsUpc.cxx:36: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-PWGUD/Tasks/flowCumulantsUpc.cxx:37: Wrong include format for external header Framework/HistogramRegistry.h [wrong-format-external]
-PWGUD/Tasks/flowCumulantsUpc.cxx:38: Wrong include format for external header Framework/RunningWorkflowInfo.h [wrong-format-external]
-PWGUD/Tasks/flowCumulantsUpc.cxx:39: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
-PWGUD/Tasks/flowCumulantsUpc.cxx:42: Wrong include format for external header TList.h [wrong-format-external]
-PWGUD/Tasks/flowCumulantsUpc.cxx:43: Wrong include format for external header TVector3.h [wrong-format-external]
+PWGUD/Tasks/flowCumulantsUpc.cxx:36: Wrong include format for external header Framework/ASoAHelpers.h [wrong-format-external]
+PWGUD/Tasks/flowCumulantsUpc.cxx:37: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+PWGUD/Tasks/flowCumulantsUpc.cxx:38: Wrong include format for external header Framework/HistogramRegistry.h [wrong-format-external]
+PWGUD/Tasks/flowCumulantsUpc.cxx:39: Wrong include format for external header Framework/RunningWorkflowInfo.h [wrong-format-external]
+PWGUD/Tasks/flowCumulantsUpc.cxx:40: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
+PWGUD/Tasks/flowCumulantsUpc.cxx:43: Wrong include format for external header TList.h [wrong-format-external]
+PWGUD/Tasks/flowCumulantsUpc.cxx:44: Wrong include format for external header TVector3.h [wrong-format-external]
 ```
 
 #### `PWGUD/Tasks/polarisationRho.cxx`
@@ -12679,27 +12636,6 @@ Tools/KFparticle/qaKFEventTrack.cxx:51: Wrong include format for external header
 ```text
 Tools/KFparticle/qaKFEventTrack.h:18: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
 Tools/KFparticle/qaKFEventTrack.h:19: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
-```
-
-#### `Tools/KFparticle/qaKFParticle.cxx`
-
-```text
-Tools/KFparticle/qaKFParticle.cxx:20: Incomplete absolute path TableHelper.h to Common/Core/TableHelper.h [incomplete-absolute-path]
-Tools/KFparticle/qaKFParticle.cxx:30: Wrong include format for external header DataFormatsParameters/GRPMagField.h [wrong-format-external]
-Tools/KFparticle/qaKFParticle.cxx:31: Wrong include format for external header DataFormatsParameters/GRPObject.h [wrong-format-external]
-Tools/KFparticle/qaKFParticle.cxx:32: Wrong include format for external header DetectorsBase/GeometryManager.h [wrong-format-external]
-Tools/KFparticle/qaKFParticle.cxx:33: Wrong include format for external header DetectorsBase/Propagator.h [wrong-format-external]
-Tools/KFparticle/qaKFParticle.cxx:34: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
-Tools/KFparticle/qaKFParticle.cxx:35: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-Tools/KFparticle/qaKFParticle.cxx:36: Wrong include format for external header Framework/HistogramRegistry.h [wrong-format-external]
-Tools/KFparticle/qaKFParticle.cxx:37: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
-Tools/KFparticle/qaKFParticle.cxx:38: Wrong include format for external header ReconstructionDataFormats/DCA.h [wrong-format-external]
-Tools/KFparticle/qaKFParticle.cxx:39: Wrong include format for external header ReconstructionDataFormats/Track.h [wrong-format-external]
-Tools/KFparticle/qaKFParticle.cxx:53: Wrong include format for external header KFPTrack.h [wrong-format-external]
-Tools/KFparticle/qaKFParticle.cxx:54: Wrong include format for external header KFPVertex.h [wrong-format-external]
-Tools/KFparticle/qaKFParticle.cxx:55: Wrong include format for external header KFParticle.h [wrong-format-external]
-Tools/KFparticle/qaKFParticle.cxx:56: Wrong include format for external header KFParticleBase.h [wrong-format-external]
-Tools/KFparticle/qaKFParticle.cxx:57: Wrong include format for external header KFVertex.h [wrong-format-external]
 ```
 
 #### `Tools/KFparticle/qaKFParticle.h`
