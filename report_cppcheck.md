@@ -17,29 +17,29 @@ To access the full raw file, add `.md` in the URL.
 | `identicalInnerCondition`            | 2 |
 | `incorrectLogicOperator`             | 1 |
 | `invalidscanf`                       | 4 |
-| `noCopyConstructor`                  | 8 |
-| `noOperatorEq`                       | 7 |
+| `noCopyConstructor`                  | 7 |
+| `noOperatorEq`                       | 6 |
 | `nullPointerDefaultArg`              | 4 |
 | `nullPointerRedundantCheck`          | 34 |
 | `operatorEqVarError`                 | 4 |
 | `throwInEntryPoint`                  | 1 |
-| `uninitMemberVar`                    | 109 |
-| total                                | 195 |
+| `uninitMemberVar`                    | 128 |
+| total                                | 212 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3) | 40 | 2.04 |
+| [`ALICE3`](#alice3) | 40 | 2.03 |
 | [`Common`](#common) | 15 | 0.361 |
-| [`PWGCF`](#pwgcf)   | 55 | 0.333 |
-| [`PWGDQ`](#pwgdq)   | 2 | 0.0349 |
-| [`PWGEM`](#pwgem)   | 31 | 0.454 |
-| [`PWGHF`](#pwghf)   | 2 | 0.0187 |
+| [`PWGCF`](#pwgcf)   | 55 | 0.326 |
+| [`PWGDQ`](#pwgdq)   | 2 | 0.0344 |
+| [`PWGEM`](#pwgem)   | 54 | 0.785 |
+| [`PWGHF`](#pwghf)   | 2 | 0.0186 |
 | [`PWGJE`](#pwgje)   | 9 | 0.137 |
-| [`PWGLF`](#pwglf)   | 31 | 0.164 |
-| [`PWGUD`](#pwgud)   | 10 | 0.236 |
-| total               | 195 | 0.233 |
+| [`PWGLF`](#pwglf)   | 25 | 0.132 |
+| [`PWGUD`](#pwgud)   | 10 | 0.233 |
+| total               | 212 | 0.251 |
 
 ## Issues
 
@@ -67,28 +67,28 @@ ALICE3/Core/DetLayer.h:33:3: warning: Member variable 'DetLayer::mType' is not i
 #### `ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx`
 
 ```text
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::collisionId' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::pdgCode' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::statusCode' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::flags' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::mothersIds' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::daughtersIdSlice' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::weight' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::px' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::py' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::pz' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::e' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::vx' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::vy' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::vz' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::vt' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::phi' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::eta' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::pt' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::p' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::y' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::isAlive' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:88:5: warning: Member variable 'McParticleAlice3::isPrimary' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:79:5: warning: Member variable 'McParticleAlice3::collisionId' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:79:5: warning: Member variable 'McParticleAlice3::pdgCode' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:79:5: warning: Member variable 'McParticleAlice3::statusCode' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:79:5: warning: Member variable 'McParticleAlice3::flags' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:79:5: warning: Member variable 'McParticleAlice3::mothersIds' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:79:5: warning: Member variable 'McParticleAlice3::daughtersIdSlice' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:79:5: warning: Member variable 'McParticleAlice3::weight' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:79:5: warning: Member variable 'McParticleAlice3::px' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:79:5: warning: Member variable 'McParticleAlice3::py' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:79:5: warning: Member variable 'McParticleAlice3::pz' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:79:5: warning: Member variable 'McParticleAlice3::e' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:79:5: warning: Member variable 'McParticleAlice3::vx' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:79:5: warning: Member variable 'McParticleAlice3::vy' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:79:5: warning: Member variable 'McParticleAlice3::vz' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:79:5: warning: Member variable 'McParticleAlice3::vt' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:79:5: warning: Member variable 'McParticleAlice3::phi' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:79:5: warning: Member variable 'McParticleAlice3::eta' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:79:5: warning: Member variable 'McParticleAlice3::pt' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:79:5: warning: Member variable 'McParticleAlice3::p' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:79:5: warning: Member variable 'McParticleAlice3::y' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:79:5: warning: Member variable 'McParticleAlice3::isAlive' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:79:5: warning: Member variable 'McParticleAlice3::isPrimary' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx`
@@ -101,18 +101,18 @@ ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:322:7: warning: Struct 'TOFLayerEffi
 #### `ALICE3/TableProducer/OTF/onTheFlyTracker.cxx`
 
 ```text
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:201:5: warning: Member variable 'TrackAlice3::mcLabel' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:201:5: warning: Member variable 'TrackAlice3::isDecayDau' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:201:5: warning: Member variable 'TrackAlice3::isWeakDecayDau' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:201:5: warning: Member variable 'TrackAlice3::isUsedInCascading' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:201:5: warning: Member variable 'TrackAlice3::nSiliconHits' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:201:5: warning: Member variable 'TrackAlice3::nTPCHits' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:202:5: warning: Member variable 'TrackAlice3::mcLabel' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:202:5: warning: Member variable 'TrackAlice3::isDecayDau' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:202:5: warning: Member variable 'TrackAlice3::isWeakDecayDau' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:202:5: warning: Member variable 'TrackAlice3::isUsedInCascading' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:202:5: warning: Member variable 'TrackAlice3::nSiliconHits' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:202:5: warning: Member variable 'TrackAlice3::nTPCHits' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `ALICE3/Tasks/alice3-dilepton.cxx`
 
 ```text
-ALICE3/Tasks/alice3-dilepton.cxx:680:13: warning: Identical condition '!mcParticle.isPhysicalPrimary()', second condition is always false [identicalConditionAfterEarlyExit]
+ALICE3/Tasks/alice3-dilepton.cxx:684:13: warning: Identical condition '!mcParticle.isPhysicalPrimary()', second condition is always false [identicalConditionAfterEarlyExit]
 ```
 
 ### Common
@@ -257,8 +257,8 @@ PWGCF/JCorran/Tasks/jflucAnalysisTask.cxx:53:14: warning: Struct 'jflucAnalysisT
 #### `PWGCF/JCorran/Tasks/jflucWeightsLoader.cxx`
 
 ```text
-PWGCF/JCorran/Tasks/jflucWeightsLoader.cxx:69:14: warning: Struct 'JflucWeightsLoader' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
-PWGCF/JCorran/Tasks/jflucWeightsLoader.cxx:69:14: warning: Struct 'JflucWeightsLoader' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
+PWGCF/JCorran/Tasks/jflucWeightsLoader.cxx:85:14: warning: Struct 'JflucWeightsLoader' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
+PWGCF/JCorran/Tasks/jflucWeightsLoader.cxx:85:14: warning: Struct 'JflucWeightsLoader' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
 ```
 
 #### `PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h`
@@ -354,6 +354,34 @@ PWGEM/PhotonMeson/Core/PhotonHBT.h:170:12: warning: Struct 'PhotonHBT' does not 
 PWGEM/PhotonMeson/Core/PhotonHBT.h:170:12: warning: Struct 'PhotonHBT' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
 ```
 
+#### `PWGEM/PhotonMeson/Core/V0PhotonCandidate.h`
+
+```text
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::px' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::py' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::pz' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posPx' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posPy' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posPz' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::elePx' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::elePy' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::elePz' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::pT' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posPT' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::elePT' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::dcaXYV0ToPV' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::dcaZV0ToPV' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::alpha' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::qt' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::phiv' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::psipair' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::cospa' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::chi2ndf' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::cent' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::pca' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::centType' is not initialized in the constructor. [uninitMemberVar]
+```
+
 #### `PWGEM/Tasks/phosAlign.cxx`
 
 ```text
@@ -427,24 +455,18 @@ PWGLF/TableProducer/Common/lfTPCPID.cxx:382:86: warning: Either the condition '!
 #### `PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx`
 
 ```text
-PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:231:3: warning: Member variable 'DaughterKf::dcaToPv' is not initialized in the constructor. [uninitMemberVar]
-PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:231:3: warning: Member variable 'DaughterKf::dcaToPvXY' is not initialized in the constructor. [uninitMemberVar]
-PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:231:3: warning: Member variable 'DaughterKf::dcaToPvZ' is not initialized in the constructor. [uninitMemberVar]
-PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:231:3: warning: Member variable 'DaughterKf::active' is not initialized in the constructor. [uninitMemberVar]
-PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:232:3: warning: Member variable 'DaughterKf::tpcNsigma' is not initialized in the constructor. [uninitMemberVar]
-PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:232:3: warning: Member variable 'DaughterKf::tpcNsigmaNLP' is not initialized in the constructor. [uninitMemberVar]
-PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:232:3: warning: Member variable 'DaughterKf::tpcNsigmaNHP' is not initialized in the constructor. [uninitMemberVar]
-PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:232:3: warning: Member variable 'DaughterKf::active' is not initialized in the constructor. [uninitMemberVar]
+PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:258:3: warning: Member variable 'DaughterKf::dcaToPv' is not initialized in the constructor. [uninitMemberVar]
+PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:258:3: warning: Member variable 'DaughterKf::dcaToPvXY' is not initialized in the constructor. [uninitMemberVar]
+PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:258:3: warning: Member variable 'DaughterKf::dcaToPvZ' is not initialized in the constructor. [uninitMemberVar]
+PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:258:3: warning: Member variable 'DaughterKf::active' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx`
 
 ```text
-PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:61:3: warning: Member variable 'HyperNucleus::cent' is not initialized in the constructor. [uninitMemberVar]
-PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:61:3: warning: Member variable 'HyperNucleus::occu' is not initialized in the constructor. [uninitMemberVar]
-PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:61:3: warning: Member variable 'HyperNucleus::runNumber' is not initialized in the constructor. [uninitMemberVar]
-PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:77:14: warning: Struct 'HyperNucleus' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
-PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:77:14: warning: Struct 'HyperNucleus' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
+PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:46:3: warning: Member variable 'HyperNucleus::cent' is not initialized in the constructor. [uninitMemberVar]
+PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:46:3: warning: Member variable 'HyperNucleus::occu' is not initialized in the constructor. [uninitMemberVar]
+PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:46:3: warning: Member variable 'HyperNucleus::runNumber' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `PWGLF/Tasks/GlobalEventProperties/dndeta-mft-pp.cxx`
@@ -476,8 +498,8 @@ PWGLF/Utils/decay3bodyBuilderHelper.h:98:3: warning: Member variable 'decay3body
 #### `PWGLF/Utils/nucleiUtils.h`
 
 ```text
-PWGLF/Utils/nucleiUtils.h:452:3: warning: Member variable 'PidManager::mTpcBetheBlochParams' is not initialized in the constructor. [uninitMemberVar]
-PWGLF/Utils/nucleiUtils.h:452:3: warning: Member variable 'PidManager::mSpecies' is not initialized in the constructor. [uninitMemberVar]
+PWGLF/Utils/nucleiUtils.h:455:3: warning: Member variable 'PidManager::mTpcBetheBlochParams' is not initialized in the constructor. [uninitMemberVar]
+PWGLF/Utils/nucleiUtils.h:455:3: warning: Member variable 'PidManager::mSpecies' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `PWGLF/Utils/strangenessBuilderHelper.h`

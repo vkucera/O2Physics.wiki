@@ -10,7 +10,7 @@ To access the full raw file, add `.md` in the URL.
 |---|---|
 | `build/header_guard`            | 85 |
 | `build/include`                 | 5 |
-| `build/include_what_you_use`    | 283 |
+| `build/include_what_you_use`    | 284 |
 | `build/storage_class`           | 1 |
 | `readability/alt_tokens`        | 90 |
 | `readability/braces`            | 34 |
@@ -20,32 +20,32 @@ To access the full raw file, add `.md` in the URL.
 | `runtime/arrays`                | 12 |
 | `runtime/explicit`              | 13 |
 | `runtime/int`                   | 32 |
-| `runtime/string`                | 12 |
+| `runtime/string`                | 13 |
 | `whitespace/empty_if_body`      | 2 |
 | `whitespace/ending_newline`     | 7 |
 | `whitespace/newline`            | 14 |
 | `whitespace/parens`             | 28 |
-| total                           | 895 |
+| total                           | 897 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 21 | 1.07 |
+| [`ALICE3`](#alice3)                 | 21 | 1.06 |
 | [`Common`](#common)                 | 56 | 1.35 |
 | [`DPG`](#dpg)                       | 34 | 1.11 |
 | [`EventFiltering`](#eventfiltering) | 33 | 1.96 |
-| [`PWGCF`](#pwgcf)                   | 310 | 1.88 |
-| [`PWGDQ`](#pwgdq)                   | 32 | 0.559 |
-| [`PWGEM`](#pwgem)                   | 42 | 0.615 |
-| [`PWGHF`](#pwghf)                   | 2 | 0.0187 |
-| [`PWGJE`](#pwgje)                   | 40 | 0.61 |
-| [`PWGLF`](#pwglf)                   | 186 | 0.982 |
-| [`PWGMM`](#pwgmm)                   | 34 | 1.99 |
-| [`PWGUD`](#pwgud)                   | 46 | 1.09 |
+| [`PWGCF`](#pwgcf)                   | 310 | 1.84 |
+| [`PWGDQ`](#pwgdq)                   | 34 | 0.585 |
+| [`PWGEM`](#pwgem)                   | 42 | 0.61 |
+| [`PWGHF`](#pwghf)                   | 2 | 0.0186 |
+| [`PWGJE`](#pwgje)                   | 40 | 0.608 |
+| [`PWGLF`](#pwglf)                   | 186 | 0.979 |
+| [`PWGMM`](#pwgmm)                   | 34 | 1.88 |
+| [`PWGUD`](#pwgud)                   | 46 | 1.07 |
 | [`Tools`](#tools)                   | 3 | 0.589 |
 | [`Tutorials`](#tutorials)           | 56 | 5.49 |
-| total                               | 895 | 1.07 |
+| total                               | 897 | 1.06 |
 
 ## Issues
 
@@ -1092,6 +1092,18 @@ PWGDQ/Core/MixingHandler.cxx:135:  Add #include <vector> for vector<>  [build/in
 PWGDQ/Core/MixingLibrary.h:0:  No #ifndef header guard found, suggested CPP variable is: PWGDQ_CORE_MIXINGLIBRARY_H_  [build/header_guard] [5]
 ```
 
+#### `PWGDQ/Core/VarManager.cxx`
+
+```text
+PWGDQ/Core/VarManager.cxx:397:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
+```
+
+#### `PWGDQ/Core/VarManager.h`
+
+```text
+PWGDQ/Core/VarManager.h:1287:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
+```
+
 #### `PWGDQ/Macros/fit_library/CB2Pdf.cxx`
 
 ```text
@@ -1152,9 +1164,9 @@ PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2389:  If an else has a brace on o
 #### `PWGEM/Dilepton/DataModel/dileptonTables.h`
 
 ```text
-PWGEM/Dilepton/DataModel/dileptonTables.h:929:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGEM/Dilepton/DataModel/dileptonTables.h:975:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGEM/Dilepton/DataModel/dileptonTables.h:981:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:1128:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:1174:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:1180:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 ```
 
 #### `PWGEM/Dilepton/DataModel/lmeeMLTables.h`
@@ -1385,6 +1397,12 @@ PWGLF/TableProducer/Common/lfTPCPID.cxx:475:  Add #include <string> for string  
 PWGLF/TableProducer/Nuspex/hyhe4builder.cxx:91:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
+#### `PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx`
+
+```text
+PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:149:  For a static/global string constant, use a C style string instead: "static const char hypNucDefs[]".  [runtime/string] [4]
+```
+
 #### `PWGLF/TableProducer/Nuspex/threebodymcfinder.cxx`
 
 ```text
@@ -1449,12 +1467,12 @@ PWGLF/TableProducer/Strangeness/cascadefinder.cxx:316:  Using C-style cast.  Use
 #### `PWGLF/TableProducer/Strangeness/cascadeflow.cxx`
 
 ```text
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1281:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1595:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2019:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2040:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2218:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2368:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1296:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1610:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2034:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2055:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2233:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2383:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/cascademcbuilder.cxx`
@@ -1699,7 +1717,7 @@ PWGLF/Tasks/QC/v0assoqa.cxx:325:  Add #include <vector> for vector<>  [build/inc
 #### `PWGLF/Tasks/QC/v0cascadesqa.cxx`
 
 ```text
-PWGLF/Tasks/QC/v0cascadesqa.cxx:267:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+PWGLF/Tasks/QC/v0cascadesqa.cxx:296:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGLF/Tasks/Resonances/doublephimeson.cxx`
@@ -1798,12 +1816,6 @@ PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:952:  Using C-style cast.  Use stat
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:962:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:228:  Add #include <map> for map<>  [build/include_what_you_use] [4]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:836:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-```
-
-#### `PWGLF/Utils/nucleiUtils.h`
-
-```text
-PWGLF/Utils/nucleiUtils.h:358:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGLF/Utils/strangenessBuilderHelper.h`
