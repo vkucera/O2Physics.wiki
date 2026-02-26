@@ -160,7 +160,7 @@ If you do, the recompilation will probably fail with: `/lib/x86_64-linux-gnu/lib
 
 - Make sure you understand which part of the repository you are supposed to review.
   - If not sure, ask the convener of the group and check that your assignment in [`CODEOWNERS`](https://github.com/AliceO2Group/O2Physics/blob/master/CODEOWNERS) is correct.
-  - Being in `CODEOWNERS` gives you permissions to approve PRs.
+  - Being in `CODEOWNERS` gives you [permissions to approve PRs](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners).
   - Being in `CODEOWNERS` does not give you write permissions in the repository, needed for editing and merging PRs. To get write permissions, you must accept the email invitation that should be sent to you by the admin. Write permissions apply in the whole repository.
 - Make sure your GitHub email notifications are enabled and you are receiving them in your inbox. (Usual problems: wrong email address, flagged as spam.)
 - Make sure you know where the official documentation is ([general](https://aliceo2group.github.io/analysis-framework/docs/gettingstarted/contributingtocode.html) and [PWG-specific](https://aliceo2group.github.io/analysis-framework/docs/advanced-specifics/)).
