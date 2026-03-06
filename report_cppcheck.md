@@ -30,16 +30,16 @@ To access the full raw file, add `.md` in the URL.
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3) | 40 | 2.02 |
+| [`ALICE3`](#alice3) | 40 | 2.01 |
 | [`Common`](#common) | 15 | 0.361 |
-| [`PWGCF`](#pwgcf)   | 55 | 0.324 |
-| [`PWGDQ`](#pwgdq)   | 2 | 0.0344 |
-| [`PWGEM`](#pwgem)   | 54 | 0.784 |
-| [`PWGHF`](#pwghf)   | 2 | 0.0185 |
-| [`PWGJE`](#pwgje)   | 9 | 0.137 |
-| [`PWGLF`](#pwglf)   | 25 | 0.131 |
+| [`PWGCF`](#pwgcf)   | 55 | 0.321 |
+| [`PWGDQ`](#pwgdq)   | 2 | 0.0343 |
+| [`PWGEM`](#pwgem)   | 54 | 0.775 |
+| [`PWGHF`](#pwghf)   | 2 | 0.0184 |
+| [`PWGJE`](#pwgje)   | 9 | 0.135 |
+| [`PWGLF`](#pwglf)   | 25 | 0.129 |
 | [`PWGUD`](#pwgud)   | 10 | 0.233 |
-| total               | 212 | 0.25 |
+| total               | 212 | 0.248 |
 
 ## Issues
 
@@ -101,12 +101,12 @@ ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:323:7: warning: Struct 'TOFLayerEffi
 #### `ALICE3/TableProducer/OTF/onTheFlyTracker.cxx`
 
 ```text
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:202:5: warning: Member variable 'TrackAlice3::mcLabel' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:202:5: warning: Member variable 'TrackAlice3::isDecayDau' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:202:5: warning: Member variable 'TrackAlice3::isWeakDecayDau' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:202:5: warning: Member variable 'TrackAlice3::isUsedInCascading' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:202:5: warning: Member variable 'TrackAlice3::nSiliconHits' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:202:5: warning: Member variable 'TrackAlice3::nTPCHits' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:215:5: warning: Member variable 'TrackAlice3::mcLabel' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:215:5: warning: Member variable 'TrackAlice3::isDecayDau' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:215:5: warning: Member variable 'TrackAlice3::isWeakDecayDau' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:215:5: warning: Member variable 'TrackAlice3::isUsedInCascading' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:215:5: warning: Member variable 'TrackAlice3::nSiliconHits' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:215:5: warning: Member variable 'TrackAlice3::nTPCHits' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `ALICE3/Tasks/alice3-dilepton.cxx`
@@ -120,10 +120,10 @@ ALICE3/Tasks/alice3-dilepton.cxx:707:13: warning: Identical condition '!mcPartic
 #### `Common/TableProducer/PID/pidTPC.cxx`
 
 ```text
-Common/TableProducer/PID/pidTPC.cxx:334:9: warning: Either the condition '!response' is redundant or there is possible null pointer dereference: response. [nullPointerRedundantCheck]
-Common/TableProducer/PID/pidTPC.cxx:567:9: warning: Either the condition '!response' is redundant or there is possible null pointer dereference: response. [nullPointerRedundantCheck]
-Common/TableProducer/PID/pidTPC.cxx:665:9: warning: Either the condition '!response' is redundant or there is possible null pointer dereference: response. [nullPointerRedundantCheck]
-Common/TableProducer/PID/pidTPC.cxx:748:9: warning: Either the condition '!response' is redundant or there is possible null pointer dereference: response. [nullPointerRedundantCheck]
+Common/TableProducer/PID/pidTPC.cxx:328:9: warning: Either the condition '!response' is redundant or there is possible null pointer dereference: response. [nullPointerRedundantCheck]
+Common/TableProducer/PID/pidTPC.cxx:558:9: warning: Either the condition '!response' is redundant or there is possible null pointer dereference: response. [nullPointerRedundantCheck]
+Common/TableProducer/PID/pidTPC.cxx:655:9: warning: Either the condition '!response' is redundant or there is possible null pointer dereference: response. [nullPointerRedundantCheck]
+Common/TableProducer/PID/pidTPC.cxx:738:9: warning: Either the condition '!response' is redundant or there is possible null pointer dereference: response. [nullPointerRedundantCheck]
 ```
 
 #### `Common/TableProducer/occupancyTableProducer.cxx`
@@ -350,8 +350,8 @@ PWGEM/Dilepton/Utils/MomentumSmearer.h:151:17: warning: Null pointer dereference
 #### `PWGEM/PhotonMeson/Core/PhotonHBT.h`
 
 ```text
-PWGEM/PhotonMeson/Core/PhotonHBT.h:170:12: warning: Struct 'PhotonHBT' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
-PWGEM/PhotonMeson/Core/PhotonHBT.h:170:12: warning: Struct 'PhotonHBT' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
+PWGEM/PhotonMeson/Core/PhotonHBT.h:171:12: warning: Struct 'PhotonHBT' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
+PWGEM/PhotonMeson/Core/PhotonHBT.h:171:12: warning: Struct 'PhotonHBT' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
 ```
 
 #### `PWGEM/PhotonMeson/Core/V0PhotonCandidate.h`
