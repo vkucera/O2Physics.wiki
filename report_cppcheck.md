@@ -23,8 +23,8 @@ To access the full raw file, add `.md` in the URL.
 | `nullPointerRedundantCheck`          | 34 |
 | `operatorEqVarError`                 | 4 |
 | `throwInEntryPoint`                  | 1 |
-| `uninitMemberVar`                    | 128 |
-| total                                | 212 |
+| `uninitMemberVar`                    | 154 |
+| total                                | 238 |
 
 ### Per directory, per line
 
@@ -32,14 +32,14 @@ To access the full raw file, add `.md` in the URL.
 |---|---|---|
 | [`ALICE3`](#alice3) | 40 | 2.01 |
 | [`Common`](#common) | 15 | 0.361 |
-| [`PWGCF`](#pwgcf)   | 55 | 0.321 |
-| [`PWGDQ`](#pwgdq)   | 2 | 0.0343 |
-| [`PWGEM`](#pwgem)   | 54 | 0.775 |
+| [`PWGCF`](#pwgcf)   | 55 | 0.319 |
+| [`PWGDQ`](#pwgdq)   | 2 | 0.0339 |
+| [`PWGEM`](#pwgem)   | 80 | 1.13 |
 | [`PWGHF`](#pwghf)   | 2 | 0.0184 |
 | [`PWGJE`](#pwgje)   | 9 | 0.135 |
-| [`PWGLF`](#pwglf)   | 25 | 0.129 |
+| [`PWGLF`](#pwglf)   | 25 | 0.128 |
 | [`PWGUD`](#pwgud)   | 10 | 0.233 |
-| total               | 212 | 0.248 |
+| total               | 238 | 0.277 |
 
 ## Issues
 
@@ -264,21 +264,21 @@ PWGCF/JCorran/Tasks/jflucWeightsLoader.cxx:85:14: warning: Struct 'JflucWeightsL
 #### `PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h`
 
 ```text
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:1158:18: warning: Either the condition '!oa' is redundant or there is possible null pointer dereference: oa. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:1357:58: warning: Either the condition '!oa' is redundant or there is possible null pointer dereference: oa. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:2001:18: warning: Either the condition '!oa' is redundant or there is possible null pointer dereference: oa. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14417:5: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14418:5: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14448:29: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14452:20: warning: Either the condition '!oa' is redundant or there is possible null pointer dereference: oa. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14496:45: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14719:3: warning: Either the condition '!sparseHist' is redundant or there is possible null pointer dereference: sparseHist. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14773:63: warning: Either the condition '!sparseHist' is redundant or there is possible null pointer dereference: sparseHist. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14976:3: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14977:3: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:13934:3: warning: Null pointer dereference: hist [ctunullpointer]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:13979:3: warning: Null pointer dereference: hist [ctunullpointer]
-PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14172:3: warning: Null pointer dereference: hist [ctunullpointer]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:1223:18: warning: Either the condition '!oa' is redundant or there is possible null pointer dereference: oa. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:1428:58: warning: Either the condition '!oa' is redundant or there is possible null pointer dereference: oa. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:2073:18: warning: Either the condition '!oa' is redundant or there is possible null pointer dereference: oa. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14704:5: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14705:5: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14735:29: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14739:20: warning: Either the condition '!oa' is redundant or there is possible null pointer dereference: oa. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14783:45: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:15008:3: warning: Either the condition '!sparseHist' is redundant or there is possible null pointer dereference: sparseHist. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:15062:63: warning: Either the condition '!sparseHist' is redundant or there is possible null pointer dereference: sparseHist. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:15265:3: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:15266:3: warning: Either the condition '!hist' is redundant or there is possible null pointer dereference: hist. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14221:3: warning: Null pointer dereference: hist [ctunullpointer]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14266:3: warning: Null pointer dereference: hist [ctunullpointer]
+PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14459:3: warning: Null pointer dereference: hist [ctunullpointer]
 ```
 
 #### `PWGCF/TableProducer/dptDptFilter.h`
@@ -357,6 +357,9 @@ PWGEM/PhotonMeson/Core/PhotonHBT.h:171:12: warning: Struct 'PhotonHBT' does not 
 #### `PWGEM/PhotonMeson/Core/V0PhotonCandidate.h`
 
 ```text
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::conversionPointx' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::conversionPointy' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::conversionPointz' is not initialized in the constructor. [uninitMemberVar]
 PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::px' is not initialized in the constructor. [uninitMemberVar]
 PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::py' is not initialized in the constructor. [uninitMemberVar]
 PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::pz' is not initialized in the constructor. [uninitMemberVar]
@@ -376,9 +379,32 @@ PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0Pho
 PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::phiv' is not initialized in the constructor. [uninitMemberVar]
 PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::psipair' is not initialized in the constructor. [uninitMemberVar]
 PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::cospa' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::cospaRZ' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::cospaXY' is not initialized in the constructor. [uninitMemberVar]
 PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::chi2ndf' is not initialized in the constructor. [uninitMemberVar]
 PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::cent' is not initialized in the constructor. [uninitMemberVar]
 PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::pca' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::eta' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posEta' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::eleEta' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posdcaXY' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posdcaZ' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::eledcaXY' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::eledcaZ' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posTPCNClsShared' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posTPCNClsFindable' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posTPCNClsFindableMinusShared' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posTPCNClsFindableMinusCrossedRows' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posTPCChi2NCl' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posTPCSignal' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posITSClusterSizes' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::eleTPCNClsShared' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::eleTPCNClsFindable' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::eleTPCNClsFindableMinusShared' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::eleTPCNClsFindableMinusCrossedRows' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::eleTPCChi2NCl' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::eleTPCSignal' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::eleITSClusterSizes' is not initialized in the constructor. [uninitMemberVar]
 PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::centType' is not initialized in the constructor. [uninitMemberVar]
 ```
 
