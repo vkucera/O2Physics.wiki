@@ -8,23 +8,23 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `build/header_guard`            | 85 |
+| `build/header_guard`            | 84 |
 | `build/include`                 | 5 |
-| `build/include_what_you_use`    | 282 |
+| `build/include_what_you_use`    | 280 |
 | `readability/alt_tokens`        | 90 |
-| `readability/braces`            | 30 |
-| `readability/casting`           | 252 |
+| `readability/braces`            | 32 |
+| `readability/casting`           | 246 |
 | `readability/inheritance`       | 41 |
 | `readability/multiline_comment` | 4 |
 | `runtime/arrays`                | 12 |
 | `runtime/explicit`              | 13 |
 | `runtime/int`                   | 32 |
-| `runtime/string`                | 11 |
+| `runtime/string`                | 10 |
 | `whitespace/empty_if_body`      | 2 |
 | `whitespace/ending_newline`     | 7 |
 | `whitespace/newline`            | 14 |
 | `whitespace/parens`             | 28 |
-| total                           | 908 |
+| total                           | 900 |
 
 ### Per directory, per line
 
@@ -32,19 +32,19 @@ To access the full raw file, add `.md` in the URL.
 |---|---|---|
 | [`ALICE3`](#alice3)                 | 21 | 1.05 |
 | [`Common`](#common)                 | 56 | 1.35 |
-| [`DPG`](#dpg)                       | 29 | 0.943 |
+| [`DPG`](#dpg)                       | 29 | 0.939 |
 | [`EventFiltering`](#eventfiltering) | 33 | 1.96 |
-| [`PWGCF`](#pwgcf)                   | 308 | 1.79 |
-| [`PWGDQ`](#pwgdq)                   | 33 | 0.56 |
-| [`PWGEM`](#pwgem)                   | 42 | 0.592 |
-| [`PWGHF`](#pwghf)                   | 2 | 0.0184 |
-| [`PWGJE`](#pwgje)                   | 39 | 0.584 |
-| [`PWGLF`](#pwglf)                   | 206 | 1.06 |
-| [`PWGMM`](#pwgmm)                   | 34 | 1.86 |
-| [`PWGUD`](#pwgud)                   | 46 | 1.07 |
+| [`PWGCF`](#pwgcf)                   | 308 | 1.76 |
+| [`PWGDQ`](#pwgdq)                   | 34 | 0.576 |
+| [`PWGEM`](#pwgem)                   | 42 | 0.583 |
+| [`PWGHF`](#pwghf)                   | 2 | 0.0179 |
+| [`PWGJE`](#pwgje)                   | 39 | 0.581 |
+| [`PWGLF`](#pwglf)                   | 197 | 1 |
+| [`PWGMM`](#pwgmm)                   | 34 | 1.84 |
+| [`PWGUD`](#pwgud)                   | 46 | 1.06 |
 | [`Tools`](#tools)                   | 3 | 0.589 |
 | [`Tutorials`](#tutorials)           | 56 | 5.47 |
-| total                               | 908 | 1.06 |
+| total                               | 900 | 1.04 |
 
 ## Issues
 
@@ -1068,12 +1068,6 @@ PWGDQ/Core/MCSignal.h:333:  Complex multi-line /*...*/-style comment found. Lint
 PWGDQ/Core/MixingHandler.cxx:135:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
-#### `PWGDQ/Core/MixingLibrary.h`
-
-```text
-PWGDQ/Core/MixingLibrary.h:0:  No #ifndef header guard found, suggested CPP variable is: PWGDQ_CORE_MIXINGLIBRARY_H_  [build/header_guard] [5]
-```
-
 #### `PWGDQ/Core/VarManager.cxx`
 
 ```text
@@ -1133,6 +1127,13 @@ PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2299:  Complex multi-line /*...*/-
 PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2309:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
 PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2363:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
 PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2363:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+```
+
+#### `PWGDQ/Tasks/tableReader_withAssoc.cxx`
+
+```text
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1647:  You don't need a ; after a }  [readability/braces] [4]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1650:  You don't need a ; after a }  [readability/braces] [4]
 ```
 
 ### PWGEM
@@ -1367,12 +1368,6 @@ PWGLF/TableProducer/Common/lfTPCPID.cxx:475:  Add #include <string> for string  
 PWGLF/TableProducer/Nuspex/hyhe4builder.cxx:91:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
-#### `PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx`
-
-```text
-PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:149:  For a static/global string constant, use a C style string instead: "static const char hypNucDefs[]".  [runtime/string] [4]
-```
-
 #### `PWGLF/TableProducer/Nuspex/threebodymcfinder.cxx`
 
 ```text
@@ -1503,12 +1498,6 @@ PWGLF/TableProducer/Strangeness/lambdakzeromlselection.cxx:63:  Add #include <io
 PWGLF/TableProducer/Strangeness/lambdakzeromlselection.cxx:78:  Add #include <map> for map<>  [build/include_what_you_use] [4]
 PWGLF/TableProducer/Strangeness/lambdakzeromlselection.cxx:114:  Add #include <string> for string  [build/include_what_you_use] [4]
 PWGLF/TableProducer/Strangeness/lambdakzeromlselection.cxx:220:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGLF/TableProducer/Strangeness/sigmaProtonCorr.cxx`
-
-```text
-PWGLF/TableProducer/Strangeness/sigmaProtonCorr.cxx:79:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/sigmaminustask.cxx`
@@ -1769,43 +1758,31 @@ PWGLF/Tasks/Strangeness/lambdakzeroanalysisMC.cxx:480:  Add #include <vector> fo
 #### `PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:444:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:951:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1030:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1360:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1361:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1459:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1554:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2009:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2011:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2012:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2013:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2018:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2049:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2237:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2239:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2240:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2241:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2246:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:479:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:525:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:526:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:564:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:565:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1001:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1160:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1186:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1387:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1388:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1489:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1647:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1869:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1874:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1918:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1926:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1971:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2001:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2172:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2177:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2221:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2228:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
 PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2277:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-```
-
-#### `PWGLF/Tasks/Strangeness/nonPromptCascade.cxx`
-
-```text
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:816:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:826:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:841:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:848:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:863:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:893:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:906:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:913:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:937:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:957:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:967:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:230:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:841:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2313:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1182:  Add #include <unordered_set> for unordered_set<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGLF/Utils/strangenessBuilderHelper.h`

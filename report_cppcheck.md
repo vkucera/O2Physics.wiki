@@ -9,12 +9,13 @@ To access the full raw file, add `.md` in the URL.
 | category | issues |
 |---|---|
 | `accessMoved`                        | 4 |
+| `constStatement`                     | 1 |
 | `ctunullpointer`                     | 5 |
 | `dangerousTypeCast`                  | 3 |
 | `derefInvalidIteratorRedundantCheck` | 2 |
 | `duplInheritedMember`                | 1 |
-| `identicalConditionAfterEarlyExit`   | 6 |
-| `identicalInnerCondition`            | 2 |
+| `identicalConditionAfterEarlyExit`   | 12 |
+| `identicalInnerCondition`            | 3 |
 | `incorrectLogicOperator`             | 1 |
 | `invalidscanf`                       | 4 |
 | `noCopyConstructor`                  | 7 |
@@ -23,23 +24,24 @@ To access the full raw file, add `.md` in the URL.
 | `nullPointerRedundantCheck`          | 34 |
 | `operatorEqVarError`                 | 4 |
 | `throwInEntryPoint`                  | 1 |
-| `uninitMemberVar`                    | 154 |
-| total                                | 238 |
+| `uninitMemberVar`                    | 105 |
+| total                                | 197 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`ALICE3`](#alice3) | 40 | 2.01 |
-| [`Common`](#common) | 15 | 0.361 |
-| [`PWGCF`](#pwgcf)   | 55 | 0.319 |
+| [`Common`](#common) | 18 | 0.432 |
+| [`DPG`](#dpg)       | 1 | 0.0324 |
+| [`PWGCF`](#pwgcf)   | 56 | 0.321 |
 | [`PWGDQ`](#pwgdq)   | 2 | 0.0339 |
-| [`PWGEM`](#pwgem)   | 80 | 1.13 |
-| [`PWGHF`](#pwghf)   | 2 | 0.0184 |
-| [`PWGJE`](#pwgje)   | 9 | 0.135 |
-| [`PWGLF`](#pwglf)   | 25 | 0.128 |
-| [`PWGUD`](#pwgud)   | 10 | 0.233 |
-| total               | 238 | 0.277 |
+| [`PWGEM`](#pwgem)   | 33 | 0.458 |
+| [`PWGHF`](#pwghf)   | 3 | 0.0268 |
+| [`PWGJE`](#pwgje)   | 9 | 0.134 |
+| [`PWGLF`](#pwglf)   | 25 | 0.127 |
+| [`PWGUD`](#pwgud)   | 10 | 0.231 |
+| total               | 197 | 0.227 |
 
 ## Issues
 
@@ -129,6 +131,9 @@ Common/TableProducer/PID/pidTPC.cxx:738:9: warning: Either the condition '!respo
 #### `Common/TableProducer/occupancyTableProducer.cxx`
 
 ```text
+Common/TableProducer/occupancyTableProducer.cxx:480:29: warning: Identical condition 'tableMode==checkTableMode', second condition is always false [identicalConditionAfterEarlyExit]
+Common/TableProducer/occupancyTableProducer.cxx:480:64: warning: Identical condition 'meanTableMode==checkTableMode', second condition is always false [identicalConditionAfterEarlyExit]
+Common/TableProducer/occupancyTableProducer.cxx:480:101: warning: Identical condition 'robustTableMode==checkTableMode', second condition is always false [identicalConditionAfterEarlyExit]
 Common/TableProducer/occupancyTableProducer.cxx:480:142: warning: Identical condition 'meanRobustTableMode==checkTableMode', second condition is always false [identicalConditionAfterEarlyExit]
 Common/TableProducer/occupancyTableProducer.cxx:1806:102: warning: Identical condition 'qaMode==checkQAMode', second condition is always false [identicalConditionAfterEarlyExit]
 Common/TableProducer/occupancyTableProducer.cxx:1961:34: warning: Identical condition 'doAmbgUpdate', second condition is always false [identicalConditionAfterEarlyExit]
@@ -145,6 +150,14 @@ Common/Tools/Multiplicity/macros/runGlauberFit.C:112:25: warning: Either the con
 Common/Tools/Multiplicity/macros/runGlauberFit.C:113:25: warning: Either the condition '!hV0Mfine' is redundant or there is possible null pointer dereference: hV0Mfine. [nullPointerRedundantCheck]
 Common/Tools/Multiplicity/macros/runGlauberFit.C:114:23: warning: Either the condition '!hV0Mfine' is redundant or there is possible null pointer dereference: hV0Mfine. [nullPointerRedundantCheck]
 Common/Tools/Multiplicity/macros/runGlauberFit.C:114:47: warning: Either the condition '!hV0Mfine' is redundant or there is possible null pointer dereference: hV0Mfine. [nullPointerRedundantCheck]
+```
+
+### DPG
+
+#### `DPG/Tasks/AOTTrack/qaEventTrackLite.cxx`
+
+```text
+DPG/Tasks/AOTTrack/qaEventTrackLite.cxx:550:30: warning: Identical condition 'track.tpcNClsFound()<nClusterTpcMin', second condition is always false [identicalConditionAfterEarlyExit]
 ```
 
 ### PWGCF
@@ -220,6 +233,12 @@ PWGCF/GenericFramework/Core/FlowContainer.cxx:239:19: warning: fscanf() without 
 ```text
 PWGCF/GenericFramework/Core/GFWWeights.cxx:291:10: warning: fscanf() without field width limits can crash with huge input data. [invalidscanf]
 PWGCF/GenericFramework/Core/GFWWeights.cxx:315:19: warning: fscanf() without field width limits can crash with huge input data. [invalidscanf]
+```
+
+#### `PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx`
+
+```text
+PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:1234:22: warning: Redundant code: Found unused result of ternary operator. [constStatement]
 ```
 
 #### `PWGCF/JCorran/Core/FlowJSPCAnalysis.h`
@@ -310,6 +329,12 @@ PWGDQ/Core/MuonMatchingMlResponse.h:187:3: warning: Member variable 'MlResponseM
 
 ### PWGEM
 
+#### `PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx`
+
+```text
+PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:308:36: warning: Identical condition '!track.hasITS()', second condition is always false [identicalConditionAfterEarlyExit]
+```
+
 #### `PWGEM/Dilepton/Utils/MlResponseDielectronSingleTrack.h`
 
 ```text
@@ -347,65 +372,17 @@ PWGEM/Dilepton/Utils/MomentumSmearer.h:138:21: warning: Null pointer dereference
 PWGEM/Dilepton/Utils/MomentumSmearer.h:151:17: warning: Null pointer dereference: hs_reso [ctunullpointer]
 ```
 
-#### `PWGEM/PhotonMeson/Core/PhotonHBT.h`
+#### `PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx`
 
 ```text
-PWGEM/PhotonMeson/Core/PhotonHBT.h:171:12: warning: Struct 'PhotonHBT' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
-PWGEM/PhotonMeson/Core/PhotonHBT.h:171:12: warning: Struct 'PhotonHBT' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
+PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:227:27: warning: Identical condition '!track.hasITS()', second condition is always false [identicalConditionAfterEarlyExit]
 ```
 
-#### `PWGEM/PhotonMeson/Core/V0PhotonCandidate.h`
+#### `PWGEM/PhotonMeson/Tasks/photonhbt.cxx`
 
 ```text
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::conversionPointx' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::conversionPointy' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::conversionPointz' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::px' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::py' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::pz' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posPx' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posPy' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posPz' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::elePx' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::elePy' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::elePz' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::pT' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posPT' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::elePT' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::dcaXYV0ToPV' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::dcaZV0ToPV' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::alpha' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::qt' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::phiv' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::psipair' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::cospa' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::cospaRZ' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::cospaXY' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::chi2ndf' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::cent' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::pca' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::eta' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posEta' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::eleEta' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posdcaXY' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posdcaZ' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::eledcaXY' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::eledcaZ' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posTPCNClsShared' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posTPCNClsFindable' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posTPCNClsFindableMinusShared' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posTPCNClsFindableMinusCrossedRows' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posTPCChi2NCl' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posTPCSignal' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::posITSClusterSizes' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::eleTPCNClsShared' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::eleTPCNClsFindable' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::eleTPCNClsFindableMinusShared' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::eleTPCNClsFindableMinusCrossedRows' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::eleTPCChi2NCl' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::eleTPCSignal' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::eleITSClusterSizes' is not initialized in the constructor. [uninitMemberVar]
-PWGEM/PhotonMeson/Core/V0PhotonCandidate.h:36:3: warning: Member variable 'V0PhotonCandidate::centType' is not initialized in the constructor. [uninitMemberVar]
+PWGEM/PhotonMeson/Tasks/photonhbt.cxx:335:12: warning: Struct 'photonhbt' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
+PWGEM/PhotonMeson/Tasks/photonhbt.cxx:335:12: warning: Struct 'photonhbt' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
 ```
 
 #### `PWGEM/Tasks/phosAlign.cxx`
@@ -436,6 +413,12 @@ PWGEM/Tasks/phosNonlin.cxx:101:5: warning: Member variable 'Photon::mod' is not 
 
 ```text
 PWGHF/D2H/Macros/runMassFitter.C:641:3: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
+```
+
+#### `PWGHF/D2H/Tasks/taskLbReduced.cxx`
+
+```text
+PWGHF/D2H/Tasks/taskLbReduced.cxx:519:25: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
 ```
 
 #### `PWGHF/HFC/Macros/DhCorrelationFitter.cxx`
@@ -481,10 +464,10 @@ PWGLF/TableProducer/Common/lfTPCPID.cxx:382:86: warning: Either the condition '!
 #### `PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx`
 
 ```text
-PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:258:3: warning: Member variable 'DaughterKf::dcaToPv' is not initialized in the constructor. [uninitMemberVar]
-PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:258:3: warning: Member variable 'DaughterKf::dcaToPvXY' is not initialized in the constructor. [uninitMemberVar]
-PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:258:3: warning: Member variable 'DaughterKf::dcaToPvZ' is not initialized in the constructor. [uninitMemberVar]
-PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:258:3: warning: Member variable 'DaughterKf::active' is not initialized in the constructor. [uninitMemberVar]
+PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:262:3: warning: Member variable 'DaughterKf::dcaToPv' is not initialized in the constructor. [uninitMemberVar]
+PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:262:3: warning: Member variable 'DaughterKf::dcaToPvXY' is not initialized in the constructor. [uninitMemberVar]
+PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:262:3: warning: Member variable 'DaughterKf::dcaToPvZ' is not initialized in the constructor. [uninitMemberVar]
+PWGLF/TableProducer/Nuspex/hypKfRecoTask.cxx:262:3: warning: Member variable 'DaughterKf::active' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx`
