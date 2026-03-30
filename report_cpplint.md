@@ -8,43 +8,44 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `build/header_guard`            | 84 |
+| `build/header_guard`            | 70 |
 | `build/include`                 | 5 |
-| `build/include_what_you_use`    | 280 |
+| `build/include_what_you_use`    | 240 |
 | `readability/alt_tokens`        | 90 |
-| `readability/braces`            | 32 |
-| `readability/casting`           | 246 |
+| `readability/braces`            | 35 |
+| `readability/casting`           | 244 |
 | `readability/inheritance`       | 41 |
 | `readability/multiline_comment` | 4 |
 | `runtime/arrays`                | 12 |
 | `runtime/explicit`              | 13 |
 | `runtime/int`                   | 32 |
 | `runtime/string`                | 10 |
+| `whitespace/comma`              | 4 |
 | `whitespace/empty_if_body`      | 2 |
 | `whitespace/ending_newline`     | 7 |
 | `whitespace/newline`            | 14 |
 | `whitespace/parens`             | 28 |
-| total                           | 900 |
+| total                           | 851 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 21 | 1.05 |
+| [`ALICE3`](#alice3)                 | 7 | 0.348 |
 | [`Common`](#common)                 | 56 | 1.35 |
 | [`DPG`](#dpg)                       | 29 | 0.939 |
 | [`EventFiltering`](#eventfiltering) | 33 | 1.96 |
-| [`PWGCF`](#pwgcf)                   | 308 | 1.76 |
-| [`PWGDQ`](#pwgdq)                   | 34 | 0.576 |
-| [`PWGEM`](#pwgem)                   | 42 | 0.583 |
-| [`PWGHF`](#pwghf)                   | 2 | 0.0179 |
-| [`PWGJE`](#pwgje)                   | 39 | 0.581 |
-| [`PWGLF`](#pwglf)                   | 197 | 1 |
+| [`PWGCF`](#pwgcf)                   | 308 | 1.73 |
+| [`PWGDQ`](#pwgdq)                   | 34 | 0.574 |
+| [`PWGEM`](#pwgem)                   | 49 | 0.676 |
+| [`PWGHF`](#pwghf)                   | 2 | 0.0178 |
+| [`PWGJE`](#pwgje)                   | 30 | 0.445 |
+| [`PWGLF`](#pwglf)                   | 195 | 0.992 |
 | [`PWGMM`](#pwgmm)                   | 34 | 1.84 |
-| [`PWGUD`](#pwgud)                   | 46 | 1.06 |
+| [`PWGUD`](#pwgud)                   | 15 | 0.34 |
 | [`Tools`](#tools)                   | 3 | 0.589 |
 | [`Tutorials`](#tutorials)           | 56 | 5.47 |
-| total                               | 900 | 1.04 |
+| total                               | 851 | 0.974 |
 
 ## Issues
 
@@ -53,43 +54,13 @@ To access the full raw file, add `.md` in the URL.
 #### `ALICE3/Core/DelphesO2LutWriter.cxx`
 
 ```text
-ALICE3/Core/DelphesO2LutWriter.cxx:40:  Do not include .C files from other packages  [build/include] [4]
+ALICE3/Core/DelphesO2LutWriter.cxx:53:  Do not include .C files from other packages  [build/include] [4]
 ```
 
 #### `ALICE3/Core/TOFResoALICE3.h`
 
 ```text
-ALICE3/Core/TOFResoALICE3.h:19:  #ifndef header guard has wrong style, please use: ALICE3_CORE_TOFRESOALICE3_H_  [build/header_guard] [5]
-ALICE3/Core/TOFResoALICE3.h:75:  #endif line should be "#endif  // ALICE3_CORE_TOFRESOALICE3_H_"  [build/header_guard] [5]
-ALICE3/Core/TOFResoALICE3.h:34:  You don't need a ; after a }  [readability/braces] [4]
-```
-
-#### `ALICE3/DataModel/ECAL.h`
-
-```text
-ALICE3/DataModel/ECAL.h:19:  #ifndef header guard has wrong style, please use: ALICE3_DATAMODEL_ECAL_H_  [build/header_guard] [5]
-ALICE3/DataModel/ECAL.h:56:  #endif line should be "#endif  // ALICE3_DATAMODEL_ECAL_H_"  [build/header_guard] [5]
-```
-
-#### `ALICE3/DataModel/FTOF.h`
-
-```text
-ALICE3/DataModel/FTOF.h:19:  #ifndef header guard has wrong style, please use: ALICE3_DATAMODEL_FTOF_H_  [build/header_guard] [5]
-ALICE3/DataModel/FTOF.h:64:  #endif line should be "#endif  // ALICE3_DATAMODEL_FTOF_H_"  [build/header_guard] [5]
-```
-
-#### `ALICE3/DataModel/MID.h`
-
-```text
-ALICE3/DataModel/MID.h:19:  #ifndef header guard has wrong style, please use: ALICE3_DATAMODEL_MID_H_  [build/header_guard] [5]
-ALICE3/DataModel/MID.h:44:  #endif line should be "#endif  // ALICE3_DATAMODEL_MID_H_"  [build/header_guard] [5]
-```
-
-#### `ALICE3/DataModel/RICH.h`
-
-```text
-ALICE3/DataModel/RICH.h:19:  #ifndef header guard has wrong style, please use: ALICE3_DATAMODEL_RICH_H_  [build/header_guard] [5]
-ALICE3/DataModel/RICH.h:179:  #endif line should be "#endif  // ALICE3_DATAMODEL_RICH_H_"  [build/header_guard] [5]
+ALICE3/Core/TOFResoALICE3.h:38:  You don't need a ; after a }  [readability/braces] [4]
 ```
 
 #### `ALICE3/Macros/drawFastTracker.C`
@@ -101,39 +72,20 @@ ALICE3/Macros/drawFastTracker.C:77:  Add #include <vector> for vector<>  [build/
 #### `ALICE3/Macros/testFastTracker.C`
 
 ```text
-ALICE3/Macros/testFastTracker.C:23:  Add #include <string> for string  [build/include_what_you_use] [4]
+ALICE3/Macros/testFastTracker.C:22:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `ALICE3/TableProducer/alice3-centrality.cxx`
 
 ```text
-ALICE3/TableProducer/alice3-centrality.cxx:42:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-ALICE3/TableProducer/alice3-centrality.cxx:35:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
-#### `ALICE3/TableProducer/alice3-decayfinder.cxx`
-
-```text
-ALICE3/TableProducer/alice3-decayfinder.cxx:82:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
-#### `ALICE3/Tasks/alice3-lutmaker.cxx`
-
-```text
-ALICE3/Tasks/alice3-lutmaker.cxx:216:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+ALICE3/TableProducer/alice3-centrality.cxx:55:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+ALICE3/TableProducer/alice3-centrality.cxx:48:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `ALICE3/Tasks/alice3-qa-multiplicity.cxx`
 
 ```text
-ALICE3/Tasks/alice3-qa-multiplicity.cxx:34:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-```
-
-#### `ALICE3/Tasks/pidRICHqa.cxx`
-
-```text
-ALICE3/Tasks/pidRICHqa.cxx:32:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-ALICE3/Tasks/pidRICHqa.cxx:36:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+ALICE3/Tasks/alice3-qa-multiplicity.cxx:44:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 ```
 
 ### Common
@@ -1123,10 +1075,10 @@ PWGDQ/Macros/fit_library/VWGPdf.h:26:  You don't need a ; after a }  [readabilit
 #### `PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx`
 
 ```text
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2299:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2309:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2363:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2363:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2301:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2311:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2365:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2365:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 ```
 
 #### `PWGDQ/Tasks/tableReader_withAssoc.cxx`
@@ -1195,6 +1147,18 @@ PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:2011:  Add #include <string> for string 
 PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:2018:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
 
+#### `PWGEM/PhotonMeson/Tasks/photonhbt.cxx`
+
+```text
+PWGEM/PhotonMeson/Tasks/photonhbt.cxx:1466:  Missing space after ,  [whitespace/comma] [3]
+PWGEM/PhotonMeson/Tasks/photonhbt.cxx:1467:  Missing space after ,  [whitespace/comma] [3]
+PWGEM/PhotonMeson/Tasks/photonhbt.cxx:1472:  If/else bodies with multiple statements require braces  [readability/braces] [4]
+PWGEM/PhotonMeson/Tasks/photonhbt.cxx:1668:  Missing space after ,  [whitespace/comma] [3]
+PWGEM/PhotonMeson/Tasks/photonhbt.cxx:1669:  Missing space after ,  [whitespace/comma] [3]
+PWGEM/PhotonMeson/Tasks/photonhbt.cxx:1674:  If/else bodies with multiple statements require braces  [readability/braces] [4]
+PWGEM/PhotonMeson/Tasks/photonhbt.cxx:1847:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+```
+
 #### `PWGEM/Tasks/phosAlign.cxx`
 
 ```text
@@ -1226,100 +1190,56 @@ PWGHF/HFC/Macros/FitCorrel.C:132:  Do not use variable-length arrays.  Use an ap
 
 ### PWGJE
 
-#### `PWGJE/DataModel/GammaJetAnalysisTree.h`
-
-```text
-PWGJE/DataModel/GammaJetAnalysisTree.h:149:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
 #### `PWGJE/DataModel/JetReducedData.h`
 
 ```text
-PWGJE/DataModel/JetReducedData.h:388:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 PWGJE/DataModel/JetReducedData.h:390:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 PWGJE/DataModel/JetReducedData.h:392:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+PWGJE/DataModel/JetReducedData.h:394:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 ```
 
 #### `PWGJE/DataModel/JetReducedDataDQ.h`
 
 ```text
-PWGJE/DataModel/JetReducedDataDQ.h:101:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 PWGJE/DataModel/JetReducedDataDQ.h:103:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 PWGJE/DataModel/JetReducedDataDQ.h:105:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+PWGJE/DataModel/JetReducedDataDQ.h:107:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 ```
 
 #### `PWGJE/DataModel/JetReducedDataV0.h`
 
 ```text
-PWGJE/DataModel/JetReducedDataV0.h:89:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 PWGJE/DataModel/JetReducedDataV0.h:91:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 PWGJE/DataModel/JetReducedDataV0.h:93:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-```
-
-#### `PWGJE/TableProducer/mcOutlierRejector.cxx`
-
-```text
-PWGJE/TableProducer/mcOutlierRejector.cxx:46:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
-#### `PWGJE/Tasks/gammaJetTreeProducer.cxx`
-
-```text
-PWGJE/Tasks/gammaJetTreeProducer.cxx:1221:  Add #include <utility> for swap  [build/include_what_you_use] [4]
-```
-
-#### `PWGJE/Tasks/hfDebug.cxx`
-
-```text
-PWGJE/Tasks/hfDebug.cxx:269:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGJE/Tasks/jetCrossSectionEfficiency.cxx`
-
-```text
-PWGJE/Tasks/jetCrossSectionEfficiency.cxx:117:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
-#### `PWGJE/Tasks/jetDebug.cxx`
-
-```text
-PWGJE/Tasks/jetDebug.cxx:97:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-PWGJE/Tasks/jetDebug.cxx:124:  Add #include <string> for string  [build/include_what_you_use] [4]
+PWGJE/DataModel/JetReducedDataV0.h:95:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 ```
 
 #### `PWGJE/Tasks/jetFormationTimeReclustering.cxx`
 
 ```text
-PWGJE/Tasks/jetFormationTimeReclustering.cxx:83:  "Framework/ASoA.h" already included at ./PWGJE/Tasks/jetFormationTimeReclustering.cxx:33  [build/include] [4]
-PWGJE/Tasks/jetFormationTimeReclustering.cxx:99:  "cmath" already included at ./PWGJE/Tasks/jetFormationTimeReclustering.cxx:35  [build/include] [4]
-PWGJE/Tasks/jetFormationTimeReclustering.cxx:100:  "cstdint" already included at ./PWGJE/Tasks/jetFormationTimeReclustering.cxx:36  [build/include] [4]
+PWGJE/Tasks/jetFormationTimeReclustering.cxx:79:  "Framework/ASoA.h" already included at ./PWGJE/Tasks/jetFormationTimeReclustering.cxx:31  [build/include] [4]
+PWGJE/Tasks/jetFormationTimeReclustering.cxx:95:  "cmath" already included at ./PWGJE/Tasks/jetFormationTimeReclustering.cxx:33  [build/include] [4]
+PWGJE/Tasks/jetFormationTimeReclustering.cxx:96:  "cstdint" already included at ./PWGJE/Tasks/jetFormationTimeReclustering.cxx:34  [build/include] [4]
 ```
 
 #### `PWGJE/Tasks/jetOutlierQA.cxx`
 
 ```text
-PWGJE/Tasks/jetOutlierQA.cxx:366:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:369:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:615:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:616:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:666:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:667:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:361:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:364:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:610:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:611:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:661:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:662:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:663:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:664:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:665:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 PWGJE/Tasks/jetOutlierQA.cxx:668:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:669:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:670:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:673:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:679:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:691:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:707:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:719:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:720:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-```
-
-#### `PWGJE/Tasks/substructureDebug.cxx`
-
-```text
-PWGJE/Tasks/substructureDebug.cxx:84:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-PWGJE/Tasks/substructureDebug.cxx:90:  Add #include <string> for string  [build/include_what_you_use] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:674:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:686:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:702:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:714:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGJE/Tasks/jetOutlierQA.cxx:715:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGJE/Tasks/triggerCorrelations.cxx`
@@ -1758,31 +1678,29 @@ PWGLF/Tasks/Strangeness/lambdakzeroanalysisMC.cxx:480:  Add #include <vector> fo
 #### `PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:479:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:525:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:526:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:564:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:565:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1001:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1160:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1186:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1387:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1388:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1489:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1647:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1869:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1874:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1918:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1926:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1971:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2001:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2172:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2177:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2221:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2228:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2277:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2313:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1182:  Add #include <unordered_set> for unordered_set<>  [build/include_what_you_use] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:477:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:925:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1073:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1098:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1298:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1299:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1387:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1534:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1792:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1847:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1852:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1884:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1892:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1992:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2035:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2205:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2234:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2239:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2271:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2278:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2385:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2434:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1094:  Add #include <unordered_set> for unordered_set<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGLF/Utils/strangenessBuilderHelper.h`
@@ -1932,175 +1850,39 @@ PWGMM/Mult/Tasks/vertexing-fwd.cxx:279:  Add #include <vector> for vector<>  [bu
 
 ### PWGUD
 
-#### `PWGUD/AQC/udQCmidRap.cxx`
-
-```text
-PWGUD/AQC/udQCmidRap.cxx:333:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/DataModel/McPIDTable.h`
-
-```text
-PWGUD/DataModel/McPIDTable.h:11:  #ifndef header guard has wrong style, please use: PWGUD_DATAMODEL_MCPIDTABLE_H_  [build/header_guard] [5]
-PWGUD/DataModel/McPIDTable.h:36:  #endif line should be "#endif  // PWGUD_DATAMODEL_MCPIDTABLE_H_"  [build/header_guard] [5]
-```
-
-#### `PWGUD/DataModel/TauEventTables.h`
-
-```text
-PWGUD/DataModel/TauEventTables.h:19:  #ifndef header guard has wrong style, please use: PWGUD_DATAMODEL_TAUEVENTTABLES_H_  [build/header_guard] [5]
-PWGUD/DataModel/TauEventTables.h:224:  #endif line should be "#endif  // PWGUD_DATAMODEL_TAUEVENTTABLES_H_"  [build/header_guard] [5]
-```
-
 #### `PWGUD/TableProducer/DGBCCandProducer.cxx`
 
 ```text
-PWGUD/TableProducer/DGBCCandProducer.cxx:104:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGUD/TableProducer/DGBCCandProducer.cxx:120:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-PWGUD/TableProducer/DGBCCandProducer.cxx:188:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGUD/TableProducer/DGBCCandProducer.cxx:204:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-PWGUD/TableProducer/DGBCCandProducer.cxx:441:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGUD/TableProducer/DGBCCandProducer.cxx:445:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGUD/TableProducer/DGBCCandProducer.cxx:487:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGUD/TableProducer/DGBCCandProducer.cxx:491:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGUD/TableProducer/DGBCCandProducer.cxx:656:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGUD/TableProducer/DGBCCandProducer.cxx:660:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGUD/TableProducer/DGBCCandProducer.cxx:161:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-PWGUD/TableProducer/DGBCCandProducer.cxx:467:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Tasks/diffMCDataScanner.cxx`
-
-```text
-PWGUD/Tasks/diffMCDataScanner.cxx:128:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Tasks/diffMCQA.cxx`
-
-```text
-PWGUD/Tasks/diffMCQA.cxx:407:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Tasks/diffQA.cxx`
-
-```text
-PWGUD/Tasks/diffQA.cxx:338:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Tasks/eventByevent.cxx`
-
-```text
-PWGUD/Tasks/eventByevent.cxx:218:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Tasks/exclusivePentaquark.cxx`
-
-```text
-PWGUD/Tasks/exclusivePentaquark.cxx:126:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Tasks/exclusiveTwoProtons.cxx`
-
-```text
-PWGUD/Tasks/exclusiveTwoProtons.cxx:178:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Tasks/exclusiveTwoProtonsSG.cxx`
-
-```text
-PWGUD/Tasks/exclusiveTwoProtonsSG.cxx:199:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Tasks/polarisationRho.cxx`
-
-```text
-PWGUD/Tasks/polarisationRho.cxx:323:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Tasks/sgD0Analyzer.cxx`
-
-```text
-PWGUD/Tasks/sgD0Analyzer.cxx:119:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Tasks/sgExcUniverse.cxx`
-
-```text
-PWGUD/Tasks/sgExcUniverse.cxx:136:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Tasks/sgExclOmega.cxx`
-
-```text
-PWGUD/Tasks/sgExclOmega.cxx:110:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+PWGUD/TableProducer/DGBCCandProducer.cxx:134:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGUD/TableProducer/DGBCCandProducer.cxx:150:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+PWGUD/TableProducer/DGBCCandProducer.cxx:218:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGUD/TableProducer/DGBCCandProducer.cxx:234:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+PWGUD/TableProducer/DGBCCandProducer.cxx:471:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGUD/TableProducer/DGBCCandProducer.cxx:475:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGUD/TableProducer/DGBCCandProducer.cxx:517:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGUD/TableProducer/DGBCCandProducer.cxx:521:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGUD/TableProducer/DGBCCandProducer.cxx:686:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGUD/TableProducer/DGBCCandProducer.cxx:690:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGUD/Tasks/sgFITAnalyzer.cxx`
 
 ```text
-PWGUD/Tasks/sgFITAnalyzer.cxx:77:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGUD/Tasks/sgFITAnalyzer.cxx:437:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Tasks/sgFourPiAnalyzer.cxx`
-
-```text
-PWGUD/Tasks/sgFourPiAnalyzer.cxx:113:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Tasks/sgInclJpsi.cxx`
-
-```text
-PWGUD/Tasks/sgInclJpsi.cxx:194:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Tasks/sgPIDSpectra.cxx`
-
-```text
-PWGUD/Tasks/sgPIDSpectra.cxx:148:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Tasks/sgSixPiAnalyzer.cxx`
-
-```text
-PWGUD/Tasks/sgSixPiAnalyzer.cxx:114:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+PWGUD/Tasks/sgFITAnalyzer.cxx:88:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `PWGUD/Tasks/sgSpectraAnalyzer.cxx`
 
 ```text
-PWGUD/Tasks/sgSpectraAnalyzer.cxx:322:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGUD/Tasks/sgSpectraAnalyzer.cxx:358:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Tasks/sgTwoPiAnalyzer.cxx`
-
-```text
-PWGUD/Tasks/sgTwoPiAnalyzer.cxx:130:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Tasks/upcCandidateAnalyzer.cxx`
-
-```text
-PWGUD/Tasks/upcCandidateAnalyzer.cxx:715:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
-PWGUD/Tasks/upcCandidateAnalyzer.cxx:715:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Tasks/upcMft.cxx`
-
-```text
-PWGUD/Tasks/upcMft.cxx:68:  Add #include <string> for string  [build/include_what_you_use] [4]
-PWGUD/Tasks/upcMft.cxx:140:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-PWGUD/Tasks/upcMft.cxx:159:  Add #include <utility> for make_pair  [build/include_what_you_use] [4]
-PWGUD/Tasks/upcMft.cxx:163:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+PWGUD/Tasks/sgSpectraAnalyzer.cxx:333:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx`
 
 ```text
-PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx:546:  Using C-style cast.  Use reinterpret_cast<TObject*>(...) instead  [readability/casting] [4]
-PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx:549:  Using C-style cast.  Use reinterpret_cast<TObject*>(...) instead  [readability/casting] [4]
-PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx:552:  Using C-style cast.  Use reinterpret_cast<TObject*>(...) instead  [readability/casting] [4]
+PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx:541:  Using C-style cast.  Use reinterpret_cast<TObject*>(...) instead  [readability/casting] [4]
+PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx:544:  Using C-style cast.  Use reinterpret_cast<TObject*>(...) instead  [readability/casting] [4]
+PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx:547:  Using C-style cast.  Use reinterpret_cast<TObject*>(...) instead  [readability/casting] [4]
 ```
 
 ### Tools
