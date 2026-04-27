@@ -13,25 +13,25 @@ To access the full raw file, add `.md` in the URL.
 | `incomplete-absolute-path` | 50 |
 | `incomplete-relative-path` | 3 |
 | `unused`                   | 3 |
-| `wrong-format-external`    | 18 |
+| `wrong-format-external`    | 9 |
 | `wrong-format-local`       | 19 |
-| total                      | 105 |
+| total                      | 96 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 12 | 0.591 |
+| [`ALICE3`](#alice3)                 | 12 | 0.551 |
 | [`Common`](#common)                 | 17 | 0.406 |
 | [`DPG`](#dpg)                       | 7 | 0.219 |
 | [`EventFiltering`](#eventfiltering) | 11 | 0.646 |
-| [`PWGCF`](#pwgcf)                   | 3 | 0.0162 |
-| [`PWGEM`](#pwgem)                   | 8 | 0.108 |
-| [`PWGHF`](#pwghf)                   | 3 | 0.0264 |
-| [`PWGJE`](#pwgje)                   | 13 | 0.19 |
-| [`PWGLF`](#pwglf)                   | 19 | 0.0945 |
-| [`PWGMM`](#pwgmm)                   | 12 | 0.597 |
-| total                               | 105 | 0.117 |
+| [`PWGCF`](#pwgcf)                   | 2 | 0.0106 |
+| [`PWGEM`](#pwgem)                   | 8 | 0.107 |
+| [`PWGHF`](#pwghf)                   | 3 | 0.0263 |
+| [`PWGJE`](#pwgje)                   | 7 | 0.102 |
+| [`PWGLF`](#pwglf)                   | 17 | 0.0836 |
+| [`PWGMM`](#pwgmm)                   | 12 | 0.594 |
+| total                               | 96 | 0.106 |
 
 ## Issues
 
@@ -262,17 +262,16 @@ EventFiltering/PWGUD/diffractionFilter.cxx:16: Explicit relative path ../filterT
 
 ### PWGCF
 
+#### `PWGCF/EbyEFluctuations/Tasks/v0ptHadPiKaProt.cxx`
+
+```text
+PWGCF/EbyEFluctuations/Tasks/v0ptHadPiKaProt.cxx:39: Wrong include format for external header TDatabasePDG.h [wrong-format-external]
+```
+
 #### `PWGCF/FemtoWorld/Core/FemtoWorldUtils.h`
 
 ```text
 PWGCF/FemtoWorld/Core/FemtoWorldUtils.h:0: Unused header [unused]
-```
-
-#### `PWGCF/TwoParticleCorrelations/DataModel/LongRangeDerived.h`
-
-```text
-PWGCF/TwoParticleCorrelations/DataModel/LongRangeDerived.h:23: Wrong include format for external header Framework/ASoA.h [wrong-format-external]
-PWGCF/TwoParticleCorrelations/DataModel/LongRangeDerived.h:24: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
 ```
 
 ### PWGEM
@@ -350,17 +349,6 @@ PWGJE/TableProducer/derivedDataWriter.cxx:19: Incomplete absolute path JetDerive
 PWGJE/TableProducer/luminosityProducer.cxx:17: Incomplete absolute path JetDerivedDataUtilities.h to PWGJE/Core/JetDerivedDataUtilities.h [incomplete-absolute-path]
 ```
 
-#### `PWGJE/TableProducer/secondaryVertexReconstruction.cxx`
-
-```text
-PWGJE/TableProducer/secondaryVertexReconstruction.cxx:25: Wrong include format for external header CommonConstants/PhysicsConstants.h [wrong-format-external]
-PWGJE/TableProducer/secondaryVertexReconstruction.cxx:26: Wrong include format for external header DCAFitter/DCAFitterN.h [wrong-format-external]
-PWGJE/TableProducer/secondaryVertexReconstruction.cxx:27: Wrong include format for external header Framework/ASoA.h [wrong-format-external]
-PWGJE/TableProducer/secondaryVertexReconstruction.cxx:28: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
-PWGJE/TableProducer/secondaryVertexReconstruction.cxx:29: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-PWGJE/TableProducer/secondaryVertexReconstruction.cxx:30: Wrong include format for external header ReconstructionDataFormats/DCA.h [wrong-format-external]
-```
-
 #### `PWGJE/Tasks/jetFragmentation.cxx`
 
 ```text
@@ -405,13 +393,6 @@ PWGLF/TableProducer/Nuspex/hyperkinkRecoTask.cxx:44: Wrong include format for pr
 ```text
 PWGLF/TableProducer/Nuspex/pidTOFGeneric.cxx:40: Incomplete absolute path PID/PIDTOF.h to Common/Core/PID/PIDTOF.h [incomplete-absolute-path]
 PWGLF/TableProducer/Nuspex/pidTOFGeneric.cxx:40: Wrong include format for project header PID/PIDTOF.h [wrong-format-local]
-```
-
-#### `PWGLF/TableProducer/Strangeness/cascderivedqaanalysis.cxx`
-
-```text
-PWGLF/TableProducer/Strangeness/cascderivedqaanalysis.cxx:21: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-PWGLF/TableProducer/Strangeness/cascderivedqaanalysis.cxx:22: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx`

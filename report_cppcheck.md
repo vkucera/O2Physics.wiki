@@ -12,21 +12,22 @@ To access the full raw file, add `.md` in the URL.
 | `assignBoolToFloat`                  | 76 |
 | `badBitmaskCheck`                    | 11 |
 | `bitwiseOnBoolean`                   | 16 |
+| `catchExceptionByValue`              | 3 |
 | `clarifyCondition`                   | 1 |
 | `constParameter`                     | 7 |
 | `constParameterCallback`             | 3 |
 | `constParameterPointer`              | 5 |
 | `constParameterReference`            | 63 |
 | `constVariable`                      | 64 |
-| `constVariablePointer`               | 21 |
+| `constVariablePointer`               | 22 |
 | `constVariableReference`             | 86 |
-| `cstyleCast`                         | 169 |
+| `cstyleCast`                         | 173 |
 | `ctunullpointer`                     | 5 |
 | `dangerousTypeCast`                  | 3 |
 | `derefInvalidIteratorRedundantCheck` | 1 |
 | `duplicateAssignExpression`          | 19 |
 | `duplicateBreak`                     | 9 |
-| `duplicateCondition`                 | 77 |
+| `duplicateCondition`                 | 80 |
 | `duplicateConditionalAssign`         | 2 |
 | `duplicateExpression`                | 14 |
 | `duplicateExpressionTernary`         | 4 |
@@ -34,7 +35,7 @@ To access the full raw file, add `.md` in the URL.
 | `identicalInnerCondition`            | 3 |
 | `invalidscanf`                       | 4 |
 | `iterateByValue`                     | 11 |
-| `knownConditionTrueFalse`            | 193 |
+| `knownConditionTrueFalse`            | 190 |
 | `knownEmptyContainer`                | 1 |
 | `missingOverride`                    | 17 |
 | `multiCondition`                     | 43 |
@@ -53,47 +54,47 @@ To access the full raw file, add `.md` in the URL.
 | `redundantInitialization`            | 23 |
 | `redundantPointerOp`                 | 3 |
 | `returnByReference`                  | 37 |
-| `shadowArgument`                     | 23 |
-| `shadowFunction`                     | 5 |
-| `shadowVariable`                     | 329 |
+| `shadowArgument`                     | 24 |
+| `shadowFunction`                     | 8 |
+| `shadowVariable`                     | 339 |
 | `shiftTooManyBitsSigned`             | 2 |
 | `stlFindInsert`                      | 3 |
-| `stlIfStrFind`                       | 2 |
+| `stlIfStrFind`                       | 4 |
 | `stlcstrAssignment`                  | 8 |
 | `stlcstrConcat`                      | 1 |
 | `throwInEntryPoint`                  | 1 |
 | `truncLongCastAssignment`            | 17 |
-| `uninitMemberVar`                    | 105 |
+| `uninitMemberVar`                    | 106 |
 | `uninitMemberVarPrivate`             | 28 |
 | `unreachableCode`                    | 9 |
 | `unusedPrivateFunction`              | 1 |
 | `unusedScopedObject`                 | 5 |
-| `unusedStructMember`                 | 210 |
+| `unusedStructMember`                 | 218 |
 | `unusedVariable`                     | 34 |
 | `useInitializationList`              | 20 |
 | `uselessAssignmentArg`               | 1 |
 | `virtualCallInConstructor`           | 6 |
-| total                                | 2174 |
+| total                                | 2207 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 115 | 5.67 |
+| [`ALICE3`](#alice3)                 | 122 | 5.6 |
 | [`Common`](#common)                 | 86 | 2.06 |
 | [`DPG`](#dpg)                       | 59 | 1.85 |
 | [`EventFiltering`](#eventfiltering) | 45 | 2.64 |
-| [`PWGCF`](#pwgcf)                   | 608 | 3.28 |
-| [`PWGDQ`](#pwgdq)                   | 213 | 3.56 |
-| [`PWGEM`](#pwgem)                   | 151 | 2.04 |
-| [`PWGHF`](#pwghf)                   | 41 | 0.361 |
-| [`PWGJE`](#pwgje)                   | 71 | 1.04 |
-| [`PWGLF`](#pwglf)                   | 452 | 2.25 |
-| [`PWGMM`](#pwgmm)                   | 95 | 4.73 |
-| [`PWGUD`](#pwgud)                   | 222 | 5.01 |
+| [`PWGCF`](#pwgcf)                   | 623 | 3.3 |
+| [`PWGDQ`](#pwgdq)                   | 215 | 3.56 |
+| [`PWGEM`](#pwgem)                   | 154 | 2.07 |
+| [`PWGHF`](#pwghf)                   | 41 | 0.359 |
+| [`PWGJE`](#pwgje)                   | 73 | 1.07 |
+| [`PWGLF`](#pwglf)                   | 452 | 2.22 |
+| [`PWGMM`](#pwgmm)                   | 95 | 4.7 |
+| [`PWGUD`](#pwgud)                   | 226 | 5.08 |
 | [`Tools`](#tools)                   | 3 | 0.59 |
 | [`Tutorials`](#tutorials)           | 13 | 1.2 |
-| total                               | 2174 | 2.43 |
+| total                               | 2207 | 2.45 |
 
 ## Issues
 
@@ -103,6 +104,7 @@ To access the full raw file, add `.md` in the URL.
 
 ```text
 ALICE3/Core/Decayer.h:47:3: warning: Member variable 'Decayer::mBz' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/Core/Decayer.h:125:32: style: Local variable 'particle' shadows outer argument [shadowArgument]
 ```
 
 #### `ALICE3/Core/DetLayer.h`
@@ -135,6 +137,22 @@ ALICE3/Core/FastTracker.h:65:41: performance: Function parameter 'layerName' sho
 ALICE3/Core/FastTracker.h:66:40: performance: Function parameter 'layerName' should be passed by const reference. [passedByValue]
 ```
 
+#### `ALICE3/Core/FlatLutEntry.cxx`
+
+```text
+ALICE3/Core/FlatLutEntry.cxx:204:15: style: Local variable 'data' shadows outer function [shadowFunction]
+ALICE3/Core/FlatLutEntry.cxx:214:15: style: Local variable 'data' shadows outer function [shadowFunction]
+ALICE3/Core/FlatLutEntry.cxx:250:15: style: Local variable 'data' shadows outer function [shadowFunction]
+```
+
+#### `ALICE3/Core/FlatTrackSmearer.cxx`
+
+```text
+ALICE3/Core/FlatTrackSmearer.cxx:124:5: style: Exception should be caught by reference. [catchExceptionByValue]
+ALICE3/Core/FlatTrackSmearer.cxx:148:5: style: Exception should be caught by reference. [catchExceptionByValue]
+ALICE3/Core/FlatTrackSmearer.cxx:171:5: style: Exception should be caught by reference. [catchExceptionByValue]
+```
+
 #### `ALICE3/Core/GeometryContainer.cxx`
 
 ```text
@@ -164,8 +182,8 @@ ALICE3/Core/TrackUtilities.cxx:32:74: style: Parameter 'o2track' can be declared
 #### `ALICE3/Core/TrackUtilities.h`
 
 ```text
-ALICE3/Core/TrackUtilities.h:86:57: performance: Function parameter 'productionVertex' should be passed by const reference. [passedByValue]
-ALICE3/Core/TrackUtilities.h:74:63: performance: Function parameter 'productionVertex' should be passed by const reference. [passedByValue]
+ALICE3/Core/TrackUtilities.h:105:57: performance: Function parameter 'productionVertex' should be passed by const reference. [passedByValue]
+ALICE3/Core/TrackUtilities.h:93:63: performance: Function parameter 'productionVertex' should be passed by const reference. [passedByValue]
 ```
 
 #### `ALICE3/Macros/testFastTracker.C`
@@ -177,29 +195,29 @@ ALICE3/Macros/testFastTracker.C:22:34: performance: Function parameter 'geometry
 #### `ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx`
 
 ```text
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:92:5: warning: Member variable 'McParticleAlice3::collisionId' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:92:5: warning: Member variable 'McParticleAlice3::pdgCode' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:92:5: warning: Member variable 'McParticleAlice3::statusCode' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:92:5: warning: Member variable 'McParticleAlice3::flags' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:92:5: warning: Member variable 'McParticleAlice3::mothersIds' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:92:5: warning: Member variable 'McParticleAlice3::daughtersIdSlice' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:92:5: warning: Member variable 'McParticleAlice3::weight' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:92:5: warning: Member variable 'McParticleAlice3::px' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:92:5: warning: Member variable 'McParticleAlice3::py' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:92:5: warning: Member variable 'McParticleAlice3::pz' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:92:5: warning: Member variable 'McParticleAlice3::e' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:92:5: warning: Member variable 'McParticleAlice3::vx' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:92:5: warning: Member variable 'McParticleAlice3::vy' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:92:5: warning: Member variable 'McParticleAlice3::vz' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:92:5: warning: Member variable 'McParticleAlice3::vt' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:92:5: warning: Member variable 'McParticleAlice3::phi' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:92:5: warning: Member variable 'McParticleAlice3::eta' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:92:5: warning: Member variable 'McParticleAlice3::pt' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:92:5: warning: Member variable 'McParticleAlice3::p' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:92:5: warning: Member variable 'McParticleAlice3::y' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:92:5: warning: Member variable 'McParticleAlice3::isAlive' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:92:5: warning: Member variable 'McParticleAlice3::isPrimary' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:303:9: style: Variable 'daughtersIdSlice' can be declared as const array [constVariable]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::collisionId' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::pdgCode' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::statusCode' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::flags' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::mothersIds' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::daughtersIdSlice' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::weight' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::px' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::py' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::pz' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::e' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::vx' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::vy' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::vz' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::vt' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::phi' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::eta' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::pt' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::p' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::y' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::isAlive' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::isPrimary' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:461:9: style: Variable 'daughtersIdSlice' can be declared as const array [constVariable]
 ```
 
 #### `ALICE3/TableProducer/OTF/onTheFlyRichPid.cxx`
@@ -349,9 +367,9 @@ Common/Core/PID/PIDTOFParamService.cxx:49:116: performance: Function parameter '
 #### `Common/Core/PID/PIDTOFParamService.h`
 
 ```text
-Common/Core/PID/PIDTOFParamService.h:166:87: performance: Function parameter 'task' should be passed by const reference. [passedByValue]
 Common/Core/PID/PIDTOFParamService.h:191:74: performance: Function parameter 'name' should be passed by const reference. [passedByValue]
 Common/Core/PID/PIDTOFParamService.h:191:108: performance: Function parameter 'task' should be passed by const reference. [passedByValue]
+Common/Core/PID/PIDTOFParamService.h:166:87: performance: Function parameter 'task' should be passed by const reference. [passedByValue]
 ```
 
 #### `Common/Core/PID/ParamBase.h`
@@ -692,7 +710,7 @@ EventFiltering/PWGEM/globalDimuonFilter.cxx:373:162: style: Parameter 'r' can be
 #### `EventFiltering/PWGHF/HFFilter.cxx`
 
 ```text
-EventFiltering/PWGHF/HFFilter.cxx:1659:26: style: Local variable 'whichSigmaC' shadows outer variable [shadowVariable]
+EventFiltering/PWGHF/HFFilter.cxx:1660:26: style: Local variable 'whichSigmaC' shadows outer variable [shadowVariable]
 ```
 
 #### `EventFiltering/PWGLF/filterf1proton.cxx`
@@ -789,10 +807,10 @@ EventFiltering/macros/selectivityPlot.C:82:11: style: Unused variable: color [un
 #### `EventFiltering/macros/uploadOTSobjects.C`
 
 ```text
-EventFiltering/macros/uploadOTSobjects.C:104:33: style: The comparison 'Nmax == 0' is always true. [knownConditionTrueFalse]
+EventFiltering/macros/uploadOTSobjects.C:107:33: style: The comparison 'Nmax == 0' is always true. [knownConditionTrueFalse]
 EventFiltering/macros/uploadOTSobjects.C:42:35: performance: Function parameter 'inputList' should be passed by const reference. [passedByValue]
 EventFiltering/macros/uploadOTSobjects.C:42:58: performance: Function parameter 'passName' should be passed by const reference. [passedByValue]
-EventFiltering/macros/uploadOTSobjects.C:149:35: performance: Function parameter 'periodName' should be passed by const reference. [passedByValue]
+EventFiltering/macros/uploadOTSobjects.C:152:35: performance: Function parameter 'periodName' should be passed by const reference. [passedByValue]
 ```
 
 ### PWGCF
@@ -887,12 +905,12 @@ PWGCF/EbyEFluctuations/Tasks/nchCumulantsId.cxx:1396:22: style: Local variable '
 #### `PWGCF/EbyEFluctuations/Tasks/netprotcumulants.cxx`
 
 ```text
-PWGCF/EbyEFluctuations/Tasks/netprotcumulants.cxx:1507:11: style: Same expression used in consecutive assignments of 'fQ2122_20' and 'fQ1121_02'. [duplicateAssignExpression]
-PWGCF/EbyEFluctuations/Tasks/netprotcumulants.cxx:1537:11: style: Same expression used in consecutive assignments of 'fQ1133_30' and 'fQ1121_30'. [duplicateAssignExpression]
-PWGCF/EbyEFluctuations/Tasks/netprotcumulants.cxx:1563:11: style: Same expression used in consecutive assignments of 'fQ112122_110' and 'fQ1141_11'. [duplicateAssignExpression]
-PWGCF/EbyEFluctuations/Tasks/netprotcumulants.cxx:2506:11: style: Same expression used in consecutive assignments of 'fQ2122_20' and 'fQ1121_02'. [duplicateAssignExpression]
-PWGCF/EbyEFluctuations/Tasks/netprotcumulants.cxx:2536:11: style: Same expression used in consecutive assignments of 'fQ1133_30' and 'fQ1121_30'. [duplicateAssignExpression]
-PWGCF/EbyEFluctuations/Tasks/netprotcumulants.cxx:2562:11: style: Same expression used in consecutive assignments of 'fQ112122_110' and 'fQ1141_11'. [duplicateAssignExpression]
+PWGCF/EbyEFluctuations/Tasks/netprotcumulants.cxx:1563:11: style: Same expression used in consecutive assignments of 'fQ2122_20' and 'fQ1121_02'. [duplicateAssignExpression]
+PWGCF/EbyEFluctuations/Tasks/netprotcumulants.cxx:1593:11: style: Same expression used in consecutive assignments of 'fQ1133_30' and 'fQ1121_30'. [duplicateAssignExpression]
+PWGCF/EbyEFluctuations/Tasks/netprotcumulants.cxx:1619:11: style: Same expression used in consecutive assignments of 'fQ112122_110' and 'fQ1141_11'. [duplicateAssignExpression]
+PWGCF/EbyEFluctuations/Tasks/netprotcumulants.cxx:2591:11: style: Same expression used in consecutive assignments of 'fQ2122_20' and 'fQ1121_02'. [duplicateAssignExpression]
+PWGCF/EbyEFluctuations/Tasks/netprotcumulants.cxx:2621:11: style: Same expression used in consecutive assignments of 'fQ1133_30' and 'fQ1121_30'. [duplicateAssignExpression]
+PWGCF/EbyEFluctuations/Tasks/netprotcumulants.cxx:2647:11: style: Same expression used in consecutive assignments of 'fQ112122_110' and 'fQ1141_11'. [duplicateAssignExpression]
 ```
 
 #### `PWGCF/EbyEFluctuations/Tasks/netprotonCumulantsMc.cxx`
@@ -933,6 +951,12 @@ PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:109:24: style: struct member '
 PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:110:26: style: struct member 'RadialFlowDecorr::KDcaMax' is never used. [unusedStructMember]
 ```
 
+#### `PWGCF/EbyEFluctuations/Tasks/v0ptHadPiKaProt.cxx`
+
+```text
+PWGCF/EbyEFluctuations/Tasks/v0ptHadPiKaProt.cxx:1208:29: style: The if condition is the same as the previous if condition [duplicateCondition]
+```
+
 #### `PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx`
 
 ```text
@@ -959,7 +983,7 @@ PWGCF/Femto3D/Core/femto3dPairTask.h:139:79: style: Parameter 'second4momentum' 
 #### `PWGCF/Femto3D/Tasks/femto3dPairTask.cxx`
 
 ```text
-PWGCF/Femto3D/Tasks/femto3dPairTask.cxx:255:17: style: Variable 'suffix' can be declared as const array [constVariable]
+PWGCF/Femto3D/Tasks/femto3dPairTask.cxx:261:17: style: Variable 'suffix' can be declared as const array [constVariable]
 ```
 
 #### `PWGCF/FemtoDream/Core/femtoDreamCascadeSelection.h`
@@ -1190,9 +1214,9 @@ PWGCF/FemtoUniverse/Core/FemtoUniverseSoftPionRemoval.h:90:12: style: Local vari
 #### `PWGCF/FemtoUniverse/Core/FemtoUniverseTrackSelection.h`
 
 ```text
-PWGCF/FemtoUniverse/Core/FemtoUniverseTrackSelection.h:78:3: warning: Member variable 'FemtoUniverseTrackSelection::nTPCsFracMaxSel' is not initialized in the constructor. [uninitMemberVar]
-PWGCF/FemtoUniverse/Core/FemtoUniverseTrackSelection.h:78:3: warning: Member variable 'FemtoUniverseTrackSelection::nITSclsMin' is not initialized in the constructor. [uninitMemberVar]
-PWGCF/FemtoUniverse/Core/FemtoUniverseTrackSelection.h:78:3: warning: Member variable 'FemtoUniverseTrackSelection::nITSclsIbMin' is not initialized in the constructor. [uninitMemberVar]
+PWGCF/FemtoUniverse/Core/FemtoUniverseTrackSelection.h:77:3: warning: Member variable 'FemtoUniverseTrackSelection::nTPCsFracMaxSel' is not initialized in the constructor. [uninitMemberVar]
+PWGCF/FemtoUniverse/Core/FemtoUniverseTrackSelection.h:77:3: warning: Member variable 'FemtoUniverseTrackSelection::nITSclsMin' is not initialized in the constructor. [uninitMemberVar]
+PWGCF/FemtoUniverse/Core/FemtoUniverseTrackSelection.h:77:3: warning: Member variable 'FemtoUniverseTrackSelection::nITSclsIbMin' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `PWGCF/FemtoUniverse/Core/femtoUtils.h`
@@ -1258,7 +1282,7 @@ PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackMultKtExtended.cxx:283:
 #### `PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx`
 
 ```text
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:1366:27: style: Unused variable: f3d [unusedVariable]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:1372:27: style: Unused variable: f3d [unusedVariable]
 ```
 
 #### `PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx`
@@ -1395,9 +1419,9 @@ PWGCF/Flow/Tasks/flowGfwTask.cxx:1351:24: style: Local variable 'collision' shad
 #### `PWGCF/Flow/Tasks/flowMc.cxx`
 
 ```text
-PWGCF/Flow/Tasks/flowMc.cxx:336:95: style: C-style pointer casting [cstyleCast]
-PWGCF/Flow/Tasks/flowMc.cxx:345:95: style: C-style pointer casting [cstyleCast]
-PWGCF/Flow/Tasks/flowMc.cxx:405:97: style: C-style pointer casting [cstyleCast]
+PWGCF/Flow/Tasks/flowMc.cxx:343:95: style: C-style pointer casting [cstyleCast]
+PWGCF/Flow/Tasks/flowMc.cxx:352:95: style: C-style pointer casting [cstyleCast]
+PWGCF/Flow/Tasks/flowMc.cxx:412:97: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `PWGCF/Flow/Tasks/flowPbpbPikp.cxx`
@@ -1448,13 +1472,14 @@ PWGCF/Flow/Tasks/flowQa.cxx:473:91: style: C-style pointer casting [cstyleCast]
 #### `PWGCF/Flow/Tasks/flowRunbyRun.cxx`
 
 ```text
-PWGCF/Flow/Tasks/flowRunbyRun.cxx:495:9: style: The if condition is the same as the previous if condition [duplicateCondition]
-PWGCF/Flow/Tasks/flowRunbyRun.cxx:588:11: style: The if condition is the same as the previous if condition [duplicateCondition]
-PWGCF/Flow/Tasks/flowRunbyRun.cxx:326:91: style: C-style pointer casting [cstyleCast]
-PWGCF/Flow/Tasks/flowRunbyRun.cxx:335:98: style: C-style pointer casting [cstyleCast]
-PWGCF/Flow/Tasks/flowRunbyRun.cxx:341:78: style: C-style pointer casting [cstyleCast]
-PWGCF/Flow/Tasks/flowRunbyRun.cxx:341:109: style: C-style pointer casting [cstyleCast]
-PWGCF/Flow/Tasks/flowRunbyRun.cxx:348:91: style: C-style pointer casting [cstyleCast]
+PWGCF/Flow/Tasks/flowRunbyRun.cxx:477:9: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGCF/Flow/Tasks/flowRunbyRun.cxx:508:9: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGCF/Flow/Tasks/flowRunbyRun.cxx:601:11: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGCF/Flow/Tasks/flowRunbyRun.cxx:333:91: style: C-style pointer casting [cstyleCast]
+PWGCF/Flow/Tasks/flowRunbyRun.cxx:342:98: style: C-style pointer casting [cstyleCast]
+PWGCF/Flow/Tasks/flowRunbyRun.cxx:348:78: style: C-style pointer casting [cstyleCast]
+PWGCF/Flow/Tasks/flowRunbyRun.cxx:348:109: style: C-style pointer casting [cstyleCast]
+PWGCF/Flow/Tasks/flowRunbyRun.cxx:355:91: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `PWGCF/Flow/Tasks/flowSP.cxx`
@@ -1469,24 +1494,25 @@ PWGCF/Flow/Tasks/flowSP.cxx:1244:39: style: Local variable 'Time' shadows outer 
 #### `PWGCF/Flow/Tasks/flowTask.cxx`
 
 ```text
-PWGCF/Flow/Tasks/flowTask.cxx:1426:9: style: The if condition is the same as the previous if condition [duplicateCondition]
-PWGCF/Flow/Tasks/flowTask.cxx:1429:9: style: The if condition is the same as the previous if condition [duplicateCondition]
-PWGCF/Flow/Tasks/flowTask.cxx:1517:11: style: The if condition is the same as the previous if condition [duplicateCondition]
-PWGCF/Flow/Tasks/flowTask.cxx:873:101: style: C-style pointer casting [cstyleCast]
-PWGCF/Flow/Tasks/flowTask.cxx:882:101: style: C-style pointer casting [cstyleCast]
-PWGCF/Flow/Tasks/flowTask.cxx:889:107: style: C-style pointer casting [cstyleCast]
-PWGCF/Flow/Tasks/flowTask.cxx:896:111: style: C-style pointer casting [cstyleCast]
-PWGCF/Flow/Tasks/flowTask.cxx:904:114: style: C-style pointer casting [cstyleCast]
-PWGCF/Flow/Tasks/flowTask.cxx:911:116: style: C-style pointer casting [cstyleCast]
+PWGCF/Flow/Tasks/flowTask.cxx:1000:9: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGCF/Flow/Tasks/flowTask.cxx:1439:9: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGCF/Flow/Tasks/flowTask.cxx:1442:9: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGCF/Flow/Tasks/flowTask.cxx:1530:11: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGCF/Flow/Tasks/flowTask.cxx:881:101: style: C-style pointer casting [cstyleCast]
+PWGCF/Flow/Tasks/flowTask.cxx:890:101: style: C-style pointer casting [cstyleCast]
+PWGCF/Flow/Tasks/flowTask.cxx:897:107: style: C-style pointer casting [cstyleCast]
+PWGCF/Flow/Tasks/flowTask.cxx:904:111: style: C-style pointer casting [cstyleCast]
+PWGCF/Flow/Tasks/flowTask.cxx:912:114: style: C-style pointer casting [cstyleCast]
+PWGCF/Flow/Tasks/flowTask.cxx:919:116: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `PWGCF/Flow/Tasks/pidFlowPtCorr.cxx`
 
 ```text
-PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:1299:37: style: Same expression on both sides of '-'. [duplicateExpression]
-PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:294:52: style: struct member 'PidFlowPtCorr::th1sList' is never used. [unusedStructMember]
-PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:295:52: style: struct member 'PidFlowPtCorr::th3sList' is never used. [unusedStructMember]
-PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:354:5: style: struct member 'PidFlowPtCorr::debugHist' is never used. [unusedStructMember]
+PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:1298:37: style: Same expression on both sides of '-'. [duplicateExpression]
+PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:293:52: style: struct member 'PidFlowPtCorr::th1sList' is never used. [unusedStructMember]
+PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:294:52: style: struct member 'PidFlowPtCorr::th3sList' is never used. [unusedStructMember]
+PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:353:5: style: struct member 'PidFlowPtCorr::debugHist' is never used. [unusedStructMember]
 ```
 
 #### `PWGCF/Flow/Tasks/resonancesGfwFlow.cxx`
@@ -1618,9 +1644,9 @@ PWGCF/GenericFramework/Core/GFWWeightsList.h:51:16: style: Variable 'el' can be 
 #### `PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx`
 
 ```text
-PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:525:70: style: Condition 'cfgUseNch' is always true [knownConditionTrueFalse]
-PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:916:93: style: C-style pointer casting [cstyleCast]
-PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:1941:84: performance: Function parameter 'densitycorrections' should be passed by const reference. [passedByValue]
+PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:536:70: style: Condition 'cfgUseNch' is always true [knownConditionTrueFalse]
+PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:944:93: style: C-style pointer casting [cstyleCast]
+PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:2042:84: performance: Function parameter 'densitycorrections' should be passed by const reference. [passedByValue]
 ```
 
 #### `PWGCF/GenericFramework/Tasks/flowGfwLightIons.cxx`
@@ -1740,6 +1766,14 @@ PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14410:17: performanc
 PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14221:3: warning: Null pointer dereference: hist [ctunullpointer]
 PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14266:3: warning: Null pointer dereference: hist [ctunullpointer]
 PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14459:3: warning: Null pointer dereference: hist [ctunullpointer]
+```
+
+#### `PWGCF/MultiparticleCorrelations/Tasks/multiharmonicCorrelations.cxx`
+
+```text
+PWGCF/MultiparticleCorrelations/Tasks/multiharmonicCorrelations.cxx:188:14: style: Variable 'alien' can be declared as pointer to const [constVariablePointer]
+PWGCF/MultiparticleCorrelations/Tasks/multiharmonicCorrelations.cxx:181:9: performance: Inefficient usage of string::find() in condition; string::starts_with() could be faster. [stlIfStrFind]
+PWGCF/MultiparticleCorrelations/Tasks/multiharmonicCorrelations.cxx:183:16: performance: Inefficient usage of string::find() in condition; string::starts_with() could be faster. [stlIfStrFind]
 ```
 
 #### `PWGCF/MultiparticleCorrelations/Tasks/multiparticle-correlations-ar.cxx`
@@ -1910,7 +1944,7 @@ PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.h:53:42: perf
 #### `PWGCF/TwoParticleCorrelations/TableProducer/longrangeMaker.cxx`
 
 ```text
-PWGCF/TwoParticleCorrelations/TableProducer/longrangeMaker.cxx:567:12: style: Local variable 'multiplicity' shadows outer variable [shadowVariable]
+PWGCF/TwoParticleCorrelations/TableProducer/longrangeMaker.cxx:601:12: style: Local variable 'multiplicity' shadows outer variable [shadowVariable]
 ```
 
 #### `PWGCF/TwoParticleCorrelations/Tasks/Lambdacascadecorrelation.cxx`
@@ -1919,6 +1953,20 @@ PWGCF/TwoParticleCorrelations/TableProducer/longrangeMaker.cxx:567:12: style: Lo
 PWGCF/TwoParticleCorrelations/Tasks/Lambdacascadecorrelation.cxx:788:11: style: Local variable 'rap' shadows outer variable [shadowVariable]
 PWGCF/TwoParticleCorrelations/Tasks/Lambdacascadecorrelation.cxx:910:11: style: Local variable 'rap' shadows outer variable [shadowVariable]
 PWGCF/TwoParticleCorrelations/Tasks/Lambdacascadecorrelation.cxx:1156:11: style: Local variable 'rap' shadows outer variable [shadowVariable]
+```
+
+#### `PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx`
+
+```text
+PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:709:91: style: C-style pointer casting [cstyleCast]
+PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:716:97: style: C-style pointer casting [cstyleCast]
+PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:267:20: style: Local variable 'axisPhi' shadows outer variable [shadowVariable]
+PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:268:20: style: Local variable 'axisEta' shadows outer variable [shadowVariable]
+PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:262:38: style: struct member 'CorrFit::eventCuts' is never used. [unusedStructMember]
+PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:139:25: style: struct member 'Anonymous3::multT0CCutPars' is never used. [unusedStructMember]
+PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:140:25: style: struct member 'Anonymous3::multPVT0CCutPars' is never used. [unusedStructMember]
+PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:141:25: style: struct member 'Anonymous3::multGlobalPVCutPars' is never used. [unusedStructMember]
+PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:142:25: style: struct member 'Anonymous3::multMultV0ACutPars' is never used. [unusedStructMember]
 ```
 
 #### `PWGCF/TwoParticleCorrelations/Tasks/corrSparse.cxx`
@@ -1983,9 +2031,9 @@ PWGCF/TwoParticleCorrelations/Tasks/flowDecorrelation.cxx:261:24: style: struct 
 #### `PWGCF/TwoParticleCorrelations/Tasks/lambdaSpinPolarization.cxx`
 
 ```text
-PWGCF/TwoParticleCorrelations/Tasks/lambdaSpinPolarization.cxx:829:11: style: Local variable 'rap' shadows outer variable [shadowVariable]
-PWGCF/TwoParticleCorrelations/Tasks/lambdaSpinPolarization.cxx:951:11: style: Local variable 'rap' shadows outer variable [shadowVariable]
-PWGCF/TwoParticleCorrelations/Tasks/lambdaSpinPolarization.cxx:1355:11: style: Local variable 'rap' shadows outer variable [shadowVariable]
+PWGCF/TwoParticleCorrelations/Tasks/lambdaSpinPolarization.cxx:728:11: style: Local variable 'rap' shadows outer variable [shadowVariable]
+PWGCF/TwoParticleCorrelations/Tasks/lambdaSpinPolarization.cxx:813:11: style: Local variable 'rap' shadows outer variable [shadowVariable]
+PWGCF/TwoParticleCorrelations/Tasks/lambdaSpinPolarization.cxx:1015:11: style: Local variable 'rap' shadows outer variable [shadowVariable]
 ```
 
 #### `PWGCF/TwoParticleCorrelations/Tasks/longRangeDihadronCor.cxx`
@@ -2091,83 +2139,83 @@ PWGDQ/Core/MuonMatchingMlResponse.h:189:3: warning: Member variable 'MlResponseM
 #### `PWGDQ/Core/VarManager.h`
 
 ```text
-PWGDQ/Core/VarManager.h:1924:32: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1939:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1951:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1954:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1957:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1960:35: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1963:36: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1930:32: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1945:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1957:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1960:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1963:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
 PWGDQ/Core/VarManager.h:1966:35: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1969:33: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1972:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1975:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1978:24: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1981:24: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2062:28: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2063:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2064:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2065:28: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2066:24: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1969:36: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1972:35: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1975:33: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1978:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1981:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1984:24: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1987:24: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2068:28: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
 PWGDQ/Core/VarManager.h:2069:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2087:33: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2090:31: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2093:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2096:42: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2099:30: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2102:32: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2105:34: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2108:31: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2111:35: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2114:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2126:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2129:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2132:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2135:35: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2138:36: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2070:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2071:28: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2072:24: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2075:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2093:33: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2096:31: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2099:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2102:42: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2105:30: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2108:32: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2111:34: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2114:31: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2117:35: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2120:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2132:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2135:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2138:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
 PWGDQ/Core/VarManager.h:2141:35: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2144:33: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2147:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2150:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2153:24: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2156:24: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2354:26: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2355:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2356:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2357:26: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2358:22: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2359:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2788:48: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2825:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2828:36: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2144:36: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2147:35: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2150:33: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2153:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2156:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2159:24: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2162:24: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2360:26: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2361:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2362:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2363:26: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2364:22: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2365:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2794:48: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
 PWGDQ/Core/VarManager.h:2831:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2834:30: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2837:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2840:28: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2843:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2846:26: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2849:25: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2856:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2859:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2862:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2968:32: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2974:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2975:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2976:30: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2977:34: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2978:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2979:46: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:4396:19: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:4846:19: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:5057:19: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:6146:19: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:6719:30: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:6246:14: style: Condition 'fgUsedKF' is always true [knownConditionTrueFalse]
-PWGDQ/Core/VarManager.h:5578:10: style: Redundant initialization for 'cZNC'. The initialized value is overwritten before it is read. [redundantInitialization]
-PWGDQ/Core/VarManager.h:5588:10: style: Redundant initialization for 'cZNA'. The initialized value is overwritten before it is read. [redundantInitialization]
-PWGDQ/Core/VarManager.h:1148:49: performance: Function parameter 'usedVars' should be passed by const reference. [passedByValue]
-PWGDQ/Core/VarManager.h:1150:16: style: Variable 'var' can be declared as reference to const [constVariableReference]
-PWGDQ/Core/VarManager.h:2530:14: style: Variable 'd' can be declared as reference to const [constVariableReference]
+PWGDQ/Core/VarManager.h:2834:36: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2837:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2840:30: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2843:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2846:28: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2849:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2852:26: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2855:25: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2862:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2865:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2868:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2974:32: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2980:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2981:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2982:30: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2983:34: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2984:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2985:46: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:4408:19: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:4858:19: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:5069:19: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:6158:19: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:6731:30: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:6258:14: style: Condition 'fgUsedKF' is always true [knownConditionTrueFalse]
+PWGDQ/Core/VarManager.h:5590:10: style: Redundant initialization for 'cZNC'. The initialized value is overwritten before it is read. [redundantInitialization]
+PWGDQ/Core/VarManager.h:5600:10: style: Redundant initialization for 'cZNA'. The initialized value is overwritten before it is read. [redundantInitialization]
+PWGDQ/Core/VarManager.h:1154:49: performance: Function parameter 'usedVars' should be passed by const reference. [passedByValue]
+PWGDQ/Core/VarManager.h:1156:16: style: Variable 'var' can be declared as reference to const [constVariableReference]
+PWGDQ/Core/VarManager.h:2536:14: style: Variable 'd' can be declared as reference to const [constVariableReference]
 ```
 
 #### `PWGDQ/Macros/dqFlowAccWeights.C`
@@ -2224,10 +2272,10 @@ PWGDQ/TableProducer/tableMakerMuonMchTrkEfficiency.cxx:251:12: style: Variable '
 #### `PWGDQ/TableProducer/tableMaker_withAssoc.cxx`
 
 ```text
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:659:14: style: Local variable 'ib' shadows outer variable [shadowVariable]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:788:20: style: Variable 'thisColl' can be declared as reference to const [constVariableReference]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:1464:16: style: Variable 'pairCand' can be declared as reference to const [constVariableReference]
-PWGDQ/TableProducer/tableMaker_withAssoc.cxx:1498:16: style: Variable 'pairCand' can be declared as reference to const [constVariableReference]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:660:14: style: Local variable 'ib' shadows outer variable [shadowVariable]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:789:20: style: Variable 'thisColl' can be declared as reference to const [constVariableReference]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:1465:16: style: Variable 'pairCand' can be declared as reference to const [constVariableReference]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:1499:16: style: Variable 'pairCand' can be declared as reference to const [constVariableReference]
 ```
 
 #### `PWGDQ/Tasks/dqCorrelation.cxx`
@@ -2279,27 +2327,30 @@ PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4272:37: style: Local variable 'isig' sha
 #### `PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx`
 
 ```text
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1726:41: style: Redundant condition: fConfigMC.skimSignalOnly. '!A || (A && B)' is equivalent to '!A || B' [redundantCondition]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2439:13: style: Condition 'isBarrel' is always true [knownConditionTrueFalse]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1308:21: style: Local variable 'cutNamesStr' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2774:27: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2784:33: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2794:33: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2802:37: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1165:39: style: struct member 'AnalysisSameEventPairing::fMuonHistNames' is never used. [unusedStructMember]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1166:39: style: struct member 'AnalysisSameEventPairing::fMuonHistNamesMCmatched' is never used. [unusedStructMember]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1176:12: style: struct member 'AnalysisSameEventPairing::fMuonFilterMask' is never used. [unusedStructMember]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1178:7: style: struct member 'AnalysisSameEventPairing::fNCutsMuon' is never used. [unusedStructMember]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2371:12: style: Unused variable: cfgPairing_PairCutsJSON [unusedVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1729:41: style: Redundant condition: fConfigMC.skimSignalOnly. '!A || (A && B)' is equivalent to '!A || B' [redundantCondition]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2452:13: style: Condition 'isBarrel' is always true [knownConditionTrueFalse]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1311:21: style: Local variable 'cutNamesStr' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2787:27: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2797:33: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2807:33: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2815:37: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1168:39: style: struct member 'AnalysisSameEventPairing::fMuonHistNames' is never used. [unusedStructMember]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1169:39: style: struct member 'AnalysisSameEventPairing::fMuonHistNamesMCmatched' is never used. [unusedStructMember]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1179:12: style: struct member 'AnalysisSameEventPairing::fMuonFilterMask' is never used. [unusedStructMember]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1181:7: style: struct member 'AnalysisSameEventPairing::fNCutsMuon' is never used. [unusedStructMember]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2384:12: style: Unused variable: cfgPairing_PairCutsJSON [unusedVariable]
 ```
 
 #### `PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx`
 
 ```text
-PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:518:21: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:555:19: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:563:21: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:570:27: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:530:13: style: Local variable 'Effweight_rec' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:531:13: style: Local variable 'Accweight_gen' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:568:21: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:605:19: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:613:21: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:620:27: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:718:27: style: Local variable 'isig' shadows outer variable [shadowVariable]
 ```
 
 #### `PWGDQ/Tasks/dqFlow.cxx`
@@ -2327,23 +2378,24 @@ PWGDQ/Tasks/muonGlobalAlignment.cxx:1784:18: style: Variable 'refPlaneZ' can be 
 #### `PWGDQ/Tasks/qaMatching.cxx`
 
 ```text
-PWGDQ/Tasks/qaMatching.cxx:646:16: style: Redundant initialization for 'histName'. The initialized value is overwritten before it is read. [redundantInitialization]
-PWGDQ/Tasks/qaMatching.cxx:647:17: style: Redundant initialization for 'histTitle'. The initialized value is overwritten before it is read. [redundantInitialization]
-PWGDQ/Tasks/qaMatching.cxx:2754:12: style: Local variable 'collision' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/qaMatching.cxx:405:35: performance: Function parameter 'path' should be passed by const reference. [passedByValue]
-PWGDQ/Tasks/qaMatching.cxx:405:53: performance: Function parameter 'title' should be passed by const reference. [passedByValue]
-PWGDQ/Tasks/qaMatching.cxx:620:33: performance: Function parameter 'path' should be passed by const reference. [passedByValue]
-PWGDQ/Tasks/qaMatching.cxx:2460:36: performance: Function parameter 'funcName' should be passed by const reference. [passedByValue]
-PWGDQ/Tasks/qaMatching.cxx:353:44: style: struct member 'qaMatching::fMatchablePairs' is never used. [unusedStructMember]
-PWGDQ/Tasks/qaMatching.cxx:354:22: style: struct member 'qaMatching::fMatchingCandidates' is never used. [unusedStructMember]
-PWGDQ/Tasks/qaMatching.cxx:355:24: style: struct member 'qaMatching::fTaggedMuons' is never used. [unusedStructMember]
-PWGDQ/Tasks/qaMatching.cxx:384:59: style: struct member 'qaMatching::matchingHistos' is never used. [unusedStructMember]
-PWGDQ/Tasks/qaMatching.cxx:385:40: style: struct member 'qaMatching::dimuonHistos' is never used. [unusedStructMember]
-PWGDQ/Tasks/qaMatching.cxx:803:61: style: struct member 'qaMatching::fMatchingHistogramRegistries' is never used. [unusedStructMember]
-PWGDQ/Tasks/qaMatching.cxx:131:13: style: struct member 'MatchingCandidate::muonTrackId' is never used. [unusedStructMember]
-PWGDQ/Tasks/qaMatching.cxx:132:13: style: struct member 'MatchingCandidate::mftTrackId' is never used. [unusedStructMember]
-PWGDQ/Tasks/qaMatching.cxx:136:12: style: struct member 'MatchingCandidate::matchScoreProd' is never used. [unusedStructMember]
-PWGDQ/Tasks/qaMatching.cxx:137:12: style: struct member 'MatchingCandidate::matchChi2Prod' is never used. [unusedStructMember]
+PWGDQ/Tasks/qaMatching.cxx:741:16: style: Redundant initialization for 'histName'. The initialized value is overwritten before it is read. [redundantInitialization]
+PWGDQ/Tasks/qaMatching.cxx:742:17: style: Redundant initialization for 'histTitle'. The initialized value is overwritten before it is read. [redundantInitialization]
+PWGDQ/Tasks/qaMatching.cxx:2837:12: style: Local variable 'collision' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/qaMatching.cxx:498:35: performance: Function parameter 'path' should be passed by const reference. [passedByValue]
+PWGDQ/Tasks/qaMatching.cxx:498:53: performance: Function parameter 'title' should be passed by const reference. [passedByValue]
+PWGDQ/Tasks/qaMatching.cxx:715:33: performance: Function parameter 'path' should be passed by const reference. [passedByValue]
+PWGDQ/Tasks/qaMatching.cxx:2537:36: performance: Function parameter 'funcName' should be passed by const reference. [passedByValue]
+PWGDQ/Tasks/qaMatching.cxx:200:24: style: struct member 'QaMatching::FirstDecayMotherRank' is never used. [unusedStructMember]
+PWGDQ/Tasks/qaMatching.cxx:442:44: style: struct member 'QaMatching::fMatchablePairs' is never used. [unusedStructMember]
+PWGDQ/Tasks/qaMatching.cxx:443:22: style: struct member 'QaMatching::fMatchingCandidates' is never used. [unusedStructMember]
+PWGDQ/Tasks/qaMatching.cxx:444:24: style: struct member 'QaMatching::fTaggedMuons' is never used. [unusedStructMember]
+PWGDQ/Tasks/qaMatching.cxx:473:59: style: struct member 'QaMatching::matchingHistos' is never used. [unusedStructMember]
+PWGDQ/Tasks/qaMatching.cxx:474:40: style: struct member 'QaMatching::dimuonHistos' is never used. [unusedStructMember]
+PWGDQ/Tasks/qaMatching.cxx:898:61: style: struct member 'QaMatching::fMatchingHistogramRegistries' is never used. [unusedStructMember]
+PWGDQ/Tasks/qaMatching.cxx:218:13: style: struct member 'MatchingCandidate::muonTrackId' is never used. [unusedStructMember]
+PWGDQ/Tasks/qaMatching.cxx:219:13: style: struct member 'MatchingCandidate::mftTrackId' is never used. [unusedStructMember]
+PWGDQ/Tasks/qaMatching.cxx:223:12: style: struct member 'MatchingCandidate::matchScoreProd' is never used. [unusedStructMember]
+PWGDQ/Tasks/qaMatching.cxx:224:12: style: struct member 'MatchingCandidate::matchChi2Prod' is never used. [unusedStructMember]
 ```
 
 #### `PWGDQ/Tasks/quarkoniaToHyperons.cxx`
@@ -2381,12 +2433,10 @@ PWGDQ/Tasks/tableReader_withAssoc.cxx:504:17: style: Variable 'bc2Events' can be
 #### `PWGDQ/Tasks/tableReader_withAssoc_direct.cxx`
 
 ```text
-PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:1249:21: style: Local variable 'cutNamesStr' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:1580:43: style: Local variable 'pvRefit' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:1612:86: portability: Shifting signed 32-bit value by 31 bits is implementation-defined behaviour [shiftTooManyBitsSigned]
-PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:1148:39: style: struct member 'AnalysisSameEventPairing::fMuonHistNames' is never used. [unusedStructMember]
-PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:1155:12: style: struct member 'AnalysisSameEventPairing::fMuonFilterMask' is never used. [unusedStructMember]
-PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:1157:7: style: struct member 'AnalysisSameEventPairing::fNCutsMuon' is never used. [unusedStructMember]
+PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:1430:21: style: Local variable 'cutNamesStr' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:1711:43: style: Local variable 'pvRefit' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:1743:86: portability: Shifting signed 32-bit value by 31 bits is implementation-defined behaviour [shiftTooManyBitsSigned]
+PWGDQ/Tasks/tableReader_withAssoc_direct.cxx:1323:39: style: struct member 'AnalysisSameEventPairing::fMuonHistNames' is never used. [unusedStructMember]
 ```
 
 #### `PWGDQ/Tasks/taskFwdTrackPid.cxx`
@@ -2420,9 +2470,9 @@ PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:227:43: style: Local v
 #### `PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx`
 
 ```text
-PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx:408:24: style: Variable 'dcaXYinSigma' is reassigned a value before the old one has been used. [redundantAssignment]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx:445:22: style: Variable 'dcaXYinSigma' is reassigned a value before the old one has been used. [redundantAssignment]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx:122:37: style: struct member 'skimmerPrimaryMuon::muon_types' is never used. [unusedStructMember]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx:418:24: style: Variable 'dcaXYinSigma' is reassigned a value before the old one has been used. [redundantAssignment]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx:455:22: style: Variable 'dcaXYinSigma' is reassigned a value before the old one has been used. [redundantAssignment]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx:123:37: style: struct member 'skimmerPrimaryMuon::muon_types' is never used. [unusedStructMember]
 ```
 
 #### `PWGEM/Dilepton/TableProducer/skimmerPrimaryMuonQC.cxx`
@@ -2441,7 +2491,7 @@ PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:972:64: performance: S
 #### `PWGEM/Dilepton/TableProducer/treeCreatorMuonML.cxx`
 
 ```text
-PWGEM/Dilepton/TableProducer/treeCreatorMuonML.cxx:126:37: style: struct member 'TreeCreatorMuonML::muon_types' is never used. [unusedStructMember]
+PWGEM/Dilepton/TableProducer/treeCreatorMuonML.cxx:146:37: style: struct member 'TreeCreatorMuonML::muon_types' is never used. [unusedStructMember]
 ```
 
 #### `PWGEM/Dilepton/Tasks/MCtemplates.cxx`
@@ -2501,12 +2551,14 @@ PWGEM/Dilepton/Tasks/lmeeLFCocktail.cxx:352:9: style: Variable 'i' is reassigned
 #### `PWGEM/Dilepton/Tasks/matchingMFT.cxx`
 
 ```text
-PWGEM/Dilepton/Tasks/matchingMFT.cxx:565:8: style: Redundant initialization for 'pt'. The initialized value is overwritten before it is read. [redundantInitialization]
-PWGEM/Dilepton/Tasks/matchingMFT.cxx:566:9: style: Redundant initialization for 'eta'. The initialized value is overwritten before it is read. [redundantInitialization]
-PWGEM/Dilepton/Tasks/matchingMFT.cxx:1117:13: style: Variable 'centralities' can be declared as const array [constVariable]
-PWGEM/Dilepton/Tasks/matchingMFT.cxx:1173:13: style: Variable 'centralities' can be declared as const array [constVariable]
-PWGEM/Dilepton/Tasks/matchingMFT.cxx:1236:13: style: Variable 'centralities' can be declared as const array [constVariable]
-PWGEM/Dilepton/Tasks/matchingMFT.cxx:156:37: style: struct member 'matchingMFT::muon_types' is never used. [unusedStructMember]
+PWGEM/Dilepton/Tasks/matchingMFT.cxx:602:8: style: Redundant initialization for 'pt'. The initialized value is overwritten before it is read. [redundantInitialization]
+PWGEM/Dilepton/Tasks/matchingMFT.cxx:603:9: style: Redundant initialization for 'eta'. The initialized value is overwritten before it is read. [redundantInitialization]
+PWGEM/Dilepton/Tasks/matchingMFT.cxx:218:43: style: Local variable 'cutsMl' shadows outer variable [shadowVariable]
+PWGEM/Dilepton/Tasks/matchingMFT.cxx:1197:13: style: Variable 'centralities' can be declared as const array [constVariable]
+PWGEM/Dilepton/Tasks/matchingMFT.cxx:1253:13: style: Variable 'centralities' can be declared as const array [constVariable]
+PWGEM/Dilepton/Tasks/matchingMFT.cxx:1316:13: style: Variable 'centralities' can be declared as const array [constVariable]
+PWGEM/Dilepton/Tasks/matchingMFT.cxx:173:37: style: struct member 'matchingMFT::muon_types' is never used. [unusedStructMember]
+PWGEM/Dilepton/Tasks/matchingMFT.cxx:178:11: style: struct member 'matchedCandidate::ptMCHMID' is never used. [unusedStructMember]
 ```
 
 #### `PWGEM/Dilepton/Tasks/studyDCAFitter.cxx`
@@ -2518,11 +2570,11 @@ PWGEM/Dilepton/Tasks/studyDCAFitter.cxx:138:37: style: struct member 'studyDCAFi
 #### `PWGEM/Dilepton/Tasks/taggingHFE.cxx`
 
 ```text
-PWGEM/Dilepton/Tasks/taggingHFE.cxx:1089:21: style: Local variable 'mcCollision' shadows outer variable [shadowVariable]
-PWGEM/Dilepton/Tasks/taggingHFE.cxx:230:37: style: struct member 'taggingHFE::hadron_names' is never used. [unusedStructMember]
-PWGEM/Dilepton/Tasks/taggingHFE.cxx:231:37: style: struct member 'taggingHFE::pair_names' is never used. [unusedStructMember]
-PWGEM/Dilepton/Tasks/taggingHFE.cxx:232:37: style: struct member 'taggingHFE::hTypes' is never used. [unusedStructMember]
-PWGEM/Dilepton/Tasks/taggingHFE.cxx:233:37: style: struct member 'taggingHFE::promptTypes' is never used. [unusedStructMember]
+PWGEM/Dilepton/Tasks/taggingHFE.cxx:1002:21: style: Local variable 'mcCollision' shadows outer variable [shadowVariable]
+PWGEM/Dilepton/Tasks/taggingHFE.cxx:256:37: style: struct member 'taggingHFE::hadron_names' is never used. [unusedStructMember]
+PWGEM/Dilepton/Tasks/taggingHFE.cxx:257:37: style: struct member 'taggingHFE::pair_names' is never used. [unusedStructMember]
+PWGEM/Dilepton/Tasks/taggingHFE.cxx:258:37: style: struct member 'taggingHFE::hTypes' is never used. [unusedStructMember]
+PWGEM/Dilepton/Tasks/taggingHFE.cxx:259:37: style: struct member 'taggingHFE::promptTypes' is never used. [unusedStructMember]
 ```
 
 #### `PWGEM/Dilepton/Utils/EMTrack.h`
@@ -2553,6 +2605,12 @@ PWGEM/Dilepton/Utils/MCUtilities.h:888:40: style: Return value 'id2>-1' is alway
 
 ```text
 PWGEM/Dilepton/Utils/MlResponseDielectronSingleTrack.h:219:3: warning: Member variable 'MlResponseDielectronSingleTrack::mCachedIndexBinning' is not initialized in the constructor. [uninitMemberVar]
+```
+
+#### `PWGEM/Dilepton/Utils/MlResponseFwdTrack.h`
+
+```text
+PWGEM/Dilepton/Utils/MlResponseFwdTrack.h:68:3: warning: Member variable 'MlResponseFwdTrack::mCachedIndexBinning' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `PWGEM/Dilepton/Utils/MlResponseO2Track.h`
@@ -2877,10 +2935,10 @@ PWGHF/HFC/Tasks/taskCorrelationDplusHadrons.cxx:309:10: style: Local variable 'e
 #### `PWGHF/HFC/Tasks/taskFlow.cxx`
 
 ```text
-PWGHF/HFC/Tasks/taskFlow.cxx:1034:9: style: The if condition is the same as the previous if condition [duplicateCondition]
-PWGHF/HFC/Tasks/taskFlow.cxx:1846:15: style: Local variable 'amplitude' shadows outer variable [shadowVariable]
-PWGHF/HFC/Tasks/taskFlow.cxx:1883:35: style: Local variable 'tracks1' shadows outer argument [shadowArgument]
-PWGHF/HFC/Tasks/taskFlow.cxx:1883:56: style: Local variable 'tracks2' shadows outer argument [shadowArgument]
+PWGHF/HFC/Tasks/taskFlow.cxx:1049:9: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGHF/HFC/Tasks/taskFlow.cxx:1940:15: style: Local variable 'amplitude' shadows outer variable [shadowVariable]
+PWGHF/HFC/Tasks/taskFlow.cxx:1977:35: style: Local variable 'tracks1' shadows outer argument [shadowArgument]
+PWGHF/HFC/Tasks/taskFlow.cxx:1977:56: style: Local variable 'tracks2' shadows outer argument [shadowArgument]
 ```
 
 #### `PWGHF/HFL/Tasks/taskSingleMuonMultMc.cxx`
@@ -3059,7 +3117,7 @@ PWGJE/Tasks/jetChCorr.cxx:236:19: style: Local variable 'z' shadows outer variab
 #### `PWGJE/Tasks/jetChargedV2.cxx`
 
 ```text
-PWGJE/Tasks/jetChargedV2.cxx:662:15: style: Local variable 'centrality' shadows outer variable [shadowVariable]
+PWGJE/Tasks/jetChargedV2.cxx:672:15: style: Local variable 'centrality' shadows outer variable [shadowVariable]
 ```
 
 #### `PWGJE/Tasks/jetCrossSectionEfficiency.cxx`
@@ -3067,6 +3125,13 @@ PWGJE/Tasks/jetChargedV2.cxx:662:15: style: Local variable 'centrality' shadows 
 ```text
 PWGJE/Tasks/jetCrossSectionEfficiency.cxx:325:15: style: Local variable 'centrality' shadows outer variable [shadowVariable]
 PWGJE/Tasks/jetCrossSectionEfficiency.cxx:467:15: style: Local variable 'centrality' shadows outer variable [shadowVariable]
+```
+
+#### `PWGJE/Tasks/jetDsSpecSubs.cxx`
+
+```text
+PWGJE/Tasks/jetDsSpecSubs.cxx:95:17: style: Local variable 'jetR' shadows outer variable [shadowVariable]
+PWGJE/Tasks/jetDsSpecSubs.cxx:202:19: style: Local variable 'jetR' shadows outer variable [shadowVariable]
 ```
 
 #### `PWGJE/Tasks/jetFinderQA.cxx`
@@ -3208,12 +3273,12 @@ PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:527:10: style: Local variable '
 #### `PWGLF/TableProducer/Nuspex/ebyeMaker.cxx`
 
 ```text
-PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:664:34: style: Redundant condition: trackPt>ptTof[iP]. 'trackPt<=ptTof[iP] || (trackPt>ptTof[iP] && hasTof)' is equivalent to 'trackPt<=ptTof[iP] || hasTof' [redundantCondition]
-PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:1012:81: style: Redundant condition: kINT7Intervals. '!A || (A && B)' is equivalent to '!A || B' [redundantCondition]
-PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:944:14: style: Local variable 'genPt' shadows outer variable [shadowVariable]
-PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:930:85: performance: Function parameter 'v0' should be passed by const reference. [passedByValue]
-PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:954:102: performance: Function parameter 'trk' should be passed by const reference. [passedByValue]
-PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:684:28: style: Unused variable: trkId [unusedVariable]
+PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:665:34: style: Redundant condition: trackPt>ptTof[iP]. 'trackPt<=ptTof[iP] || (trackPt>ptTof[iP] && hasTof)' is equivalent to 'trackPt<=ptTof[iP] || hasTof' [redundantCondition]
+PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:1013:81: style: Redundant condition: kINT7Intervals. '!A || (A && B)' is equivalent to '!A || B' [redundantCondition]
+PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:945:14: style: Local variable 'genPt' shadows outer variable [shadowVariable]
+PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:931:85: performance: Function parameter 'v0' should be passed by const reference. [passedByValue]
+PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:955:102: performance: Function parameter 'trk' should be passed by const reference. [passedByValue]
+PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:685:28: style: Unused variable: trkId [unusedVariable]
 ```
 
 #### `PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx`
@@ -3380,22 +3445,22 @@ PWGLF/TableProducer/Strangeness/cascadeMLSelectionTreeCreator.cxx:333:16: style:
 #### `PWGLF/TableProducer/Strangeness/cascadeflow.cxx`
 
 ```text
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:422:9: style: The if condition is the same as the previous if condition [duplicateCondition]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:425:9: style: The if condition is the same as the previous if condition [duplicateCondition]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1152:13: style: Variable 'sigmaRangeXi' can be declared as const array [constVariable]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1153:13: style: Variable 'sigmaRangeOmega' can be declared as const array [constVariable]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1431:26: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1432:29: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1434:30: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1739:26: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1740:29: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1742:30: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2104:25: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2108:25: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2112:25: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:549:15: style: struct member 'cascadeFlow::shiftprofile' is never used. [unusedStructMember]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:555:15: style: struct member 'cascadeFlow::fullCCDBShiftCorrPath' is never used. [unusedStructMember]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2005:24: style: Unused variable: bdtScore [unusedVariable]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:428:9: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:431:9: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1233:13: style: Variable 'sigmaRangeXi' can be declared as const array [constVariable]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1234:13: style: Variable 'sigmaRangeOmega' can be declared as const array [constVariable]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1531:26: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1532:29: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1534:30: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1856:26: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1857:29: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1859:30: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2237:25: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2241:25: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2245:25: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:571:15: style: struct member 'cascadeFlow::shiftprofile' is never used. [unusedStructMember]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:577:15: style: struct member 'cascadeFlow::fullCCDBShiftCorrPath' is never used. [unusedStructMember]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2135:24: style: Unused variable: bdtScore [unusedVariable]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/cascademcbuilder.cxx`
@@ -3438,8 +3503,8 @@ PWGLF/TableProducer/Strangeness/lambdakzeromlselection.cxx:244:16: style: Variab
 #### `PWGLF/TableProducer/Strangeness/sigma0builder.cxx`
 
 ```text
-PWGLF/TableProducer/Strangeness/sigma0builder.cxx:1333:9: style: The if condition is the same as the previous if condition [duplicateCondition]
-PWGLF/TableProducer/Strangeness/sigma0builder.cxx:2774:23: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGLF/TableProducer/Strangeness/sigma0builder.cxx:1336:9: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGLF/TableProducer/Strangeness/sigma0builder.cxx:2779:23: style: The if condition is the same as the previous if condition [duplicateCondition]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/strangeTreeCreator.cxx`
@@ -3475,36 +3540,39 @@ PWGLF/TableProducer/Strangeness/v0selector.cxx:117:87: performance: Function par
 #### `PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx`
 
 ```text
-PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:1298:21: style: Redundant condition: useEvSel. '!A || (A && B)' is equivalent to '!A || B' [redundantCondition]
-PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:1390:19: style: Redundant condition: useEvSel. '!useEvSel || (useEvSel && collision.sel8())' is equivalent to '!useEvSel || collision.sel8()' [redundantCondition]
-PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:1952:21: style: Redundant condition: useEvSel. '!useEvSel || (useEvSel && collision.sel8())' is equivalent to '!useEvSel || collision.sel8()' [redundantCondition]
-PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:2028:19: style: Redundant condition: useEvSel. '!useEvSel || (useEvSel && collision.sel8())' is equivalent to '!useEvSel || collision.sel8()' [redundantCondition]
-PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:2965:25: style: Condition 'countedPrimary' is always true [knownConditionTrueFalse]
-PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:2968:25: style: Condition 'countedPrimary' is always true [knownConditionTrueFalse]
-PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:453:15: style: Local variable 'x' shadows outer variable [shadowVariable]
-PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:481:15: style: Local variable 'x' shadows outer variable [shadowVariable]
-PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:1218:12: style: Local variable 'hstat' shadows outer variable [shadowVariable]
-PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:1219:13: style: Local variable 'x' shadows outer variable [shadowVariable]
-PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:1267:13: style: Local variable 'x' shadows outer variable [shadowVariable]
-PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:1587:21: style: Local variable 'phi' shadows outer variable [shadowVariable]
-PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:273:24: style: struct member 'PseudorapidityDensityMFT::OrphanAmbDegree' is never used. [unusedStructMember]
-PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:274:24: style: struct member 'PseudorapidityDensityMFT::NonAmbiguousAmbDegree' is never used. [unusedStructMember]
+PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:1388:21: style: Redundant condition: useEvSel. '!A || (A && B)' is equivalent to '!A || B' [redundantCondition]
+PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:1480:19: style: Redundant condition: useEvSel. '!useEvSel || (useEvSel && collision.sel8())' is equivalent to '!useEvSel || collision.sel8()' [redundantCondition]
+PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:2023:21: style: Redundant condition: useEvSel. '!useEvSel || (useEvSel && collision.sel8())' is equivalent to '!useEvSel || collision.sel8()' [redundantCondition]
+PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:2099:19: style: Redundant condition: useEvSel. '!useEvSel || (useEvSel && collision.sel8())' is equivalent to '!useEvSel || collision.sel8()' [redundantCondition]
+PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:3095:25: style: Condition 'countedPrimary' is always true [knownConditionTrueFalse]
+PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:3098:25: style: Condition 'countedPrimary' is always true [knownConditionTrueFalse]
+PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:466:13: style: Local variable 'x' shadows outer variable [shadowVariable]
+PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:511:15: style: Local variable 'x' shadows outer variable [shadowVariable]
+PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:540:15: style: Local variable 'x' shadows outer variable [shadowVariable]
+PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:1308:12: style: Local variable 'hstat' shadows outer variable [shadowVariable]
+PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:1309:13: style: Local variable 'x' shadows outer variable [shadowVariable]
+PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:1357:13: style: Local variable 'x' shadows outer variable [shadowVariable]
+PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:300:24: style: struct member 'PseudorapidityDensityMFT::OrphanAmbDegree' is never used. [unusedStructMember]
+PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:301:24: style: struct member 'PseudorapidityDensityMFT::NonAmbiguousAmbDegree' is never used. [unusedStructMember]
+PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:306:10: style: struct member 'EvSelStep::enabled' is never used. [unusedStructMember]
+PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:307:14: style: struct member 'EvSelStep::bit' is never used. [unusedStructMember]
+PWGLF/Tasks/GlobalEventProperties/PseudorapidityDensityMFT.cxx:308:19: style: struct member 'EvSelStep::bin' is never used. [unusedStructMember]
 ```
 
 #### `PWGLF/Tasks/GlobalEventProperties/flattenictyPikp.cxx`
 
 ```text
-PWGLF/Tasks/GlobalEventProperties/flattenictyPikp.cxx:883:11: style: Condition '!fullPathCalibDeDxMip.empty()' is always true [knownConditionTrueFalse]
-PWGLF/Tasks/GlobalEventProperties/flattenictyPikp.cxx:900:11: style: Condition '!fullPathCalibDeDxPlateau.empty()' is always true [knownConditionTrueFalse]
+PWGLF/Tasks/GlobalEventProperties/flattenictyPikp.cxx:904:11: style: Condition '!fullPathCalibDeDxMip.empty()' is always true [knownConditionTrueFalse]
+PWGLF/Tasks/GlobalEventProperties/flattenictyPikp.cxx:921:11: style: Condition '!fullPathCalibDeDxPlateau.empty()' is always true [knownConditionTrueFalse]
 ```
 
 #### `PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx`
 
 ```text
-PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:320:12: style: Local variable 'hstat' shadows outer variable [shadowVariable]
-PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:321:13: style: Local variable 'x' shadows outer variable [shadowVariable]
-PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:374:12: style: Local variable 'hstat' shadows outer variable [shadowVariable]
-PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:375:13: style: Local variable 'x' shadows outer variable [shadowVariable]
+PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:321:12: style: Local variable 'hstat' shadows outer variable [shadowVariable]
+PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:322:13: style: Local variable 'x' shadows outer variable [shadowVariable]
+PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:375:12: style: Local variable 'hstat' shadows outer variable [shadowVariable]
+PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:376:13: style: Local variable 'x' shadows outer variable [shadowVariable]
 ```
 
 #### `PWGLF/Tasks/GlobalEventProperties/nchStudypp.cxx`
@@ -3584,7 +3652,7 @@ PWGLF/Tasks/Nuspex/angularCorrelationsInJets.cxx:171:20: style: struct member 'A
 #### `PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx`
 
 ```text
-PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:1359:30: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:1400:30: style: The if condition is the same as the previous if condition [duplicateCondition]
 ```
 
 #### `PWGLF/Tasks/Nuspex/nucleiEbye.cxx`
@@ -3611,8 +3679,8 @@ PWGLF/Tasks/Nuspex/spectraKinkPiKa.cxx:274:11: style: Variable 'kinkPool' can be
 #### `PWGLF/Tasks/Nuspex/spectraTOF.cxx`
 
 ```text
-PWGLF/Tasks/Nuspex/spectraTOF.cxx:2149:15: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
-PWGLF/Tasks/Nuspex/spectraTOF.cxx:2714:29: style: Same expression on both sides of '&&' because 'hasParticleInFT0C' and 'hasParticleInFT0A' represent the same value. [knownConditionTrueFalse]
+PWGLF/Tasks/Nuspex/spectraTOF.cxx:2154:15: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
+PWGLF/Tasks/Nuspex/spectraTOF.cxx:2719:29: style: Same expression on both sides of '&&' because 'hasParticleInFT0C' and 'hasParticleInFT0A' represent the same value. [knownConditionTrueFalse]
 ```
 
 #### `PWGLF/Tasks/QC/efficiencyQA.cxx`
@@ -3801,14 +3869,11 @@ PWGLF/Tasks/Resonances/kstarpbpb.cxx:603:28: style: Condition '!track2pion' is a
 ```text
 PWGLF/Tasks/Resonances/kstarqa.cxx:581:16: style: Expression is always true because 'else if' condition is opposite to previous condition at line 547. [multiCondition]
 PWGLF/Tasks/Resonances/kstarqa.cxx:986:20: style: Condition 'isMix' is always true [knownConditionTrueFalse]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1018:20: style: Condition 'isMix' is always true [knownConditionTrueFalse]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1049:20: style: Condition 'isMix' is always true [knownConditionTrueFalse]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1081:20: style: Condition 'isMix' is always true [knownConditionTrueFalse]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1912:11: style: Local variable 'multiplicity' shadows outer variable [shadowVariable]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2879:11: style: Local variable 'multiplicity' shadows outer variable [shadowVariable]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1304:32: style: Parameter 'pair' can be declared as reference to const [constParameterReference]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1397:32: style: Parameter 'pair' can be declared as reference to const [constParameterReference]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2662:32: style: Parameter 'pair' can be declared as reference to const [constParameterReference]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1799:11: style: Local variable 'multiplicity' shadows outer variable [shadowVariable]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2771:11: style: Local variable 'multiplicity' shadows outer variable [shadowVariable]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1208:32: style: Parameter 'pair' can be declared as reference to const [constParameterReference]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1301:32: style: Parameter 'pair' can be declared as reference to const [constParameterReference]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2554:32: style: Parameter 'pair' can be declared as reference to const [constParameterReference]
 PWGLF/Tasks/Resonances/kstarqa.cxx:921:24: style: struct member 'Kstarqa::pvec0' is never used. [unusedStructMember]
 PWGLF/Tasks/Resonances/kstarqa.cxx:922:24: style: struct member 'Kstarqa::pvec1' is never used. [unusedStructMember]
 ```
@@ -3924,12 +3989,12 @@ PWGLF/Tasks/Strangeness/cascpostprocessing.cxx:469:18: style: Condition '!isXi' 
 #### `PWGLF/Tasks/Strangeness/derivedcascadeanalysis.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/derivedcascadeanalysis.cxx:1020:9: style: Assignment of function parameter has no effect outside the function. [uselessAssignmentArg]
-PWGLF/Tasks/Strangeness/derivedcascadeanalysis.cxx:826:9: style: The if condition is the same as the previous if condition [duplicateCondition]
-PWGLF/Tasks/Strangeness/derivedcascadeanalysis.cxx:1416:13: style: The if condition is the same as the previous if condition [duplicateCondition]
-PWGLF/Tasks/Strangeness/derivedcascadeanalysis.cxx:1424:13: style: The if condition is the same as the previous if condition [duplicateCondition]
-PWGLF/Tasks/Strangeness/derivedcascadeanalysis.cxx:932:15: style: Local variable 'cut' shadows outer variable [shadowVariable]
-PWGLF/Tasks/Strangeness/derivedcascadeanalysis.cxx:251:37: style: struct member 'Derivedcascadeanalysis::kCharge' is never used. [unusedStructMember]
+PWGLF/Tasks/Strangeness/derivedcascadeanalysis.cxx:1019:9: style: Assignment of function parameter has no effect outside the function. [uselessAssignmentArg]
+PWGLF/Tasks/Strangeness/derivedcascadeanalysis.cxx:825:9: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGLF/Tasks/Strangeness/derivedcascadeanalysis.cxx:1415:13: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGLF/Tasks/Strangeness/derivedcascadeanalysis.cxx:1423:13: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGLF/Tasks/Strangeness/derivedcascadeanalysis.cxx:931:15: style: Local variable 'cut' shadows outer variable [shadowVariable]
+PWGLF/Tasks/Strangeness/derivedcascadeanalysis.cxx:250:37: style: struct member 'Derivedcascadeanalysis::kCharge' is never used. [unusedStructMember]
 ```
 
 #### `PWGLF/Tasks/Strangeness/derivedupcanalysis.cxx`
@@ -4067,7 +4132,7 @@ PWGLF/Tasks/Strangeness/phik0shortanalysis.cxx:3162:13: style: Variable 'collInd
 #### `PWGLF/Tasks/Strangeness/sigmaanalysis.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:772:9: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:775:9: style: The if condition is the same as the previous if condition [duplicateCondition]
 ```
 
 #### `PWGLF/Tasks/Strangeness/strangenessderivedbinnedinfo.cxx`
@@ -4272,29 +4337,29 @@ PWGMM/Mult/Tasks/dndeta.cxx:407:20: style: Variable 'colid' can be declared as r
 #### `PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx`
 
 ```text
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:3869:34: style: Expression is always true because 'else if' condition is opposite to previous condition at line 3867. [multiCondition]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4013:34: style: Expression is always true because 'else if' condition is opposite to previous condition at line 3998. [multiCondition]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4992:41: style: Expression is always false because 'else if' condition matches previous condition at line 4968. [multiCondition]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:5126:36: style: Expression is always true because 'else if' condition is opposite to previous condition at line 5120. [multiCondition]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4292:13: style: Condition 'isRecGood' is always false [knownConditionTrueFalse]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4315:15: style: Condition 'isRecGood' is always false [knownConditionTrueFalse]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4339:15: style: Condition 'isRecGood' is always false [knownConditionTrueFalse]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:2777:16: style: Condition 'cGen<0' is always true [knownConditionTrueFalse]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:2574:16: style: Condition 'cGen<0' is always true [knownConditionTrueFalse]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:2264:15: style: Local variable 'phi' shadows outer variable [shadowVariable]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:3621:15: style: Local variable 'phi' shadows outer variable [shadowVariable]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:3793:40: style: Local variable 'mapVtxXgen' shadows outer variable [shadowVariable]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:3796:40: style: Local variable 'mapVtxYgen' shadows outer variable [shadowVariable]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:3799:40: style: Local variable 'mapVtxZgen' shadows outer variable [shadowVariable]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4122:40: style: Local variable 'mapVtxXgen' shadows outer variable [shadowVariable]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4124:40: style: Local variable 'mapVtxYgen' shadows outer variable [shadowVariable]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4126:40: style: Local variable 'mapVtxZgen' shadows outer variable [shadowVariable]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4464:27: style: Local variable 'collision' shadows outer variable [shadowVariable]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4465:27: style: Local variable 'mcCollision' shadows outer variable [shadowVariable]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4901:18: style: Local variable 'mcCollision' shadows outer argument [shadowArgument]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4602:18: style: Local variable 'collision' shadows outer variable [shadowVariable]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:3045:34: style: Local variable 'track' shadows outer variable [shadowVariable]
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:3050:34: style: Local variable 'track' shadows outer variable [shadowVariable]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:3837:34: style: Expression is always true because 'else if' condition is opposite to previous condition at line 3835. [multiCondition]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:3979:34: style: Expression is always true because 'else if' condition is opposite to previous condition at line 3965. [multiCondition]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4962:41: style: Expression is always false because 'else if' condition matches previous condition at line 4938. [multiCondition]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:5096:36: style: Expression is always true because 'else if' condition is opposite to previous condition at line 5090. [multiCondition]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4250:13: style: Condition 'isRecGood' is always false [knownConditionTrueFalse]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4273:15: style: Condition 'isRecGood' is always false [knownConditionTrueFalse]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4295:15: style: Condition 'isRecGood' is always false [knownConditionTrueFalse]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:2788:16: style: Condition 'cGen<0' is always true [knownConditionTrueFalse]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:2585:16: style: Condition 'cGen<0' is always true [knownConditionTrueFalse]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:2275:15: style: Local variable 'phi' shadows outer variable [shadowVariable]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:3632:15: style: Local variable 'phi' shadows outer variable [shadowVariable]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:3762:40: style: Local variable 'mapVtxXgen' shadows outer variable [shadowVariable]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:3765:40: style: Local variable 'mapVtxYgen' shadows outer variable [shadowVariable]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:3768:40: style: Local variable 'mapVtxZgen' shadows outer variable [shadowVariable]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4085:40: style: Local variable 'mapVtxXgen' shadows outer variable [shadowVariable]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4087:40: style: Local variable 'mapVtxYgen' shadows outer variable [shadowVariable]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4089:40: style: Local variable 'mapVtxZgen' shadows outer variable [shadowVariable]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4420:27: style: Local variable 'collision' shadows outer variable [shadowVariable]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4421:27: style: Local variable 'mcCollision' shadows outer variable [shadowVariable]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4871:18: style: Local variable 'mcCollision' shadows outer argument [shadowArgument]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:4559:18: style: Local variable 'collision' shadows outer variable [shadowVariable]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:3056:34: style: Local variable 'track' shadows outer variable [shadowVariable]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:3061:34: style: Local variable 'track' shadows outer variable [shadowVariable]
 ```
 
 #### `PWGMM/Mult/Tasks/effpt-mft.cxx`
@@ -4335,9 +4400,9 @@ PWGMM/Mult/Tasks/flattenicty-chrg.cxx:506:11: style: Variable 'deltaEeta' can be
 #### `PWGMM/Mult/Tasks/mftReassociationValidation.cxx`
 
 ```text
-PWGMM/Mult/Tasks/mftReassociationValidation.cxx:987:7: style: Statements following 'return' will never be executed. [unreachableCode]
-PWGMM/Mult/Tasks/mftReassociationValidation.cxx:1175:14: style: Local variable 'collision' shadows outer argument [shadowArgument]
-PWGMM/Mult/Tasks/mftReassociationValidation.cxx:1440:14: style: Local variable 'collision' shadows outer argument [shadowArgument]
+PWGMM/Mult/Tasks/mftReassociationValidation.cxx:1047:7: style: Statements following 'return' will never be executed. [unreachableCode]
+PWGMM/Mult/Tasks/mftReassociationValidation.cxx:1241:14: style: Local variable 'collision' shadows outer argument [shadowArgument]
+PWGMM/Mult/Tasks/mftReassociationValidation.cxx:1536:14: style: Local variable 'collision' shadows outer argument [shadowArgument]
 ```
 
 #### `PWGMM/Mult/Tasks/pseudoEffMFT.cxx`
@@ -4572,11 +4637,11 @@ PWGUD/TableProducer/fwdTrackPropagation.cxx:98:33: style: Expression is always t
 #### `PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx`
 
 ```text
-PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:899:87: style: C-style pointer casting [cstyleCast]
+PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:879:98: style: C-style pointer casting [cstyleCast]
 PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:225:15: style: Local variable 'newEventID' shadows outer variable [shadowVariable]
 PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:344:29: style: Variable 'ids' can be declared as reference to const [constVariableReference]
 PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:355:97: style: Parameter 'inIt' can be declared as reference to const [constParameterReference]
-PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:829:13: style: Variable 'vMuonIds' can be declared as reference to const [constVariableReference]
+PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:809:13: style: Variable 'vMuonIds' can be declared as reference to const [constVariableReference]
 ```
 
 #### `PWGUD/TableProducer/upcCandProducerMuon.cxx`
@@ -4636,6 +4701,15 @@ PWGUD/Tasks/exclusiveTwoProtonsSG.cxx:421:65: style: The comparison 'dcaXYbool =
 PWGUD/Tasks/exclusiveTwoProtonsSG.cxx:446:22: style: The comparison 'dcaZbool == 1' is always true. [knownConditionTrueFalse]
 PWGUD/Tasks/exclusiveTwoProtonsSG.cxx:446:27: style: Same expression on both sides of '&&' because 'dcaZbool==1' and 'dcaXYbool==1' represent the same value. [knownConditionTrueFalse]
 PWGUD/Tasks/exclusiveTwoProtonsSG.cxx:446:40: style: The comparison 'dcaXYbool == 1' is always true. [knownConditionTrueFalse]
+```
+
+#### `PWGUD/Tasks/flowCorrelationsUpc.cxx`
+
+```text
+PWGUD/Tasks/flowCorrelationsUpc.cxx:379:91: style: C-style pointer casting [cstyleCast]
+PWGUD/Tasks/flowCorrelationsUpc.cxx:389:91: style: C-style pointer casting [cstyleCast]
+PWGUD/Tasks/flowCorrelationsUpc.cxx:366:20: style: Local variable 'axisPhi' shadows outer variable [shadowVariable]
+PWGUD/Tasks/flowCorrelationsUpc.cxx:518:14: style: Local variable 'momentum' shadows outer variable [shadowVariable]
 ```
 
 #### `PWGUD/Tasks/flowCumulantsUpc.cxx`
