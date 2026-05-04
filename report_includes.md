@@ -12,10 +12,10 @@ To access the full raw file, add `.md` in the URL.
 | `explicit-relative-path`   | 11 |
 | `incomplete-absolute-path` | 50 |
 | `incomplete-relative-path` | 3 |
-| `unused`                   | 3 |
-| `wrong-format-external`    | 9 |
-| `wrong-format-local`       | 19 |
-| total                      | 96 |
+| `unused`                   | 2 |
+| `wrong-format-external`    | 22 |
+| `wrong-format-local`       | 33 |
+| total                      | 122 |
 
 ### Per directory, per line
 
@@ -25,13 +25,13 @@ To access the full raw file, add `.md` in the URL.
 | [`Common`](#common)                 | 17 | 0.406 |
 | [`DPG`](#dpg)                       | 7 | 0.219 |
 | [`EventFiltering`](#eventfiltering) | 11 | 0.646 |
-| [`PWGCF`](#pwgcf)                   | 2 | 0.0106 |
+| [`PWGCF`](#pwgcf)                   | 16 | 0.0839 |
 | [`PWGEM`](#pwgem)                   | 8 | 0.107 |
-| [`PWGHF`](#pwghf)                   | 3 | 0.0263 |
+| [`PWGHF`](#pwghf)                   | 3 | 0.0262 |
 | [`PWGJE`](#pwgje)                   | 7 | 0.102 |
-| [`PWGLF`](#pwglf)                   | 17 | 0.0836 |
-| [`PWGMM`](#pwgmm)                   | 12 | 0.594 |
-| total                               | 96 | 0.106 |
+| [`PWGLF`](#pwglf)                   | 29 | 0.141 |
+| [`PWGMM`](#pwgmm)                   | 12 | 0.591 |
+| total                               | 122 | 0.134 |
 
 ## Issues
 
@@ -268,10 +268,39 @@ EventFiltering/PWGUD/diffractionFilter.cxx:16: Explicit relative path ../filterT
 PWGCF/EbyEFluctuations/Tasks/v0ptHadPiKaProt.cxx:39: Wrong include format for external header TDatabasePDG.h [wrong-format-external]
 ```
 
+#### `PWGCF/Femto/Core/pairHistManager.h`
+
+```text
+PWGCF/Femto/Core/pairHistManager.h:23: Wrong include format for project header Common/Core/RecoDecay.h [wrong-format-local]
+```
+
+#### `PWGCF/Femto/Tasks/femtoPairEfficiency.cxx`
+
+```text
+PWGCF/Femto/Tasks/femtoPairEfficiency.cxx:20: Wrong include format for project header Common/CCDB/EventSelectionParams.h [wrong-format-local]
+PWGCF/Femto/Tasks/femtoPairEfficiency.cxx:21: Wrong include format for project header Common/Core/RecoDecay.h [wrong-format-local]
+PWGCF/Femto/Tasks/femtoPairEfficiency.cxx:22: Wrong include format for project header Common/DataModel/Centrality.h [wrong-format-local]
+PWGCF/Femto/Tasks/femtoPairEfficiency.cxx:23: Wrong include format for project header Common/DataModel/EventSelection.h [wrong-format-local]
+PWGCF/Femto/Tasks/femtoPairEfficiency.cxx:24: Wrong include format for project header Common/DataModel/McCollisionExtra.h [wrong-format-local]
+PWGCF/Femto/Tasks/femtoPairEfficiency.cxx:25: Wrong include format for project header Common/DataModel/Multiplicity.h [wrong-format-local]
+PWGCF/Femto/Tasks/femtoPairEfficiency.cxx:26: Wrong include format for project header Common/DataModel/PIDResponseTOF.h [wrong-format-local]
+PWGCF/Femto/Tasks/femtoPairEfficiency.cxx:27: Wrong include format for project header Common/DataModel/PIDResponseTPC.h [wrong-format-local]
+PWGCF/Femto/Tasks/femtoPairEfficiency.cxx:28: Wrong include format for project header Common/DataModel/TrackSelectionTables.h [wrong-format-local]
+```
+
 #### `PWGCF/FemtoWorld/Core/FemtoWorldUtils.h`
 
 ```text
 PWGCF/FemtoWorld/Core/FemtoWorldUtils.h:0: Unused header [unused]
+```
+
+#### `PWGCF/MultiparticleCorrelations/Tasks/multiparticleCumulants.cxx`
+
+```text
+PWGCF/MultiparticleCorrelations/Tasks/multiparticleCumulants.cxx:16: Wrong include format for project header Common/DataModel/Centrality.h [wrong-format-local]
+PWGCF/MultiparticleCorrelations/Tasks/multiparticleCumulants.cxx:17: Wrong include format for project header Common/DataModel/EventSelection.h [wrong-format-local]
+PWGCF/MultiparticleCorrelations/Tasks/multiparticleCumulants.cxx:18: Wrong include format for project header Common/DataModel/Multiplicity.h [wrong-format-local]
+PWGCF/MultiparticleCorrelations/Tasks/multiparticleCumulants.cxx:19: Wrong include format for project header Common/DataModel/TrackSelectionTables.h [wrong-format-local]
 ```
 
 ### PWGEM
@@ -375,12 +404,6 @@ PWGJE/Tasks/v0QA.cxx:17: Incomplete absolute path JetDerivedDataUtilities.h to P
 
 ### PWGLF
 
-#### `PWGLF/DataModel/LFLithium4Tables.h`
-
-```text
-PWGLF/DataModel/LFLithium4Tables.h:0: Unused header [unused]
-```
-
 #### `PWGLF/TableProducer/Nuspex/hyperkinkRecoTask.cxx`
 
 ```text
@@ -401,6 +424,22 @@ PWGLF/TableProducer/Nuspex/pidTOFGeneric.cxx:40: Wrong include format for projec
 PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:31: Incomplete absolute path ctpRateFetcher.h to Common/CCDB/ctpRateFetcher.h [incomplete-absolute-path]
 ```
 
+#### `PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx`
+
+```text
+PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx:27: Wrong include format for external header CommonConstants/MathConstants.h [wrong-format-external]
+PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx:28: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
+PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx:29: Wrong include format for external header Framework/AnalysisHelpers.h [wrong-format-external]
+PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx:30: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx:31: Wrong include format for external header Framework/Configurable.h [wrong-format-external]
+PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx:32: Wrong include format for external header Framework/DataTypes.h [wrong-format-external]
+PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx:33: Wrong include format for external header Framework/HistogramRegistry.h [wrong-format-external]
+PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx:34: Wrong include format for external header Framework/HistogramSpec.h [wrong-format-external]
+PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx:35: Wrong include format for external header Framework/InitContext.h [wrong-format-external]
+PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx:36: Wrong include format for external header Framework/O2DatabasePDGPlugin.h [wrong-format-external]
+PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx:37: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
+```
+
 #### `PWGLF/Tasks/QC/hypertriton3bodyQa.cxx`
 
 ```text
@@ -412,6 +451,13 @@ PWGLF/Tasks/QC/hypertriton3bodyQa.cxx:37: Wrong include format for project heade
 
 ```text
 PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:18: Incomplete absolute path ZorroSummary.h to Common/Core/ZorroSummary.h [incomplete-absolute-path]
+```
+
+#### `PWGLF/Tasks/Strangeness/cascpostprocessing.cxx`
+
+```text
+PWGLF/Tasks/Strangeness/cascpostprocessing.cxx:25: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+PWGLF/Tasks/Strangeness/cascpostprocessing.cxx:26: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
 ```
 
 #### `PWGLF/Utils/collisionCuts.h`
