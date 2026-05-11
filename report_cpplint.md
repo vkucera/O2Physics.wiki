@@ -11,38 +11,38 @@ To access the full raw file, add `.md` in the URL.
 | `build/include`                 | 1 |
 | `build/include_what_you_use`    | 22 |
 | `readability/alt_tokens`        | 90 |
-| `readability/braces`            | 30 |
-| `readability/casting`           | 242 |
+| `readability/braces`            | 29 |
+| `readability/casting`           | 241 |
 | `readability/inheritance`       | 41 |
 | `readability/multiline_comment` | 4 |
 | `runtime/arrays`                | 13 |
 | `runtime/explicit`              | 13 |
-| `runtime/int`                   | 32 |
+| `runtime/int`                   | 29 |
 | `runtime/string`                | 10 |
 | `whitespace/empty_if_body`      | 2 |
 | `whitespace/newline`            | 14 |
 | `whitespace/parens`             | 28 |
-| total                           | 542 |
+| total                           | 537 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 7 | 0.321 |
-| [`Common`](#common)                 | 44 | 1.05 |
+| [`ALICE3`](#alice3)                 | 6 | 0.287 |
+| [`Common`](#common)                 | 44 | 1.03 |
 | [`DPG`](#dpg)                       | 16 | 0.502 |
 | [`EventFiltering`](#eventfiltering) | 8 | 0.47 |
-| [`PWGCF`](#pwgcf)                   | 221 | 1.16 |
-| [`PWGDQ`](#pwgdq)                   | 17 | 0.281 |
-| [`PWGEM`](#pwgem)                   | 31 | 0.415 |
-| [`PWGHF`](#pwghf)                   | 2 | 0.0174 |
+| [`PWGCF`](#pwgcf)                   | 220 | 1.15 |
+| [`PWGDQ`](#pwgdq)                   | 13 | 0.214 |
+| [`PWGEM`](#pwgem)                   | 32 | 0.424 |
+| [`PWGHF`](#pwghf)                   | 2 | 0.0173 |
 | [`PWGJE`](#pwgje)                   | 27 | 0.394 |
-| [`PWGLF`](#pwglf)                   | 121 | 0.587 |
+| [`PWGLF`](#pwglf)                   | 121 | 0.586 |
 | [`PWGMM`](#pwgmm)                   | 18 | 0.887 |
-| [`PWGUD`](#pwgud)                   | 15 | 0.337 |
+| [`PWGUD`](#pwgud)                   | 15 | 0.322 |
 | [`Tools`](#tools)                   | 3 | 0.59 |
 | [`Tutorials`](#tutorials)           | 12 | 1.11 |
-| total                               | 542 | 0.597 |
+| total                               | 537 | 0.588 |
 
 ## Issues
 
@@ -58,12 +58,6 @@ ALICE3/Core/DelphesO2LutWriter.cxx:53:  Do not include .C files from other packa
 
 ```text
 ALICE3/Core/FlatTrackSmearer.h:67:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-```
-
-#### `ALICE3/Core/TOFResoALICE3.h`
-
-```text
-ALICE3/Core/TOFResoALICE3.h:38:  You don't need a ; after a }  [readability/braces] [4]
 ```
 
 #### `ALICE3/TableProducer/alice3-centrality.cxx`
@@ -308,12 +302,6 @@ PWGCF/FemtoWorld/Core/FemtoWorldObjectSelection.h:183:  Controlled statements in
 
 ```text
 PWGCF/FemtoWorld/Core/FemtoWorldTrackSelection.h:99:  You don't need a ; after a }  [readability/braces] [4]
-```
-
-#### `PWGCF/FemtoWorld/Core/FemtoWorldUtils.h`
-
-```text
-PWGCF/FemtoWorld/Core/FemtoWorldUtils.h:50:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h`
@@ -611,14 +599,6 @@ PWGDQ/Core/AnalysisCompositeCut.h:31:  Constructors callable with one argument s
 PWGDQ/Core/AnalysisCompositeCut.h:40:  Using C-style cast.  Use reinterpret_cast<AnalysisCompositeCut*>(...) instead  [readability/casting] [4]
 ```
 
-#### `PWGDQ/Core/AnalysisCut.h`
-
-```text
-PWGDQ/Core/AnalysisCut.h:52:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGDQ/Core/AnalysisCut.h:57:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGDQ/Core/AnalysisCut.h:62:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-```
-
 #### `PWGDQ/Core/MCSignal.h`
 
 ```text
@@ -664,16 +644,10 @@ PWGDQ/Macros/fit_library/VWGPdf.h:28:  You don't need a ; after a }  [readabilit
 #### `PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx`
 
 ```text
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2379:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2389:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2443:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2443:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-```
-
-#### `PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx`
-
-```text
-PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:490:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2385:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2395:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2449:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2449:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 ```
 
 ### PWGEM
@@ -681,9 +655,9 @@ PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:490:  Add #include <algorithm> for min
 #### `PWGEM/Dilepton/DataModel/dileptonTables.h`
 
 ```text
-PWGEM/Dilepton/DataModel/dileptonTables.h:1198:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGEM/Dilepton/DataModel/dileptonTables.h:1245:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGEM/Dilepton/DataModel/dileptonTables.h:1251:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:1196:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:1243:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:1249:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 ```
 
 #### `PWGEM/Dilepton/DataModel/lmeeMLTables.h`
@@ -726,6 +700,12 @@ PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1743:  Using deprecated casting style.  
 PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1798:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1811:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1819:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `PWGEM/Dilepton/Tasks/taggingHFE.cxx`
+
+```text
+PWGEM/Dilepton/Tasks/taggingHFE.cxx:1333:  Add #include <map> for map<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGEM/Tasks/phosCalibration.cxx`

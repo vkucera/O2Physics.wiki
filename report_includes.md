@@ -10,28 +10,27 @@ To access the full raw file, add `.md` in the URL.
 |---|---|
 | `ambiguous`                | 1 |
 | `explicit-relative-path`   | 11 |
-| `incomplete-absolute-path` | 50 |
+| `incomplete-absolute-path` | 49 |
 | `incomplete-relative-path` | 3 |
-| `unused`                   | 2 |
-| `wrong-format-external`    | 22 |
-| `wrong-format-local`       | 33 |
-| total                      | 122 |
+| `unused`                   | 1 |
+| `wrong-format-external`    | 8 |
+| `wrong-format-local`       | 18 |
+| total                      | 91 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 12 | 0.551 |
-| [`Common`](#common)                 | 17 | 0.406 |
+| [`ALICE3`](#alice3)                 | 8 | 0.383 |
+| [`Common`](#common)                 | 17 | 0.399 |
 | [`DPG`](#dpg)                       | 7 | 0.219 |
 | [`EventFiltering`](#eventfiltering) | 11 | 0.646 |
-| [`PWGCF`](#pwgcf)                   | 16 | 0.0839 |
-| [`PWGEM`](#pwgem)                   | 8 | 0.107 |
-| [`PWGHF`](#pwghf)                   | 3 | 0.0262 |
+| [`PWGEM`](#pwgem)                   | 10 | 0.132 |
+| [`PWGHF`](#pwghf)                   | 3 | 0.0259 |
 | [`PWGJE`](#pwgje)                   | 7 | 0.102 |
-| [`PWGLF`](#pwglf)                   | 29 | 0.141 |
+| [`PWGLF`](#pwglf)                   | 16 | 0.0775 |
 | [`PWGMM`](#pwgmm)                   | 12 | 0.591 |
-| total                               | 122 | 0.134 |
+| total                               | 91 | 0.0997 |
 
 ## Issues
 
@@ -41,20 +40,6 @@ To access the full raw file, add `.md` in the URL.
 
 ```text
 ALICE3/Core/DelphesO2LutWriter.cxx:53: Wrong include format for external header fwdRes.C [wrong-format-external]
-```
-
-#### `ALICE3/Core/TOFResoALICE3.cxx`
-
-```text
-ALICE3/Core/TOFResoALICE3.cxx:21: Incomplete absolute path PID/ParamBase.h to Common/Core/PID/ParamBase.h [incomplete-absolute-path]
-ALICE3/Core/TOFResoALICE3.cxx:21: Wrong include format for project header PID/ParamBase.h [wrong-format-local]
-```
-
-#### `ALICE3/Core/TOFResoALICE3.h`
-
-```text
-ALICE3/Core/TOFResoALICE3.h:22: Incomplete absolute path PID/ParamBase.h to Common/Core/PID/ParamBase.h [incomplete-absolute-path]
-ALICE3/Core/TOFResoALICE3.h:22: Wrong include format for project header PID/ParamBase.h [wrong-format-local]
 ```
 
 #### `ALICE3/Macros/drawFastTracker.C`
@@ -260,49 +245,6 @@ EventFiltering/PWGUD/diffractionBCFilter.cxx:16: Explicit relative path ../filte
 EventFiltering/PWGUD/diffractionFilter.cxx:16: Explicit relative path ../filterTables.h [explicit-relative-path]
 ```
 
-### PWGCF
-
-#### `PWGCF/EbyEFluctuations/Tasks/v0ptHadPiKaProt.cxx`
-
-```text
-PWGCF/EbyEFluctuations/Tasks/v0ptHadPiKaProt.cxx:39: Wrong include format for external header TDatabasePDG.h [wrong-format-external]
-```
-
-#### `PWGCF/Femto/Core/pairHistManager.h`
-
-```text
-PWGCF/Femto/Core/pairHistManager.h:23: Wrong include format for project header Common/Core/RecoDecay.h [wrong-format-local]
-```
-
-#### `PWGCF/Femto/Tasks/femtoPairEfficiency.cxx`
-
-```text
-PWGCF/Femto/Tasks/femtoPairEfficiency.cxx:20: Wrong include format for project header Common/CCDB/EventSelectionParams.h [wrong-format-local]
-PWGCF/Femto/Tasks/femtoPairEfficiency.cxx:21: Wrong include format for project header Common/Core/RecoDecay.h [wrong-format-local]
-PWGCF/Femto/Tasks/femtoPairEfficiency.cxx:22: Wrong include format for project header Common/DataModel/Centrality.h [wrong-format-local]
-PWGCF/Femto/Tasks/femtoPairEfficiency.cxx:23: Wrong include format for project header Common/DataModel/EventSelection.h [wrong-format-local]
-PWGCF/Femto/Tasks/femtoPairEfficiency.cxx:24: Wrong include format for project header Common/DataModel/McCollisionExtra.h [wrong-format-local]
-PWGCF/Femto/Tasks/femtoPairEfficiency.cxx:25: Wrong include format for project header Common/DataModel/Multiplicity.h [wrong-format-local]
-PWGCF/Femto/Tasks/femtoPairEfficiency.cxx:26: Wrong include format for project header Common/DataModel/PIDResponseTOF.h [wrong-format-local]
-PWGCF/Femto/Tasks/femtoPairEfficiency.cxx:27: Wrong include format for project header Common/DataModel/PIDResponseTPC.h [wrong-format-local]
-PWGCF/Femto/Tasks/femtoPairEfficiency.cxx:28: Wrong include format for project header Common/DataModel/TrackSelectionTables.h [wrong-format-local]
-```
-
-#### `PWGCF/FemtoWorld/Core/FemtoWorldUtils.h`
-
-```text
-PWGCF/FemtoWorld/Core/FemtoWorldUtils.h:0: Unused header [unused]
-```
-
-#### `PWGCF/MultiparticleCorrelations/Tasks/multiparticleCumulants.cxx`
-
-```text
-PWGCF/MultiparticleCorrelations/Tasks/multiparticleCumulants.cxx:16: Wrong include format for project header Common/DataModel/Centrality.h [wrong-format-local]
-PWGCF/MultiparticleCorrelations/Tasks/multiparticleCumulants.cxx:17: Wrong include format for project header Common/DataModel/EventSelection.h [wrong-format-local]
-PWGCF/MultiparticleCorrelations/Tasks/multiparticleCumulants.cxx:18: Wrong include format for project header Common/DataModel/Multiplicity.h [wrong-format-local]
-PWGCF/MultiparticleCorrelations/Tasks/multiparticleCumulants.cxx:19: Wrong include format for project header Common/DataModel/TrackSelectionTables.h [wrong-format-local]
-```
-
 ### PWGEM
 
 #### `PWGEM/Dilepton/TableProducer/skimmerPrimaryElectron.cxx`
@@ -317,6 +259,13 @@ PWGEM/Dilepton/TableProducer/skimmerPrimaryElectron.cxx:48: Wrong include format
 ```text
 PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:48: Incomplete absolute path PID/PIDTOFParamService.h to Common/Core/PID/PIDTOFParamService.h [incomplete-absolute-path]
 PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:48: Wrong include format for project header PID/PIDTOFParamService.h [wrong-format-local]
+```
+
+#### `PWGEM/Dilepton/Tasks/taggingHFE.cxx`
+
+```text
+PWGEM/Dilepton/Tasks/taggingHFE.cxx:47: Incomplete absolute path PID/PIDTOFParamService.h to Common/Core/PID/PIDTOFParamService.h [incomplete-absolute-path]
+PWGEM/Dilepton/Tasks/taggingHFE.cxx:47: Wrong include format for project header PID/PIDTOFParamService.h [wrong-format-local]
 ```
 
 #### `PWGEM/Dilepton/Utils/MlResponseDielectronSingleTrack.h`
@@ -424,22 +373,6 @@ PWGLF/TableProducer/Nuspex/pidTOFGeneric.cxx:40: Wrong include format for projec
 PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:31: Incomplete absolute path ctpRateFetcher.h to Common/CCDB/ctpRateFetcher.h [incomplete-absolute-path]
 ```
 
-#### `PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx`
-
-```text
-PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx:27: Wrong include format for external header CommonConstants/MathConstants.h [wrong-format-external]
-PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx:28: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
-PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx:29: Wrong include format for external header Framework/AnalysisHelpers.h [wrong-format-external]
-PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx:30: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx:31: Wrong include format for external header Framework/Configurable.h [wrong-format-external]
-PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx:32: Wrong include format for external header Framework/DataTypes.h [wrong-format-external]
-PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx:33: Wrong include format for external header Framework/HistogramRegistry.h [wrong-format-external]
-PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx:34: Wrong include format for external header Framework/HistogramSpec.h [wrong-format-external]
-PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx:35: Wrong include format for external header Framework/InitContext.h [wrong-format-external]
-PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx:36: Wrong include format for external header Framework/O2DatabasePDGPlugin.h [wrong-format-external]
-PWGLF/Tasks/GlobalEventProperties/dndetaHi.cxx:37: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
-```
-
 #### `PWGLF/Tasks/QC/hypertriton3bodyQa.cxx`
 
 ```text
@@ -451,13 +384,6 @@ PWGLF/Tasks/QC/hypertriton3bodyQa.cxx:37: Wrong include format for project heade
 
 ```text
 PWGLF/Tasks/Strangeness/cascadecorrelations.cxx:18: Incomplete absolute path ZorroSummary.h to Common/Core/ZorroSummary.h [incomplete-absolute-path]
-```
-
-#### `PWGLF/Tasks/Strangeness/cascpostprocessing.cxx`
-
-```text
-PWGLF/Tasks/Strangeness/cascpostprocessing.cxx:25: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-PWGLF/Tasks/Strangeness/cascpostprocessing.cxx:26: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
 ```
 
 #### `PWGLF/Utils/collisionCuts.h`

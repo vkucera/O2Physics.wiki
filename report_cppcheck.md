@@ -17,11 +17,11 @@ To access the full raw file, add `.md` in the URL.
 | `constParameter`                     | 7 |
 | `constParameterCallback`             | 3 |
 | `constParameterPointer`              | 5 |
-| `constParameterReference`            | 65 |
-| `constVariable`                      | 64 |
+| `constParameterReference`            | 67 |
+| `constVariable`                      | 66 |
 | `constVariablePointer`               | 23 |
-| `constVariableReference`             | 86 |
-| `cstyleCast`                         | 174 |
+| `constVariableReference`             | 88 |
+| `cstyleCast`                         | 177 |
 | `ctunullpointer`                     | 5 |
 | `dangerousTypeCast`                  | 3 |
 | `derefInvalidIteratorRedundantCheck` | 1 |
@@ -30,12 +30,12 @@ To access the full raw file, add `.md` in the URL.
 | `duplicateCondition`                 | 67 |
 | `duplicateConditionalAssign`         | 2 |
 | `duplicateExpression`                | 14 |
-| `duplicateExpressionTernary`         | 4 |
+| `duplicateExpressionTernary`         | 6 |
 | `identicalConditionAfterEarlyExit`   | 11 |
 | `identicalInnerCondition`            | 3 |
 | `invalidscanf`                       | 4 |
 | `iterateByValue`                     | 11 |
-| `knownConditionTrueFalse`            | 225 |
+| `knownConditionTrueFalse`            | 226 |
 | `knownEmptyContainer`                | 1 |
 | `missingOverride`                    | 17 |
 | `multiCondition`                     | 32 |
@@ -58,43 +58,43 @@ To access the full raw file, add `.md` in the URL.
 | `shadowFunction`                     | 8 |
 | `shadowVariable`                     | 348 |
 | `shiftTooManyBitsSigned`             | 2 |
-| `stlFindInsert`                      | 4 |
+| `stlFindInsert`                      | 6 |
 | `stlIfStrFind`                       | 4 |
 | `stlcstrAssignment`                  | 8 |
 | `stlcstrConcat`                      | 1 |
 | `throwInEntryPoint`                  | 1 |
 | `truncLongCastAssignment`            | 17 |
 | `uninitMemberVar`                    | 106 |
-| `uninitMemberVarNoCtor`              | 1442 |
+| `uninitMemberVarNoCtor`              | 1455 |
 | `uninitMemberVarPrivate`             | 28 |
 | `unreachableCode`                    | 9 |
 | `unusedPrivateFunction`              | 1 |
-| `unusedStructMember`                 | 216 |
+| `unusedStructMember`                 | 218 |
 | `unusedVariable`                     | 34 |
 | `useInitializationList`              | 20 |
 | `uselessAssignmentArg`               | 1 |
 | `virtualCallInConstructor`           | 6 |
-| total                                | 3663 |
+| total                                | 3692 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 150 | 6.89 |
-| [`Common`](#common)                 | 130 | 3.11 |
+| [`ALICE3`](#alice3)                 | 150 | 7.18 |
+| [`Common`](#common)                 | 143 | 3.36 |
 | [`DPG`](#dpg)                       | 118 | 3.7 |
 | [`EventFiltering`](#eventfiltering) | 61 | 3.58 |
-| [`PWGCF`](#pwgcf)                   | 903 | 4.74 |
-| [`PWGDQ`](#pwgdq)                   | 443 | 7.31 |
-| [`PWGEM`](#pwgem)                   | 264 | 3.53 |
-| [`PWGHF`](#pwghf)                   | 41 | 0.358 |
+| [`PWGCF`](#pwgcf)                   | 905 | 4.74 |
+| [`PWGDQ`](#pwgdq)                   | 446 | 7.34 |
+| [`PWGEM`](#pwgem)                   | 266 | 3.52 |
+| [`PWGHF`](#pwghf)                   | 41 | 0.355 |
 | [`PWGJE`](#pwgje)                   | 118 | 1.72 |
-| [`PWGLF`](#pwglf)                   | 1031 | 5 |
+| [`PWGLF`](#pwglf)                   | 1031 | 4.99 |
 | [`PWGMM`](#pwgmm)                   | 111 | 5.47 |
-| [`PWGUD`](#pwgud)                   | 253 | 5.69 |
+| [`PWGUD`](#pwgud)                   | 262 | 5.62 |
 | [`Tools`](#tools)                   | 11 | 2.16 |
 | [`Tutorials`](#tutorials)           | 29 | 2.69 |
-| total                               | 3663 | 4.03 |
+| total                               | 3692 | 4.04 |
 
 ## Issues
 
@@ -103,8 +103,8 @@ To access the full raw file, add `.md` in the URL.
 #### `ALICE3/Core/Decayer.h`
 
 ```text
-ALICE3/Core/Decayer.h:47:3: warning: Member variable 'Decayer::mBz' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/Core/Decayer.h:125:32: style: Local variable 'particle' shadows outer argument [shadowArgument]
+ALICE3/Core/Decayer.h:46:3: warning: Member variable 'Decayer::mBz' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/Core/Decayer.h:124:32: style: Local variable 'particle' shadows outer argument [shadowArgument]
 ```
 
 #### `ALICE3/Core/DetLayer.h`
@@ -187,7 +187,7 @@ ALICE3/Core/TrackUtilities.cxx:32:74: style: Parameter 'o2track' can be declared
 #### `ALICE3/Core/TrackUtilities.h`
 
 ```text
-ALICE3/Core/TrackUtilities.h:105:57: performance: Function parameter 'productionVertex' should be passed by const reference. [passedByValue]
+ALICE3/Core/TrackUtilities.h:106:57: performance: Function parameter 'productionVertex' should be passed by const reference. [passedByValue]
 ```
 
 #### `ALICE3/Macros/testFastTracker.C`
@@ -199,29 +199,29 @@ ALICE3/Macros/testFastTracker.C:22:34: performance: Function parameter 'geometry
 #### `ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx`
 
 ```text
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::collisionId' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::pdgCode' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::statusCode' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::flags' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::mothersIds' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::daughtersIdSlice' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::weight' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::px' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::py' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::pz' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::e' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::vx' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::vy' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::vz' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::vt' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::phi' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::eta' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::pt' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::p' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::y' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::isAlive' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:115:5: warning: Member variable 'McParticleAlice3::isPrimary' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:461:9: style: Variable 'daughtersIdSlice' can be declared as const array [constVariable]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:114:5: warning: Member variable 'McParticleAlice3::collisionId' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:114:5: warning: Member variable 'McParticleAlice3::pdgCode' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:114:5: warning: Member variable 'McParticleAlice3::statusCode' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:114:5: warning: Member variable 'McParticleAlice3::flags' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:114:5: warning: Member variable 'McParticleAlice3::mothersIds' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:114:5: warning: Member variable 'McParticleAlice3::daughtersIdSlice' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:114:5: warning: Member variable 'McParticleAlice3::weight' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:114:5: warning: Member variable 'McParticleAlice3::px' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:114:5: warning: Member variable 'McParticleAlice3::py' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:114:5: warning: Member variable 'McParticleAlice3::pz' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:114:5: warning: Member variable 'McParticleAlice3::e' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:114:5: warning: Member variable 'McParticleAlice3::vx' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:114:5: warning: Member variable 'McParticleAlice3::vy' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:114:5: warning: Member variable 'McParticleAlice3::vz' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:114:5: warning: Member variable 'McParticleAlice3::vt' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:114:5: warning: Member variable 'McParticleAlice3::phi' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:114:5: warning: Member variable 'McParticleAlice3::eta' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:114:5: warning: Member variable 'McParticleAlice3::pt' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:114:5: warning: Member variable 'McParticleAlice3::p' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:114:5: warning: Member variable 'McParticleAlice3::y' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:114:5: warning: Member variable 'McParticleAlice3::isAlive' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:114:5: warning: Member variable 'McParticleAlice3::isPrimary' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyDecayer.cxx:460:9: style: Variable 'daughtersIdSlice' can be declared as const array [constVariable]
 ```
 
 #### `ALICE3/TableProducer/OTF/onTheFlyRichPid.cxx`
@@ -548,10 +548,11 @@ Common/TableProducer/occupancyTableProducer.cxx:2424:5: style: Statements follow
 #### `Common/TableProducer/qVectorsTable.cxx`
 
 ```text
-Common/TableProducer/qVectorsTable.cxx:67:22: warning: Member variable 'qVectorsTable::fv0geom' has no initializer. [uninitMemberVarNoCtor]
-Common/TableProducer/qVectorsTable.cxx:67:22: warning: Member variable 'qVectorsTable::cent' has no initializer. [uninitMemberVarNoCtor]
-Common/TableProducer/qVectorsTable.cxx:289:16: style: Variable 'objft0Gain' can be declared as pointer to const [constVariablePointer]
-Common/TableProducer/qVectorsTable.cxx:300:16: style: Variable 'objfv0Gain' can be declared as pointer to const [constVariablePointer]
+Common/TableProducer/qVectorsTable.cxx:68:22: warning: Member variable 'qVectorsTable::fv0geom' has no initializer. [uninitMemberVarNoCtor]
+Common/TableProducer/qVectorsTable.cxx:68:22: warning: Member variable 'qVectorsTable::cent' has no initializer. [uninitMemberVarNoCtor]
+Common/TableProducer/qVectorsTable.cxx:462:132: style: Parameter 'shiftProfile' can be declared as reference to const [constParameterReference]
+Common/TableProducer/qVectorsTable.cxx:356:16: style: Variable 'objft0Gain' can be declared as pointer to const [constVariablePointer]
+Common/TableProducer/qVectorsTable.cxx:368:16: style: Variable 'objfv0Gain' can be declared as pointer to const [constVariablePointer]
 ```
 
 #### `Common/TableProducer/trackDcaCovFillerRun2.cxx`
@@ -588,6 +589,23 @@ Common/Tasks/centralityStudy.cxx:51:24: warning: Member variable 'centralityStud
 Common/Tasks/centralityStudy.cxx:51:24: warning: Member variable 'centralityStudy::hVtxZMFT' has no initializer. [uninitMemberVarNoCtor]
 Common/Tasks/centralityStudy.cxx:51:24: warning: Member variable 'centralityStudy::hVtxZFDDA' has no initializer. [uninitMemberVarNoCtor]
 Common/Tasks/centralityStudy.cxx:51:24: warning: Member variable 'centralityStudy::hVtxZFDDC' has no initializer. [uninitMemberVarNoCtor]
+```
+
+#### `Common/Tasks/centralityStudypp.cxx`
+
+```text
+Common/Tasks/centralityStudypp.cxx:50:26: warning: Member variable 'centralityStudypp::mRunNumber' has no initializer. [uninitMemberVarNoCtor]
+Common/Tasks/centralityStudypp.cxx:50:26: warning: Member variable 'centralityStudypp::startOfRunTimestamp' has no initializer. [uninitMemberVarNoCtor]
+Common/Tasks/centralityStudypp.cxx:50:26: warning: Member variable 'centralityStudypp::hCalibObjects' has no initializer. [uninitMemberVarNoCtor]
+Common/Tasks/centralityStudypp.cxx:50:26: warning: Member variable 'centralityStudypp::hVtxZFV0A' has no initializer. [uninitMemberVarNoCtor]
+Common/Tasks/centralityStudypp.cxx:50:26: warning: Member variable 'centralityStudypp::hVtxZFT0A' has no initializer. [uninitMemberVarNoCtor]
+Common/Tasks/centralityStudypp.cxx:50:26: warning: Member variable 'centralityStudypp::hVtxZFT0C' has no initializer. [uninitMemberVarNoCtor]
+Common/Tasks/centralityStudypp.cxx:50:26: warning: Member variable 'centralityStudypp::hVtxZNTracks' has no initializer. [uninitMemberVarNoCtor]
+Common/Tasks/centralityStudypp.cxx:50:26: warning: Member variable 'centralityStudypp::hVtxZNGlobals' has no initializer. [uninitMemberVarNoCtor]
+Common/Tasks/centralityStudypp.cxx:50:26: warning: Member variable 'centralityStudypp::hVtxZMFT' has no initializer. [uninitMemberVarNoCtor]
+Common/Tasks/centralityStudypp.cxx:50:26: warning: Member variable 'centralityStudypp::hVtxZFDDA' has no initializer. [uninitMemberVarNoCtor]
+Common/Tasks/centralityStudypp.cxx:50:26: warning: Member variable 'centralityStudypp::hVtxZFDDC' has no initializer. [uninitMemberVarNoCtor]
+Common/Tasks/centralityStudypp.cxx:57:12: style: struct member 'centralityStudypp::startOfRunTimestamp' is never used. [unusedStructMember]
 ```
 
 #### `Common/Tasks/integrationTestCCDB.cxx`
@@ -1169,14 +1187,12 @@ PWGCF/EbyEFluctuations/Tasks/netprotonCumulantsMc.cxx:2365:11: style: Same expre
 #### `PWGCF/EbyEFluctuations/Tasks/partNumFluc.cxx`
 
 ```text
-PWGCF/EbyEFluctuations/Tasks/partNumFluc.cxx:1920:44: style: Condition 'DataMode::kMcMcParticle==DataMode::kMcMcParticle' is always true [knownConditionTrueFalse]
-PWGCF/EbyEFluctuations/Tasks/partNumFluc.cxx:1925:51: style: Condition 'DataMode::kMcMcParticle==DataMode::kMcMcParticle' is always true [knownConditionTrueFalse]
-PWGCF/EbyEFluctuations/Tasks/partNumFluc.cxx:1948:35: style: Condition 'doUsingMcParticleMomentum' is always true [knownConditionTrueFalse]
-PWGCF/EbyEFluctuations/Tasks/partNumFluc.cxx:1925:91: style: Condition 'DataMode::kMcTrack==DataMode::kMcTrack' is always true [knownConditionTrueFalse]
-PWGCF/EbyEFluctuations/Tasks/partNumFluc.cxx:1801:44: style: Condition 'DataMode::kMcMcParticle==DataMode::kMcMcParticle' is always true [knownConditionTrueFalse]
-PWGCF/EbyEFluctuations/Tasks/partNumFluc.cxx:1718:53: style: Condition 'isPid < ParticleSpeciesAll :: kAll , chargeSpecies >()' is always true [knownConditionTrueFalse]
-PWGCF/EbyEFluctuations/Tasks/partNumFluc.cxx:1726:57: style: Condition 'isPid < ParticleSpeciesAll :: kAll , chargeSpecies >()' is always true [knownConditionTrueFalse]
-PWGCF/EbyEFluctuations/Tasks/partNumFluc.cxx:1709:44: style: Condition 'DataMode::kMcMcParticle==DataMode::kMcMcParticle' is always true [knownConditionTrueFalse]
+PWGCF/EbyEFluctuations/Tasks/partNumFluc.cxx:1915:44: style: Condition 'DataMode::kMcMcParticle==DataMode::kMcMcParticle' is always true [knownConditionTrueFalse]
+PWGCF/EbyEFluctuations/Tasks/partNumFluc.cxx:1920:51: style: Condition 'DataMode::kMcMcParticle==DataMode::kMcMcParticle' is always true [knownConditionTrueFalse]
+PWGCF/EbyEFluctuations/Tasks/partNumFluc.cxx:1943:35: style: Condition 'doUsingMcParticleMomentum' is always true [knownConditionTrueFalse]
+PWGCF/EbyEFluctuations/Tasks/partNumFluc.cxx:1920:91: style: Condition 'DataMode::kMcTrack==DataMode::kMcTrack' is always true [knownConditionTrueFalse]
+PWGCF/EbyEFluctuations/Tasks/partNumFluc.cxx:1796:44: style: Condition 'DataMode::kMcMcParticle==DataMode::kMcMcParticle' is always true [knownConditionTrueFalse]
+PWGCF/EbyEFluctuations/Tasks/partNumFluc.cxx:1721:55: style: Condition 'isPid < ParticleSpeciesAll :: kAll , chargeSpecies >()' is always true [knownConditionTrueFalse]
 ```
 
 #### `PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx`
@@ -1599,7 +1615,7 @@ PWGCF/FemtoUniverse/TableProducer/femtoUniverseProducerReducedTask.cxx:73:41: wa
 ```text
 PWGCF/FemtoUniverse/TableProducer/femtoUniverseProducerTask.cxx:131:34: warning: Member variable 'FemtoUniverseProducerTask::mMagField' has no initializer. [uninitMemberVarNoCtor]
 PWGCF/FemtoUniverse/TableProducer/femtoUniverseProducerTask.cxx:433:20: style: Condition 'mom>=ConfPhiSelection.confMomKaonLF' is always true [knownConditionTrueFalse]
-PWGCF/FemtoUniverse/TableProducer/femtoUniverseProducerTask.cxx:2330:22: style: Unused variable: tmpIDtrack [unusedVariable]
+PWGCF/FemtoUniverse/TableProducer/femtoUniverseProducerTask.cxx:2333:22: style: Unused variable: tmpIDtrack [unusedVariable]
 ```
 
 #### `PWGCF/FemtoUniverse/TableProducer/femtoUniverseProducerTaskV0Only.cxx`
@@ -1635,6 +1651,9 @@ PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackCascadeExtended.cxx:993:13: 
 
 ```text
 PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackD0.cxx:91:37: warning: Member variable 'FemtoUniversePairTaskTrackD0::vPIDTrack' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackD0.cxx:309:20: style: Condition 'mom>ConfTrack.minMomPidTpcTofProton' is always true [knownConditionTrueFalse]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackD0.cxx:349:20: style: Condition 'mom>ConfTrack.minMomPidTpcTofKaon' is always true [knownConditionTrueFalse]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackD0.cxx:390:20: style: Condition 'mom>ConfTrack.minMomPidTpcTofPion' is always true [knownConditionTrueFalse]
 ```
 
 #### `PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackNucleus.cxx`
@@ -1700,10 +1719,10 @@ PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackMultKtExtended.cxx:283:
 #### `PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx`
 
 ```text
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:85:62: warning: Member variable 'FemtoUniversePairTaskTrackTrackSpherHarMultKtExtended::vPIDPartOne' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:85:62: warning: Member variable 'FemtoUniversePairTaskTrackTrackSpherHarMultKtExtended::vPIDPartTwo' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:85:62: warning: Member variable 'FemtoUniversePairTaskTrackTrackSpherHarMultKtExtended::randgen' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:1388:27: style: Unused variable: f3d [unusedVariable]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:84:62: warning: Member variable 'FemtoUniversePairTaskTrackTrackSpherHarMultKtExtended::vPIDPartOne' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:84:62: warning: Member variable 'FemtoUniversePairTaskTrackTrackSpherHarMultKtExtended::vPIDPartTwo' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:84:62: warning: Member variable 'FemtoUniversePairTaskTrackTrackSpherHarMultKtExtended::randgen' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtended.cxx:1387:27: style: Unused variable: f3d [unusedVariable]
 ```
 
 #### `PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtendedItsPid.cxx`
@@ -1718,10 +1737,12 @@ PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackTrackSpherHarMultKtExtendedI
 
 ```text
 PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx:72:45: warning: Member variable 'FemtoUniversePairTaskTrackV0Extended::randgen' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx:1385:11: style: Variable 'v0DaughPtLowTable' can be declared as const array [constVariable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx:1386:11: style: Variable 'v0DaughPtHighTable' can be declared as const array [constVariable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx:1455:11: style: Variable 'v0DaughPtLowTable' can be declared as const array [constVariable]
-PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx:1456:11: style: Variable 'v0DaughPtHighTable' can be declared as const array [constVariable]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx:1400:11: style: Variable 'v0DaughPtLowTable' can be declared as const array [constVariable]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx:1401:11: style: Variable 'v0DaughPtHighTable' can be declared as const array [constVariable]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx:1470:11: style: Variable 'v0DaughPtLowTable' can be declared as const array [constVariable]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx:1471:11: style: Variable 'v0DaughPtHighTable' can be declared as const array [constVariable]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx:1646:11: style: Variable 'v0DaughPtLowTable' can be declared as const array [constVariable]
+PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackV0Extended.cxx:1647:11: style: Variable 'v0DaughPtHighTable' can be declared as const array [constVariable]
 ```
 
 #### `PWGCF/FemtoWorld/Core/FemtoWorldContainer.h`
@@ -1876,19 +1897,19 @@ PWGCF/Flow/Tasks/flowEseTask.cxx:69:20: warning: Member variable 'FlowEseTask::c
 PWGCF/Flow/Tasks/flowEseTask.cxx:69:20: warning: Member variable 'FlowEseTask::angle' has no initializer. [uninitMemberVarNoCtor]
 PWGCF/Flow/Tasks/flowEseTask.cxx:69:20: warning: Member variable 'FlowEseTask::psi' has no initializer. [uninitMemberVarNoCtor]
 PWGCF/Flow/Tasks/flowEseTask.cxx:69:20: warning: Member variable 'FlowEseTask::relphi' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/Flow/Tasks/flowEseTask.cxx:490:16: style: Expression is always true because 'else if' condition is opposite to previous condition at line 485. [multiCondition]
+PWGCF/Flow/Tasks/flowEseTask.cxx:491:16: style: Expression is always true because 'else if' condition is opposite to previous condition at line 486. [multiCondition]
 ```
 
 #### `PWGCF/Flow/Tasks/flowFlucGfwPp.cxx`
 
 ```text
-PWGCF/Flow/Tasks/flowFlucGfwPp.cxx:89:22: warning: Member variable 'FlowFlucGfwPp::cfg' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/Flow/Tasks/flowFlucGfwPp.cxx:89:22: warning: Member variable 'FlowFlucGfwPp::fSecondAxis' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/Flow/Tasks/flowFlucGfwPp.cxx:89:22: warning: Member variable 'FlowFlucGfwPp::firstRunOfCurrentFill' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/Flow/Tasks/flowFlucGfwPp.cxx:213:17: warning: Member variable 'Config::mAcceptance' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/Flow/Tasks/flowFlucGfwPp.cxx:604:91: style: C-style pointer casting [cstyleCast]
-PWGCF/Flow/Tasks/flowFlucGfwPp.cxx:895:74: performance: Function parameter 'flat' should be passed by const reference. [passedByValue]
-PWGCF/Flow/Tasks/flowFlucGfwPp.cxx:920:77: performance: Function parameter 'qnBinSprt' should be passed by const reference. [passedByValue]
+PWGCF/Flow/Tasks/flowFlucGfwPp.cxx:105:22: warning: Member variable 'FlowFlucGfwPp::cfg' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/Flow/Tasks/flowFlucGfwPp.cxx:105:22: warning: Member variable 'FlowFlucGfwPp::fSecondAxis' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/Flow/Tasks/flowFlucGfwPp.cxx:105:22: warning: Member variable 'FlowFlucGfwPp::firstRunOfCurrentFill' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/Flow/Tasks/flowFlucGfwPp.cxx:235:17: warning: Member variable 'Config::mAcceptance' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/Flow/Tasks/flowFlucGfwPp.cxx:654:91: style: C-style pointer casting [cstyleCast]
+PWGCF/Flow/Tasks/flowFlucGfwPp.cxx:1025:74: performance: Function parameter 'flat' should be passed by const reference. [passedByValue]
+PWGCF/Flow/Tasks/flowFlucGfwPp.cxx:1050:77: performance: Function parameter 'qnBinSprt' should be passed by const reference. [passedByValue]
 ```
 
 #### `PWGCF/Flow/Tasks/flowGfwEse.cxx`
@@ -2012,30 +2033,30 @@ PWGCF/Flow/Tasks/flowRunbyRun.cxx:355:91: style: C-style pointer casting [cstyle
 #### `PWGCF/Flow/Tasks/flowSP.cxx`
 
 ```text
-PWGCF/Flow/Tasks/flowSP.cxx:1059:39: style: Local variable 'Time' shadows outer variable [shadowVariable]
-PWGCF/Flow/Tasks/flowSP.cxx:1165:39: style: Local variable 'Time' shadows outer variable [shadowVariable]
-PWGCF/Flow/Tasks/flowSP.cxx:1207:39: style: Local variable 'Time' shadows outer variable [shadowVariable]
+PWGCF/Flow/Tasks/flowSP.cxx:1092:39: style: Local variable 'Time' shadows outer variable [shadowVariable]
+PWGCF/Flow/Tasks/flowSP.cxx:1202:39: style: Local variable 'Time' shadows outer variable [shadowVariable]
 PWGCF/Flow/Tasks/flowSP.cxx:1244:39: style: Local variable 'Time' shadows outer variable [shadowVariable]
+PWGCF/Flow/Tasks/flowSP.cxx:1281:39: style: Local variable 'Time' shadows outer variable [shadowVariable]
 ```
 
 #### `PWGCF/Flow/Tasks/flowTask.cxx`
 
 ```text
-PWGCF/Flow/Tasks/flowTask.cxx:83:17: warning: Member variable 'FlowTask::fPtAxis' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/Flow/Tasks/flowTask.cxx:83:17: warning: Member variable 'FlowTask::gCurrentHadronicRate' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/Flow/Tasks/flowTask.cxx:83:17: warning: Member variable 'FlowTask::hFindPtBin' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/Flow/Tasks/flowTask.cxx:83:17: warning: Member variable 'FlowTask::funcV2' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/Flow/Tasks/flowTask.cxx:83:17: warning: Member variable 'FlowTask::funcV3' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/Flow/Tasks/flowTask.cxx:83:17: warning: Member variable 'FlowTask::funcV4' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/Flow/Tasks/flowTask.cxx:1439:9: style: The if condition is the same as the previous if condition [duplicateCondition]
-PWGCF/Flow/Tasks/flowTask.cxx:1442:9: style: The if condition is the same as the previous if condition [duplicateCondition]
-PWGCF/Flow/Tasks/flowTask.cxx:1530:11: style: The if condition is the same as the previous if condition [duplicateCondition]
-PWGCF/Flow/Tasks/flowTask.cxx:881:101: style: C-style pointer casting [cstyleCast]
-PWGCF/Flow/Tasks/flowTask.cxx:890:101: style: C-style pointer casting [cstyleCast]
-PWGCF/Flow/Tasks/flowTask.cxx:897:107: style: C-style pointer casting [cstyleCast]
-PWGCF/Flow/Tasks/flowTask.cxx:904:111: style: C-style pointer casting [cstyleCast]
-PWGCF/Flow/Tasks/flowTask.cxx:912:114: style: C-style pointer casting [cstyleCast]
-PWGCF/Flow/Tasks/flowTask.cxx:919:116: style: C-style pointer casting [cstyleCast]
+PWGCF/Flow/Tasks/flowTask.cxx:85:17: warning: Member variable 'FlowTask::fPtAxis' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/Flow/Tasks/flowTask.cxx:85:17: warning: Member variable 'FlowTask::gCurrentHadronicRate' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/Flow/Tasks/flowTask.cxx:85:17: warning: Member variable 'FlowTask::hFindPtBin' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/Flow/Tasks/flowTask.cxx:85:17: warning: Member variable 'FlowTask::funcV2' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/Flow/Tasks/flowTask.cxx:85:17: warning: Member variable 'FlowTask::funcV3' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/Flow/Tasks/flowTask.cxx:85:17: warning: Member variable 'FlowTask::funcV4' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/Flow/Tasks/flowTask.cxx:1470:9: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGCF/Flow/Tasks/flowTask.cxx:1473:9: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGCF/Flow/Tasks/flowTask.cxx:1561:11: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGCF/Flow/Tasks/flowTask.cxx:903:101: style: C-style pointer casting [cstyleCast]
+PWGCF/Flow/Tasks/flowTask.cxx:912:101: style: C-style pointer casting [cstyleCast]
+PWGCF/Flow/Tasks/flowTask.cxx:919:107: style: C-style pointer casting [cstyleCast]
+PWGCF/Flow/Tasks/flowTask.cxx:926:111: style: C-style pointer casting [cstyleCast]
+PWGCF/Flow/Tasks/flowTask.cxx:934:114: style: C-style pointer casting [cstyleCast]
+PWGCF/Flow/Tasks/flowTask.cxx:941:116: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `PWGCF/Flow/Tasks/pidFlowPtCorr.cxx`
@@ -2045,7 +2066,7 @@ PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:77:22: warning: Member variable 'PidFlowPtCor
 PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:77:22: warning: Member variable 'PidFlowPtCorr::funcV2' has no initializer. [uninitMemberVarNoCtor]
 PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:77:22: warning: Member variable 'PidFlowPtCorr::funcV3' has no initializer. [uninitMemberVarNoCtor]
 PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:77:22: warning: Member variable 'PidFlowPtCorr::funcV4' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:1299:37: style: Same expression on both sides of '-'. [duplicateExpression]
+PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:1350:37: style: Same expression on both sides of '-'. [duplicateExpression]
 PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:293:52: style: struct member 'PidFlowPtCorr::th1sList' is never used. [unusedStructMember]
 PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:294:52: style: struct member 'PidFlowPtCorr::th3sList' is never used. [unusedStructMember]
 PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:353:5: style: struct member 'PidFlowPtCorr::debugHist' is never used. [unusedStructMember]
@@ -2192,17 +2213,17 @@ PWGCF/GenericFramework/Core/GFWWeightsList.h:51:16: style: Variable 'el' can be 
 #### `PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx`
 
 ```text
-PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:146:29: warning: Member variable 'FlowGenericFramework::tofNsigmaCut' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:146:29: warning: Member variable 'FlowGenericFramework::itsNsigmaCut' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:146:29: warning: Member variable 'FlowGenericFramework::tpcNsigmaCut' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:146:29: warning: Member variable 'FlowGenericFramework::fPtAxis' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:146:29: warning: Member variable 'FlowGenericFramework::hFindPtBin' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:146:29: warning: Member variable 'FlowGenericFramework::funcV2' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:146:29: warning: Member variable 'FlowGenericFramework::funcV3' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:146:29: warning: Member variable 'FlowGenericFramework::funcV4' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:145:29: warning: Member variable 'FlowGenericFramework::tofNsigmaCut' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:145:29: warning: Member variable 'FlowGenericFramework::itsNsigmaCut' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:145:29: warning: Member variable 'FlowGenericFramework::tpcNsigmaCut' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:145:29: warning: Member variable 'FlowGenericFramework::fPtAxis' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:145:29: warning: Member variable 'FlowGenericFramework::hFindPtBin' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:145:29: warning: Member variable 'FlowGenericFramework::funcV2' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:145:29: warning: Member variable 'FlowGenericFramework::funcV3' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:145:29: warning: Member variable 'FlowGenericFramework::funcV4' has no initializer. [uninitMemberVarNoCtor]
 PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:545:70: style: Condition 'cfgUseNch' is always true [knownConditionTrueFalse]
-PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:958:93: style: C-style pointer casting [cstyleCast]
-PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:1979:84: performance: Function parameter 'densitycorrections' should be passed by const reference. [passedByValue]
+PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:971:93: style: C-style pointer casting [cstyleCast]
+PWGCF/GenericFramework/Tasks/flowGenericFramework.cxx:2053:84: performance: Function parameter 'densitycorrections' should be passed by const reference. [passedByValue]
 ```
 
 #### `PWGCF/GenericFramework/Tasks/flowGfwLightIons.cxx`
@@ -2367,9 +2388,9 @@ PWGCF/MultiparticleCorrelations/Core/MuPa-MemberFunctions.h:14459:3: warning: Nu
 #### `PWGCF/MultiparticleCorrelations/Tasks/multiharmonicCorrelations.cxx`
 
 ```text
-PWGCF/MultiparticleCorrelations/Tasks/multiharmonicCorrelations.cxx:188:14: style: Variable 'alien' can be declared as pointer to const [constVariablePointer]
-PWGCF/MultiparticleCorrelations/Tasks/multiharmonicCorrelations.cxx:181:9: performance: Inefficient usage of string::find() in condition; string::starts_with() could be faster. [stlIfStrFind]
-PWGCF/MultiparticleCorrelations/Tasks/multiharmonicCorrelations.cxx:183:16: performance: Inefficient usage of string::find() in condition; string::starts_with() could be faster. [stlIfStrFind]
+PWGCF/MultiparticleCorrelations/Tasks/multiharmonicCorrelations.cxx:199:14: style: Variable 'alien' can be declared as pointer to const [constVariablePointer]
+PWGCF/MultiparticleCorrelations/Tasks/multiharmonicCorrelations.cxx:192:9: performance: Inefficient usage of string::find() in condition; string::starts_with() could be faster. [stlIfStrFind]
+PWGCF/MultiparticleCorrelations/Tasks/multiharmonicCorrelations.cxx:194:16: performance: Inefficient usage of string::find() in condition; string::starts_with() could be faster. [stlIfStrFind]
 ```
 
 #### `PWGCF/MultiparticleCorrelations/Tasks/multiparticle-correlations-ar.cxx`
@@ -2385,10 +2406,10 @@ PWGCF/MultiparticleCorrelations/Tasks/multiparticle-correlations-ar.cxx:641:17: 
 #### `PWGCF/MultiparticleCorrelations/Tasks/multiparticleCumulants.cxx`
 
 ```text
-PWGCF/MultiparticleCorrelations/Tasks/multiparticleCumulants.cxx:289:7: warning: Either the condition '!baseList' is redundant or there is possible null pointer dereference: baseList. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Tasks/multiparticleCumulants.cxx:358:7: warning: Either the condition '!histClone' is redundant or there is possible null pointer dereference: histClone. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Tasks/multiparticleCumulants.cxx:358:51: warning: Either the condition '!histClone' is redundant or there is possible null pointer dereference: histClone. [nullPointerRedundantCheck]
-PWGCF/MultiparticleCorrelations/Tasks/multiparticleCumulants.cxx:258:14: style: Variable 'alien' can be declared as pointer to const [constVariablePointer]
+PWGCF/MultiparticleCorrelations/Tasks/multiparticleCumulants.cxx:300:7: warning: Either the condition '!baseList' is redundant or there is possible null pointer dereference: baseList. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Tasks/multiparticleCumulants.cxx:369:7: warning: Either the condition '!histClone' is redundant or there is possible null pointer dereference: histClone. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Tasks/multiparticleCumulants.cxx:369:51: warning: Either the condition '!histClone' is redundant or there is possible null pointer dereference: histClone. [nullPointerRedundantCheck]
+PWGCF/MultiparticleCorrelations/Tasks/multiparticleCumulants.cxx:269:14: style: Variable 'alien' can be declared as pointer to const [constVariablePointer]
 ```
 
 #### `PWGCF/TableProducer/dptDptFilter.h`
@@ -2415,8 +2436,8 @@ PWGCF/TableProducer/dptDptFilter.h:1891:37: style: Parameter 'config' can be dec
 #### `PWGCF/Tasks/correlations.cxx`
 
 ```text
-PWGCF/Tasks/correlations.cxx:822:120: style: C-style pointer casting [cstyleCast]
-PWGCF/Tasks/correlations.cxx:834:126: style: C-style pointer casting [cstyleCast]
+PWGCF/Tasks/correlations.cxx:850:120: style: C-style pointer casting [cstyleCast]
+PWGCF/Tasks/correlations.cxx:862:126: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `PWGCF/Tasks/dptDptCorrelations.cxx`
@@ -2602,16 +2623,13 @@ PWGCF/TwoParticleCorrelations/Tasks/Lambdacascadecorrelation.cxx:1156:11: style:
 #### `PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx`
 
 ```text
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:67:16: warning: Member variable 'CorrFit::offsetFT0' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:700:91: style: C-style pointer casting [cstyleCast]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:707:97: style: C-style pointer casting [cstyleCast]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:268:20: style: Local variable 'axisPhi' shadows outer variable [shadowVariable]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:269:20: style: Local variable 'axisEta' shadows outer variable [shadowVariable]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:263:38: style: struct member 'CorrFit::eventCuts' is never used. [unusedStructMember]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:139:25: style: struct member 'Anonymous3::multT0CCutPars' is never used. [unusedStructMember]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:140:25: style: struct member 'Anonymous3::multPVT0CCutPars' is never used. [unusedStructMember]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:141:25: style: struct member 'Anonymous3::multGlobalPVCutPars' is never used. [unusedStructMember]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:142:25: style: struct member 'Anonymous3::multMultV0ACutPars' is never used. [unusedStructMember]
+PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:65:16: warning: Member variable 'CorrFit::offsetFT0' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:685:91: style: C-style pointer casting [cstyleCast]
+PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:692:97: style: C-style pointer casting [cstyleCast]
+PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:138:25: style: struct member 'Anonymous3::multT0CCutPars' is never used. [unusedStructMember]
+PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:139:25: style: struct member 'Anonymous3::multPVT0CCutPars' is never used. [unusedStructMember]
+PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:140:25: style: struct member 'Anonymous3::multGlobalPVCutPars' is never used. [unusedStructMember]
+PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:141:25: style: struct member 'Anonymous3::multMultV0ACutPars' is never used. [unusedStructMember]
 ```
 
 #### `PWGCF/TwoParticleCorrelations/Tasks/corrSparse.cxx`
@@ -2685,12 +2703,19 @@ PWGCF/TwoParticleCorrelations/Tasks/flowDecorrelation.cxx:260:24: style: struct 
 PWGCF/TwoParticleCorrelations/Tasks/flowDecorrelation.cxx:261:24: style: struct member 'FlowDecorrelation::tpcNsigmaCut' is never used. [unusedStructMember]
 ```
 
+#### `PWGCF/TwoParticleCorrelations/Tasks/lambdaR2Correlation.cxx`
+
+```text
+PWGCF/TwoParticleCorrelations/Tasks/lambdaR2Correlation.cxx:282:28: warning: Member variable 'LambdaTableProducer::ccdbObjRecoEff' has no initializer. [uninitMemberVarNoCtor]
+PWGCF/TwoParticleCorrelations/Tasks/lambdaR2Correlation.cxx:282:28: warning: Member variable 'LambdaTableProducer::ccdbObjMatchEff' has no initializer. [uninitMemberVarNoCtor]
+```
+
 #### `PWGCF/TwoParticleCorrelations/Tasks/lambdaSpinPolarization.cxx`
 
 ```text
-PWGCF/TwoParticleCorrelations/Tasks/lambdaSpinPolarization.cxx:728:11: style: Local variable 'rap' shadows outer variable [shadowVariable]
-PWGCF/TwoParticleCorrelations/Tasks/lambdaSpinPolarization.cxx:813:11: style: Local variable 'rap' shadows outer variable [shadowVariable]
-PWGCF/TwoParticleCorrelations/Tasks/lambdaSpinPolarization.cxx:1015:11: style: Local variable 'rap' shadows outer variable [shadowVariable]
+PWGCF/TwoParticleCorrelations/Tasks/lambdaSpinPolarization.cxx:727:11: style: Local variable 'rap' shadows outer variable [shadowVariable]
+PWGCF/TwoParticleCorrelations/Tasks/lambdaSpinPolarization.cxx:812:11: style: Local variable 'rap' shadows outer variable [shadowVariable]
+PWGCF/TwoParticleCorrelations/Tasks/lambdaSpinPolarization.cxx:1014:11: style: Local variable 'rap' shadows outer variable [shadowVariable]
 ```
 
 #### `PWGCF/TwoParticleCorrelations/Tasks/longRangeDihadronCor.cxx`
@@ -2777,11 +2802,11 @@ PWGDQ/Core/AnalysisCompositeCut.h:40:36: warning: Potentially invalid type conve
 #### `PWGDQ/Core/CutsLibrary.cxx`
 
 ```text
-PWGDQ/Core/CutsLibrary.cxx:508:7: style: The if condition is the same as the previous if condition [duplicateCondition]
-PWGDQ/Core/CutsLibrary.cxx:4134:7: style: The if condition is the same as the previous if condition [duplicateCondition]
-PWGDQ/Core/CutsLibrary.cxx:4522:7: style: The if condition is the same as the previous if condition [duplicateCondition]
-PWGDQ/Core/CutsLibrary.cxx:7129:7: style: The if condition is the same as the previous if condition [duplicateCondition]
-PWGDQ/Core/CutsLibrary.cxx:7699:13: style: The statement 'if (!cutDirsFilled) cutDirsFilled=true' is logically equivalent to 'cutDirsFilled=true'. [duplicateConditionalAssign]
+PWGDQ/Core/CutsLibrary.cxx:510:7: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGDQ/Core/CutsLibrary.cxx:4173:7: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGDQ/Core/CutsLibrary.cxx:4561:7: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGDQ/Core/CutsLibrary.cxx:7217:7: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGDQ/Core/CutsLibrary.cxx:7787:13: style: The statement 'if (!cutDirsFilled) cutDirsFilled=true' is logically equivalent to 'cutDirsFilled=true'. [duplicateConditionalAssign]
 ```
 
 #### `PWGDQ/Core/DQMlResponse.h`
@@ -2821,83 +2846,83 @@ PWGDQ/Core/MuonMatchingMlResponse.h:189:3: warning: Member variable 'MlResponseM
 #### `PWGDQ/Core/VarManager.h`
 
 ```text
-PWGDQ/Core/VarManager.h:1936:32: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1951:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1963:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1966:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1969:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1972:35: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1975:36: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1978:35: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1981:33: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1984:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1987:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1990:24: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:1993:24: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2074:28: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2075:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2076:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2077:28: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2078:24: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2081:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2099:33: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2102:31: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2105:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2108:42: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2111:30: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2114:32: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2117:34: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2120:31: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2123:35: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2126:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2138:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2141:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2144:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2147:35: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2150:36: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2153:35: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2156:33: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2159:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2162:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2165:24: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2168:24: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2366:26: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2367:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2368:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2369:26: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2370:22: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2371:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2800:48: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2837:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2840:36: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2843:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2846:30: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2849:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2852:28: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2855:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2858:26: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2861:25: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2868:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2871:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2874:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2980:32: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2986:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2987:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2988:30: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2989:34: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2990:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:2991:46: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:4453:19: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:4903:19: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:5114:19: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:6198:19: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:6771:30: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
-PWGDQ/Core/VarManager.h:6298:14: style: Condition 'fgUsedKF' is always true [knownConditionTrueFalse]
-PWGDQ/Core/VarManager.h:5635:10: style: Redundant initialization for 'cZNC'. The initialized value is overwritten before it is read. [redundantInitialization]
-PWGDQ/Core/VarManager.h:5645:10: style: Redundant initialization for 'cZNA'. The initialized value is overwritten before it is read. [redundantInitialization]
-PWGDQ/Core/VarManager.h:1156:49: performance: Function parameter 'usedVars' should be passed by const reference. [passedByValue]
-PWGDQ/Core/VarManager.h:1158:16: style: Variable 'var' can be declared as reference to const [constVariableReference]
-PWGDQ/Core/VarManager.h:2542:14: style: Variable 'd' can be declared as reference to const [constVariableReference]
+PWGDQ/Core/VarManager.h:1938:32: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1953:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1965:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1968:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1971:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1974:35: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1977:36: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1980:35: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1983:33: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1986:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1989:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1992:24: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:1995:24: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2076:28: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2077:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2078:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2079:28: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2080:24: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2083:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2101:33: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2104:31: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2107:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2110:42: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2113:30: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2116:32: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2119:34: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2122:31: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2125:35: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2128:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2140:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2143:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2146:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2149:35: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2152:36: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2155:35: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2158:33: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2161:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2164:23: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2167:24: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2170:24: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2368:26: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2369:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2370:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2371:26: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2372:22: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2373:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2802:48: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2839:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2842:36: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2845:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2848:30: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2851:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2854:28: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2857:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2860:26: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2863:25: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2870:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2873:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2876:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2982:32: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2988:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2989:27: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2990:30: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2991:34: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2992:29: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:2993:46: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:4457:19: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:4907:19: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:5118:19: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:6202:19: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:6775:30: style: Boolean value assigned to floating point variable. [assignBoolToFloat]
+PWGDQ/Core/VarManager.h:6302:14: style: Condition 'fgUsedKF' is always true [knownConditionTrueFalse]
+PWGDQ/Core/VarManager.h:5639:10: style: Redundant initialization for 'cZNC'. The initialized value is overwritten before it is read. [redundantInitialization]
+PWGDQ/Core/VarManager.h:5649:10: style: Redundant initialization for 'cZNA'. The initialized value is overwritten before it is read. [redundantInitialization]
+PWGDQ/Core/VarManager.h:1158:49: performance: Function parameter 'usedVars' should be passed by const reference. [passedByValue]
+PWGDQ/Core/VarManager.h:1160:16: style: Variable 'var' can be declared as reference to const [constVariableReference]
+PWGDQ/Core/VarManager.h:2544:14: style: Variable 'd' can be declared as reference to const [constVariableReference]
 ```
 
 #### `PWGDQ/Macros/dqFlowAccWeights.C`
@@ -2978,9 +3003,10 @@ PWGDQ/TableProducer/tableMaker_withAssoc.cxx:1509:16: style: Variable 'pairCand'
 #### `PWGDQ/Tasks/DalitzSelection.cxx`
 
 ```text
-PWGDQ/Tasks/DalitzSelection.cxx:71:22: warning: Member variable 'dalitzPairing::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/DalitzSelection.cxx:71:22: warning: Member variable 'dalitzPairing::fEventCut' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/DalitzSelection.cxx:71:22: warning: Member variable 'dalitzPairing::fHistMan' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/DalitzSelection.cxx:74:24: warning: Member variable 'DalitzSelection::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/DalitzSelection.cxx:74:24: warning: Member variable 'DalitzSelection::fEventCut' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/DalitzSelection.cxx:74:24: warning: Member variable 'DalitzSelection::fIsTagAndProbe' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/DalitzSelection.cxx:74:24: warning: Member variable 'DalitzSelection::fHistMan' has no initializer. [uninitMemberVarNoCtor]
 ```
 
 #### `PWGDQ/Tasks/TagAndProbe.cxx`
@@ -3036,117 +3062,119 @@ PWGDQ/Tasks/dqEfficiency.cxx:1079:37: style: struct member 'AnalysisDileptonTrac
 ```text
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:275:31: warning: Member variable 'AnalysisEventSelection::fEventCut' has no initializer. [uninitMemberVarNoCtor]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:275:31: warning: Member variable 'AnalysisEventSelection::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:511:31: warning: Member variable 'AnalysisTrackSelection::fHistMan' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:511:31: warning: Member variable 'AnalysisTrackSelection::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:834:30: warning: Member variable 'AnalysisMuonSelection::fHistMan' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:834:30: warning: Member variable 'AnalysisMuonSelection::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1141:35: warning: Member variable 'AnalysisPrefilterSelection::fPairCut' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1141:35: warning: Member variable 'AnalysisPrefilterSelection::fPrefilterMask' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1141:35: warning: Member variable 'AnalysisPrefilterSelection::fPrefilterCutBit' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1328:33: warning: Member variable 'AnalysisSameEventPairing::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1328:33: warning: Member variable 'AnalysisSameEventPairing::fHistMan' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1328:33: warning: Member variable 'AnalysisSameEventPairing::fTrackFilterMask' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1328:33: warning: Member variable 'AnalysisSameEventPairing::fMuonFilterMask' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1328:33: warning: Member variable 'AnalysisSameEventPairing::fNCutsBarrel' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1328:33: warning: Member variable 'AnalysisSameEventPairing::fNCutsMuon' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1328:33: warning: Member variable 'AnalysisSameEventPairing::fNPairCuts' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1328:33: warning: Member variable 'AnalysisSameEventPairing::fEnableBarrelHistos' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1328:33: warning: Member variable 'AnalysisSameEventPairing::fEnableMuonHistos' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2594:34: warning: Member variable 'AnalysisAsymmetricPairing::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2594:34: warning: Member variable 'AnalysisAsymmetricPairing::fHistMan' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2594:34: warning: Member variable 'AnalysisAsymmetricPairing::fNPairHistPrefixes' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2594:34: warning: Member variable 'AnalysisAsymmetricPairing::fLegAFilterMask' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2594:34: warning: Member variable 'AnalysisAsymmetricPairing::fLegBFilterMask' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2594:34: warning: Member variable 'AnalysisAsymmetricPairing::fLegCFilterMask' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2594:34: warning: Member variable 'AnalysisAsymmetricPairing::fCommonTrackCutMask' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2594:34: warning: Member variable 'AnalysisAsymmetricPairing::fNLegCuts' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2594:34: warning: Member variable 'AnalysisAsymmetricPairing::fNCommonTrackCuts' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3601:30: warning: Member variable 'AnalysisDileptonTrack::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3601:30: warning: Member variable 'AnalysisDileptonTrack::fNCuts' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3601:30: warning: Member variable 'AnalysisDileptonTrack::fNLegCuts' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3601:30: warning: Member variable 'AnalysisDileptonTrack::fNPairCuts' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3601:30: warning: Member variable 'AnalysisDileptonTrack::fNCommonTrackCuts' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3601:30: warning: Member variable 'AnalysisDileptonTrack::fTrackCutBitMap' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3601:30: warning: Member variable 'AnalysisDileptonTrack::fValuesDilepton' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3601:30: warning: Member variable 'AnalysisDileptonTrack::fValuesHadron' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3601:30: warning: Member variable 'AnalysisDileptonTrack::fHistMan' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1925:41: style: Redundant condition: fConfigMC.skimSignalOnly. '!A || (A && B)' is equivalent to '!A || B' [redundantCondition]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4440:46: style: Redundant pointer operation on 't1' - it's already a variable. [redundantPointerOp]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4445:48: style: Redundant pointer operation on 't2' - it's already a variable. [redundantPointerOp]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4451:50: style: Redundant pointer operation on 't3' - it's already a variable. [redundantPointerOp]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1544:21: style: Local variable 'cutNamesStr' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1633:21: style: Local variable 'cutNamesStr' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2858:17: style: Local variable 'cutNamesStr' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3213:31: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3246:35: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3276:33: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3301:37: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3468:27: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3479:31: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3492:29: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3501:33: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4244:27: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4254:33: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4264:33: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4272:37: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:525:31: warning: Member variable 'AnalysisTrackSelection::fHistMan' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:525:31: warning: Member variable 'AnalysisTrackSelection::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:848:30: warning: Member variable 'AnalysisMuonSelection::fHistMan' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:848:30: warning: Member variable 'AnalysisMuonSelection::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1155:35: warning: Member variable 'AnalysisPrefilterSelection::fPairCut' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1155:35: warning: Member variable 'AnalysisPrefilterSelection::fPrefilterMask' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1155:35: warning: Member variable 'AnalysisPrefilterSelection::fPrefilterCutBit' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1342:33: warning: Member variable 'AnalysisSameEventPairing::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1342:33: warning: Member variable 'AnalysisSameEventPairing::fHistMan' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1342:33: warning: Member variable 'AnalysisSameEventPairing::fTrackFilterMask' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1342:33: warning: Member variable 'AnalysisSameEventPairing::fMuonFilterMask' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1342:33: warning: Member variable 'AnalysisSameEventPairing::fNCutsBarrel' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1342:33: warning: Member variable 'AnalysisSameEventPairing::fNCutsMuon' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1342:33: warning: Member variable 'AnalysisSameEventPairing::fNPairCuts' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1342:33: warning: Member variable 'AnalysisSameEventPairing::fEnableBarrelHistos' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1342:33: warning: Member variable 'AnalysisSameEventPairing::fEnableMuonHistos' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2608:34: warning: Member variable 'AnalysisAsymmetricPairing::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2608:34: warning: Member variable 'AnalysisAsymmetricPairing::fHistMan' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2608:34: warning: Member variable 'AnalysisAsymmetricPairing::fNPairHistPrefixes' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2608:34: warning: Member variable 'AnalysisAsymmetricPairing::fLegAFilterMask' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2608:34: warning: Member variable 'AnalysisAsymmetricPairing::fLegBFilterMask' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2608:34: warning: Member variable 'AnalysisAsymmetricPairing::fLegCFilterMask' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2608:34: warning: Member variable 'AnalysisAsymmetricPairing::fCommonTrackCutMask' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2608:34: warning: Member variable 'AnalysisAsymmetricPairing::fNLegCuts' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2608:34: warning: Member variable 'AnalysisAsymmetricPairing::fNCommonTrackCuts' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3615:30: warning: Member variable 'AnalysisDileptonTrack::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3615:30: warning: Member variable 'AnalysisDileptonTrack::fNCuts' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3615:30: warning: Member variable 'AnalysisDileptonTrack::fNLegCuts' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3615:30: warning: Member variable 'AnalysisDileptonTrack::fNPairCuts' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3615:30: warning: Member variable 'AnalysisDileptonTrack::fNCommonTrackCuts' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3615:30: warning: Member variable 'AnalysisDileptonTrack::fTrackCutBitMap' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3615:30: warning: Member variable 'AnalysisDileptonTrack::fValuesDilepton' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3615:30: warning: Member variable 'AnalysisDileptonTrack::fValuesHadron' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3615:30: warning: Member variable 'AnalysisDileptonTrack::fHistMan' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1939:41: style: Redundant condition: fConfigMC.skimSignalOnly. '!A || (A && B)' is equivalent to '!A || B' [redundantCondition]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4454:46: style: Redundant pointer operation on 't1' - it's already a variable. [redundantPointerOp]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4459:48: style: Redundant pointer operation on 't2' - it's already a variable. [redundantPointerOp]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4465:50: style: Redundant pointer operation on 't3' - it's already a variable. [redundantPointerOp]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1558:21: style: Local variable 'cutNamesStr' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1647:21: style: Local variable 'cutNamesStr' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2872:17: style: Local variable 'cutNamesStr' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3227:31: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3260:35: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3290:33: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3315:37: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3482:27: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3493:31: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3506:29: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3515:33: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4258:27: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4268:33: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4278:33: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4286:37: style: Local variable 'isig' shadows outer variable [shadowVariable]
 ```
 
 #### `PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx`
 
 ```text
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:302:31: warning: Member variable 'AnalysisEventSelection::fEventCut' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:302:31: warning: Member variable 'AnalysisEventSelection::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:562:31: warning: Member variable 'AnalysisTrackSelection::fHistMan' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:562:31: warning: Member variable 'AnalysisTrackSelection::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:917:35: warning: Member variable 'AnalysisPrefilterSelection::fPairCut' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:917:35: warning: Member variable 'AnalysisPrefilterSelection::fPrefilterMask' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:917:35: warning: Member variable 'AnalysisPrefilterSelection::fPrefilterCutBit' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1108:33: warning: Member variable 'AnalysisSameEventPairing::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1108:33: warning: Member variable 'AnalysisSameEventPairing::fHistMan' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1108:33: warning: Member variable 'AnalysisSameEventPairing::fTrackFilterMask' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1108:33: warning: Member variable 'AnalysisSameEventPairing::fMuonFilterMask' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1108:33: warning: Member variable 'AnalysisSameEventPairing::fNCutsBarrel' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1108:33: warning: Member variable 'AnalysisSameEventPairing::fNCutsMuon' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1108:33: warning: Member variable 'AnalysisSameEventPairing::fNPairCuts' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1108:33: warning: Member variable 'AnalysisSameEventPairing::fEnableBarrelHistos' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2191:30: warning: Member variable 'AnalysisDileptonTrack::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2191:30: warning: Member variable 'AnalysisDileptonTrack::fNCuts' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2191:30: warning: Member variable 'AnalysisDileptonTrack::fNLegCuts' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2191:30: warning: Member variable 'AnalysisDileptonTrack::fNPairCuts' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2191:30: warning: Member variable 'AnalysisDileptonTrack::fNCommonTrackCuts' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2191:30: warning: Member variable 'AnalysisDileptonTrack::fTrackCutBitMap' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2191:30: warning: Member variable 'AnalysisDileptonTrack::fValuesDilepton' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2191:30: warning: Member variable 'AnalysisDileptonTrack::fValuesHadron' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2191:30: warning: Member variable 'AnalysisDileptonTrack::fHistMan' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2191:30: warning: Member variable 'AnalysisDileptonTrack::fDileptonLegSignal' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2191:30: warning: Member variable 'AnalysisDileptonTrack::fHadronSignal' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1761:41: style: Redundant condition: fConfigMC.skimSignalOnly. '!A || (A && B)' is equivalent to '!A || B' [redundantCondition]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2506:13: style: Condition 'isBarrel' is always true [knownConditionTrueFalse]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1327:21: style: Local variable 'cutNamesStr' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2841:27: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2851:33: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2861:33: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2869:37: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1181:39: style: struct member 'AnalysisSameEventPairing::fMuonHistNames' is never used. [unusedStructMember]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1182:39: style: struct member 'AnalysisSameEventPairing::fMuonHistNamesMCmatched' is never used. [unusedStructMember]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1192:12: style: struct member 'AnalysisSameEventPairing::fMuonFilterMask' is never used. [unusedStructMember]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1194:7: style: struct member 'AnalysisSameEventPairing::fNCutsMuon' is never used. [unusedStructMember]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2438:12: style: Unused variable: cfgPairing_PairCutsJSON [unusedVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:304:31: warning: Member variable 'AnalysisEventSelection::fEventCut' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:304:31: warning: Member variable 'AnalysisEventSelection::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:564:31: warning: Member variable 'AnalysisTrackSelection::fHistMan' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:564:31: warning: Member variable 'AnalysisTrackSelection::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:919:35: warning: Member variable 'AnalysisPrefilterSelection::fPairCut' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:919:35: warning: Member variable 'AnalysisPrefilterSelection::fPrefilterMask' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:919:35: warning: Member variable 'AnalysisPrefilterSelection::fPrefilterCutBit' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1110:33: warning: Member variable 'AnalysisSameEventPairing::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1110:33: warning: Member variable 'AnalysisSameEventPairing::fHistMan' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1110:33: warning: Member variable 'AnalysisSameEventPairing::fTrackFilterMask' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1110:33: warning: Member variable 'AnalysisSameEventPairing::fMuonFilterMask' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1110:33: warning: Member variable 'AnalysisSameEventPairing::fNCutsBarrel' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1110:33: warning: Member variable 'AnalysisSameEventPairing::fNCutsMuon' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1110:33: warning: Member variable 'AnalysisSameEventPairing::fNPairCuts' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1110:33: warning: Member variable 'AnalysisSameEventPairing::fEnableBarrelHistos' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2197:30: warning: Member variable 'AnalysisDileptonTrack::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2197:30: warning: Member variable 'AnalysisDileptonTrack::fNCuts' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2197:30: warning: Member variable 'AnalysisDileptonTrack::fNLegCuts' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2197:30: warning: Member variable 'AnalysisDileptonTrack::fNPairCuts' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2197:30: warning: Member variable 'AnalysisDileptonTrack::fNCommonTrackCuts' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2197:30: warning: Member variable 'AnalysisDileptonTrack::fTrackCutBitMap' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2197:30: warning: Member variable 'AnalysisDileptonTrack::fValuesDilepton' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2197:30: warning: Member variable 'AnalysisDileptonTrack::fValuesHadron' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2197:30: warning: Member variable 'AnalysisDileptonTrack::fHistMan' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2197:30: warning: Member variable 'AnalysisDileptonTrack::fDileptonLegSignal' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2197:30: warning: Member variable 'AnalysisDileptonTrack::fHadronSignal' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1763:41: style: Redundant condition: fConfigMC.skimSignalOnly. '!A || (A && B)' is equivalent to '!A || B' [redundantCondition]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2512:13: style: Condition 'isBarrel' is always true [knownConditionTrueFalse]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1329:21: style: Local variable 'cutNamesStr' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2088:20: style: Local variable 'mcEvent' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2129:26: style: Local variable 'mcEvent' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2847:27: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2857:33: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2867:33: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2875:37: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1183:39: style: struct member 'AnalysisSameEventPairing::fMuonHistNames' is never used. [unusedStructMember]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1184:39: style: struct member 'AnalysisSameEventPairing::fMuonHistNamesMCmatched' is never used. [unusedStructMember]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1194:12: style: struct member 'AnalysisSameEventPairing::fMuonFilterMask' is never used. [unusedStructMember]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:1196:7: style: struct member 'AnalysisSameEventPairing::fNCutsMuon' is never used. [unusedStructMember]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2444:12: style: Unused variable: cfgPairing_PairCutsJSON [unusedVariable]
 ```
 
 #### `PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx`
 
 ```text
-PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:88:33: warning: Member variable 'AnalysisEnergyCorrelator::hAcceptance_rec' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:88:33: warning: Member variable 'AnalysisEnergyCorrelator::hAcceptance_gen' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:88:33: warning: Member variable 'AnalysisEnergyCorrelator::hEfficiency_dilepton' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:88:33: warning: Member variable 'AnalysisEnergyCorrelator::hEfficiency_hadron' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:88:33: warning: Member variable 'AnalysisEnergyCorrelator::hMasswindow' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:568:21: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:605:19: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:613:21: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:620:27: style: Local variable 'isig' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:718:27: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:89:33: warning: Member variable 'AnalysisEnergyCorrelator::hAcceptance_rec' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:89:33: warning: Member variable 'AnalysisEnergyCorrelator::hAcceptance_gen' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:89:33: warning: Member variable 'AnalysisEnergyCorrelator::hEfficiency_dilepton' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:89:33: warning: Member variable 'AnalysisEnergyCorrelator::hEfficiency_hadron' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:89:33: warning: Member variable 'AnalysisEnergyCorrelator::hMasswindow' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:569:21: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:606:19: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:614:21: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:621:27: style: Local variable 'isig' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:719:27: style: Local variable 'isig' shadows outer variable [shadowVariable]
 ```
 
 #### `PWGDQ/Tasks/dqFlow.cxx`
@@ -3299,58 +3327,58 @@ PWGDQ/Tasks/tableReader.cxx:1282:38: style: Local variable 'names' shadows outer
 ```text
 PWGDQ/Tasks/tableReader_withAssoc.cxx:283:31: warning: Member variable 'AnalysisEventSelection::fEventCut' has no initializer. [uninitMemberVarNoCtor]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:283:31: warning: Member variable 'AnalysisEventSelection::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:597:31: warning: Member variable 'AnalysisTrackSelection::fHistMan' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:597:31: warning: Member variable 'AnalysisTrackSelection::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:855:30: warning: Member variable 'AnalysisMuonSelection::fHistMan' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:855:30: warning: Member variable 'AnalysisMuonSelection::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1066:35: warning: Member variable 'AnalysisPrefilterSelection::fPairCut' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1066:35: warning: Member variable 'AnalysisPrefilterSelection::fPrefilterMask' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1066:35: warning: Member variable 'AnalysisPrefilterSelection::fPrefilterCutBit' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1249:33: warning: Member variable 'AnalysisSameEventPairing::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1249:33: warning: Member variable 'AnalysisSameEventPairing::fHistMan' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1249:33: warning: Member variable 'AnalysisSameEventPairing::fTrackFilterMask' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1249:33: warning: Member variable 'AnalysisSameEventPairing::fMuonFilterMask' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1249:33: warning: Member variable 'AnalysisSameEventPairing::fNCutsBarrel' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1249:33: warning: Member variable 'AnalysisSameEventPairing::fNCutsMuon' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1249:33: warning: Member variable 'AnalysisSameEventPairing::fNPairCuts' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1249:33: warning: Member variable 'AnalysisSameEventPairing::fNPairPerEvent' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1249:33: warning: Member variable 'AnalysisSameEventPairing::fEnableBarrelMixingHistos' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1249:33: warning: Member variable 'AnalysisSameEventPairing::fEnableBarrelHistos' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1249:33: warning: Member variable 'AnalysisSameEventPairing::fEnableMuonHistos' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1249:33: warning: Member variable 'AnalysisSameEventPairing::fEnableMuonMixingHistos' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1249:33: warning: Member variable 'AnalysisSameEventPairing::fEnableBarrelMuonHistos' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1249:33: warning: Member variable 'AnalysisSameEventPairing::fEnableBarrelMuonMixingHistos' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:2689:34: warning: Member variable 'AnalysisAsymmetricPairing::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:2689:34: warning: Member variable 'AnalysisAsymmetricPairing::fHistMan' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:2689:34: warning: Member variable 'AnalysisAsymmetricPairing::fNPairHistPrefixes' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:2689:34: warning: Member variable 'AnalysisAsymmetricPairing::fLegAFilterMask' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:2689:34: warning: Member variable 'AnalysisAsymmetricPairing::fLegBFilterMask' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:2689:34: warning: Member variable 'AnalysisAsymmetricPairing::fLegCFilterMask' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:2689:34: warning: Member variable 'AnalysisAsymmetricPairing::fCommonTrackCutMask' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:2689:34: warning: Member variable 'AnalysisAsymmetricPairing::fNLegCuts' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:2689:34: warning: Member variable 'AnalysisAsymmetricPairing::fNPairCuts' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:2689:34: warning: Member variable 'AnalysisAsymmetricPairing::fNCommonTrackCuts' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3426:30: warning: Member variable 'AnalysisDileptonTrack::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3426:30: warning: Member variable 'AnalysisDileptonTrack::fNCuts' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3426:30: warning: Member variable 'AnalysisDileptonTrack::fNLegCuts' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3426:30: warning: Member variable 'AnalysisDileptonTrack::fNPairCuts' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3426:30: warning: Member variable 'AnalysisDileptonTrack::fNCommonTrackCuts' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3426:30: warning: Member variable 'AnalysisDileptonTrack::fTrackCutBitMap' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3426:30: warning: Member variable 'AnalysisDileptonTrack::fValuesDilepton' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3426:30: warning: Member variable 'AnalysisDileptonTrack::fValuesHadron' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3426:30: warning: Member variable 'AnalysisDileptonTrack::fHistMan' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3426:30: warning: Member variable 'AnalysisDileptonTrack::hAcceptance_rec' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3426:30: warning: Member variable 'AnalysisDileptonTrack::hAcceptance_gen' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3426:30: warning: Member variable 'AnalysisDileptonTrack::hEfficiency_dilepton' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3426:30: warning: Member variable 'AnalysisDileptonTrack::hEfficiency_hadron' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3426:30: warning: Member variable 'AnalysisDileptonTrack::hMasswindow' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:4196:35: warning: Member variable 'AnalysisDileptonTrackTrack::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:4196:35: warning: Member variable 'AnalysisDileptonTrackTrack::fValuesQuadruplet' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:4196:35: warning: Member variable 'AnalysisDileptonTrackTrack::fHistMan' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1488:21: style: Local variable 'cutNamesStr' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1571:21: style: Local variable 'cutNamesStr' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1633:19: style: Local variable 'cutNamesStr' shadows outer variable [shadowVariable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:504:17: style: Variable 'bc2Events' can be declared as reference to const [constVariableReference]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:612:31: warning: Member variable 'AnalysisTrackSelection::fHistMan' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:612:31: warning: Member variable 'AnalysisTrackSelection::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:870:30: warning: Member variable 'AnalysisMuonSelection::fHistMan' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:870:30: warning: Member variable 'AnalysisMuonSelection::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1081:35: warning: Member variable 'AnalysisPrefilterSelection::fPairCut' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1081:35: warning: Member variable 'AnalysisPrefilterSelection::fPrefilterMask' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1081:35: warning: Member variable 'AnalysisPrefilterSelection::fPrefilterCutBit' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1264:33: warning: Member variable 'AnalysisSameEventPairing::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1264:33: warning: Member variable 'AnalysisSameEventPairing::fHistMan' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1264:33: warning: Member variable 'AnalysisSameEventPairing::fTrackFilterMask' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1264:33: warning: Member variable 'AnalysisSameEventPairing::fMuonFilterMask' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1264:33: warning: Member variable 'AnalysisSameEventPairing::fNCutsBarrel' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1264:33: warning: Member variable 'AnalysisSameEventPairing::fNCutsMuon' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1264:33: warning: Member variable 'AnalysisSameEventPairing::fNPairCuts' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1264:33: warning: Member variable 'AnalysisSameEventPairing::fNPairPerEvent' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1264:33: warning: Member variable 'AnalysisSameEventPairing::fEnableBarrelMixingHistos' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1264:33: warning: Member variable 'AnalysisSameEventPairing::fEnableBarrelHistos' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1264:33: warning: Member variable 'AnalysisSameEventPairing::fEnableMuonHistos' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1264:33: warning: Member variable 'AnalysisSameEventPairing::fEnableMuonMixingHistos' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1264:33: warning: Member variable 'AnalysisSameEventPairing::fEnableBarrelMuonHistos' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1264:33: warning: Member variable 'AnalysisSameEventPairing::fEnableBarrelMuonMixingHistos' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:2704:34: warning: Member variable 'AnalysisAsymmetricPairing::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:2704:34: warning: Member variable 'AnalysisAsymmetricPairing::fHistMan' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:2704:34: warning: Member variable 'AnalysisAsymmetricPairing::fNPairHistPrefixes' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:2704:34: warning: Member variable 'AnalysisAsymmetricPairing::fLegAFilterMask' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:2704:34: warning: Member variable 'AnalysisAsymmetricPairing::fLegBFilterMask' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:2704:34: warning: Member variable 'AnalysisAsymmetricPairing::fLegCFilterMask' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:2704:34: warning: Member variable 'AnalysisAsymmetricPairing::fCommonTrackCutMask' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:2704:34: warning: Member variable 'AnalysisAsymmetricPairing::fNLegCuts' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:2704:34: warning: Member variable 'AnalysisAsymmetricPairing::fNPairCuts' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:2704:34: warning: Member variable 'AnalysisAsymmetricPairing::fNCommonTrackCuts' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3441:30: warning: Member variable 'AnalysisDileptonTrack::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3441:30: warning: Member variable 'AnalysisDileptonTrack::fNCuts' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3441:30: warning: Member variable 'AnalysisDileptonTrack::fNLegCuts' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3441:30: warning: Member variable 'AnalysisDileptonTrack::fNPairCuts' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3441:30: warning: Member variable 'AnalysisDileptonTrack::fNCommonTrackCuts' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3441:30: warning: Member variable 'AnalysisDileptonTrack::fTrackCutBitMap' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3441:30: warning: Member variable 'AnalysisDileptonTrack::fValuesDilepton' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3441:30: warning: Member variable 'AnalysisDileptonTrack::fValuesHadron' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3441:30: warning: Member variable 'AnalysisDileptonTrack::fHistMan' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3441:30: warning: Member variable 'AnalysisDileptonTrack::hAcceptance_rec' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3441:30: warning: Member variable 'AnalysisDileptonTrack::hAcceptance_gen' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3441:30: warning: Member variable 'AnalysisDileptonTrack::hEfficiency_dilepton' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3441:30: warning: Member variable 'AnalysisDileptonTrack::hEfficiency_hadron' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3441:30: warning: Member variable 'AnalysisDileptonTrack::hMasswindow' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:4211:35: warning: Member variable 'AnalysisDileptonTrackTrack::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:4211:35: warning: Member variable 'AnalysisDileptonTrackTrack::fValuesQuadruplet' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:4211:35: warning: Member variable 'AnalysisDileptonTrackTrack::fHistMan' has no initializer. [uninitMemberVarNoCtor]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1503:21: style: Local variable 'cutNamesStr' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1586:21: style: Local variable 'cutNamesStr' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1648:19: style: Local variable 'cutNamesStr' shadows outer variable [shadowVariable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:505:17: style: Variable 'bc2Events' can be declared as reference to const [constVariableReference]
 ```
 
 #### `PWGDQ/Tasks/tableReader_withAssoc_direct.cxx`
@@ -3423,8 +3451,8 @@ PWGEM/Dilepton/TableProducer/skimmerOTS.cxx:46:19: warning: Member variable 'ski
 ```text
 PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:77:33: warning: Member variable 'skimmerPrimaryElectronQC::mRunNumber' has no initializer. [uninitMemberVarNoCtor]
 PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:77:33: warning: Member variable 'skimmerPrimaryElectronQC::d_bz' has no initializer. [uninitMemberVarNoCtor]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:328:36: warning: Identical condition '!track.hasITS()', second condition is always false [identicalConditionAfterEarlyExit]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:227:43: style: Local variable 'cutsMl' shadows outer variable [shadowVariable]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:337:36: warning: Identical condition '!track.hasITS()', second condition is always false [identicalConditionAfterEarlyExit]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:291:43: style: Local variable 'cutsMl' shadows outer variable [shadowVariable]
 ```
 
 #### `PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx`
@@ -3467,7 +3495,7 @@ PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:972:64: performance: S
 #### `PWGEM/Dilepton/TableProducer/treeCreatorMuonML.cxx`
 
 ```text
-PWGEM/Dilepton/TableProducer/treeCreatorMuonML.cxx:146:37: style: struct member 'TreeCreatorMuonML::muon_types' is never used. [unusedStructMember]
+PWGEM/Dilepton/TableProducer/treeCreatorMuonML.cxx:147:37: style: struct member 'TreeCreatorMuonML::muon_types' is never used. [unusedStructMember]
 ```
 
 #### `PWGEM/Dilepton/Tasks/MCtemplates.cxx`
@@ -3542,14 +3570,14 @@ PWGEM/Dilepton/Tasks/lmeeLFCocktail.cxx:352:9: style: Variable 'i' is reassigned
 #### `PWGEM/Dilepton/Tasks/matchingMFT.cxx`
 
 ```text
-PWGEM/Dilepton/Tasks/matchingMFT.cxx:602:8: style: Redundant initialization for 'pt'. The initialized value is overwritten before it is read. [redundantInitialization]
-PWGEM/Dilepton/Tasks/matchingMFT.cxx:603:9: style: Redundant initialization for 'eta'. The initialized value is overwritten before it is read. [redundantInitialization]
-PWGEM/Dilepton/Tasks/matchingMFT.cxx:218:43: style: Local variable 'cutsMl' shadows outer variable [shadowVariable]
-PWGEM/Dilepton/Tasks/matchingMFT.cxx:1197:13: style: Variable 'centralities' can be declared as const array [constVariable]
-PWGEM/Dilepton/Tasks/matchingMFT.cxx:1253:13: style: Variable 'centralities' can be declared as const array [constVariable]
-PWGEM/Dilepton/Tasks/matchingMFT.cxx:1316:13: style: Variable 'centralities' can be declared as const array [constVariable]
-PWGEM/Dilepton/Tasks/matchingMFT.cxx:173:37: style: struct member 'matchingMFT::muon_types' is never used. [unusedStructMember]
-PWGEM/Dilepton/Tasks/matchingMFT.cxx:178:11: style: struct member 'matchedCandidate::ptMCHMID' is never used. [unusedStructMember]
+PWGEM/Dilepton/Tasks/matchingMFT.cxx:605:8: style: Redundant initialization for 'pt'. The initialized value is overwritten before it is read. [redundantInitialization]
+PWGEM/Dilepton/Tasks/matchingMFT.cxx:606:9: style: Redundant initialization for 'eta'. The initialized value is overwritten before it is read. [redundantInitialization]
+PWGEM/Dilepton/Tasks/matchingMFT.cxx:221:43: style: Local variable 'cutsMl' shadows outer variable [shadowVariable]
+PWGEM/Dilepton/Tasks/matchingMFT.cxx:1200:13: style: Variable 'centralities' can be declared as const array [constVariable]
+PWGEM/Dilepton/Tasks/matchingMFT.cxx:1256:13: style: Variable 'centralities' can be declared as const array [constVariable]
+PWGEM/Dilepton/Tasks/matchingMFT.cxx:1319:13: style: Variable 'centralities' can be declared as const array [constVariable]
+PWGEM/Dilepton/Tasks/matchingMFT.cxx:176:37: style: struct member 'matchingMFT::muon_types' is never used. [unusedStructMember]
+PWGEM/Dilepton/Tasks/matchingMFT.cxx:181:11: style: struct member 'matchedCandidate::ptMCHMID' is never used. [unusedStructMember]
 ```
 
 #### `PWGEM/Dilepton/Tasks/studyDCAFitter.cxx`
@@ -3578,12 +3606,14 @@ PWGEM/Dilepton/Tasks/tableReaderBarrel.cxx:944:33: warning: Member variable 'Ana
 #### `PWGEM/Dilepton/Tasks/taggingHFE.cxx`
 
 ```text
-PWGEM/Dilepton/Tasks/taggingHFE.cxx:75:19: warning: Member variable 'taggingHFE::mRunNumber' has no initializer. [uninitMemberVarNoCtor]
-PWGEM/Dilepton/Tasks/taggingHFE.cxx:75:19: warning: Member variable 'taggingHFE::d_bz' has no initializer. [uninitMemberVarNoCtor]
-PWGEM/Dilepton/Tasks/taggingHFE.cxx:277:37: style: struct member 'taggingHFE::hadron_names' is never used. [unusedStructMember]
-PWGEM/Dilepton/Tasks/taggingHFE.cxx:278:37: style: struct member 'taggingHFE::pair_names' is never used. [unusedStructMember]
-PWGEM/Dilepton/Tasks/taggingHFE.cxx:279:37: style: struct member 'taggingHFE::hTypes' is never used. [unusedStructMember]
-PWGEM/Dilepton/Tasks/taggingHFE.cxx:280:37: style: struct member 'taggingHFE::promptTypes' is never used. [unusedStructMember]
+PWGEM/Dilepton/Tasks/taggingHFE.cxx:74:19: warning: Member variable 'taggingHFE::mRunNumber' has no initializer. [uninitMemberVarNoCtor]
+PWGEM/Dilepton/Tasks/taggingHFE.cxx:74:19: warning: Member variable 'taggingHFE::d_bz' has no initializer. [uninitMemberVarNoCtor]
+PWGEM/Dilepton/Tasks/taggingHFE.cxx:1167:64: performance: Searching before insertion is not necessary. Instead of 'mapCollisionTime[track.collisionId()]=track.tofEvTime()' consider using 'mapCollisionTime.try_emplace(track.collisionId(), track.tofEvTime());'. [stlFindInsert]
+PWGEM/Dilepton/Tasks/taggingHFE.cxx:2666:64: performance: Searching before insertion is not necessary. Instead of 'mapCollisionTime[track.collisionId()]=track.tofEvTime()' consider using 'mapCollisionTime.try_emplace(track.collisionId(), track.tofEvTime());'. [stlFindInsert]
+PWGEM/Dilepton/Tasks/taggingHFE.cxx:297:37: style: struct member 'taggingHFE::hadron_names' is never used. [unusedStructMember]
+PWGEM/Dilepton/Tasks/taggingHFE.cxx:298:37: style: struct member 'taggingHFE::pair_names' is never used. [unusedStructMember]
+PWGEM/Dilepton/Tasks/taggingHFE.cxx:299:37: style: struct member 'taggingHFE::hTypes' is never used. [unusedStructMember]
+PWGEM/Dilepton/Tasks/taggingHFE.cxx:300:37: style: struct member 'taggingHFE::promptTypes' is never used. [unusedStructMember]
 ```
 
 #### `PWGEM/Dilepton/Utils/EMTrack.h`
@@ -3800,7 +3830,7 @@ PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:79:16: warning: Member variable 'PCMQCMC::d_
 #### `PWGEM/PhotonMeson/Tasks/photonResoTask.cxx`
 
 ```text
-PWGEM/PhotonMeson/Tasks/photonResoTask.cxx:79:26: style: struct member 'PhotonResoTask::MinEnergy' is never used. [unusedStructMember]
+PWGEM/PhotonMeson/Tasks/photonResoTask.cxx:80:26: style: struct member 'PhotonResoTask::MinEnergy' is never used. [unusedStructMember]
 ```
 
 #### `PWGEM/PhotonMeson/Tasks/photonhbt.cxx`
@@ -3951,7 +3981,7 @@ PWGEM/Tasks/phosPi0.cxx:122:60: style: struct member 'PhosPi0::mAmbMixedEvents' 
 #### `PWGHF/D2H/Macros/runMassFitter.C`
 
 ```text
-PWGHF/D2H/Macros/runMassFitter.C:641:3: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
+PWGHF/D2H/Macros/runMassFitter.C:841:3: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
 ```
 
 #### `PWGHF/D2H/TableProducer/dataCreatorJpsiHadReduced.cxx`
@@ -3990,8 +4020,8 @@ PWGHF/D2H/Tasks/taskLbReduced.cxx:519:25: warning: Identical inner 'if' conditio
 #### `PWGHF/D2H/Tasks/taskNetCharmFluctuations.cxx`
 
 ```text
-PWGHF/D2H/Tasks/taskNetCharmFluctuations.cxx:250:89: style: Parameter 'acceptedCands' can be declared as reference to const [constParameterReference]
-PWGHF/D2H/Tasks/taskNetCharmFluctuations.cxx:292:92: style: Parameter 'acceptedCands' can be declared as reference to const [constParameterReference]
+PWGHF/D2H/Tasks/taskNetCharmFluctuations.cxx:252:89: style: Parameter 'acceptedCands' can be declared as reference to const [constParameterReference]
+PWGHF/D2H/Tasks/taskNetCharmFluctuations.cxx:294:92: style: Parameter 'acceptedCands' can be declared as reference to const [constParameterReference]
 ```
 
 #### `PWGHF/D2H/Tasks/taskXic0ToXiPi.cxx`
@@ -4022,7 +4052,7 @@ PWGHF/HFC/Macros/FitCorrel.C:274:14: style: Variable 'tpT' can be declared as po
 #### `PWGHF/HFC/TableProducer/correlatorDplusHadrons.cxx`
 
 ```text
-PWGHF/HFC/TableProducer/correlatorDplusHadrons.cxx:756:23: style: Local variable 'corrBinning' shadows outer variable [shadowVariable]
+PWGHF/HFC/TableProducer/correlatorDplusHadrons.cxx:809:23: style: Local variable 'corrBinning' shadows outer variable [shadowVariable]
 ```
 
 #### `PWGHF/HFC/TableProducer/correlatorDsHadrons.cxx`
@@ -4046,10 +4076,10 @@ PWGHF/HFC/Tasks/taskCorrelationDplusHadrons.cxx:315:10: style: Local variable 'e
 #### `PWGHF/HFC/Tasks/taskFlow.cxx`
 
 ```text
-PWGHF/HFC/Tasks/taskFlow.cxx:1049:9: style: The if condition is the same as the previous if condition [duplicateCondition]
-PWGHF/HFC/Tasks/taskFlow.cxx:1940:15: style: Local variable 'amplitude' shadows outer variable [shadowVariable]
-PWGHF/HFC/Tasks/taskFlow.cxx:1977:35: style: Local variable 'tracks1' shadows outer argument [shadowArgument]
-PWGHF/HFC/Tasks/taskFlow.cxx:1977:56: style: Local variable 'tracks2' shadows outer argument [shadowArgument]
+PWGHF/HFC/Tasks/taskFlow.cxx:1099:9: style: The if condition is the same as the previous if condition [duplicateCondition]
+PWGHF/HFC/Tasks/taskFlow.cxx:2042:15: style: Local variable 'amplitude' shadows outer variable [shadowVariable]
+PWGHF/HFC/Tasks/taskFlow.cxx:2084:35: style: Local variable 'tracks1' shadows outer argument [shadowArgument]
+PWGHF/HFC/Tasks/taskFlow.cxx:2084:56: style: Local variable 'tracks2' shadows outer argument [shadowArgument]
 ```
 
 #### `PWGHF/HFL/Tasks/taskSingleMuonMultMc.cxx`
@@ -4296,8 +4326,8 @@ PWGJE/Tasks/jetD0AngSubstructure.cxx:85:29: warning: Member variable 'JetD0AngSu
 #### `PWGJE/Tasks/jetDsSpecSubs.cxx`
 
 ```text
-PWGJE/Tasks/jetDsSpecSubs.cxx:95:17: style: Local variable 'jetR' shadows outer variable [shadowVariable]
-PWGJE/Tasks/jetDsSpecSubs.cxx:202:19: style: Local variable 'jetR' shadows outer variable [shadowVariable]
+PWGJE/Tasks/jetDsSpecSubs.cxx:96:17: style: Local variable 'jetR' shadows outer variable [shadowVariable]
+PWGJE/Tasks/jetDsSpecSubs.cxx:203:19: style: Local variable 'jetR' shadows outer variable [shadowVariable]
 ```
 
 #### `PWGJE/Tasks/jetFinderQA.cxx`
@@ -4307,7 +4337,7 @@ PWGJE/Tasks/jetFinderQA.cxx:407:16: style: Local variable 'trackEtaAxis' shadows
 PWGJE/Tasks/jetFinderQA.cxx:409:16: style: Local variable 'jetPtAxis' shadows outer variable [shadowVariable]
 PWGJE/Tasks/jetFinderQA.cxx:410:16: style: Local variable 'jetPtAxisRhoAreaSub' shadows outer variable [shadowVariable]
 PWGJE/Tasks/jetFinderQA.cxx:411:16: style: Local variable 'jetEtaAxis' shadows outer variable [shadowVariable]
-PWGJE/Tasks/jetFinderQA.cxx:1514:10: style: Local variable 'fillHistograms' shadows outer function [shadowFunction]
+PWGJE/Tasks/jetFinderQA.cxx:1544:10: style: Local variable 'fillHistograms' shadows outer function [shadowFunction]
 ```
 
 #### `PWGJE/Tasks/jetFormationTimeReclustering.cxx`
@@ -4348,8 +4378,8 @@ PWGJE/Tasks/jetSpectraCharged.cxx:1041:15: style: Local variable 'centrality' sh
 #### `PWGJE/Tasks/jetSpectraEseTask.cxx`
 
 ```text
-PWGJE/Tasks/jetSpectraEseTask.cxx:446:90: style: C-style pointer casting [cstyleCast]
-PWGJE/Tasks/jetSpectraEseTask.cxx:453:95: style: C-style pointer casting [cstyleCast]
+PWGJE/Tasks/jetSpectraEseTask.cxx:449:90: style: C-style pointer casting [cstyleCast]
+PWGJE/Tasks/jetSpectraEseTask.cxx:456:95: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `PWGJE/Tasks/jetSubstructure.cxx`
@@ -4514,18 +4544,18 @@ PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:221:22: warning: Member variabl
 PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:221:22: warning: Member variable 'mc3Bodyinfo::genPtProton' has no initializer. [uninitMemberVarNoCtor]
 PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:221:22: warning: Member variable 'mc3Bodyinfo::genPtPion' has no initializer. [uninitMemberVarNoCtor]
 PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:221:22: warning: Member variable 'mc3Bodyinfo::genPtDeuteron' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:221:22: warning: Member variable 'mc3Bodyinfo::isTrueH3L' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:221:22: warning: Member variable 'mc3Bodyinfo::isTrueAntiH3L' has no initializer. [uninitMemberVarNoCtor]
 PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:221:22: warning: Member variable 'mc3Bodyinfo::isReco' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:221:22: warning: Member variable 'mc3Bodyinfo::motherLabel' has no initializer. [uninitMemberVarNoCtor]
 PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:221:22: warning: Member variable 'mc3Bodyinfo::motherPdgCode' has no initializer. [uninitMemberVarNoCtor]
 PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:221:22: warning: Member variable 'mc3Bodyinfo::daughterPrPdgCode' has no initializer. [uninitMemberVarNoCtor]
 PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:221:22: warning: Member variable 'mc3Bodyinfo::daughterPiPdgCode' has no initializer. [uninitMemberVarNoCtor]
 PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:221:22: warning: Member variable 'mc3Bodyinfo::daughterDePdgCode' has no initializer. [uninitMemberVarNoCtor]
 PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:221:22: warning: Member variable 'mc3Bodyinfo::isDeuteronPrimary' has no initializer. [uninitMemberVarNoCtor]
 PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:221:22: warning: Member variable 'mc3Bodyinfo::survivedEventSel' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:738:31: style: Expression is always true because 'else if' condition is opposite to previous condition at line 736. [multiCondition]
-PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:564:11: style: Condition '!grpmag' is always false [knownConditionTrueFalse]
-PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:527:10: style: Local variable 'd_bz' shadows outer variable [shadowVariable]
+PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:737:31: style: Expression is always true because 'else if' condition is opposite to previous condition at line 735. [multiCondition]
+PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:563:11: style: Condition '!grpmag' is always false [knownConditionTrueFalse]
+PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:526:10: style: Local variable 'd_bz' shadows outer variable [shadowVariable]
+PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:222:9: style: struct member 'mc3Bodyinfo::label' is never used. [unusedStructMember]
 ```
 
 #### `PWGLF/TableProducer/Nuspex/ebyeMaker.cxx`
@@ -5067,8 +5097,8 @@ PWGLF/Tasks/GlobalEventProperties/nchStudypp.cxx:252:13: style: Local variable '
 #### `PWGLF/Tasks/GlobalEventProperties/studyPnch.cxx`
 
 ```text
-PWGLF/Tasks/GlobalEventProperties/studyPnch.cxx:188:12: style: Local variable 'hstat' shadows outer variable [shadowVariable]
-PWGLF/Tasks/GlobalEventProperties/studyPnch.cxx:189:13: style: Local variable 'x' shadows outer variable [shadowVariable]
+PWGLF/Tasks/GlobalEventProperties/studyPnch.cxx:186:12: style: Local variable 'hstat' shadows outer variable [shadowVariable]
+PWGLF/Tasks/GlobalEventProperties/studyPnch.cxx:187:13: style: Local variable 'x' shadows outer variable [shadowVariable]
 ```
 
 #### `PWGLF/Tasks/GlobalEventProperties/uccZdc.cxx`
@@ -5507,10 +5537,10 @@ PWGLF/Tasks/Resonances/kaonkaonanalysis.cxx:216:73: style: struct member 'kaonka
 
 ```text
 PWGLF/Tasks/Resonances/kstar892LightIon.cxx:63:25: warning: Member variable 'Kstar892LightIon::theta2' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Resonances/kstar892LightIon.cxx:791:18: style: Condition 'isMix' is always true [knownConditionTrueFalse]
-PWGLF/Tasks/Resonances/kstar892LightIon.cxx:1761:11: style: Local variable 'centrality' shadows outer variable [shadowVariable]
-PWGLF/Tasks/Resonances/kstar892LightIon.cxx:1134:32: style: Parameter 'pair' can be declared as reference to const [constParameterReference]
-PWGLF/Tasks/Resonances/kstar892LightIon.cxx:1207:32: style: Parameter 'pair' can be declared as reference to const [constParameterReference]
+PWGLF/Tasks/Resonances/kstar892LightIon.cxx:796:18: style: Condition 'isMix' is always true [knownConditionTrueFalse]
+PWGLF/Tasks/Resonances/kstar892LightIon.cxx:1766:11: style: Local variable 'centrality' shadows outer variable [shadowVariable]
+PWGLF/Tasks/Resonances/kstar892LightIon.cxx:1139:32: style: Parameter 'pair' can be declared as reference to const [constParameterReference]
+PWGLF/Tasks/Resonances/kstar892LightIon.cxx:1212:32: style: Parameter 'pair' can be declared as reference to const [constParameterReference]
 ```
 
 #### `PWGLF/Tasks/Resonances/kstarFlowv1.cxx`
@@ -5540,14 +5570,14 @@ PWGLF/Tasks/Resonances/kstarpbpb.cxx:603:28: style: Condition '!track2pion' is a
 PWGLF/Tasks/Resonances/kstarqa.cxx:71:16: warning: Member variable 'Kstarqa::pvec0' has no initializer. [uninitMemberVarNoCtor]
 PWGLF/Tasks/Resonances/kstarqa.cxx:71:16: warning: Member variable 'Kstarqa::pvec1' has no initializer. [uninitMemberVarNoCtor]
 PWGLF/Tasks/Resonances/kstarqa.cxx:71:16: warning: Member variable 'Kstarqa::theta2' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1047:20: style: Condition 'isMix' is always true [knownConditionTrueFalse]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1866:11: style: Local variable 'multiplicity' shadows outer variable [shadowVariable]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2841:11: style: Local variable 'multiplicity' shadows outer variable [shadowVariable]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1269:32: style: Parameter 'pair' can be declared as reference to const [constParameterReference]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1362:32: style: Parameter 'pair' can be declared as reference to const [constParameterReference]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2624:32: style: Parameter 'pair' can be declared as reference to const [constParameterReference]
-PWGLF/Tasks/Resonances/kstarqa.cxx:982:24: style: struct member 'Kstarqa::pvec0' is never used. [unusedStructMember]
-PWGLF/Tasks/Resonances/kstarqa.cxx:983:24: style: struct member 'Kstarqa::pvec1' is never used. [unusedStructMember]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1067:20: style: Condition 'isMix' is always true [knownConditionTrueFalse]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1914:11: style: Local variable 'multiplicity' shadows outer variable [shadowVariable]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2910:11: style: Local variable 'multiplicity' shadows outer variable [shadowVariable]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1296:32: style: Parameter 'pair' can be declared as reference to const [constParameterReference]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1396:32: style: Parameter 'pair' can be declared as reference to const [constParameterReference]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2693:32: style: Parameter 'pair' can be declared as reference to const [constParameterReference]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1002:24: style: struct member 'Kstarqa::pvec0' is never used. [unusedStructMember]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1003:24: style: struct member 'Kstarqa::pvec1' is never used. [unusedStructMember]
 ```
 
 #### `PWGLF/Tasks/Resonances/lambda1520analysis.cxx`
@@ -5620,24 +5650,24 @@ PWGLF/Tasks/Resonances/phianalysisrun3.cxx:106:16: style: Condition 'isMC' is al
 PWGLF/Tasks/Resonances/phianalysisrun3.cxx:116:28: style: struct member 'phianalysisrun3::resolution' is never used. [unusedStructMember]
 ```
 
-#### `PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx`
+#### `PWGLF/Tasks/Resonances/phianalysisrun3pbpb.cxx`
 
 ```text
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:58:29: warning: Member variable 'phianalysisrun3_PbPb::rapidity' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:58:29: warning: Member variable 'phianalysisrun3_PbPb::genMass' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:58:29: warning: Member variable 'phianalysisrun3_PbPb::recMass' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:58:29: warning: Member variable 'phianalysisrun3_PbPb::resolution' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:58:29: warning: Member variable 'phianalysisrun3_PbPb::pvec0' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:58:29: warning: Member variable 'phianalysisrun3_PbPb::pvec1' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:58:29: warning: Member variable 'phianalysisrun3_PbPb::pvec1rotation' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:195:16: style: Condition 'isMC' is always true [knownConditionTrueFalse]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:615:15: style: Local variable 'track1Sign' shadows outer variable [shadowVariable]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:641:15: style: Local variable 'track1Sign' shadows outer variable [shadowVariable]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:1949:34: style: Local variable 'pvec0' shadows outer variable [shadowVariable]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:1950:34: style: Local variable 'pvec1' shadows outer variable [shadowVariable]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:300:28: style: struct member 'phianalysisrun3_PbPb::resolution' is never used. [unusedStructMember]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:304:10: style: struct member 'phianalysisrun3_PbPb::massrotation' is never used. [unusedStructMember]
-PWGLF/Tasks/Resonances/phianalysisrun3_PbPb.cxx:308:19: style: struct member 'phianalysisrun3_PbPb::pvec1rotation' is never used. [unusedStructMember]
+PWGLF/Tasks/Resonances/phianalysisrun3pbpb.cxx:59:28: warning: Member variable 'Phianalysisrun3pbpb::rapidity' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/Tasks/Resonances/phianalysisrun3pbpb.cxx:59:28: warning: Member variable 'Phianalysisrun3pbpb::genMass' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/Tasks/Resonances/phianalysisrun3pbpb.cxx:59:28: warning: Member variable 'Phianalysisrun3pbpb::recMass' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/Tasks/Resonances/phianalysisrun3pbpb.cxx:59:28: warning: Member variable 'Phianalysisrun3pbpb::resolution' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/Tasks/Resonances/phianalysisrun3pbpb.cxx:59:28: warning: Member variable 'Phianalysisrun3pbpb::pvec0' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/Tasks/Resonances/phianalysisrun3pbpb.cxx:59:28: warning: Member variable 'Phianalysisrun3pbpb::pvec1' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/Tasks/Resonances/phianalysisrun3pbpb.cxx:59:28: warning: Member variable 'Phianalysisrun3pbpb::pvec1rotation' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/Tasks/Resonances/phianalysisrun3pbpb.cxx:196:16: style: Condition 'isMC' is always true [knownConditionTrueFalse]
+PWGLF/Tasks/Resonances/phianalysisrun3pbpb.cxx:616:15: style: Local variable 'track1Sign' shadows outer variable [shadowVariable]
+PWGLF/Tasks/Resonances/phianalysisrun3pbpb.cxx:642:15: style: Local variable 'track1Sign' shadows outer variable [shadowVariable]
+PWGLF/Tasks/Resonances/phianalysisrun3pbpb.cxx:1950:34: style: Local variable 'pvec0' shadows outer variable [shadowVariable]
+PWGLF/Tasks/Resonances/phianalysisrun3pbpb.cxx:1951:34: style: Local variable 'pvec1' shadows outer variable [shadowVariable]
+PWGLF/Tasks/Resonances/phianalysisrun3pbpb.cxx:301:28: style: struct member 'Phianalysisrun3pbpb::resolution' is never used. [unusedStructMember]
+PWGLF/Tasks/Resonances/phianalysisrun3pbpb.cxx:305:10: style: struct member 'Phianalysisrun3pbpb::massrotation' is never used. [unusedStructMember]
+PWGLF/Tasks/Resonances/phianalysisrun3pbpb.cxx:309:19: style: struct member 'Phianalysisrun3pbpb::pvec1rotation' is never used. [unusedStructMember]
 ```
 
 #### `PWGLF/Tasks/Resonances/phipbpb.cxx`
@@ -5711,7 +5741,7 @@ PWGLF/Tasks/Strangeness/cascpolsp.cxx:297:10: style: Local variable 'phiangle' s
 #### `PWGLF/Tasks/Strangeness/cascpostprocessing.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/cascpostprocessing.cxx:477:18: style: Condition '!isXi' is always true [knownConditionTrueFalse]
+PWGLF/Tasks/Strangeness/cascpostprocessing.cxx:482:18: style: Condition '!isXi' is always true [knownConditionTrueFalse]
 ```
 
 #### `PWGLF/Tasks/Strangeness/derivedcascadeanalysis.cxx`
@@ -5977,8 +6007,8 @@ PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:941:28: style: Unused variable: tmp
 #### `PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx:457:10: style: Variable 'doAssocCorrelations' can be declared as const array [constVariable]
-PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx:1128:32: style: Variable 'currentAssocParticles' can be declared as const array [constVariable]
+PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx:394:10: style: Variable 'doAssocCorrelations' can be declared as const array [constVariable]
+PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx:1184:32: style: Variable 'currentAssocParticles' can be declared as const array [constVariable]
 ```
 
 #### `PWGLF/Tasks/Strangeness/phik0shortanalysis.cxx`
@@ -6342,9 +6372,9 @@ PWGMM/Mult/Tasks/flattenicty-chrg.cxx:506:11: style: Variable 'deltaEeta' can be
 #### `PWGMM/Mult/Tasks/mftReassociationValidation.cxx`
 
 ```text
-PWGMM/Mult/Tasks/mftReassociationValidation.cxx:1040:7: style: Statements following 'return' will never be executed. [unreachableCode]
-PWGMM/Mult/Tasks/mftReassociationValidation.cxx:1234:14: style: Local variable 'collision' shadows outer argument [shadowArgument]
-PWGMM/Mult/Tasks/mftReassociationValidation.cxx:1529:14: style: Local variable 'collision' shadows outer argument [shadowArgument]
+PWGMM/Mult/Tasks/mftReassociationValidation.cxx:1041:7: style: Statements following 'return' will never be executed. [unreachableCode]
+PWGMM/Mult/Tasks/mftReassociationValidation.cxx:1235:14: style: Local variable 'collision' shadows outer argument [shadowArgument]
+PWGMM/Mult/Tasks/mftReassociationValidation.cxx:1530:14: style: Local variable 'collision' shadows outer argument [shadowArgument]
 ```
 
 #### `PWGMM/Mult/Tasks/pseudoEffMFT.cxx`
@@ -6587,11 +6617,11 @@ PWGUD/TableProducer/fwdTrackPropagation.cxx:98:33: style: Expression is always t
 #### `PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx`
 
 ```text
-PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:879:98: style: C-style pointer casting [cstyleCast]
-PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:225:15: style: Local variable 'newEventID' shadows outer variable [shadowVariable]
-PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:344:29: style: Variable 'ids' can be declared as reference to const [constVariableReference]
-PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:355:97: style: Parameter 'inIt' can be declared as reference to const [constParameterReference]
-PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:809:13: style: Variable 'vMuonIds' can be declared as reference to const [constVariableReference]
+PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:880:98: style: C-style pointer casting [cstyleCast]
+PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:226:15: style: Local variable 'newEventID' shadows outer variable [shadowVariable]
+PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:345:29: style: Variable 'ids' can be declared as reference to const [constVariableReference]
+PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:356:97: style: Parameter 'inIt' can be declared as reference to const [constParameterReference]
+PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:810:13: style: Variable 'vMuonIds' can be declared as reference to const [constVariableReference]
 ```
 
 #### `PWGUD/TableProducer/upcCandProducerMuon.cxx`
@@ -6602,6 +6632,16 @@ PWGUD/TableProducer/upcCandProducerMuon.cxx:168:15: style: Local variable 'newEv
 PWGUD/TableProducer/upcCandProducerMuon.cxx:287:29: style: Variable 'ids' can be declared as reference to const [constVariableReference]
 PWGUD/TableProducer/upcCandProducerMuon.cxx:298:97: style: Parameter 'inIt' can be declared as reference to const [constParameterReference]
 PWGUD/TableProducer/upcCandProducerMuon.cxx:465:13: style: Variable 'vMuonIds' can be declared as reference to const [constVariableReference]
+```
+
+#### `PWGUD/TableProducer/upcCandProducerSemiFwd.cxx`
+
+```text
+PWGUD/TableProducer/upcCandProducerSemiFwd.cxx:651:22: style: C-style pointer casting [cstyleCast]
+PWGUD/TableProducer/upcCandProducerSemiFwd.cxx:651:59: style: C-style pointer casting [cstyleCast]
+PWGUD/TableProducer/upcCandProducerSemiFwd.cxx:353:29: style: Variable 'ids' can be declared as reference to const [constVariableReference]
+PWGUD/TableProducer/upcCandProducerSemiFwd.cxx:363:97: style: Parameter 'inIt' can be declared as reference to const [constParameterReference]
+PWGUD/TableProducer/upcCandProducerSemiFwd.cxx:586:13: style: Variable 'vMuonIds' can be declared as reference to const [constVariableReference]
 ```
 
 #### `PWGUD/Tasks/FwdMuonsUPC.cxx`
@@ -6665,9 +6705,9 @@ PWGUD/Tasks/exclusiveTwoProtonsSG.cxx:446:40: style: The comparison 'dcaXYbool =
 #### `PWGUD/Tasks/flowCorrelationsUpc.cxx`
 
 ```text
-PWGUD/Tasks/flowCorrelationsUpc.cxx:356:91: style: C-style pointer casting [cstyleCast]
-PWGUD/Tasks/flowCorrelationsUpc.cxx:467:14: style: Local variable 'momentum' shadows outer variable [shadowVariable]
-PWGUD/Tasks/flowCorrelationsUpc.cxx:213:20: style: struct member 'FlowCorrelationsUpc::runNumbers' is never used. [unusedStructMember]
+PWGUD/Tasks/flowCorrelationsUpc.cxx:340:91: style: C-style pointer casting [cstyleCast]
+PWGUD/Tasks/flowCorrelationsUpc.cxx:451:14: style: Local variable 'momentum' shadows outer variable [shadowVariable]
+PWGUD/Tasks/flowCorrelationsUpc.cxx:197:20: style: struct member 'FlowCorrelationsUpc::runNumbers' is never used. [unusedStructMember]
 ```
 
 #### `PWGUD/Tasks/flowCumulantsUpc.cxx`
@@ -6678,6 +6718,13 @@ PWGUD/Tasks/flowCumulantsUpc.cxx:732:11: style: The if condition is the same as 
 PWGUD/Tasks/flowCumulantsUpc.cxx:833:11: style: The if condition is the same as the previous if condition [duplicateCondition]
 PWGUD/Tasks/flowCumulantsUpc.cxx:530:91: style: C-style pointer casting [cstyleCast]
 PWGUD/Tasks/flowCumulantsUpc.cxx:540:91: style: C-style pointer casting [cstyleCast]
+```
+
+#### `PWGUD/Tasks/flowLongRangeCorrUpc.cxx`
+
+```text
+PWGUD/Tasks/flowLongRangeCorrUpc.cxx:312:91: style: C-style pointer casting [cstyleCast]
+PWGUD/Tasks/flowLongRangeCorrUpc.cxx:135:29: style: struct member 'FlowLongRangeCorrUpc::Ft0IndexA' is never used. [unusedStructMember]
 ```
 
 #### `PWGUD/Tasks/sgFITAnalyzer.cxx`
@@ -6733,6 +6780,12 @@ PWGUD/Tasks/upcCandidateAnalyzer.cxx:737:43: style: C-style pointer casting [cst
 PWGUD/Tasks/upcCandidateAnalyzer.cxx:737:77: style: C-style pointer casting [cstyleCast]
 PWGUD/Tasks/upcCandidateAnalyzer.cxx:737:113: style: C-style pointer casting [cstyleCast]
 PWGUD/Tasks/upcCandidateAnalyzer.cxx:66:48: style: struct member 'UpcCandAnalyzer::fMeansSigmas' is never used. [unusedStructMember]
+```
+
+#### `PWGUD/Tasks/upcFwdJpsiRl.cxx`
+
+```text
+PWGUD/Tasks/upcFwdJpsiRl.cxx:353:46: style: Same expression in both branches of ternary operator. [duplicateExpressionTernary]
 ```
 
 #### `PWGUD/Tasks/upcPhotonuclearAnalysisJMG.cxx`
@@ -6793,6 +6846,12 @@ PWGUD/Tasks/upcPolarisationJpsiIncoh.cxx:170:13: style: struct member 'ZDCinfo::
 ```text
 PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx:480:111: performance: Function parameter 'selProtonIndices' should be passed by const reference. [passedByValue]
 PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx:480:147: performance: Function parameter 'selAntiProtonIndices' should be passed by const reference. [passedByValue]
+```
+
+#### `PWGUD/Tasks/upcSemiFwdJpsiRl.cxx`
+
+```text
+PWGUD/Tasks/upcSemiFwdJpsiRl.cxx:297:46: style: Same expression in both branches of ternary operator. [duplicateExpressionTernary]
 ```
 
 #### `PWGUD/Tasks/upcTauTau13topo.cxx`
