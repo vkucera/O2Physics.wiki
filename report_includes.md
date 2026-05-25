@@ -10,27 +10,28 @@ To access the full raw file, add `.md` in the URL.
 |---|---|
 | `ambiguous`                | 1 |
 | `explicit-relative-path`   | 11 |
-| `incomplete-absolute-path` | 49 |
+| `incomplete-absolute-path` | 51 |
 | `incomplete-relative-path` | 3 |
 | `unused`                   | 1 |
-| `wrong-format-external`    | 8 |
-| `wrong-format-local`       | 18 |
-| total                      | 91 |
+| `wrong-format-external`    | 16 |
+| `wrong-format-local`       | 20 |
+| total                      | 103 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 8 | 0.383 |
-| [`Common`](#common)                 | 17 | 0.399 |
-| [`DPG`](#dpg)                       | 7 | 0.219 |
+| [`ALICE3`](#alice3)                 | 8 | 0.384 |
+| [`Common`](#common)                 | 17 | 0.397 |
+| [`DPG`](#dpg)                       | 7 | 0.218 |
 | [`EventFiltering`](#eventfiltering) | 11 | 0.646 |
-| [`PWGEM`](#pwgem)                   | 10 | 0.132 |
+| [`PWGCF`](#pwgcf)                   | 8 | 0.0415 |
+| [`PWGEM`](#pwgem)                   | 14 | 0.178 |
 | [`PWGHF`](#pwghf)                   | 3 | 0.0259 |
-| [`PWGJE`](#pwgje)                   | 7 | 0.102 |
-| [`PWGLF`](#pwglf)                   | 16 | 0.0775 |
-| [`PWGMM`](#pwgmm)                   | 12 | 0.591 |
-| total                               | 91 | 0.0997 |
+| [`PWGJE`](#pwgje)                   | 7 | 0.101 |
+| [`PWGLF`](#pwglf)                   | 16 | 0.0764 |
+| [`PWGMM`](#pwgmm)                   | 12 | 0.589 |
+| total                               | 103 | 0.112 |
 
 ## Issues
 
@@ -245,6 +246,21 @@ EventFiltering/PWGUD/diffractionBCFilter.cxx:16: Explicit relative path ../filte
 EventFiltering/PWGUD/diffractionFilter.cxx:16: Explicit relative path ../filterTables.h [explicit-relative-path]
 ```
 
+### PWGCF
+
+#### `PWGCF/EbyEFluctuations/Tasks/nchCumulantsId.cxx`
+
+```text
+PWGCF/EbyEFluctuations/Tasks/nchCumulantsId.cxx:24: Wrong include format for external header CCDB/BasicCCDBManager.h [wrong-format-external]
+PWGCF/EbyEFluctuations/Tasks/nchCumulantsId.cxx:25: Wrong include format for external header Framework/ASoAHelpers.h [wrong-format-external]
+PWGCF/EbyEFluctuations/Tasks/nchCumulantsId.cxx:26: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
+PWGCF/EbyEFluctuations/Tasks/nchCumulantsId.cxx:27: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+PWGCF/EbyEFluctuations/Tasks/nchCumulantsId.cxx:28: Wrong include format for external header Framework/HistogramRegistry.h [wrong-format-external]
+PWGCF/EbyEFluctuations/Tasks/nchCumulantsId.cxx:29: Wrong include format for external header Framework/HistogramSpec.h [wrong-format-external]
+PWGCF/EbyEFluctuations/Tasks/nchCumulantsId.cxx:30: Wrong include format for external header Framework/O2DatabasePDGPlugin.h [wrong-format-external]
+PWGCF/EbyEFluctuations/Tasks/nchCumulantsId.cxx:31: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
+```
+
 ### PWGEM
 
 #### `PWGEM/Dilepton/TableProducer/skimmerPrimaryElectron.cxx`
@@ -252,6 +268,13 @@ EventFiltering/PWGUD/diffractionFilter.cxx:16: Explicit relative path ../filterT
 ```text
 PWGEM/Dilepton/TableProducer/skimmerPrimaryElectron.cxx:48: Incomplete absolute path PID/PIDTOFParamService.h to Common/Core/PID/PIDTOFParamService.h [incomplete-absolute-path]
 PWGEM/Dilepton/TableProducer/skimmerPrimaryElectron.cxx:48: Wrong include format for project header PID/PIDTOFParamService.h [wrong-format-local]
+```
+
+#### `PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronSCT.cxx`
+
+```text
+PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronSCT.cxx:50: Incomplete absolute path PID/PIDTOFParamService.h to Common/Core/PID/PIDTOFParamService.h [incomplete-absolute-path]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronSCT.cxx:50: Wrong include format for project header PID/PIDTOFParamService.h [wrong-format-local]
 ```
 
 #### `PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx`
@@ -266,6 +289,13 @@ PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:48: Wrong include form
 ```text
 PWGEM/Dilepton/Tasks/taggingHFE.cxx:47: Incomplete absolute path PID/PIDTOFParamService.h to Common/Core/PID/PIDTOFParamService.h [incomplete-absolute-path]
 PWGEM/Dilepton/Tasks/taggingHFE.cxx:47: Wrong include format for project header PID/PIDTOFParamService.h [wrong-format-local]
+```
+
+#### `PWGEM/Dilepton/Utils/ElectronModule.h`
+
+```text
+PWGEM/Dilepton/Utils/ElectronModule.h:56: Incomplete absolute path PID/PIDTOFParamService.h to Common/Core/PID/PIDTOFParamService.h [incomplete-absolute-path]
+PWGEM/Dilepton/Utils/ElectronModule.h:56: Wrong include format for project header PID/PIDTOFParamService.h [wrong-format-local]
 ```
 
 #### `PWGEM/Dilepton/Utils/MlResponseDielectronSingleTrack.h`
