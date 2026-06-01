@@ -10,28 +10,27 @@ To access the full raw file, add `.md` in the URL.
 |---|---|
 | `ambiguous`                | 1 |
 | `explicit-relative-path`   | 11 |
-| `incomplete-absolute-path` | 51 |
+| `incomplete-absolute-path` | 50 |
 | `incomplete-relative-path` | 3 |
 | `unused`                   | 1 |
-| `wrong-format-external`    | 16 |
+| `wrong-format-external`    | 8 |
 | `wrong-format-local`       | 20 |
-| total                      | 103 |
+| total                      | 94 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 8 | 0.384 |
-| [`Common`](#common)                 | 17 | 0.397 |
-| [`DPG`](#dpg)                       | 7 | 0.218 |
+| [`ALICE3`](#alice3)                 | 7 | 0.336 |
+| [`Common`](#common)                 | 17 | 0.396 |
+| [`DPG`](#dpg)                       | 7 | 0.216 |
 | [`EventFiltering`](#eventfiltering) | 11 | 0.646 |
-| [`PWGCF`](#pwgcf)                   | 8 | 0.0415 |
 | [`PWGEM`](#pwgem)                   | 14 | 0.178 |
-| [`PWGHF`](#pwghf)                   | 3 | 0.0259 |
+| [`PWGHF`](#pwghf)                   | 3 | 0.0257 |
 | [`PWGJE`](#pwgje)                   | 7 | 0.101 |
-| [`PWGLF`](#pwglf)                   | 16 | 0.0764 |
+| [`PWGLF`](#pwglf)                   | 16 | 0.0758 |
 | [`PWGMM`](#pwgmm)                   | 12 | 0.589 |
-| total                               | 103 | 0.112 |
+| total                               | 94 | 0.101 |
 
 ## Issues
 
@@ -66,12 +65,6 @@ ALICE3/TableProducer/OTF/onTheFlyRichPid.cxx:33: Incomplete absolute path Geomet
 
 ```text
 ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:27: Incomplete absolute path GeometryContainer.h to ALICE3/Core/GeometryContainer.h [incomplete-absolute-path]
-```
-
-#### `ALICE3/TableProducer/OTF/onTheFlyTracker.cxx`
-
-```text
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:26: Incomplete absolute path GeometryContainer.h to ALICE3/Core/GeometryContainer.h [incomplete-absolute-path]
 ```
 
 #### `ALICE3/TableProducer/OTF/onTheFlyTrackerPid.cxx`
@@ -244,21 +237,6 @@ EventFiltering/PWGUD/diffractionBCFilter.cxx:16: Explicit relative path ../filte
 
 ```text
 EventFiltering/PWGUD/diffractionFilter.cxx:16: Explicit relative path ../filterTables.h [explicit-relative-path]
-```
-
-### PWGCF
-
-#### `PWGCF/EbyEFluctuations/Tasks/nchCumulantsId.cxx`
-
-```text
-PWGCF/EbyEFluctuations/Tasks/nchCumulantsId.cxx:24: Wrong include format for external header CCDB/BasicCCDBManager.h [wrong-format-external]
-PWGCF/EbyEFluctuations/Tasks/nchCumulantsId.cxx:25: Wrong include format for external header Framework/ASoAHelpers.h [wrong-format-external]
-PWGCF/EbyEFluctuations/Tasks/nchCumulantsId.cxx:26: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
-PWGCF/EbyEFluctuations/Tasks/nchCumulantsId.cxx:27: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
-PWGCF/EbyEFluctuations/Tasks/nchCumulantsId.cxx:28: Wrong include format for external header Framework/HistogramRegistry.h [wrong-format-external]
-PWGCF/EbyEFluctuations/Tasks/nchCumulantsId.cxx:29: Wrong include format for external header Framework/HistogramSpec.h [wrong-format-external]
-PWGCF/EbyEFluctuations/Tasks/nchCumulantsId.cxx:30: Wrong include format for external header Framework/O2DatabasePDGPlugin.h [wrong-format-external]
-PWGCF/EbyEFluctuations/Tasks/nchCumulantsId.cxx:31: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
 ```
 
 ### PWGEM

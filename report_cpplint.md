@@ -9,7 +9,7 @@ To access the full raw file, add `.md` in the URL.
 | category | issues |
 |---|---|
 | `build/include`                 | 1 |
-| `build/include_what_you_use`    | 20 |
+| `build/include_what_you_use`    | 19 |
 | `readability/alt_tokens`        | 90 |
 | `readability/braces`            | 28 |
 | `readability/casting`           | 242 |
@@ -17,7 +17,7 @@ To access the full raw file, add `.md` in the URL.
 | `readability/multiline_comment` | 1 |
 | `runtime/arrays`                | 13 |
 | `runtime/explicit`              | 13 |
-| `runtime/int`                   | 32 |
+| `runtime/int`                   | 33 |
 | `runtime/string`                | 10 |
 | `whitespace/empty_if_body`      | 2 |
 | `whitespace/newline`            | 14 |
@@ -28,21 +28,21 @@ To access the full raw file, add `.md` in the URL.
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 6 | 0.288 |
-| [`Common`](#common)                 | 42 | 0.98 |
-| [`DPG`](#dpg)                       | 15 | 0.467 |
+| [`ALICE3`](#alice3)                 | 5 | 0.24 |
+| [`Common`](#common)                 | 42 | 0.979 |
+| [`DPG`](#dpg)                       | 15 | 0.462 |
 | [`EventFiltering`](#eventfiltering) | 8 | 0.47 |
-| [`PWGCF`](#pwgcf)                   | 220 | 1.14 |
-| [`PWGDQ`](#pwgdq)                   | 9 | 0.146 |
+| [`PWGCF`](#pwgcf)                   | 220 | 1.13 |
+| [`PWGDQ`](#pwgdq)                   | 9 | 0.145 |
 | [`PWGEM`](#pwgem)                   | 31 | 0.395 |
-| [`PWGHF`](#pwghf)                   | 2 | 0.0173 |
-| [`PWGJE`](#pwgje)                   | 27 | 0.389 |
-| [`PWGLF`](#pwglf)                   | 127 | 0.607 |
+| [`PWGHF`](#pwghf)                   | 2 | 0.0172 |
+| [`PWGJE`](#pwgje)                   | 27 | 0.388 |
+| [`PWGLF`](#pwglf)                   | 128 | 0.606 |
 | [`PWGMM`](#pwgmm)                   | 18 | 0.884 |
-| [`PWGUD`](#pwgud)                   | 15 | 0.322 |
+| [`PWGUD`](#pwgud)                   | 15 | 0.319 |
 | [`Tools`](#tools)                   | 3 | 0.59 |
 | [`Tutorials`](#tutorials)           | 12 | 1.11 |
-| total                               | 535 | 0.579 |
+| total                               | 535 | 0.576 |
 
 ## Issues
 
@@ -65,12 +65,6 @@ ALICE3/Core/FlatTrackSmearer.h:67:  Do not use variable-length arrays.  Use an a
 ```text
 ALICE3/TableProducer/alice3-centrality.cxx:55:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 ALICE3/TableProducer/alice3-centrality.cxx:48:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
-#### `ALICE3/TableProducer/alice3strangenessFinder.cxx`
-
-```text
-ALICE3/TableProducer/alice3strangenessFinder.cxx:106:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `ALICE3/Tasks/alice3-qa-multiplicity.cxx`
@@ -152,7 +146,7 @@ Common/TableProducer/timestamp.cxx:129:  Using deprecated casting style.  Use st
 #### `Common/Tasks/checkDataModelMC.cxx`
 
 ```text
-Common/Tasks/checkDataModelMC.cxx:58:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Common/Tasks/checkDataModelMC.cxx:59:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
 ```
 
 #### `Common/Tasks/flowTest.cxx`
@@ -643,9 +637,9 @@ PWGDQ/Macros/fit_library/VWGPdf.h:28:  You don't need a ; after a }  [readabilit
 #### `PWGEM/Dilepton/DataModel/dileptonTables.h`
 
 ```text
-PWGEM/Dilepton/DataModel/dileptonTables.h:1212:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGEM/Dilepton/DataModel/dileptonTables.h:1259:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGEM/Dilepton/DataModel/dileptonTables.h:1265:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:1220:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:1267:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:1273:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 ```
 
 #### `PWGEM/Dilepton/DataModel/lmeeMLTables.h`
@@ -962,12 +956,13 @@ PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2248:  Using C-style cast.  Us
 #### `PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:1741:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:1751:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:1839:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:1849:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:1895:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:1911:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:1917:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:1927:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:2015:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:2025:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:2073:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:2088:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:2209:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
 #### `PWGLF/Utils/v0SelectionGroup.cxx`
