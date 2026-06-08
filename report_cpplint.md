@@ -9,40 +9,40 @@ To access the full raw file, add `.md` in the URL.
 | category | issues |
 |---|---|
 | `build/include`                 | 1 |
-| `build/include_what_you_use`    | 19 |
+| `build/include_what_you_use`    | 20 |
 | `readability/alt_tokens`        | 90 |
 | `readability/braces`            | 28 |
-| `readability/casting`           | 242 |
+| `readability/casting`           | 241 |
 | `readability/inheritance`       | 41 |
 | `readability/multiline_comment` | 1 |
 | `runtime/arrays`                | 13 |
 | `runtime/explicit`              | 13 |
-| `runtime/int`                   | 33 |
+| `runtime/int`                   | 41 |
 | `runtime/string`                | 10 |
 | `whitespace/empty_if_body`      | 2 |
 | `whitespace/newline`            | 14 |
 | `whitespace/parens`             | 28 |
-| total                           | 535 |
+| total                           | 543 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`ALICE3`](#alice3)                 | 5 | 0.24 |
-| [`Common`](#common)                 | 42 | 0.979 |
+| [`Common`](#common)                 | 44 | 1.02 |
 | [`DPG`](#dpg)                       | 15 | 0.462 |
 | [`EventFiltering`](#eventfiltering) | 8 | 0.47 |
-| [`PWGCF`](#pwgcf)                   | 220 | 1.13 |
-| [`PWGDQ`](#pwgdq)                   | 9 | 0.145 |
+| [`PWGCF`](#pwgcf)                   | 220 | 1.12 |
+| [`PWGDQ`](#pwgdq)                   | 15 | 0.241 |
 | [`PWGEM`](#pwgem)                   | 31 | 0.395 |
-| [`PWGHF`](#pwghf)                   | 2 | 0.0172 |
+| [`PWGHF`](#pwghf)                   | 2 | 0.0171 |
 | [`PWGJE`](#pwgje)                   | 27 | 0.388 |
-| [`PWGLF`](#pwglf)                   | 128 | 0.606 |
-| [`PWGMM`](#pwgmm)                   | 18 | 0.884 |
-| [`PWGUD`](#pwgud)                   | 15 | 0.319 |
+| [`PWGLF`](#pwglf)                   | 128 | 0.602 |
+| [`PWGMM`](#pwgmm)                   | 18 | 0.883 |
+| [`PWGUD`](#pwgud)                   | 15 | 0.32 |
 | [`Tools`](#tools)                   | 3 | 0.59 |
 | [`Tutorials`](#tutorials)           | 12 | 1.11 |
-| total                               | 535 | 0.576 |
+| total                               | 543 | 0.583 |
 
 ## Issues
 
@@ -94,8 +94,10 @@ Common/CCDB/macros/upload_event_selection_params.C:40:  Do not use variable-leng
 ```text
 Common/Core/PID/TPCPIDResponse.h:80:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Common/Core/PID/TPCPIDResponse.h:89:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Common/Core/PID/TPCPIDResponse.h:133:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Common/Core/PID/TPCPIDResponse.h:182:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Common/Core/PID/TPCPIDResponse.h:102:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Common/Core/PID/TPCPIDResponse.h:138:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Common/Core/PID/TPCPIDResponse.h:147:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Common/Core/PID/TPCPIDResponse.h:191:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
 #### `Common/Core/TrackSelection.cxx`
@@ -143,6 +145,12 @@ Common/TableProducer/match-mft-ft0.cxx:233:  Using C-style cast.  Use static_cas
 Common/TableProducer/timestamp.cxx:129:  Using deprecated casting style.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
 ```
 
+#### `Common/Tasks/centralityQa.cxx`
+
+```text
+Common/Tasks/centralityQa.cxx:42:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
 #### `Common/Tasks/checkDataModelMC.cxx`
 
 ```text
@@ -174,12 +182,6 @@ Common/Tools/Multiplicity/MultModule.h:466:  Do not use variable-length arrays. 
 ```text
 Common/Tools/Multiplicity/multCalibrator.cxx:356:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
 Common/Tools/Multiplicity/multCalibrator.cxx:357:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-```
-
-#### `Common/Tools/timestampModule.h`
-
-```text
-Common/Tools/timestampModule.h:139:  Using deprecated casting style.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
 ```
 
 ### DPG
@@ -596,6 +598,17 @@ PWGDQ/Core/AnalysisCompositeCut.h:40:  Using C-style cast.  Use reinterpret_cast
 PWGDQ/Core/MCSignal.h:334:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
 ```
 
+#### `PWGDQ/Core/MixingHandler.h`
+
+```text
+PWGDQ/Core/MixingHandler.h:59:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGDQ/Core/MixingHandler.h:76:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGDQ/Core/MixingHandler.h:140:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGDQ/Core/MixingHandler.h:166:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGDQ/Core/MixingHandler.h:173:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGDQ/Core/MixingHandler.h:190:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+```
+
 #### `PWGDQ/Macros/fit_library/CB2Pdf.cxx`
 
 ```text
@@ -637,15 +650,15 @@ PWGDQ/Macros/fit_library/VWGPdf.h:28:  You don't need a ; after a }  [readabilit
 #### `PWGEM/Dilepton/DataModel/dileptonTables.h`
 
 ```text
-PWGEM/Dilepton/DataModel/dileptonTables.h:1220:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGEM/Dilepton/DataModel/dileptonTables.h:1267:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGEM/Dilepton/DataModel/dileptonTables.h:1273:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:1221:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:1268:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:1274:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 ```
 
 #### `PWGEM/Dilepton/DataModel/lmeeMLTables.h`
 
 ```text
-PWGEM/Dilepton/DataModel/lmeeMLTables.h:55:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/lmeeMLTables.h:65:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 ```
 
 #### `PWGEM/Dilepton/Tasks/MCtemplates.cxx`

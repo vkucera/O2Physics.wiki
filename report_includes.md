@@ -13,24 +13,24 @@ To access the full raw file, add `.md` in the URL.
 | `incomplete-absolute-path` | 50 |
 | `incomplete-relative-path` | 3 |
 | `unused`                   | 1 |
-| `wrong-format-external`    | 8 |
+| `wrong-format-external`    | 21 |
 | `wrong-format-local`       | 20 |
-| total                      | 94 |
+| total                      | 107 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`ALICE3`](#alice3)                 | 7 | 0.336 |
-| [`Common`](#common)                 | 17 | 0.396 |
+| [`Common`](#common)                 | 17 | 0.393 |
 | [`DPG`](#dpg)                       | 7 | 0.216 |
 | [`EventFiltering`](#eventfiltering) | 11 | 0.646 |
 | [`PWGEM`](#pwgem)                   | 14 | 0.178 |
 | [`PWGHF`](#pwghf)                   | 3 | 0.0257 |
 | [`PWGJE`](#pwgje)                   | 7 | 0.101 |
-| [`PWGLF`](#pwglf)                   | 16 | 0.0758 |
+| [`PWGLF`](#pwglf)                   | 29 | 0.136 |
 | [`PWGMM`](#pwgmm)                   | 12 | 0.589 |
-| total                               | 94 | 0.101 |
+| total                               | 107 | 0.115 |
 
 ## Issues
 
@@ -251,8 +251,8 @@ PWGEM/Dilepton/TableProducer/skimmerPrimaryElectron.cxx:48: Wrong include format
 #### `PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronSCT.cxx`
 
 ```text
-PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronSCT.cxx:50: Incomplete absolute path PID/PIDTOFParamService.h to Common/Core/PID/PIDTOFParamService.h [incomplete-absolute-path]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronSCT.cxx:50: Wrong include format for project header PID/PIDTOFParamService.h [wrong-format-local]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronSCT.cxx:38: Incomplete absolute path PID/PIDTOFParamService.h to Common/Core/PID/PIDTOFParamService.h [incomplete-absolute-path]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronSCT.cxx:38: Wrong include format for project header PID/PIDTOFParamService.h [wrong-format-local]
 ```
 
 #### `PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx`
@@ -265,8 +265,8 @@ PWGEM/Dilepton/TableProducer/treeCreatorElectronMLDDA.cxx:48: Wrong include form
 #### `PWGEM/Dilepton/Tasks/taggingHFE.cxx`
 
 ```text
-PWGEM/Dilepton/Tasks/taggingHFE.cxx:47: Incomplete absolute path PID/PIDTOFParamService.h to Common/Core/PID/PIDTOFParamService.h [incomplete-absolute-path]
-PWGEM/Dilepton/Tasks/taggingHFE.cxx:47: Wrong include format for project header PID/PIDTOFParamService.h [wrong-format-local]
+PWGEM/Dilepton/Tasks/taggingHFE.cxx:48: Incomplete absolute path PID/PIDTOFParamService.h to Common/Core/PID/PIDTOFParamService.h [incomplete-absolute-path]
+PWGEM/Dilepton/Tasks/taggingHFE.cxx:48: Wrong include format for project header PID/PIDTOFParamService.h [wrong-format-local]
 ```
 
 #### `PWGEM/Dilepton/Utils/ElectronModule.h`
@@ -373,6 +373,34 @@ PWGLF/TableProducer/Nuspex/hyperkinkRecoTask.cxx:44: Wrong include format for pr
 ```text
 PWGLF/TableProducer/Nuspex/pidTOFGeneric.cxx:40: Incomplete absolute path PID/PIDTOF.h to Common/Core/PID/PIDTOF.h [incomplete-absolute-path]
 PWGLF/TableProducer/Nuspex/pidTOFGeneric.cxx:40: Wrong include format for project header PID/PIDTOF.h [wrong-format-local]
+```
+
+#### `PWGLF/TableProducer/Strangeness/Converters/stradautrackstofpidconverter3.cxx`
+
+```text
+PWGLF/TableProducer/Strangeness/Converters/stradautrackstofpidconverter3.cxx:21: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
+PWGLF/TableProducer/Strangeness/Converters/stradautrackstofpidconverter3.cxx:22: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+PWGLF/TableProducer/Strangeness/Converters/stradautrackstofpidconverter3.cxx:23: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
+```
+
+#### `PWGLF/TableProducer/Strangeness/Converters/straevselextrasconverter2.cxx`
+
+```text
+PWGLF/TableProducer/Strangeness/Converters/straevselextrasconverter2.cxx:14: Wrong include format for external header CCDB/BasicCCDBManager.h [wrong-format-external]
+PWGLF/TableProducer/Strangeness/Converters/straevselextrasconverter2.cxx:15: Wrong include format for external header DataFormatsParameters/AggregatedRunInfo.h [wrong-format-external]
+PWGLF/TableProducer/Strangeness/Converters/straevselextrasconverter2.cxx:16: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
+PWGLF/TableProducer/Strangeness/Converters/straevselextrasconverter2.cxx:17: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+PWGLF/TableProducer/Strangeness/Converters/straevselextrasconverter2.cxx:18: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
+```
+
+#### `PWGLF/TableProducer/Strangeness/Converters/straevselsconverter6.cxx`
+
+```text
+PWGLF/TableProducer/Strangeness/Converters/straevselsconverter6.cxx:14: Wrong include format for external header CCDB/BasicCCDBManager.h [wrong-format-external]
+PWGLF/TableProducer/Strangeness/Converters/straevselsconverter6.cxx:15: Wrong include format for external header DataFormatsParameters/AggregatedRunInfo.h [wrong-format-external]
+PWGLF/TableProducer/Strangeness/Converters/straevselsconverter6.cxx:16: Wrong include format for external header Framework/AnalysisDataModel.h [wrong-format-external]
+PWGLF/TableProducer/Strangeness/Converters/straevselsconverter6.cxx:17: Wrong include format for external header Framework/AnalysisTask.h [wrong-format-external]
+PWGLF/TableProducer/Strangeness/Converters/straevselsconverter6.cxx:18: Wrong include format for external header Framework/runDataProcessing.h [wrong-format-external]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx`
