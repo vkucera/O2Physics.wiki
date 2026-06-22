@@ -9,10 +9,10 @@ To access the full raw file, add `.md` in the URL.
 | category | issues |
 |---|---|
 | `build/include`                 | 1 |
-| `build/include_what_you_use`    | 19 |
+| `build/include_what_you_use`    | 20 |
 | `readability/alt_tokens`        | 90 |
 | `readability/braces`            | 28 |
-| `readability/casting`           | 241 |
+| `readability/casting`           | 239 |
 | `readability/inheritance`       | 41 |
 | `readability/multiline_comment` | 1 |
 | `runtime/arrays`                | 13 |
@@ -22,27 +22,27 @@ To access the full raw file, add `.md` in the URL.
 | `whitespace/empty_if_body`      | 2 |
 | `whitespace/newline`            | 14 |
 | `whitespace/parens`             | 28 |
-| total                           | 542 |
+| total                           | 541 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 5 | 0.236 |
+| [`ALICE3`](#alice3)                 | 5 | 0.232 |
 | [`Common`](#common)                 | 43 | 0.985 |
 | [`DPG`](#dpg)                       | 15 | 0.462 |
 | [`EventFiltering`](#eventfiltering) | 8 | 0.47 |
-| [`PWGCF`](#pwgcf)                   | 220 | 1.11 |
-| [`PWGDQ`](#pwgdq)                   | 15 | 0.24 |
+| [`PWGCF`](#pwgcf)                   | 220 | 1.1 |
+| [`PWGDQ`](#pwgdq)                   | 16 | 0.25 |
 | [`PWGEM`](#pwgem)                   | 31 | 0.376 |
-| [`PWGHF`](#pwghf)                   | 2 | 0.0167 |
-| [`PWGJE`](#pwgje)                   | 27 | 0.384 |
-| [`PWGLF`](#pwglf)                   | 128 | 0.596 |
+| [`PWGHF`](#pwghf)                   | 2 | 0.0165 |
+| [`PWGJE`](#pwgje)                   | 27 | 0.379 |
+| [`PWGLF`](#pwglf)                   | 126 | 0.583 |
 | [`PWGMM`](#pwgmm)                   | 18 | 0.883 |
-| [`PWGUD`](#pwgud)                   | 15 | 0.32 |
+| [`PWGUD`](#pwgud)                   | 15 | 0.316 |
 | [`Tools`](#tools)                   | 3 | 0.589 |
 | [`Tutorials`](#tutorials)           | 12 | 1.11 |
-| total                               | 542 | 0.574 |
+| total                               | 541 | 0.568 |
 
 ## Issues
 
@@ -595,12 +595,12 @@ PWGDQ/Core/MCSignal.h:334:  Complex multi-line /*...*/-style comment found. Lint
 #### `PWGDQ/Core/MixingHandler.h`
 
 ```text
-PWGDQ/Core/MixingHandler.h:59:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGDQ/Core/MixingHandler.h:76:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGDQ/Core/MixingHandler.h:140:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGDQ/Core/MixingHandler.h:166:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGDQ/Core/MixingHandler.h:173:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGDQ/Core/MixingHandler.h:190:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGDQ/Core/MixingHandler.h:60:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGDQ/Core/MixingHandler.h:77:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGDQ/Core/MixingHandler.h:153:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGDQ/Core/MixingHandler.h:179:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGDQ/Core/MixingHandler.h:186:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGDQ/Core/MixingHandler.h:203:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 ```
 
 #### `PWGDQ/Macros/fit_library/CB2Pdf.cxx`
@@ -637,6 +637,12 @@ PWGDQ/Macros/fit_library/Pol4ExpPdf.h:31:  You don't need a ; after a }  [readab
 
 ```text
 PWGDQ/Macros/fit_library/VWGPdf.h:28:  You don't need a ; after a }  [readability/braces] [4]
+```
+
+#### `PWGDQ/Tasks/qaMatching.cxx`
+
+```text
+PWGDQ/Tasks/qaMatching.cxx:2901:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
 ```
 
 ### PWGEM
@@ -919,13 +925,6 @@ PWGLF/Tasks/Resonances/f1protoncorrelation.cxx:393:  Using C-style cast.  Use st
 PWGLF/Tasks/Resonances/f1protoncorrelation.cxx:395:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 PWGLF/Tasks/Resonances/f1protoncorrelation.cxx:991:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
 PWGLF/Tasks/Resonances/f1protoncorrelation.cxx:1137:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-```
-
-#### `PWGLF/Tasks/Resonances/k892hadronphoton.cxx`
-
-```text
-PWGLF/Tasks/Resonances/k892hadronphoton.cxx:1001:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Resonances/k892hadronphoton.cxx:1009:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGLF/Tasks/Resonances/lambdav2.cxx`
