@@ -9,40 +9,40 @@ To access the full raw file, add `.md` in the URL.
 | category | issues |
 |---|---|
 | `build/include`                 | 1 |
-| `build/include_what_you_use`    | 20 |
+| `build/include_what_you_use`    | 19 |
 | `readability/alt_tokens`        | 90 |
 | `readability/braces`            | 28 |
-| `readability/casting`           | 239 |
+| `readability/casting`           | 232 |
 | `readability/inheritance`       | 41 |
 | `readability/multiline_comment` | 1 |
 | `runtime/arrays`                | 13 |
 | `runtime/explicit`              | 13 |
-| `runtime/int`                   | 41 |
+| `runtime/int`                   | 35 |
 | `runtime/string`                | 10 |
 | `whitespace/empty_if_body`      | 2 |
 | `whitespace/newline`            | 14 |
 | `whitespace/parens`             | 28 |
-| total                           | 541 |
+| total                           | 527 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`ALICE3`](#alice3)                 | 5 | 0.232 |
-| [`Common`](#common)                 | 43 | 0.985 |
-| [`DPG`](#dpg)                       | 15 | 0.462 |
+| [`Common`](#common)                 | 43 | 0.984 |
+| [`DPG`](#dpg)                       | 15 | 0.46 |
 | [`EventFiltering`](#eventfiltering) | 8 | 0.47 |
-| [`PWGCF`](#pwgcf)                   | 220 | 1.1 |
-| [`PWGDQ`](#pwgdq)                   | 16 | 0.25 |
-| [`PWGEM`](#pwgem)                   | 31 | 0.376 |
+| [`PWGCF`](#pwgcf)                   | 220 | 1.09 |
+| [`PWGDQ`](#pwgdq)                   | 8 | 0.124 |
+| [`PWGEM`](#pwgem)                   | 31 | 0.38 |
 | [`PWGHF`](#pwghf)                   | 2 | 0.0165 |
-| [`PWGJE`](#pwgje)                   | 27 | 0.379 |
-| [`PWGLF`](#pwglf)                   | 126 | 0.583 |
-| [`PWGMM`](#pwgmm)                   | 18 | 0.883 |
-| [`PWGUD`](#pwgud)                   | 15 | 0.316 |
+| [`PWGJE`](#pwgje)                   | 27 | 0.378 |
+| [`PWGLF`](#pwglf)                   | 126 | 0.581 |
+| [`PWGMM`](#pwgmm)                   | 18 | 0.881 |
+| [`PWGUD`](#pwgud)                   | 9 | 0.19 |
 | [`Tools`](#tools)                   | 3 | 0.589 |
 | [`Tutorials`](#tutorials)           | 12 | 1.11 |
-| total                               | 541 | 0.568 |
+| total                               | 527 | 0.552 |
 
 ## Issues
 
@@ -583,24 +583,12 @@ PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.h:201:  Use o
 
 ```text
 PWGDQ/Core/AnalysisCompositeCut.h:31:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-PWGDQ/Core/AnalysisCompositeCut.h:40:  Using C-style cast.  Use reinterpret_cast<AnalysisCompositeCut*>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGDQ/Core/MCSignal.h`
 
 ```text
 PWGDQ/Core/MCSignal.h:334:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
-```
-
-#### `PWGDQ/Core/MixingHandler.h`
-
-```text
-PWGDQ/Core/MixingHandler.h:60:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGDQ/Core/MixingHandler.h:77:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGDQ/Core/MixingHandler.h:153:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGDQ/Core/MixingHandler.h:179:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGDQ/Core/MixingHandler.h:186:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGDQ/Core/MixingHandler.h:203:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 ```
 
 #### `PWGDQ/Macros/fit_library/CB2Pdf.cxx`
@@ -639,20 +627,14 @@ PWGDQ/Macros/fit_library/Pol4ExpPdf.h:31:  You don't need a ; after a }  [readab
 PWGDQ/Macros/fit_library/VWGPdf.h:28:  You don't need a ; after a }  [readability/braces] [4]
 ```
 
-#### `PWGDQ/Tasks/qaMatching.cxx`
-
-```text
-PWGDQ/Tasks/qaMatching.cxx:2901:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
-```
-
 ### PWGEM
 
 #### `PWGEM/Dilepton/DataModel/dileptonTables.h`
 
 ```text
-PWGEM/Dilepton/DataModel/dileptonTables.h:1221:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGEM/Dilepton/DataModel/dileptonTables.h:1268:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGEM/Dilepton/DataModel/dileptonTables.h:1274:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:1245:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:1292:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:1298:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 ```
 
 #### `PWGEM/Dilepton/DataModel/lmeeMLTables.h`
@@ -1058,12 +1040,6 @@ PWGUD/TableProducer/DGBCCandProducer.cxx:134:  Using C-style cast.  Use static_c
 PWGUD/TableProducer/DGBCCandProducer.cxx:150:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 PWGUD/TableProducer/DGBCCandProducer.cxx:218:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
 PWGUD/TableProducer/DGBCCandProducer.cxx:234:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-PWGUD/TableProducer/DGBCCandProducer.cxx:471:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGUD/TableProducer/DGBCCandProducer.cxx:475:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGUD/TableProducer/DGBCCandProducer.cxx:517:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGUD/TableProducer/DGBCCandProducer.cxx:521:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGUD/TableProducer/DGBCCandProducer.cxx:686:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGUD/TableProducer/DGBCCandProducer.cxx:690:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGUD/Tasks/sgFITAnalyzer.cxx`

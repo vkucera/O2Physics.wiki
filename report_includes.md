@@ -23,13 +23,13 @@ To access the full raw file, add `.md` in the URL.
 |---|---|---|
 | [`ALICE3`](#alice3)                 | 7 | 0.325 |
 | [`Common`](#common)                 | 17 | 0.389 |
-| [`DPG`](#dpg)                       | 7 | 0.216 |
+| [`DPG`](#dpg)                       | 7 | 0.215 |
 | [`EventFiltering`](#eventfiltering) | 11 | 0.646 |
-| [`PWGEM`](#pwgem)                   | 14 | 0.17 |
+| [`PWGEM`](#pwgem)                   | 14 | 0.172 |
 | [`PWGHF`](#pwghf)                   | 3 | 0.0247 |
-| [`PWGJE`](#pwgje)                   | 7 | 0.0983 |
+| [`PWGJE`](#pwgje)                   | 7 | 0.098 |
 | [`PWGLF`](#pwglf)                   | 26 | 0.12 |
-| [`PWGMM`](#pwgmm)                   | 12 | 0.589 |
+| [`PWGMM`](#pwgmm)                   | 12 | 0.587 |
 | total                               | 104 | 0.109 |
 
 ## Issues
