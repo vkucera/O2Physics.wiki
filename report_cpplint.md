@@ -8,11 +8,12 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
+| `build/header_guard`            | 2 |
 | `build/include`                 | 1 |
 | `build/include_what_you_use`    | 19 |
 | `readability/alt_tokens`        | 90 |
 | `readability/braces`            | 28 |
-| `readability/casting`           | 232 |
+| `readability/casting`           | 225 |
 | `readability/inheritance`       | 41 |
 | `readability/multiline_comment` | 1 |
 | `runtime/arrays`                | 13 |
@@ -22,27 +23,27 @@ To access the full raw file, add `.md` in the URL.
 | `whitespace/empty_if_body`      | 2 |
 | `whitespace/newline`            | 14 |
 | `whitespace/parens`             | 28 |
-| total                           | 527 |
+| total                           | 522 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`ALICE3`](#alice3)                 | 5 | 0.232 |
-| [`Common`](#common)                 | 43 | 0.984 |
+| [`Common`](#common)                 | 36 | 0.846 |
 | [`DPG`](#dpg)                       | 15 | 0.46 |
 | [`EventFiltering`](#eventfiltering) | 8 | 0.47 |
-| [`PWGCF`](#pwgcf)                   | 220 | 1.09 |
+| [`PWGCF`](#pwgcf)                   | 220 | 1.08 |
 | [`PWGDQ`](#pwgdq)                   | 8 | 0.124 |
-| [`PWGEM`](#pwgem)                   | 31 | 0.38 |
-| [`PWGHF`](#pwghf)                   | 2 | 0.0165 |
+| [`PWGEM`](#pwgem)                   | 33 | 0.402 |
+| [`PWGHF`](#pwghf)                   | 2 | 0.0164 |
 | [`PWGJE`](#pwgje)                   | 27 | 0.378 |
 | [`PWGLF`](#pwglf)                   | 126 | 0.581 |
 | [`PWGMM`](#pwgmm)                   | 18 | 0.881 |
 | [`PWGUD`](#pwgud)                   | 9 | 0.19 |
 | [`Tools`](#tools)                   | 3 | 0.589 |
 | [`Tutorials`](#tutorials)           | 12 | 1.11 |
-| total                               | 527 | 0.552 |
+| total                               | 522 | 0.545 |
 
 ## Issues
 
@@ -122,27 +123,15 @@ Common/DataModel/Centrality.h:104:  You don't need a ; after a }  [readability/b
 #### `Common/TableProducer/match-mft-ft0.cxx`
 
 ```text
-Common/TableProducer/match-mft-ft0.cxx:127:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Common/TableProducer/match-mft-ft0.cxx:131:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Common/TableProducer/match-mft-ft0.cxx:158:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Common/TableProducer/match-mft-ft0.cxx:159:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Common/TableProducer/match-mft-ft0.cxx:174:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Common/TableProducer/match-mft-ft0.cxx:178:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Common/TableProducer/match-mft-ft0.cxx:189:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Common/TableProducer/match-mft-ft0.cxx:194:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Common/TableProducer/match-mft-ft0.cxx:198:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Common/TableProducer/match-mft-ft0.cxx:205:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Common/TableProducer/match-mft-ft0.cxx:209:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Common/TableProducer/match-mft-ft0.cxx:212:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Common/TableProducer/match-mft-ft0.cxx:218:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Common/TableProducer/match-mft-ft0.cxx:228:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Common/TableProducer/match-mft-ft0.cxx:233:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-```
-
-#### `Common/TableProducer/timestamp.cxx`
-
-```text
-Common/TableProducer/timestamp.cxx:129:  Using deprecated casting style.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Common/TableProducer/match-mft-ft0.cxx:150:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Common/TableProducer/match-mft-ft0.cxx:151:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Common/TableProducer/match-mft-ft0.cxx:166:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Common/TableProducer/match-mft-ft0.cxx:170:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Common/TableProducer/match-mft-ft0.cxx:181:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Common/TableProducer/match-mft-ft0.cxx:186:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Common/TableProducer/match-mft-ft0.cxx:195:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Common/TableProducer/match-mft-ft0.cxx:199:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Common/TableProducer/match-mft-ft0.cxx:206:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
 ```
 
 #### `Common/Tasks/checkDataModelMC.cxx`
@@ -629,12 +618,19 @@ PWGDQ/Macros/fit_library/VWGPdf.h:28:  You don't need a ; after a }  [readabilit
 
 ### PWGEM
 
+#### `PWGEM/Dilepton/DataModel/EvSelFlags.h`
+
+```text
+PWGEM/Dilepton/DataModel/EvSelFlags.h:12:  #ifndef header guard has wrong style, please use: PWGEM_DILEPTON_DATAMODEL_EVSELFLAGS_H_  [build/header_guard] [5]
+PWGEM/Dilepton/DataModel/EvSelFlags.h:40:  #endif line should be "#endif  // PWGEM_DILEPTON_DATAMODEL_EVSELFLAGS_H_"  [build/header_guard] [5]
+```
+
 #### `PWGEM/Dilepton/DataModel/dileptonTables.h`
 
 ```text
-PWGEM/Dilepton/DataModel/dileptonTables.h:1245:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGEM/Dilepton/DataModel/dileptonTables.h:1292:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGEM/Dilepton/DataModel/dileptonTables.h:1298:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:1172:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:1219:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:1225:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 ```
 
 #### `PWGEM/Dilepton/DataModel/lmeeMLTables.h`
