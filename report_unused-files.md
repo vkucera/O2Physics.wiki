@@ -15,9 +15,9 @@ To access the full raw file, add `.md` in the URL.
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3) | 2 | 0.093 |
+| [`ALICE3`](#alice3) | 2 | 0.0927 |
 | [`PWGDQ`](#pwgdq)   | 1 | 0.0155 |
-| total               | 3 | 0.00313 |
+| total               | 3 | 0.00312 |
 
 ## Issues
 

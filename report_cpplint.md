@@ -10,7 +10,7 @@ To access the full raw file, add `.md` in the URL.
 |---|---|
 | `build/header_guard`            | 2 |
 | `build/include`                 | 1 |
-| `build/include_what_you_use`    | 19 |
+| `build/include_what_you_use`    | 20 |
 | `readability/alt_tokens`        | 90 |
 | `readability/braces`            | 28 |
 | `readability/casting`           | 225 |
@@ -23,27 +23,27 @@ To access the full raw file, add `.md` in the URL.
 | `whitespace/empty_if_body`      | 2 |
 | `whitespace/newline`            | 14 |
 | `whitespace/parens`             | 28 |
-| total                           | 522 |
+| total                           | 523 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`ALICE3`](#alice3)                 | 5 | 0.232 |
-| [`Common`](#common)                 | 36 | 0.846 |
-| [`DPG`](#dpg)                       | 15 | 0.46 |
+| [`Common`](#common)                 | 36 | 0.845 |
+| [`DPG`](#dpg)                       | 15 | 0.459 |
 | [`EventFiltering`](#eventfiltering) | 8 | 0.47 |
-| [`PWGCF`](#pwgcf)                   | 220 | 1.08 |
+| [`PWGCF`](#pwgcf)                   | 220 | 1.07 |
 | [`PWGDQ`](#pwgdq)                   | 8 | 0.124 |
-| [`PWGEM`](#pwgem)                   | 33 | 0.402 |
+| [`PWGEM`](#pwgem)                   | 35 | 0.428 |
 | [`PWGHF`](#pwghf)                   | 2 | 0.0164 |
-| [`PWGJE`](#pwgje)                   | 27 | 0.378 |
-| [`PWGLF`](#pwglf)                   | 126 | 0.581 |
+| [`PWGJE`](#pwgje)                   | 27 | 0.37 |
+| [`PWGLF`](#pwglf)                   | 125 | 0.573 |
 | [`PWGMM`](#pwgmm)                   | 18 | 0.881 |
-| [`PWGUD`](#pwgud)                   | 9 | 0.19 |
+| [`PWGUD`](#pwgud)                   | 9 | 0.189 |
 | [`Tools`](#tools)                   | 3 | 0.589 |
 | [`Tutorials`](#tutorials)           | 12 | 1.11 |
-| total                               | 522 | 0.545 |
+| total                               | 523 | 0.544 |
 
 ## Issues
 
@@ -104,7 +104,7 @@ Common/Core/PID/TPCPIDResponse.h:191:  Use int16_t/int64_t/etc, rather than the 
 #### `Common/Core/TrackSelection.cxx`
 
 ```text
-Common/Core/TrackSelection.cxx:41:  For a static/global string constant, use a C style string instead: "const char TrackSelection::mCutNames[]".  [runtime/string] [4]
+Common/Core/TrackSelection.cxx:40:  For a static/global string constant, use a C style string instead: "const char TrackSelection::mCutNames[]".  [runtime/string] [4]
 ```
 
 #### `Common/DataModel/Centrality.h`
@@ -571,7 +571,7 @@ PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.h:201:  Use o
 #### `PWGDQ/Core/AnalysisCompositeCut.h`
 
 ```text
-PWGDQ/Core/AnalysisCompositeCut.h:31:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+PWGDQ/Core/AnalysisCompositeCut.h:30:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
 ```
 
 #### `PWGDQ/Core/MCSignal.h`
@@ -628,9 +628,11 @@ PWGEM/Dilepton/DataModel/EvSelFlags.h:40:  #endif line should be "#endif  // PWG
 #### `PWGEM/Dilepton/DataModel/dileptonTables.h`
 
 ```text
-PWGEM/Dilepton/DataModel/dileptonTables.h:1172:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGEM/Dilepton/DataModel/dileptonTables.h:1219:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGEM/Dilepton/DataModel/dileptonTables.h:1225:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:1196:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:1243:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:1249:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:54:  Add #include <string> for string  [build/include_what_you_use] [4]
+PWGEM/Dilepton/DataModel/dileptonTables.h:54:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
 ```
 
 #### `PWGEM/Dilepton/DataModel/lmeeMLTables.h`
@@ -794,12 +796,6 @@ PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:86:  Add #include <str
 
 ```text
 PWGLF/TableProducer/Strangeness/lambdakzerofinder.cxx:161:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
-#### `PWGLF/TableProducer/Strangeness/sigmaminustask.cxx`
-
-```text
-PWGLF/TableProducer/Strangeness/sigmaminustask.cxx:185:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/strangenessbuilder.cxx`
