@@ -12,38 +12,38 @@ To access the full raw file, add `.md` in the URL.
 | `build/include`                 | 1 |
 | `build/include_what_you_use`    | 20 |
 | `readability/alt_tokens`        | 90 |
-| `readability/braces`            | 28 |
-| `readability/casting`           | 225 |
+| `readability/braces`            | 31 |
+| `readability/casting`           | 224 |
 | `readability/inheritance`       | 41 |
 | `readability/multiline_comment` | 1 |
 | `runtime/arrays`                | 13 |
 | `runtime/explicit`              | 13 |
-| `runtime/int`                   | 35 |
+| `runtime/int`                   | 36 |
 | `runtime/string`                | 10 |
 | `whitespace/empty_if_body`      | 2 |
 | `whitespace/newline`            | 14 |
 | `whitespace/parens`             | 28 |
-| total                           | 523 |
+| total                           | 526 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 5 | 0.232 |
-| [`Common`](#common)                 | 36 | 0.845 |
+| [`ALICE3`](#alice3)                 | 5 | 0.216 |
+| [`Common`](#common)                 | 36 | 0.844 |
 | [`DPG`](#dpg)                       | 15 | 0.459 |
 | [`EventFiltering`](#eventfiltering) | 8 | 0.47 |
-| [`PWGCF`](#pwgcf)                   | 220 | 1.07 |
-| [`PWGDQ`](#pwgdq)                   | 8 | 0.124 |
-| [`PWGEM`](#pwgem)                   | 35 | 0.428 |
+| [`PWGCF`](#pwgcf)                   | 220 | 1.06 |
+| [`PWGDQ`](#pwgdq)                   | 8 | 0.123 |
+| [`PWGEM`](#pwgem)                   | 35 | 0.427 |
 | [`PWGHF`](#pwghf)                   | 2 | 0.0164 |
-| [`PWGJE`](#pwgje)                   | 27 | 0.37 |
-| [`PWGLF`](#pwglf)                   | 125 | 0.573 |
-| [`PWGMM`](#pwgmm)                   | 18 | 0.881 |
+| [`PWGJE`](#pwgje)                   | 27 | 0.367 |
+| [`PWGLF`](#pwglf)                   | 129 | 0.582 |
+| [`PWGMM`](#pwgmm)                   | 18 | 0.888 |
 | [`PWGUD`](#pwgud)                   | 9 | 0.189 |
 | [`Tools`](#tools)                   | 3 | 0.589 |
-| [`Tutorials`](#tutorials)           | 12 | 1.11 |
-| total                               | 523 | 0.544 |
+| [`Tutorials`](#tutorials)           | 11 | 1.02 |
+| total                               | 526 | 0.542 |
 
 ## Issues
 
@@ -768,6 +768,12 @@ PWGLF/TableProducer/Nuspex/threebodymcfinder.cxx:72:  Using C-style cast.  Use s
 PWGLF/TableProducer/Nuspex/threebodymcfinder.cxx:73:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 ```
 
+#### `PWGLF/TableProducer/Resonances/doublephitable.cxx`
+
+```text
+PWGLF/TableProducer/Resonances/doublephitable.cxx:460:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+```
+
 #### `PWGLF/TableProducer/Strangeness/cascadefinder.cxx`
 
 ```text
@@ -933,6 +939,14 @@ PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2757:  Using C-style cast.  Us
 PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2812:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 ```
 
+#### `PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx`
+
+```text
+PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx:1477:  You don't need a ; after a }  [readability/braces] [4]
+PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx:1548:  You don't need a ; after a }  [readability/braces] [4]
+PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx:1731:  You don't need a ; after a }  [readability/braces] [4]
+```
+
 #### `PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx`
 
 ```text
@@ -1094,12 +1108,6 @@ Tutorials/src/associatedExample.cxx:153:  You don't need a ; after a }  [readabi
 
 ```text
 Tutorials/src/ccdbaccess.cxx:42:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-```
-
-#### `Tutorials/src/compatibleBCs.cxx`
-
-```text
-Tutorials/src/compatibleBCs.cxx:63:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
 ```
 
 #### `Tutorials/src/configurableObjects.cxx`
