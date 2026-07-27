@@ -10,27 +10,27 @@ To access the full raw file, add `.md` in the URL.
 |---|---|
 | `ambiguous`                | 1 |
 | `explicit-relative-path`   | 11 |
-| `incomplete-absolute-path` | 51 |
+| `incomplete-absolute-path` | 49 |
 | `incomplete-relative-path` | 3 |
 | `wrong-format-external`    | 15 |
 | `wrong-format-local`       | 21 |
-| total                      | 102 |
+| total                      | 100 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 7 | 0.302 |
-| [`Common`](#common)                 | 17 | 0.399 |
-| [`DPG`](#dpg)                       | 7 | 0.214 |
+| [`ALICE3`](#alice3)                 | 5 | 0.21 |
+| [`Common`](#common)                 | 17 | 0.404 |
+| [`DPG`](#dpg)                       | 7 | 0.213 |
 | [`EventFiltering`](#eventfiltering) | 11 | 0.646 |
-| [`PWGDQ`](#pwgdq)                   | 7 | 0.108 |
-| [`PWGEM`](#pwgem)                   | 13 | 0.159 |
-| [`PWGHF`](#pwghf)                   | 3 | 0.0246 |
-| [`PWGJE`](#pwgje)                   | 7 | 0.0952 |
-| [`PWGLF`](#pwglf)                   | 18 | 0.0813 |
+| [`PWGDQ`](#pwgdq)                   | 7 | 0.107 |
+| [`PWGEM`](#pwgem)                   | 13 | 0.157 |
+| [`PWGHF`](#pwghf)                   | 3 | 0.0245 |
+| [`PWGJE`](#pwgje)                   | 7 | 0.0947 |
+| [`PWGLF`](#pwglf)                   | 18 | 0.0802 |
 | [`PWGMM`](#pwgmm)                   | 12 | 0.592 |
-| total                               | 102 | 0.105 |
+| total                               | 100 | 0.102 |
 
 ## Issues
 
@@ -40,13 +40,6 @@ To access the full raw file, add `.md` in the URL.
 
 ```text
 ALICE3/Core/DelphesO2LutWriter.cxx:53: Wrong include format for external header fwdRes.C [wrong-format-external]
-```
-
-#### `ALICE3/Macros/drawFastTracker.C`
-
-```text
-ALICE3/Macros/drawFastTracker.C:12: Incomplete absolute path FastTracker.h to ALICE3/Core/FastTracker.h [incomplete-absolute-path]
-ALICE3/Macros/drawFastTracker.C:13: Incomplete absolute path TrackUtilities.h to ALICE3/Core/TrackUtilities.h [incomplete-absolute-path]
 ```
 
 #### `ALICE3/TableProducer/OTF/onTheFlyDetectorGeometryProvider.cxx`
