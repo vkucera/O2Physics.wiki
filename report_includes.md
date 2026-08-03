@@ -12,25 +12,26 @@ To access the full raw file, add `.md` in the URL.
 | `explicit-relative-path`   | 11 |
 | `incomplete-absolute-path` | 49 |
 | `incomplete-relative-path` | 3 |
+| `unused`                   | 1 |
 | `wrong-format-external`    | 15 |
 | `wrong-format-local`       | 21 |
-| total                      | 100 |
+| total                      | 101 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 5 | 0.21 |
+| [`ALICE3`](#alice3)                 | 5 | 0.208 |
 | [`Common`](#common)                 | 17 | 0.404 |
-| [`DPG`](#dpg)                       | 7 | 0.213 |
+| [`DPG`](#dpg)                       | 7 | 0.212 |
 | [`EventFiltering`](#eventfiltering) | 11 | 0.646 |
-| [`PWGDQ`](#pwgdq)                   | 7 | 0.107 |
-| [`PWGEM`](#pwgem)                   | 13 | 0.157 |
-| [`PWGHF`](#pwghf)                   | 3 | 0.0245 |
-| [`PWGJE`](#pwgje)                   | 7 | 0.0947 |
-| [`PWGLF`](#pwglf)                   | 18 | 0.0802 |
+| [`PWGDQ`](#pwgdq)                   | 8 | 0.121 |
+| [`PWGEM`](#pwgem)                   | 13 | 0.155 |
+| [`PWGHF`](#pwghf)                   | 3 | 0.0244 |
+| [`PWGJE`](#pwgje)                   | 7 | 0.0938 |
+| [`PWGLF`](#pwglf)                   | 18 | 0.08 |
 | [`PWGMM`](#pwgmm)                   | 12 | 0.592 |
-| total                               | 100 | 0.102 |
+| total                               | 101 | 0.103 |
 
 ## Issues
 
@@ -233,6 +234,12 @@ EventFiltering/PWGUD/diffractionFilter.cxx:16: Explicit relative path ../filterT
 ```
 
 ### PWGDQ
+
+#### `PWGDQ/DataModel/ReducedTablesAlice3.h`
+
+```text
+PWGDQ/DataModel/ReducedTablesAlice3.h:0: Unused header [unused]
+```
 
 #### `PWGDQ/Tasks/tableReader_withAssoc_AsymmetricPairing_workflowSpec.cxx`
 
