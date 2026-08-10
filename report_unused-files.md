@@ -17,7 +17,7 @@ To access the full raw file, add `.md` in the URL.
 |---|---|---|
 | [`ALICE3`](#alice3) | 2 | 0.0831 |
 | [`PWGDQ`](#pwgdq)   | 1 | 0.0152 |
-| total               | 3 | 0.00305 |
+| total               | 3 | 0.00302 |
 
 ## Issues
 

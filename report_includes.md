@@ -10,12 +10,11 @@ To access the full raw file, add `.md` in the URL.
 |---|---|
 | `ambiguous`                | 1 |
 | `explicit-relative-path`   | 11 |
-| `incomplete-absolute-path` | 49 |
+| `incomplete-absolute-path` | 50 |
 | `incomplete-relative-path` | 3 |
-| `unused`                   | 1 |
 | `wrong-format-external`    | 15 |
-| `wrong-format-local`       | 21 |
-| total                      | 101 |
+| `wrong-format-local`       | 22 |
+| total                      | 102 |
 
 ### Per directory, per line
 
@@ -25,13 +24,13 @@ To access the full raw file, add `.md` in the URL.
 | [`Common`](#common)                 | 17 | 0.404 |
 | [`DPG`](#dpg)                       | 7 | 0.212 |
 | [`EventFiltering`](#eventfiltering) | 11 | 0.646 |
-| [`PWGDQ`](#pwgdq)                   | 8 | 0.121 |
-| [`PWGEM`](#pwgem)                   | 13 | 0.155 |
+| [`PWGDQ`](#pwgdq)                   | 7 | 0.107 |
+| [`PWGEM`](#pwgem)                   | 15 | 0.178 |
 | [`PWGHF`](#pwghf)                   | 3 | 0.0244 |
-| [`PWGJE`](#pwgje)                   | 7 | 0.0938 |
-| [`PWGLF`](#pwglf)                   | 18 | 0.08 |
-| [`PWGMM`](#pwgmm)                   | 12 | 0.592 |
-| total                               | 101 | 0.103 |
+| [`PWGJE`](#pwgje)                   | 7 | 0.0935 |
+| [`PWGLF`](#pwglf)                   | 18 | 0.0782 |
+| [`PWGMM`](#pwgmm)                   | 12 | 0.573 |
+| total                               | 102 | 0.103 |
 
 ## Issues
 
@@ -235,12 +234,6 @@ EventFiltering/PWGUD/diffractionFilter.cxx:16: Explicit relative path ../filterT
 
 ### PWGDQ
 
-#### `PWGDQ/DataModel/ReducedTablesAlice3.h`
-
-```text
-PWGDQ/DataModel/ReducedTablesAlice3.h:0: Unused header [unused]
-```
-
 #### `PWGDQ/Tasks/tableReader_withAssoc_AsymmetricPairing_workflowSpec.cxx`
 
 ```text
@@ -318,6 +311,13 @@ PWGEM/Dilepton/Tasks/taggingHFE.cxx:49: Wrong include format for project header 
 ```text
 PWGEM/Dilepton/Utils/ElectronModule.h:40: Incomplete absolute path PID/PIDTOFParamService.h to Common/Core/PID/PIDTOFParamService.h [incomplete-absolute-path]
 PWGEM/Dilepton/Utils/ElectronModule.h:40: Wrong include format for project header PID/PIDTOFParamService.h [wrong-format-local]
+```
+
+#### `PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx`
+
+```text
+PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:42: Incomplete absolute path PID/PIDTOFParamService.h to Common/Core/PID/PIDTOFParamService.h [incomplete-absolute-path]
+PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:42: Wrong include format for project header PID/PIDTOFParamService.h [wrong-format-local]
 ```
 
 #### `PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx`

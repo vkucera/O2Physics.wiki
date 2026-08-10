@@ -34,16 +34,16 @@ To access the full raw file, add `.md` in the URL.
 | [`DPG`](#dpg)                       | 15 | 0.455 |
 | [`EventFiltering`](#eventfiltering) | 7 | 0.411 |
 | [`PWGCF`](#pwgcf)                   | 220 | 1.03 |
-| [`PWGDQ`](#pwgdq)                   | 8 | 0.121 |
-| [`PWGEM`](#pwgem)                   | 33 | 0.394 |
+| [`PWGDQ`](#pwgdq)                   | 8 | 0.122 |
+| [`PWGEM`](#pwgem)                   | 33 | 0.391 |
 | [`PWGHF`](#pwghf)                   | 2 | 0.0163 |
-| [`PWGJE`](#pwgje)                   | 27 | 0.362 |
-| [`PWGLF`](#pwglf)                   | 133 | 0.591 |
-| [`PWGMM`](#pwgmm)                   | 18 | 0.888 |
+| [`PWGJE`](#pwgje)                   | 27 | 0.361 |
+| [`PWGLF`](#pwglf)                   | 133 | 0.578 |
+| [`PWGMM`](#pwgmm)                   | 18 | 0.859 |
 | [`PWGUD`](#pwgud)                   | 9 | 0.188 |
 | [`Tools`](#tools)                   | 3 | 0.589 |
 | [`Tutorials`](#tutorials)           | 11 | 1.02 |
-| total                               | 527 | 0.535 |
+| total                               | 527 | 0.531 |
 
 ## Issues
 
