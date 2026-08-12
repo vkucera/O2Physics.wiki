@@ -37,6 +37,7 @@
 - Write code with a collaborative spirit.
   - Factor out common utilities and make them available to others.
   - Follow the [existing O2 conventions](https://github.com/AliceO2Group/CodingGuidelines).
+    - Learn how to form a [correct camelCase name](https://google.github.io/styleguide/javaguide.html#s5.3-camel-case).
   - Use meaningful names.
   - Document your code.
   - **O2Physics is a project of the ALICE collaboration, not a collection of personal analysis tasks, macros, and scripts.**
@@ -74,6 +75,9 @@
 - Use `auto` to capture return values to avoid being overspecific with types and to avoid unintended implicit casting.
 - Use the fully qualified names for names from the `std` namespace (e.g. `std::abs`), enumerators, and small or local namespaces. It makes it easier to deduce where the name comes from and helps to reduce name collisions.
 
+Programming is like driving. Most people who do it are not experts at it but they still have to follow the same rules as others and if they don't, they put themselves and others at risk of accident.
+So if C++ is your working tool, it is part of your job to use it correctly.
+
 ### O2-specific
 
 - Use declarative O2 features whenever possible.
@@ -85,7 +89,7 @@
   - track utilities
 - Limit the usage of ROOT classes and types to the absolute minimum. O2 tasks are C++ structs, not ROOT classes. Always prefer equivalents from the Standard C++ library, O2, or O2Physics.
 
-#### Little known facts
+#### Little-known facts
 
 - Metadata reading requires the input to be provided via the command line option `--aod-file`. (The `aod-file-parent` key in the JSON cannot be used instead.)
 - Table description is truncated to 15 characters if longer. (That is the description used for output.)
@@ -143,6 +147,8 @@ If you do, the recompilation will probably fail with: `/lib/x86_64-linux-gnu/lib
 - PRs are being (re)compiled according to the following algorithm:
   - Untested PRs have priority, pick one at random if they exist.
   - Otherwise roll a dice, 70% to pick a random failed PR, 30% to pick a random successful PR.
+- PRs are marked as stale after 30 days of no activity and closed 5 days later if still inactive.
+  - Events unrelated to the commit history (e.g. automatic comments from failed builds) can reset the timestamp which can prevent obsolete PRs from getting closed automatically.
 
 ### PR review
 
@@ -150,7 +156,8 @@ If you do, the recompilation will probably fail with: `/lib/x86_64-linux-gnu/lib
 
 - Understand how the PR review works. [Read the docs](https://aliceo2group.github.io/analysis-framework/docs/gettingstarted/contributingtocode.html#pull-request-review).
 - Learn how PR updates work and modify your PR as needed.
-  - Do not duplicate PRs. (It's duplicating review efforts and usage of testing resources.)
+  - Do not duplicate PRs. (It's duplicating review efforts and usage of testing resources and it almost certainly does not solve your problem.)
+    - An exception, where duplication makes sense, is when your PR contains unrelated changes which have notified unrelated code owners and you want to stop spamming them further.
   - Do not change history (amend, squash, rebase) during review. (You'll overwrite the already reviewed content.)
 - Read error messages from failing tests and address them appropriately.
 - Convert a PR to draft if not ready to merge (work in progress, required checks fail, pending requested changes, requires another pending PR). You will avoid unnecessary (re)compilations which would slow down merging of other PRs in the queue.
@@ -161,7 +168,7 @@ If you do, the recompilation will probably fail with: `/lib/x86_64-linux-gnu/lib
 - Make sure you understand which part of the repository you are supposed to review.
   - If not sure, ask the convener of the group and check that your assignment in [`CODEOWNERS`](https://github.com/AliceO2Group/O2Physics/blob/master/CODEOWNERS) is correct.
   - Being in `CODEOWNERS` gives you [permissions to approve PRs](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners).
-  - Being in `CODEOWNERS` does not give you write permissions in the repository, needed for editing and merging PRs. To get write permissions, you must accept the email invitation that should be sent to you by the admin. Write permissions apply in the whole repository.
+  - Being in `CODEOWNERS` does not give you write permissions in the repository, needed for editing and merging PRs. To get write permissions, you must accept the email invitation that should be sent to you by the analysis coordinator or the admin. Write permissions apply in the whole repository.
 - Make sure your GitHub email notifications are enabled and you are receiving them in your inbox. (Usual problems: wrong email address, flagged as spam.)
 - Make sure you know where the official documentation is ([general](https://aliceo2group.github.io/analysis-framework/docs/gettingstarted/contributingtocode.html) and [PWG-specific](https://aliceo2group.github.io/analysis-framework/docs/advanced-specifics/)).
 - Read the guidelines in the documentation and apply them in your review.
@@ -183,10 +190,12 @@ If you do, the recompilation will probably fail with: `/lib/x86_64-linux-gnu/lib
 
 Use diagnostic tools to test and improve the code. [Read the docs](https://aliceo2group.github.io/analysis-framework/docs/tools/).
 
+- Read the bug tracker reports regularly. (See the top right menu.)
+  - The reports are updated every Monday morning.
 - Check the code regularly for bugs and improvements.
   - O2 linter
-  - clang-tidy
-  - cppcheck
+  - Clang-Tidy
+  - Cppcheck
   - clangd
 - Profile the resource usage of your workflows.
   - [Speedscope](https://www.speedscope.app/) flame charts using `perf` for CPU usage.
