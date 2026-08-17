@@ -29,21 +29,21 @@ To access the full raw file, add `.md` in the URL.
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 5 | 0.208 |
-| [`Common`](#common)                 | 36 | 0.855 |
+| [`ALICE3`](#alice3)                 | 5 | 0.207 |
+| [`Common`](#common)                 | 36 | 0.851 |
 | [`DPG`](#dpg)                       | 15 | 0.455 |
 | [`EventFiltering`](#eventfiltering) | 7 | 0.411 |
-| [`PWGCF`](#pwgcf)                   | 220 | 1.03 |
-| [`PWGDQ`](#pwgdq)                   | 8 | 0.122 |
-| [`PWGEM`](#pwgem)                   | 33 | 0.391 |
+| [`PWGCF`](#pwgcf)                   | 220 | 1.01 |
+| [`PWGDQ`](#pwgdq)                   | 8 | 0.121 |
+| [`PWGEM`](#pwgem)                   | 33 | 0.385 |
 | [`PWGHF`](#pwghf)                   | 2 | 0.0163 |
-| [`PWGJE`](#pwgje)                   | 27 | 0.361 |
-| [`PWGLF`](#pwglf)                   | 133 | 0.578 |
-| [`PWGMM`](#pwgmm)                   | 18 | 0.859 |
-| [`PWGUD`](#pwgud)                   | 9 | 0.188 |
-| [`Tools`](#tools)                   | 3 | 0.589 |
+| [`PWGJE`](#pwgje)                   | 27 | 0.353 |
+| [`PWGLF`](#pwglf)                   | 133 | 0.573 |
+| [`PWGMM`](#pwgmm)                   | 18 | 0.817 |
+| [`PWGUD`](#pwgud)                   | 9 | 0.185 |
+| [`Tools`](#tools)                   | 3 | 0.522 |
 | [`Tutorials`](#tutorials)           | 11 | 1.02 |
-| total                               | 527 | 0.531 |
+| total                               | 527 | 0.525 |
 
 ## Issues
 
@@ -110,14 +110,14 @@ Common/Core/TrackSelection.cxx:40:  For a static/global string constant, use a C
 #### `Common/DataModel/Centrality.h`
 
 ```text
-Common/DataModel/Centrality.h:93:  You don't need a ; after a }  [readability/braces] [4]
-Common/DataModel/Centrality.h:94:  You don't need a ; after a }  [readability/braces] [4]
-Common/DataModel/Centrality.h:95:  You don't need a ; after a }  [readability/braces] [4]
-Common/DataModel/Centrality.h:100:  You don't need a ; after a }  [readability/braces] [4]
-Common/DataModel/Centrality.h:101:  You don't need a ; after a }  [readability/braces] [4]
-Common/DataModel/Centrality.h:102:  You don't need a ; after a }  [readability/braces] [4]
-Common/DataModel/Centrality.h:103:  You don't need a ; after a }  [readability/braces] [4]
+Common/DataModel/Centrality.h:97:  You don't need a ; after a }  [readability/braces] [4]
+Common/DataModel/Centrality.h:98:  You don't need a ; after a }  [readability/braces] [4]
+Common/DataModel/Centrality.h:99:  You don't need a ; after a }  [readability/braces] [4]
 Common/DataModel/Centrality.h:104:  You don't need a ; after a }  [readability/braces] [4]
+Common/DataModel/Centrality.h:105:  You don't need a ; after a }  [readability/braces] [4]
+Common/DataModel/Centrality.h:106:  You don't need a ; after a }  [readability/braces] [4]
+Common/DataModel/Centrality.h:107:  You don't need a ; after a }  [readability/braces] [4]
+Common/DataModel/Centrality.h:108:  You don't need a ; after a }  [readability/braces] [4]
 ```
 
 #### `Common/TableProducer/match-mft-ft0.cxx`
@@ -157,7 +157,7 @@ Common/Tasks/multiplicityQa.cxx:350:  Using C-style cast.  Use static_cast<uint3
 #### `Common/Tools/Multiplicity/MultModule.h`
 
 ```text
-Common/Tools/Multiplicity/MultModule.h:466:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
+Common/Tools/Multiplicity/MultModule.h:476:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
 ```
 
 #### `Common/Tools/Multiplicity/multCalibrator.cxx`
