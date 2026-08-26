@@ -8,16 +8,16 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `const-ref-in-for-loop`     | 2238 |
+| `const-ref-in-for-loop`     | 2235 |
 | `const-ref-in-process`      | 458 |
-| `include-iostream`          | 36 |
-| `logging`                   | 355 |
-| `magic-number`              | 7125 |
-| `name/configurable`         | 7251 |
-| `name/o2-column`            | 2513 |
+| `include-iostream`          | 37 |
+| `logging`                   | 374 |
+| `magic-number`              | 7103 |
+| `name/configurable`         | 7264 |
+| `name/o2-column`            | 2512 |
 | `name/o2-table`             | 97 |
-| `name/o2-task`              | 822 |
-| `name/o2-workflow`          | 725 |
+| `name/o2-task`              | 820 |
+| `name/o2-workflow`          | 726 |
 | `name/workflow-file`        | 834 |
 | `o2-workflow-options`       | 12 |
 | `pdg/database`              | 125 |
@@ -27,29 +27,29 @@ To access the full raw file, add `.md` in the URL.
 | `pwghf/name/struct-class`   | 7 |
 | `pwghf/struct-member-order` | 38 |
 | `root/lorentz-vector`       | 760 |
-| `std-prefix`                | 978 |
+| `std-prefix`                | 971 |
 | `two-pi-add-subtract`       | 99 |
-| total                       | 26038 |
+| total                       | 26037 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 325 | 13.5 |
-| [`Common`](#common)                 | 1108 | 26.2 |
+| [`ALICE3`](#alice3)                 | 342 | 14 |
+| [`Common`](#common)                 | 1106 | 25.9 |
 | [`DPG`](#dpg)                       | 971 | 29.5 |
 | [`EventFiltering`](#eventfiltering) | 589 | 34.6 |
-| [`PWGCF`](#pwgcf)                   | 3446 | 15.9 |
-| [`PWGDQ`](#pwgdq)                   | 2414 | 36.4 |
-| [`PWGEM`](#pwgem)                   | 4583 | 53.5 |
-| [`PWGHF`](#pwghf)                   | 223 | 1.82 |
-| [`PWGJE`](#pwgje)                   | 1730 | 22.6 |
-| [`PWGLF`](#pwglf)                   | 6775 | 29.2 |
-| [`PWGMM`](#pwgmm)                   | 518 | 23.5 |
-| [`PWGUD`](#pwgud)                   | 2135 | 44 |
+| [`PWGCF`](#pwgcf)                   | 3446 | 15.7 |
+| [`PWGDQ`](#pwgdq)                   | 2382 | 35.9 |
+| [`PWGEM`](#pwgem)                   | 4573 | 53.3 |
+| [`PWGHF`](#pwghf)                   | 223 | 1.81 |
+| [`PWGJE`](#pwgje)                   | 1730 | 22.1 |
+| [`PWGLF`](#pwglf)                   | 6801 | 28.7 |
+| [`PWGMM`](#pwgmm)                   | 518 | 23.4 |
+| [`PWGUD`](#pwgud)                   | 2135 | 43.9 |
 | [`Tools`](#tools)                   | 207 | 36 |
 | [`Tutorials`](#tutorials)           | 1014 | 93.9 |
-| total                               | 26038 | 25.9 |
+| total                               | 26037 | 25.7 |
 
 ## Issues
 
@@ -124,6 +124,17 @@ ALICE3/Core/FastTracker.cxx:623: error: Avoid magic numbers in expressions. Assi
 ALICE3/Core/FastTracker.cxx:625: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
+#### `ALICE3/Core/FlatLutEntry.cxx`
+
+```text
+ALICE3/Core/FlatLutEntry.cxx:33: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Core/FlatLutEntry.cxx:38: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Core/FlatLutEntry.cxx:43: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Core/FlatLutEntry.cxx:44: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Core/FlatLutEntry.cxx:50: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Core/FlatLutEntry.cxx:51: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
 #### `ALICE3/Core/FlatLutWriter.cxx`
 
 ```text
@@ -179,12 +190,6 @@ ALICE3/Core/TrackUtilities.h:89: error: Do not use the TLorentzVector legacy cla
 ALICE3/DataModel/OTFCollision.h:28: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
-#### `ALICE3/DataModel/OTFMulticharm.h`
-
-```text
-ALICE3/DataModel/OTFMulticharm.h:38: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-```
-
 #### `ALICE3/DataModel/OTFTOF.h`
 
 ```text
@@ -221,12 +226,11 @@ ALICE3/Macros/drawFastTracker.C:123: error: Avoid magic numbers in expressions. 
 ```text
 ALICE3/TableProducer/CMakeLists.txt:14: error: Workflow name alice3-trackselection does not match its file name alice3-trackselection.cxx. (Matches alice3Trackselection.cxx.) [name/o2-workflow]
 ALICE3/TableProducer/CMakeLists.txt:19: error: Workflow name alice3-trackextension does not match its file name alice3-trackextension.cxx. (Matches alice3Trackextension.cxx.) [name/o2-workflow]
-ALICE3/TableProducer/CMakeLists.txt:24: error: Workflow name alice3-centrality does not match its file name alice3-centrality.cxx. (Matches alice3Centrality.cxx.) [name/o2-workflow]
-ALICE3/TableProducer/CMakeLists.txt:29: error: Workflow name alice3-decaypreselector does not match its file name alice3-decaypreselector.cxx. (Matches alice3Decaypreselector.cxx.) [name/o2-workflow]
-ALICE3/TableProducer/CMakeLists.txt:34: error: Workflow name alice3-decayfinder does not match its file name alice3-decayfinder.cxx. (Matches alice3Decayfinder.cxx.) [name/o2-workflow]
-ALICE3/TableProducer/CMakeLists.txt:44: error: Workflow name alice3-correlatorddbar does not match its file name alice3-correlatorDDbar.cxx. (Matches alice3Correlatorddbar.cxx.) [name/o2-workflow]
-ALICE3/TableProducer/CMakeLists.txt:69: error: Workflow name alice3-dileptonsmearing does not match its file name alice3-dileptonsmearing.cxx. (Matches alice3Dileptonsmearing.cxx.) [name/o2-workflow]
-ALICE3/TableProducer/CMakeLists.txt:74: error: Workflow name alice3strangenessfinder does not match its file name alice3strangenessFinder.cxx. (Matches alice3strangenessfinder.cxx.) [name/o2-workflow]
+ALICE3/TableProducer/CMakeLists.txt:34: error: Workflow name alice3-decaypreselector does not match its file name alice3-decaypreselector.cxx. (Matches alice3Decaypreselector.cxx.) [name/o2-workflow]
+ALICE3/TableProducer/CMakeLists.txt:39: error: Workflow name alice3-decayfinder does not match its file name alice3-decayfinder.cxx. (Matches alice3Decayfinder.cxx.) [name/o2-workflow]
+ALICE3/TableProducer/CMakeLists.txt:49: error: Workflow name alice3-correlatorddbar does not match its file name alice3-correlatorDDbar.cxx. (Matches alice3Correlatorddbar.cxx.) [name/o2-workflow]
+ALICE3/TableProducer/CMakeLists.txt:74: error: Workflow name alice3-dileptonsmearing does not match its file name alice3-dileptonsmearing.cxx. (Matches alice3Dileptonsmearing.cxx.) [name/o2-workflow]
+ALICE3/TableProducer/CMakeLists.txt:79: error: Workflow name alice3strangenessfinder does not match its file name alice3strangenessFinder.cxx. (Matches alice3strangenessfinder.cxx.) [name/o2-workflow]
 ALICE3/TableProducer/CMakeLists.txt:1: error: Use kebab-case for names of workflows and match the name of the workflow file. [name/o2-workflow]
 ```
 
@@ -266,53 +270,36 @@ ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:367: error: Avoid magic numbers in e
 
 ```text
 ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:80: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:789: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:812: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:817: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:840: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:874: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:949: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:979: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:981: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:983: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1434: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1468: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1469: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1472: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1473: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1476: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1477: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:962: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1070: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1113: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1129: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1169: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1213: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1227: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1269: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1437: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1601: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1981: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:2205: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:256: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:257: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-```
-
-#### `ALICE3/TableProducer/alice3-centrality.cxx`
-
-```text
-ALICE3/TableProducer/alice3-centrality.cxx:81: error: Use std:: prefix for names from the std namespace. [std-prefix]
-ALICE3/TableProducer/alice3-centrality.cxx:90: error: Use std:: prefix for names from the std namespace. [std-prefix]
-ALICE3/TableProducer/alice3-centrality.cxx:55: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/alice3-centrality.cxx:81: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/alice3-centrality.cxx:106: error: Device names alice3-centrality and a-l-i-c-e3-centrality generated from the specified task name alice3-centrality and from the struct name ALICE3Centrality, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to Alice3Centrality and removing TaskName. [name/o2-task]
-ALICE3/TableProducer/alice3-centrality.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
-ALICE3/TableProducer/alice3-centrality.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-ALICE3/TableProducer/alice3-centrality.cxx:44: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-ALICE3/TableProducer/alice3-centrality.cxx:45: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-ALICE3/TableProducer/alice3-centrality.cxx:46: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-ALICE3/TableProducer/alice3-centrality.cxx:47: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-ALICE3/TableProducer/alice3-centrality.cxx:48: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:804: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:827: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:832: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:855: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:889: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:964: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:994: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:996: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:998: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1448: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1482: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1483: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1486: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1487: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1490: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1491: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:977: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1085: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1128: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1144: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1184: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1228: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1242: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1284: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1451: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1618: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:2010: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:2234: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:248: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:249: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `ALICE3/TableProducer/alice3-correlatorDDbar.cxx`
@@ -413,9 +400,39 @@ ALICE3/TableProducer/alice3-trackselection.cxx:49: error: Use lowerCamelCase for
 ALICE3/TableProducer/alice3-trackselection.cxx:50: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
+#### `ALICE3/TableProducer/alice3Multiplicity.cxx`
+
+```text
+ALICE3/TableProducer/alice3Multiplicity.cxx:112: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/alice3Multiplicity.cxx:143: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/alice3Multiplicity.cxx:148: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/alice3Multiplicity.cxx:150: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/alice3Multiplicity.cxx:152: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
 #### `ALICE3/TableProducer/alice3TrackingTranslator.cxx`
 
 ```text
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:54: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:500: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:539: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:552: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:583: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:584: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:641: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:652: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:658: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:674: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:691: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:695: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:699: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:702: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:705: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:710: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:715: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:738: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:747: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:765: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 ALICE3/TableProducer/alice3TrackingTranslator.cxx:1: error: Do not use workflow options to customise workflow topology composition in defineDataProcessing. Use process function switches or metadata instead. [o2-workflow-options]
 ```
 
@@ -423,11 +440,11 @@ ALICE3/TableProducer/alice3TrackingTranslator.cxx:1: error: Do not use workflow 
 
 ```text
 ALICE3/TableProducer/alice3strangenessFinder.cxx:53: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/alice3strangenessFinder.cxx:758: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/alice3strangenessFinder.cxx:759: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/alice3strangenessFinder.cxx:762: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/alice3strangenessFinder.cxx:763: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/alice3strangenessFinder.cxx:370: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+ALICE3/TableProducer/alice3strangenessFinder.cxx:784: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/alice3strangenessFinder.cxx:785: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/alice3strangenessFinder.cxx:788: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/alice3strangenessFinder.cxx:789: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/alice3strangenessFinder.cxx:381: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 ```
 
 #### `ALICE3/Tasks/CMakeLists.txt`
@@ -701,12 +718,6 @@ Common/Core/TPCVDriftManager.h:116: error: Avoid magic numbers in expressions. A
 Common/Core/TableHelper.h:85: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 ```
 
-#### `Common/Core/TrackSelectionDefaults.cxx`
-
-```text
-Common/Core/TrackSelectionDefaults.cxx:42: error: Use std:: prefix for names from the std namespace. [std-prefix]
-```
-
 #### `Common/Core/Zorro.cxx`
 
 ```text
@@ -843,7 +854,7 @@ Common/DataModel/MatchMFTMuonData.h:129: error: Use UpperCamelCase for names of 
 Common/DataModel/Multiplicity.h:58: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Common/DataModel/Multiplicity.h:59: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Common/DataModel/Multiplicity.h:103: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Common/DataModel/Multiplicity.h:352: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Common/DataModel/Multiplicity.h:353: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
 #### `Common/DataModel/PIDResponseCombined.h`
@@ -1729,13 +1740,6 @@ Common/Tasks/CMakeLists.txt:97: error: Workflow name muon-qa does not match its 
 Common/Tasks/CMakeLists.txt:1: error: Use kebab-case for names of workflows and match the name of the workflow file. [name/o2-workflow]
 ```
 
-#### `Common/Tasks/centralityQa.cxx`
-
-```text
-Common/Tasks/centralityQa.cxx:384: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tasks/centralityQa.cxx:480: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
 #### `Common/Tasks/centralityStudypp.cxx`
 
 ```text
@@ -2051,34 +2055,36 @@ Common/Tasks/zdcTableReader.cxx:52: error: Use lowerCamelCase for names of confi
 #### `Common/Tools/Multiplicity/MultModule.h`
 
 ```text
-Common/Tools/Multiplicity/MultModule.h:612: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:614: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:718: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:797: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:805: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:810: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:818: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:823: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:848: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:850: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:885: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:888: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:892: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:902: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:938: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:972: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:978: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:980: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:985: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:618: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:620: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:724: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:737: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:807: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:815: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:820: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:825: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:833: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:838: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:863: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:865: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:900: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:903: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:907: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:917: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:953: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Common/Tools/Multiplicity/MultModule.h:987: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:989: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:991: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Common/Tools/Multiplicity/MultModule.h:993: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:1032: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:1101: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:1186: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:1192: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Tools/Multiplicity/MultModule.h:1244: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:995: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:1000: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:1002: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:1004: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:1006: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:1008: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:1047: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:1116: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:1201: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:1207: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Tools/Multiplicity/MultModule.h:1260: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Common/Tools/Multiplicity/multCalibrator.cxx`
@@ -2256,7 +2262,6 @@ Common/Tools/StandardCCDBLoader.h:44: error: Use lowerCamelCase for names of con
 #### `Common/Tools/TrackPropagationModule.h`
 
 ```text
-Common/Tools/TrackPropagationModule.h:180: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 Common/Tools/TrackPropagationModule.h:75: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
@@ -4472,9 +4477,9 @@ PWGCF/DataModel/FemtoDerived.h:259: error: Use UpperCamelCase for names of O2 co
 PWGCF/DataModel/FemtoDerived.h:260: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGCF/DataModel/FemtoDerived.h:261: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGCF/DataModel/FemtoDerived.h:286: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGCF/DataModel/FemtoDerived.h:771: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGCF/DataModel/FemtoDerived.h:792: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGCF/DataModel/FemtoDerived.h:777: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGCF/DataModel/FemtoDerived.h:798: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGCF/DataModel/FemtoDerived.h:804: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
 #### `PWGCF/EbyEFluctuations/Tasks/CMakeLists.txt`
@@ -5380,19 +5385,19 @@ PWGCF/FemtoDream/Core/femtoDreamMath.h:112: error: Use std:: prefix for names fr
 #### `PWGCF/FemtoDream/Core/femtoDreamObjectSelection.h`
 
 ```text
-PWGCF/FemtoDream/Core/femtoDreamObjectSelection.h:125: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGCF/FemtoDream/Core/femtoDreamObjectSelection.h:168: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGCF/FemtoDream/Core/femtoDreamObjectSelection.h:181: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGCF/FemtoDream/Core/femtoDreamObjectSelection.h:131: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGCF/FemtoDream/Core/femtoDreamObjectSelection.h:174: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGCF/FemtoDream/Core/femtoDreamObjectSelection.h:187: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 ```
 
 #### `PWGCF/FemtoDream/Core/femtoDreamTrackSelection.h`
 
 ```text
-PWGCF/FemtoDream/Core/femtoDreamTrackSelection.h:613: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGCF/FemtoDream/Core/femtoDreamTrackSelection.h:117: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGCF/FemtoDream/Core/femtoDreamTrackSelection.h:532: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGCF/FemtoDream/Core/femtoDreamTrackSelection.h:320: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/FemtoDream/Core/femtoDreamTrackSelection.h:483: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamTrackSelection.h:615: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGCF/FemtoDream/Core/femtoDreamTrackSelection.h:119: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGCF/FemtoDream/Core/femtoDreamTrackSelection.h:534: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGCF/FemtoDream/Core/femtoDreamTrackSelection.h:322: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamTrackSelection.h:485: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGCF/FemtoDream/Core/femtoDreamUtils.h`
@@ -5404,8 +5409,8 @@ PWGCF/FemtoDream/Core/femtoDreamUtils.h:188: error: Avoid magic numbers in expre
 #### `PWGCF/FemtoDream/Core/femtoDreamV0Selection.h`
 
 ```text
-PWGCF/FemtoDream/Core/femtoDreamV0Selection.h:601: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGCF/FemtoDream/Core/femtoDreamV0Selection.h:301: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/FemtoDream/Core/femtoDreamV0Selection.h:603: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGCF/FemtoDream/Core/femtoDreamV0Selection.h:303: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGCF/FemtoDream/TableProducer/CMakeLists.txt`
@@ -8674,7 +8679,7 @@ PWGDQ/Core/AnalysisCut.cxx:65: error: Use O2 logging (LOG, LOGF, LOGP). [logging
 #### `PWGDQ/Core/CutsLibrary.cxx`
 
 ```text
-PWGDQ/Core/CutsLibrary.cxx:5996: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/CutsLibrary.cxx:6002: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGDQ/Core/DQMlResponse.h`
@@ -9167,18 +9172,19 @@ PWGDQ/DataModel/ReducedInfoTables.h:885: error: Use UpperCamelCase for names of 
 PWGDQ/DataModel/ReducedInfoTables.h:886: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGDQ/DataModel/ReducedInfoTables.h:887: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGDQ/DataModel/ReducedInfoTables.h:888: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/DataModel/ReducedInfoTables.h:1113: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/DataModel/ReducedInfoTables.h:1180: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/DataModel/ReducedInfoTables.h:1184: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/DataModel/ReducedInfoTables.h:1185: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/DataModel/ReducedInfoTables.h:1266: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/DataModel/ReducedInfoTables.h:1278: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/DataModel/ReducedInfoTables.h:1286: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/DataModel/ReducedInfoTables.h:1294: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/DataModel/ReducedInfoTables.h:1452: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/DataModel/ReducedInfoTables.h:1453: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/DataModel/ReducedInfoTables.h:889: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/DataModel/ReducedInfoTables.h:1115: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/DataModel/ReducedInfoTables.h:1182: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/DataModel/ReducedInfoTables.h:1186: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/DataModel/ReducedInfoTables.h:1187: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/DataModel/ReducedInfoTables.h:1268: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/DataModel/ReducedInfoTables.h:1280: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/DataModel/ReducedInfoTables.h:1288: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/DataModel/ReducedInfoTables.h:1296: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGDQ/DataModel/ReducedInfoTables.h:1454: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGDQ/DataModel/ReducedInfoTables.h:1455: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/DataModel/ReducedInfoTables.h:1456: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/DataModel/ReducedInfoTables.h:1457: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
 #### `PWGDQ/Macros/evalMchTrackingEfficiency.cxx`
@@ -9612,34 +9618,34 @@ PWGDQ/TableProducer/tableMaker_withAssoc.cxx:332: error: Use lowerCamelCase for 
 #### `PWGDQ/Tasks/CMakeLists.txt`
 
 ```text
-PWGDQ/Tasks/CMakeLists.txt:17: error: Workflow name table-reader-with-assoc does not match its file name tableReader_withAssoc_workflowSpec.cxx. (Matches tableReaderWithAssoc.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:22: error: Workflow name table-reader-with-assoc-same-event-pairing-barrel-only does not match its file name tableReader_withAssoc_SameEventPairingBarrelOnly_workflowSpec.cxx. (Matches tableReaderWithAssocSameEventPairingBarrelOnly.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:27: error: Workflow name table-reader-with-assoc-same-event-pairing-muon-only does not match its file name tableReader_withAssoc_SameEventPairingMuonOnly_workflowSpec.cxx. (Matches tableReaderWithAssocSameEventPairingMuonOnly.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:32: error: Workflow name table-reader-with-assoc-same-event-pairing does not match its file name tableReader_withAssoc_SameEventPairing_workflowSpec.cxx. (Matches tableReaderWithAssocSameEventPairing.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:37: error: Workflow name table-reader-with-assoc-asymmetric-pairing does not match its file name tableReader_withAssoc_AsymmetricPairing_workflowSpec.cxx. (Matches tableReaderWithAssocAsymmetricPairing.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:42: error: Workflow name table-reader-with-assoc-dilepton-track-pairing does not match its file name tableReader_withAssoc_DileptonTrackPairing_workflowSpec.cxx. (Matches tableReaderWithAssocDileptonTrackPairing.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:47: error: Workflow name table-reader-with-assoc-dilepton-track-track-pairing does not match its file name tableReader_withAssoc_DileptonTrackTrackPairing_workflowSpec.cxx. (Matches tableReaderWithAssocDileptonTrackTrackPairing.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:52: error: Workflow name table-reader-with-assoc-direct does not match its file name tableReader_withAssoc_direct.cxx. (Matches tableReaderWithAssocDirect.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:57: error: Workflow name efficiency does not match its file name dqEfficiency.cxx. (Matches efficiency.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:62: error: Workflow name efficiency-with-assoc does not match its file name dqEfficiency_withAssoc.cxx. (Matches efficiencyWithAssoc.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:67: error: Workflow name efficiency-with-assoc-direct does not match its file name dqEfficiency_withAssoc_direct.cxx. (Matches efficiencyWithAssocDirect.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:72: error: Workflow name energy-correlator-direct does not match its file name dqEnergyCorrelator_direct.cxx. (Matches energyCorrelatorDirect.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:77: error: Workflow name filter-pp does not match its file name filterPP.cxx. (Matches filterPp.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:82: error: Workflow name filter-pp-with-association does not match its file name filterPPwithAssociation.cxx. (Matches filterPpWithAssociation.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:92: error: Workflow name v0-selector does not match its file name v0selector.cxx. (Matches v0Selector.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:97: error: Workflow name dalitz-selection does not match its file name DalitzSelection.cxx. (Matches dalitzSelection.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:102: error: Workflow name flow does not match its file name dqFlow.cxx. (Matches flow.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:107: error: Workflow name task-muon-mch-trk-eff does not match its file name taskMuonMchTrkEfficiency.cxx. (Matches taskMuonMchTrkEff.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:112: error: Workflow name task-j-psi-hf does not match its file name taskJpsiHf.cxx. (Matches taskJPsiHf.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:117: error: Workflow name task-muon-dca does not match its file name muonDCA.cxx. (Matches taskMuonDca.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:122: error: Workflow name correlation does not match its file name dqCorrelation.cxx. (Matches correlation.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:127: error: Workflow name task-mch-align-record does not match its file name mchAlignRecord.cxx. (Matches taskMchAlignRecord.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:147: error: Workflow name task-muon-mid-eff does not match its file name MIDefficiency.cxx. (Matches taskMuonMidEff.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:162: error: Workflow name model-converter-mult-pv does not match its file name ModelConverterMultPv.cxx. (Matches modelConverterMultPv.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:167: error: Workflow name model-converter-event-extended does not match its file name ModelConverterEventExtended.cxx. (Matches modelConverterEventExtended.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:172: error: Workflow name model-converter-mc-reduced-event does not match its file name ModelConverterReducedMCEvents.cxx. (Matches modelConverterMcReducedEvent.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:177: error: Workflow name tag-and-probe does not match its file name TagAndProbe.cxx. (Matches tagAndProbe.cxx.) [name/o2-workflow]
-PWGDQ/Tasks/CMakeLists.txt:202: error: Workflow name global-muon-matcher does not match its file name global-muon-matcher.cxx. (Matches globalMuonMatcher.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:32: error: Workflow name table-reader-with-assoc does not match its file name tableReader_withAssoc_workflowSpec.cxx. (Matches tableReaderWithAssoc.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:38: error: Workflow name table-reader-with-assoc-same-event-pairing-barrel-only does not match its file name tableReader_withAssoc_SameEventPairingBarrelOnly_workflowSpec.cxx. (Matches tableReaderWithAssocSameEventPairingBarrelOnly.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:44: error: Workflow name table-reader-with-assoc-same-event-pairing-muon-only does not match its file name tableReader_withAssoc_SameEventPairingMuonOnly_workflowSpec.cxx. (Matches tableReaderWithAssocSameEventPairingMuonOnly.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:50: error: Workflow name table-reader-with-assoc-same-event-pairing does not match its file name tableReader_withAssoc_SameEventPairing_workflowSpec.cxx. (Matches tableReaderWithAssocSameEventPairing.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:56: error: Workflow name table-reader-with-assoc-asymmetric-pairing does not match its file name tableReader_withAssoc_AsymmetricPairing_workflowSpec.cxx. (Matches tableReaderWithAssocAsymmetricPairing.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:62: error: Workflow name table-reader-with-assoc-dilepton-track-pairing does not match its file name tableReader_withAssoc_DileptonTrackPairing_workflowSpec.cxx. (Matches tableReaderWithAssocDileptonTrackPairing.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:68: error: Workflow name table-reader-with-assoc-dilepton-track-track-pairing does not match its file name tableReader_withAssoc_DileptonTrackTrackPairing_workflowSpec.cxx. (Matches tableReaderWithAssocDileptonTrackTrackPairing.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:74: error: Workflow name table-reader-with-assoc-direct does not match its file name tableReader_withAssoc_direct.cxx. (Matches tableReaderWithAssocDirect.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:79: error: Workflow name efficiency does not match its file name dqEfficiency.cxx. (Matches efficiency.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:84: error: Workflow name efficiency-with-assoc does not match its file name dqEfficiency_withAssoc.cxx. (Matches efficiencyWithAssoc.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:89: error: Workflow name efficiency-with-assoc-direct does not match its file name dqEfficiency_withAssoc_direct.cxx. (Matches efficiencyWithAssocDirect.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:94: error: Workflow name energy-correlator-direct does not match its file name dqEnergyCorrelator_direct.cxx. (Matches energyCorrelatorDirect.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:99: error: Workflow name filter-pp does not match its file name filterPP.cxx. (Matches filterPp.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:104: error: Workflow name filter-pp-with-association does not match its file name filterPPwithAssociation.cxx. (Matches filterPpWithAssociation.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:114: error: Workflow name v0-selector does not match its file name v0selector.cxx. (Matches v0Selector.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:119: error: Workflow name dalitz-selection does not match its file name DalitzSelection.cxx. (Matches dalitzSelection.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:124: error: Workflow name flow does not match its file name dqFlow.cxx. (Matches flow.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:129: error: Workflow name task-muon-mch-trk-eff does not match its file name taskMuonMchTrkEfficiency.cxx. (Matches taskMuonMchTrkEff.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:134: error: Workflow name task-j-psi-hf does not match its file name taskJpsiHf.cxx. (Matches taskJPsiHf.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:139: error: Workflow name task-muon-dca does not match its file name muonDCA.cxx. (Matches taskMuonDca.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:144: error: Workflow name correlation does not match its file name dqCorrelation.cxx. (Matches correlation.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:149: error: Workflow name task-mch-align-record does not match its file name mchAlignRecord.cxx. (Matches taskMchAlignRecord.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:169: error: Workflow name task-muon-mid-eff does not match its file name MIDefficiency.cxx. (Matches taskMuonMidEff.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:184: error: Workflow name model-converter-mult-pv does not match its file name ModelConverterMultPv.cxx. (Matches modelConverterMultPv.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:189: error: Workflow name model-converter-event-extended does not match its file name ModelConverterEventExtended.cxx. (Matches modelConverterEventExtended.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:194: error: Workflow name model-converter-mc-reduced-event does not match its file name ModelConverterReducedMCEvents.cxx. (Matches modelConverterMcReducedEvent.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:199: error: Workflow name tag-and-probe does not match its file name TagAndProbe.cxx. (Matches tagAndProbe.cxx.) [name/o2-workflow]
+PWGDQ/Tasks/CMakeLists.txt:224: error: Workflow name global-muon-matcher does not match its file name global-muon-matcher.cxx. (Matches globalMuonMatcher.cxx.) [name/o2-workflow]
 PWGDQ/Tasks/CMakeLists.txt:1: error: Use kebab-case for names of workflows and match the name of the workflow file. [name/o2-workflow]
 ```
 
@@ -9855,7 +9861,7 @@ PWGDQ/Tasks/dqEfficiency.cxx:1357: error: Use lowerCamelCase for names of config
 #### `PWGDQ/Tasks/dqEfficiency_withAssoc.cxx`
 
 ```text
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3322: error: Argument soa::Filtered<MyEventsVtxCovHashSelected>& events is not const&. [const-ref-in-process]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3323: error: Argument soa::Filtered<MyEventsVtxCovHashSelected>& events is not const&. [const-ref-in-process]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1: error: Use constant references for table subscriptions in process functions. [const-ref-in-process]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1736: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1748: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -9863,20 +9869,20 @@ PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1761: error: Avoid magic numbers in expre
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1771: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2098: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2120: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2695: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2918: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2994: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3015: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3155: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3189: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3263: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3292: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3485: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3558: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3560: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4470: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4485: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4890: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2696: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2919: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:2995: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3016: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3156: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3190: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3264: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3293: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3486: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3559: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3561: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4471: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4486: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4891: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:95: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:97: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:98: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
@@ -9995,7 +10001,6 @@ PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1643: error: Use lowerCamelCase for names
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1644: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1648: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1691: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3356: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3357: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3358: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3359: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -10003,24 +10008,24 @@ PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3360: error: Use lowerCamelCase for names
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3361: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3362: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3363: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3365: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3364: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3366: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3368: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3367: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3369: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3370: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3372: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3371: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3373: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3374: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3375: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3377: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3376: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3378: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3379: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3380: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3382: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3381: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3383: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3384: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3385: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4358: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:3386: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4359: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4360: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4361: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -10031,13 +10036,13 @@ PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4365: error: Use lowerCamelCase for names
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4366: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4367: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4368: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4370: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4369: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4371: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4372: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4373: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4375: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4374: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4376: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4378: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4377: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4379: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4380: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4381: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -10051,6 +10056,7 @@ PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4388: error: Use lowerCamelCase for names
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4389: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4390: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4391: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:4392: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx`
@@ -10574,41 +10580,7 @@ PWGDQ/Tasks/mchAlignRecord.cxx:101: error: Use lowerCamelCase for names of confi
 #### `PWGDQ/Tasks/mftMchMatcher.cxx`
 
 ```text
-PWGDQ/Tasks/mftMchMatcher.cxx:332: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/mftMchMatcher.cxx:479: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/mftMchMatcher.cxx:504: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/mftMchMatcher.cxx:585: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/mftMchMatcher.cxx:146: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/Tasks/mftMchMatcher.cxx:148: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/Tasks/mftMchMatcher.cxx:149: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGDQ/Tasks/mftMchMatcher.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGDQ/Tasks/mftMchMatcher.cxx:223: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:224: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:225: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:226: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:227: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:228: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:229: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:230: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:231: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:234: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:235: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:236: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:237: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:240: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:242: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:243: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:245: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:246: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:247: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:248: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:249: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:250: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:251: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:252: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:253: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:254: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/mftMchMatcher.cxx:257: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGDQ/Tasks/muonDCA.cxx`
@@ -10912,32 +10884,34 @@ PWGDQ/Tasks/tableReader.cxx:2100: error: Use lowerCamelCase for names of configu
 PWGDQ/Tasks/tableReader.cxx:2101: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
+#### `PWGDQ/Tasks/tableReaderWithAssocPCH.cxx`
+
+```text
+PWGDQ/Tasks/tableReaderWithAssocPCH.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
+```
+
 #### `PWGDQ/Tasks/tableReader_withAssoc.cxx`
 
 ```text
-PWGDQ/Tasks/tableReader_withAssoc.cxx:2866: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3075: error: Argument soa::Filtered<MyEventsHashSelected>& events is not const&. [const-ref-in-process]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3082: error: Argument soa::Filtered<MyEventsHashSelected>& events is not const&. [const-ref-in-process]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3088: error: Argument soa::Filtered<MyEventsVtxCovSelectedQvectorWithHash>& events is not const&. [const-ref-in-process]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3094: error: Argument soa::Filtered<MyEventsHashSelectedQvectorCentr>& events is not const&. [const-ref-in-process]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3100: error: Argument soa::Filtered<MyEventsHashSelected>& events is not const&. [const-ref-in-process]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3106: error: Argument soa::Filtered<MyEventsHashSelectedQvectorCentr>& events is not const&. [const-ref-in-process]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3113: error: Argument soa::Filtered<MyEventsHashSelected>& events is not const&. [const-ref-in-process]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:4508: error: Argument soa::Filtered<MyEventsHashSelected>& events is not const&. [const-ref-in-process]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:4610: error: Argument soa::Filtered<MyEventsHashSelected>& events is not const&. [const-ref-in-process]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:2871: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3080: error: Argument soa::Filtered<MyEventsHashSelected>& events is not const&. [const-ref-in-process]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3087: error: Argument soa::Filtered<MyEventsHashSelected>& events is not const&. [const-ref-in-process]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3093: error: Argument soa::Filtered<MyEventsVtxCovSelectedQvectorWithHash>& events is not const&. [const-ref-in-process]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3099: error: Argument soa::Filtered<MyEventsHashSelectedQvectorCentr>& events is not const&. [const-ref-in-process]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3105: error: Argument soa::Filtered<MyEventsHashSelected>& events is not const&. [const-ref-in-process]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3111: error: Argument soa::Filtered<MyEventsHashSelectedQvectorCentr>& events is not const&. [const-ref-in-process]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3118: error: Argument soa::Filtered<MyEventsHashSelected>& events is not const&. [const-ref-in-process]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:4528: error: Argument soa::Filtered<MyEventsHashSelected>& events is not const&. [const-ref-in-process]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:4630: error: Argument soa::Filtered<MyEventsHashSelected>& events is not const&. [const-ref-in-process]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:1: error: Use constant references for table subscriptions in process functions. [const-ref-in-process]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:765: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:2147: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:2944: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3322: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3324: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:104: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:106: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:107: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:135: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:136: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:137: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:138: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:769: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:2152: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:2949: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3327: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3329: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:108: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:110: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:111: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:139: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:140: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:141: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
@@ -10956,80 +10930,80 @@ PWGDQ/Tasks/tableReader_withAssoc.cxx:153: error: Use UpperCamelCase for names o
 PWGDQ/Tasks/tableReader_withAssoc.cxx:154: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:155: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:156: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:164: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:165: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:176: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:177: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:178: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:179: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:157: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:158: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:159: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:160: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:168: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:169: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:180: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:181: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:182: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:183: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:184: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:185: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:323: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:324: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:325: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:326: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:327: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:328: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:329: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:330: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:331: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:332: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:334: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:333: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:335: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:336: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:338: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:339: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:340: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:341: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:342: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:668: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:669: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:670: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:671: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:343: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:344: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:345: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:346: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:672: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:673: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:674: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:675: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:676: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:677: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:679: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:680: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:681: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:683: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:684: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:944: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:945: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:946: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:947: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:685: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:688: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:948: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:949: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:950: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:951: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:952: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:953: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:954: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1154: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1155: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1156: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1359: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1360: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1361: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1362: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:955: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:957: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:958: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1158: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1159: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1160: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:1363: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1364: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1365: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1366: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:1367: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1368: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1369: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1370: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1371: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:1372: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:1373: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:1374: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1375: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1376: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1377: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:1378: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:1379: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:1382: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:1383: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:1386: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:1387: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1393: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1394: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1395: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1396: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1390: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1391: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:1397: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:1398: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:1399: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -11043,23 +11017,23 @@ PWGDQ/Tasks/tableReader_withAssoc.cxx:1406: error: Use lowerCamelCase for names 
 PWGDQ/Tasks/tableReader_withAssoc.cxx:1407: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:1408: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:1409: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1420: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1421: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:1422: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3158: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3159: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3160: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3161: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3162: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1410: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1411: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1412: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1413: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1424: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1425: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:1426: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3163: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3164: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3165: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3166: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3167: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3168: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3169: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3170: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3171: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3172: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3173: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3174: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3175: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3176: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -11068,45 +11042,49 @@ PWGDQ/Tasks/tableReader_withAssoc.cxx:3179: error: Use lowerCamelCase for names 
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3180: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3181: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3182: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3183: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3184: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3897: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3898: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3899: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3900: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3901: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3902: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3903: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3904: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3905: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3907: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3908: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3909: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3911: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3912: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3913: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3915: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3916: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3185: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3186: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3187: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3188: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3189: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3917: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3918: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3919: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3920: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3921: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3922: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3923: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3924: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/Tasks/tableReader_withAssoc.cxx:3925: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:3926: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:4669: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:4670: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:4671: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:4672: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:4673: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:4674: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:4676: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:4677: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:4678: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:4679: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGDQ/Tasks/tableReader_withAssoc.cxx:4680: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3927: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3928: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3929: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3931: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3932: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3933: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3935: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3936: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3937: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3938: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3939: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3940: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3941: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3942: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3944: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3945: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:3946: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:4689: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:4690: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:4691: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:4692: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:4693: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:4694: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:4696: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:4697: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:4698: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:4699: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGDQ/Tasks/tableReader_withAssoc.cxx:4700: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGDQ/Tasks/tableReader_withAssoc_AsymmetricPairing_workflowSpec.cxx`
@@ -12953,8 +12931,8 @@ PWGEM/Dilepton/TableProducer/eventSelection.cxx:1: error: Name of a workflow fil
 #### `PWGEM/Dilepton/TableProducer/filterEoI.cxx`
 
 ```text
-PWGEM/Dilepton/TableProducer/filterEoI.cxx:117: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/TableProducer/filterEoI.cxx:194: error: Device names filter-eoi and filter-eo-i generated from the specified task name filter-eoi and from the struct name filterEoI, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to FilterEoi and removing TaskName. [name/o2-task]
+PWGEM/Dilepton/TableProducer/filterEoI.cxx:118: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/TableProducer/filterEoI.cxx:195: error: Device names filter-eoi and filter-eo-i generated from the specified task name filter-eoi and from the struct name filterEoI, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to FilterEoi and removing TaskName. [name/o2-task]
 PWGEM/Dilepton/TableProducer/filterEoI.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGEM/Dilepton/TableProducer/filterEoI.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -14220,8 +14198,8 @@ PWGEM/Dilepton/Tasks/dimuonSVMC.cxx:1: error: Name of a workflow file must match
 #### `PWGEM/Dilepton/Tasks/dimuonV1.cxx`
 
 ```text
-PWGEM/Dilepton/Tasks/dimuonV1.cxx:304: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Tasks/dimuonV1.cxx:556: error: Specified task name dimuon-v1 and the struct name dimuonV1 produce the same device name dimuon-v1. TaskName is redundant. [name/o2-task]
+PWGEM/Dilepton/Tasks/dimuonV1.cxx:298: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Tasks/dimuonV1.cxx:552: error: Specified task name dimuon-v1 and the struct name dimuonV1 produce the same device name dimuon-v1. TaskName is redundant. [name/o2-task]
 PWGEM/Dilepton/Tasks/dimuonV1.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGEM/Dilepton/Tasks/dimuonV1.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 PWGEM/Dilepton/Tasks/dimuonV1.cxx:74: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -14229,8 +14207,6 @@ PWGEM/Dilepton/Tasks/dimuonV1.cxx:76: error: Use lowerCamelCase for names of con
 PWGEM/Dilepton/Tasks/dimuonV1.cxx:77: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/dimuonV1.cxx:78: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/dimuonV1.cxx:79: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Tasks/dimuonV1.cxx:127: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Tasks/dimuonV1.cxx:128: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/dimuonV1.cxx:129: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/dimuonV1.cxx:130: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/dimuonV1.cxx:131: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -14240,8 +14216,8 @@ PWGEM/Dilepton/Tasks/dimuonV1.cxx:134: error: Use lowerCamelCase for names of co
 PWGEM/Dilepton/Tasks/dimuonV1.cxx:135: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/dimuonV1.cxx:136: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/dimuonV1.cxx:137: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Tasks/dimuonV1.cxx:140: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Tasks/dimuonV1.cxx:141: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Tasks/dimuonV1.cxx:138: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Tasks/dimuonV1.cxx:139: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/dimuonV1.cxx:142: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/dimuonV1.cxx:143: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/dimuonV1.cxx:144: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -14258,9 +14234,11 @@ PWGEM/Dilepton/Tasks/dimuonV1.cxx:154: error: Use lowerCamelCase for names of co
 PWGEM/Dilepton/Tasks/dimuonV1.cxx:155: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/dimuonV1.cxx:156: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/dimuonV1.cxx:157: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Tasks/dimuonV1.cxx:158: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/dimuonV1.cxx:159: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/Dilepton/Tasks/dimuonV1.cxx:160: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Tasks/dimuonV1.cxx:161: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Tasks/dimuonV1.cxx:162: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/Dilepton/Tasks/dimuonV1.cxx:163: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx`
@@ -14985,9 +14963,10 @@ PWGEM/Dilepton/Tasks/testBremsstrahlung.cxx:57: error: Use lowerCamelCase for na
 #### `PWGEM/Dilepton/Tasks/testPV.cxx`
 
 ```text
-PWGEM/Dilepton/Tasks/testPV.cxx:204: error: Device names test-pv and test-p-v generated from the specified task name test-pv and from the struct name testPV, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to TestPv and removing TaskName. [name/o2-task]
+PWGEM/Dilepton/Tasks/testPV.cxx:252: error: Device names test-pv and test-p-v generated from the specified task name test-pv and from the struct name testPV, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to TestPv and removing TaskName. [name/o2-task]
 PWGEM/Dilepton/Tasks/testPV.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGEM/Dilepton/Tasks/testPV.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
+PWGEM/Dilepton/Tasks/testPV.cxx:41: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/Dilepton/Utils/EMTrack.h`
@@ -15175,36 +15154,28 @@ PWGEM/PhotonMeson/Core/HistogramsLibrary.cxx:681: error: Avoid magic numbers in 
 #### `PWGEM/PhotonMeson/Core/PHOSPhotonCut.h`
 
 ```text
-PWGEM/PhotonMeson/Core/PHOSPhotonCut.h:58: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGEM/PhotonMeson/Core/PHOSPhotonCut.h:61: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGEM/PhotonMeson/Core/PHOSPhotonCut.h:61: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/PHOSPhotonCut.h:65: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/PHOSPhotonCut.h:68: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `PWGEM/PhotonMeson/Core/PairCut.h`
-
-```text
-PWGEM/PhotonMeson/Core/PairCut.h:54: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGEM/PhotonMeson/Core/PHOSPhotonCut.h:62: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Core/PHOSPhotonCut.h:66: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Core/PHOSPhotonCut.h:69: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h`
 
 ```text
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:465: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:468: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:677: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:787: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:795: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:803: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:816: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:84: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:88: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:89: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:663: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:773: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:781: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:789: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:802: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:85: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:86: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:87: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:97: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:98: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:99: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:100: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:101: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:102: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:161: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:162: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:163: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:164: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:165: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -15221,8 +15192,8 @@ PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:175: error: Use lowerCamelCase for n
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:176: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:177: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:178: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:179: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:180: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:181: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:182: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:183: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:184: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -15230,8 +15201,8 @@ PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:185: error: Use lowerCamelCase for n
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:186: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:187: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:188: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:189: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:190: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:191: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:192: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:193: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:194: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -15244,15 +15215,15 @@ PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:200: error: Use lowerCamelCase for n
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:201: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:202: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:203: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:204: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:205: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:209: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:210: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:211: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:212: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:213: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:214: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:215: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:216: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:217: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:218: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:219: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:220: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:221: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -15263,16 +15234,16 @@ PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:225: error: Use lowerCamelCase for n
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:226: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:227: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:228: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:229: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:230: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:232: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:233: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:234: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:235: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:236: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:237: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:238: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:239: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:240: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:246: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:247: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:248: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:249: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:250: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -15281,25 +15252,23 @@ PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:252: error: Use lowerCamelCase for n
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:253: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:254: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:255: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:256: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:257: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:266: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h:264: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h`
 
 ```text
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:622: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:980: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:986: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:320: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:323: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:633: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:996: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:80: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:84: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:90: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:91: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:608: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:966: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:972: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:619: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:982: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:81: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:82: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:88: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:89: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:155: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:156: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:157: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:158: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:159: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -15316,8 +15285,8 @@ PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:169: error: Use lowerCamelCase for
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:170: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:171: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:172: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:173: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:174: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:175: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:176: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:177: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:178: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -15325,8 +15294,8 @@ PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:179: error: Use lowerCamelCase for
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:180: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:181: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:182: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:183: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:184: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:185: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:186: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:187: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:188: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -15339,15 +15308,15 @@ PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:194: error: Use lowerCamelCase for
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:195: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:196: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:197: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:198: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:199: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:203: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:204: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:205: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:206: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:207: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:208: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:209: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:210: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:211: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:212: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:213: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:214: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:215: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -15358,16 +15327,16 @@ PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:219: error: Use lowerCamelCase for
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:220: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:221: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:222: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:223: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:224: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:226: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:227: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:228: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:229: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:230: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:231: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:232: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:233: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:234: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:240: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:241: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:242: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:243: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:244: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -15376,25 +15345,21 @@ PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:246: error: Use lowerCamelCase for
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:247: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:248: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:249: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:250: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:251: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:254: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:256: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:258: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:263: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h:261: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/PhotonMeson/Core/TaggingPi0.h`
 
 ```text
-PWGEM/PhotonMeson/Core/TaggingPi0.h:541: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
-PWGEM/PhotonMeson/Core/TaggingPi0.h:273: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/TaggingPi0.h:276: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/TaggingPi0.h:468: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/TaggingPi0.h:488: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/TaggingPi0.h:496: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/TaggingPi0.h:504: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/TaggingPi0.h:519: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/TaggingPi0.h:87: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/TaggingPi0.h:528: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
+PWGEM/PhotonMeson/Core/TaggingPi0.h:457: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Core/TaggingPi0.h:477: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Core/TaggingPi0.h:485: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Core/TaggingPi0.h:493: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Core/TaggingPi0.h:506: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Core/TaggingPi0.h:90: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/TaggingPi0.h:91: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/TaggingPi0.h:92: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/TaggingPi0.h:101: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -15466,21 +15431,19 @@ PWGEM/PhotonMeson/Core/TaggingPi0.h:205: error: Use lowerCamelCase for names of 
 #### `PWGEM/PhotonMeson/Core/TaggingPi0MC.h`
 
 ```text
-PWGEM/PhotonMeson/Core/TaggingPi0MC.h:466: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
-PWGEM/PhotonMeson/Core/TaggingPi0MC.h:484: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
+PWGEM/PhotonMeson/Core/TaggingPi0MC.h:455: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
+PWGEM/PhotonMeson/Core/TaggingPi0MC.h:473: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
+PWGEM/PhotonMeson/Core/TaggingPi0MC.h:478: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
 PWGEM/PhotonMeson/Core/TaggingPi0MC.h:489: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
-PWGEM/PhotonMeson/Core/TaggingPi0MC.h:500: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
-PWGEM/PhotonMeson/Core/TaggingPi0MC.h:503: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
-PWGEM/PhotonMeson/Core/TaggingPi0MC.h:487: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGEM/PhotonMeson/Core/TaggingPi0MC.h:496: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGEM/PhotonMeson/Core/TaggingPi0MC.h:542: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGEM/PhotonMeson/Core/TaggingPi0MC.h:250: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/TaggingPi0MC.h:253: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/TaggingPi0MC.h:437: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/TaggingPi0MC.h:487: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/TaggingPi0MC.h:496: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/TaggingPi0MC.h:542: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/TaggingPi0MC.h:91: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Core/TaggingPi0MC.h:492: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
+PWGEM/PhotonMeson/Core/TaggingPi0MC.h:476: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGEM/PhotonMeson/Core/TaggingPi0MC.h:485: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGEM/PhotonMeson/Core/TaggingPi0MC.h:531: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGEM/PhotonMeson/Core/TaggingPi0MC.h:426: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Core/TaggingPi0MC.h:476: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Core/TaggingPi0MC.h:485: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Core/TaggingPi0MC.h:531: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Core/TaggingPi0MC.h:94: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/TaggingPi0MC.h:95: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/TaggingPi0MC.h:101: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Core/TaggingPi0MC.h:103: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -15548,8 +15511,8 @@ PWGEM/PhotonMeson/Core/TaggingPi0MC.h:202: error: Use lowerCamelCase for names o
 #### `PWGEM/PhotonMeson/Core/V0PhotonCut.h`
 
 ```text
-PWGEM/PhotonMeson/Core/V0PhotonCut.h:893: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Core/V0PhotonCut.h:898: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Core/V0PhotonCut.h:891: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Core/V0PhotonCut.h:896: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGEM/PhotonMeson/DataModel/ConversionMl.h`
@@ -15558,66 +15521,73 @@ PWGEM/PhotonMeson/Core/V0PhotonCut.h:898: error: Avoid magic numbers in expressi
 PWGEM/PhotonMeson/DataModel/ConversionMl.h:28: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
+#### `PWGEM/PhotonMeson/DataModel/EventTables.h`
+
+```text
+PWGEM/PhotonMeson/DataModel/EventTables.h:82: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/EventTables.h:92: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+```
+
 #### `PWGEM/PhotonMeson/DataModel/bcWiseTables.h`
 
 ```text
-PWGEM/PhotonMeson/DataModel/bcWiseTables.h:73: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/bcWiseTables.h:79: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/bcWiseTables.h:80: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/bcWiseTables.h:75: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGEM/PhotonMeson/DataModel/bcWiseTables.h:81: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/bcWiseTables.h:89: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/bcWiseTables.h:82: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/bcWiseTables.h:83: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/bcWiseTables.h:91: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
 #### `PWGEM/PhotonMeson/DataModel/gammaTables.h`
 
 ```text
-PWGEM/PhotonMeson/DataModel/gammaTables.h:148: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:162: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:176: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:90: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:119: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:258: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:147: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:161: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:175: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:89: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:118: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:257: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:270: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGEM/PhotonMeson/DataModel/gammaTables.h:271: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:272: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:284: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGEM/PhotonMeson/DataModel/gammaTables.h:285: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGEM/PhotonMeson/DataModel/gammaTables.h:286: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGEM/PhotonMeson/DataModel/gammaTables.h:287: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGEM/PhotonMeson/DataModel/gammaTables.h:288: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGEM/PhotonMeson/DataModel/gammaTables.h:289: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:290: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:292: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:301: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:308: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:291: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:300: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:307: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:428: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGEM/PhotonMeson/DataModel/gammaTables.h:429: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:430: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:438: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGEM/PhotonMeson/DataModel/gammaTables.h:439: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGEM/PhotonMeson/DataModel/gammaTables.h:440: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGEM/PhotonMeson/DataModel/gammaTables.h:441: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:442: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:450: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGEM/PhotonMeson/DataModel/gammaTables.h:451: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:452: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:460: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGEM/PhotonMeson/DataModel/gammaTables.h:461: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:462: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:464: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:463: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:480: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGEM/PhotonMeson/DataModel/gammaTables.h:481: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:482: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:536: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:535: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:580: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGEM/PhotonMeson/DataModel/gammaTables.h:581: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:582: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:584: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:593: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:583: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:592: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:597: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGEM/PhotonMeson/DataModel/gammaTables.h:598: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:599: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:606: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGEM/PhotonMeson/DataModel/gammaTables.h:607: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:608: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:610: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGEM/PhotonMeson/DataModel/gammaTables.h:611: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:612: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:619: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGEM/PhotonMeson/DataModel/gammaTables.h:620: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:621: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:662: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGEM/PhotonMeson/DataModel/gammaTables.h:663: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:664: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/gammaTables.h:668: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGEM/PhotonMeson/DataModel/gammaTables.h:669: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/gammaTables.h:670: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
 #### `PWGEM/PhotonMeson/DataModel/mcV0Tables.h`
@@ -15658,17 +15628,148 @@ PWGEM/PhotonMeson/DataModel/mcV0Tables.h:105: error: Use UpperCamelCase for name
 PWGEM/PhotonMeson/DataModel/mcV0Tables.h:106: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
+#### `PWGEM/PhotonMeson/Legacy/CMakeLists.txt`
+
+```text
+PWGEM/PhotonMeson/Legacy/CMakeLists.txt:17: error: Workflow name skimmer-gamma-conversion-truthonlymc does not match its file name skimmerGammaConversionTruthOnlyMc.cxx. (Matches skimmerGammaConversionTruthonlymc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Legacy/CMakeLists.txt:22: error: Workflow name skimmer-dalitz-ee does not match its file name skimmerDalitzEE.cxx. (Matches skimmerDalitzEe.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Legacy/CMakeLists.txt:27: error: Workflow name create-pcm does not match its file name createPCM.cxx. (Matches createPcm.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Legacy/CMakeLists.txt:32: error: Workflow name gammaconversions does not match its file name gammaConversions.cxx. (Matches gammaconversions.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Legacy/CMakeLists.txt:37: error: Workflow name gammaconversionstruthonlymc does not match its file name gammaConversionsTruthOnlyMc.cxx. (Matches gammaconversionstruthonlymc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Legacy/CMakeLists.txt:1: error: Use kebab-case for names of workflows and match the name of the workflow file. [name/o2-workflow]
+```
+
+#### `PWGEM/PhotonMeson/Legacy/createPCM.cxx`
+
+```text
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:147: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:164: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:177: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:181: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:211: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:241: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:295: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:379: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:400: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:579: error: Specified task name v0-finder produces device name v0-finder which does not match the device name create-p-c-m from the struct name createPCM. (Matching struct name V0Finder) [name/o2-task]
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:85: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:91: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:92: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:93: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:110: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:111: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:112: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:113: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:114: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:115: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/createPCM.cxx:116: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+```
+
+#### `PWGEM/PhotonMeson/Legacy/gammaConversions.cxx`
+
+```text
+PWGEM/PhotonMeson/Legacy/gammaConversions.cxx:244: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Legacy/gammaConversions.cxx:243: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Legacy/gammaConversions.cxx:265: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Legacy/gammaConversions.cxx:276: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Legacy/gammaConversions.cxx:278: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Legacy/gammaConversions.cxx:76: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+```
+
+#### `PWGEM/PhotonMeson/Legacy/gammaConversions.h`
+
+```text
+PWGEM/PhotonMeson/Legacy/gammaConversions.h:119: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+```
+
+#### `PWGEM/PhotonMeson/Legacy/gammaConversionsTruthOnlyMc.cxx`
+
+```text
+PWGEM/PhotonMeson/Legacy/gammaConversionsTruthOnlyMc.cxx:152: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Legacy/gammaConversionsTruthOnlyMc.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
+PWGEM/PhotonMeson/Legacy/gammaConversionsTruthOnlyMc.cxx:40: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/gammaConversionsTruthOnlyMc.cxx:41: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+```
+
+#### `PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx`
+
+```text
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:150: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:302: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:305: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:327: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:330: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:283: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:313: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:345: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:374: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:393: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:147: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:150: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:197: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:407: error: Device names skimmer-dalitz-ee and skimmer-dalitz-e-e generated from the specified task name skimmer-dalitz-ee and from the struct name skimmerDalitzEE, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to SkimmerDalitzEe and removing TaskName. [name/o2-task]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:80: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:84: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:97: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:99: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:103: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:104: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:105: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:106: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:109: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:110: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:111: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+```
+
+#### `PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx`
+
+```text
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:220: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:223: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:234: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:500: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:151: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:341: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:347: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:372: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:389: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:419: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:487: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:259: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:523: error: Specified task name skimmer-gamma-conversion and the struct name skimmerGammaConversion produce the same device name skimmer-gamma-conversion. TaskName is redundant. [name/o2-task]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:82: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:85: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:86: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+```
+
+#### `PWGEM/PhotonMeson/Legacy/skimmerGammaConversionTruthOnlyMc.cxx`
+
+```text
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversionTruthOnlyMc.cxx:87: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversionTruthOnlyMc.cxx:70: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversionTruthOnlyMc.cxx:65: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversionTruthOnlyMc.cxx:69: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversionTruthOnlyMc.cxx:70: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversionTruthOnlyMc.cxx:89: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversionTruthOnlyMc.cxx:116: error: Device names skimmer-gamma-conversion-truthonlymc and skimmer-gamma-conversion-truth-only-mc generated from the specified task name skimmer-gamma-conversion-truthonlymc and from the struct name skimmerGammaConversionTruthOnlyMc, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to SkimmerGammaConversionTruthonlymc and removing TaskName. [name/o2-task]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversionTruthOnlyMc.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
+PWGEM/PhotonMeson/Legacy/skimmerGammaConversionTruthOnlyMc.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
+```
+
 #### `PWGEM/PhotonMeson/TableProducer/CMakeLists.txt`
 
 ```text
-PWGEM/PhotonMeson/TableProducer/CMakeLists.txt:19: error: Workflow name skimmer-gamma-conversion-truthonlymc does not match its file name skimmerGammaConversionTruthOnlyMc.cxx. (Matches skimmerGammaConversionTruthonlymc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/TableProducer/CMakeLists.txt:24: error: Workflow name photon-conversion-builder does not match its file name photonconversionbuilder.cxx. (Matches photonConversionBuilder.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/TableProducer/CMakeLists.txt:29: error: Workflow name create-pcm does not match its file name createPCM.cxx. (Matches createPcm.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/TableProducer/CMakeLists.txt:34: error: Workflow name create-emevent-photon does not match its file name createEMEventPhoton.cxx. (Matches createEmeventPhoton.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/TableProducer/CMakeLists.txt:39: error: Workflow name associate-mc-info-photon does not match its file name associateMCinfoPhoton.cxx. (Matches associateMcInfoPhoton.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/TableProducer/CMakeLists.txt:54: error: Workflow name skimmer-phos does not match its file name skimmerPHOS.cxx. (Matches skimmerPhos.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/TableProducer/CMakeLists.txt:59: error: Workflow name skimmer-primary-electron-from-dalitzee does not match its file name skimmerPrimaryElectronFromDalitzEE.cxx. (Matches skimmerPrimaryElectronFromDalitzee.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/TableProducer/CMakeLists.txt:64: error: Workflow name skimmer-dalitz-ee does not match its file name skimmerDalitzEE.cxx. (Matches skimmerDalitzEe.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/TableProducer/CMakeLists.txt:14: error: Workflow name photon-conversion-builder does not match its file name photonconversionbuilder.cxx. (Matches photonConversionBuilder.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/TableProducer/CMakeLists.txt:19: error: Workflow name create-emevent-photon does not match its file name createEMEventPhoton.cxx. (Matches createEmeventPhoton.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/TableProducer/CMakeLists.txt:24: error: Workflow name associate-mc-info-photon does not match its file name associateMCinfoPhoton.cxx. (Matches associateMcInfoPhoton.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/TableProducer/CMakeLists.txt:39: error: Workflow name skimmer-phos does not match its file name skimmerPHOS.cxx. (Matches skimmerPhos.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/TableProducer/CMakeLists.txt:44: error: Workflow name skimmer-primary-electron-from-dalitzee does not match its file name skimmerPrimaryElectronFromDalitzEE.cxx. (Matches skimmerPrimaryElectronFromDalitzee.cxx.) [name/o2-workflow]
 PWGEM/PhotonMeson/TableProducer/CMakeLists.txt:1: error: Use kebab-case for names of workflows and match the name of the workflow file. [name/o2-workflow]
 ```
 
@@ -15708,61 +15809,33 @@ PWGEM/PhotonMeson/TableProducer/Converters/v0photonIdConverter1.cxx:1: error: Na
 #### `PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx`
 
 ```text
-PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:326: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:330: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:573: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:673: error: Device names associate-mc-info-photon and associate-m-c-info-photon generated from the specified task name associate-mc-info-photon and from the struct name AssociateMCInfoPhoton, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to AssociateMcInfoPhoton and removing TaskName. [name/o2-task]
+PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:327: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:331: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:574: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:674: error: Device names associate-mc-info-photon and associate-m-c-info-photon generated from the specified task name associate-mc-info-photon and from the struct name AssociateMCInfoPhoton, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to AssociateMcInfoPhoton and removing TaskName. [name/o2-task]
 PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:87: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:88: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:89: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:91: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:90: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:92: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/PhotonMeson/TableProducer/bcWiseClusterSkimmer.cxx`
 
 ```text
-PWGEM/PhotonMeson/TableProducer/bcWiseClusterSkimmer.cxx:327: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/bcWiseClusterSkimmer.cxx:340: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/TableProducer/bcWiseClusterSkimmer.cxx:321: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/TableProducer/bcWiseClusterSkimmer.cxx:336: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGEM/PhotonMeson/TableProducer/bcWiseClusterSkimmer.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
 #### `PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx`
 
 ```text
-PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:243: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:425: error: Device names create-emevent-photon and create-e-m-event-photon generated from the specified task name create-emevent-photon and from the struct name CreateEMEventPhoton, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to CreateEmeventPhoton and removing TaskName. [name/o2-task]
-PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:426: error: Device names associate-photon-to-emevent and associate-photon-to-e-m-event generated from the specified task name associate-photon-to-emevent and from the struct name AssociatePhotonToEMEvent, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to AssociatePhotonToEmevent and removing TaskName. [name/o2-task]
+PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:166: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:346: error: Device names create-emevent-photon and create-e-m-event-photon generated from the specified task name create-emevent-photon and from the struct name CreateEMEventPhoton, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to CreateEmeventPhoton and removing TaskName. [name/o2-task]
+PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:347: error: Device names associate-photon-to-emevent and associate-photon-to-e-m-event generated from the specified task name associate-photon-to-emevent and from the struct name AssociatePhotonToEMEvent, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to AssociatePhotonToEmevent and removing TaskName. [name/o2-task]
 PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
-```
-
-#### `PWGEM/PhotonMeson/TableProducer/createPCM.cxx`
-
-```text
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:147: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:164: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:177: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:181: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:211: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:241: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:295: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:379: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:400: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:579: error: Specified task name v0-finder produces device name v0-finder which does not match the device name create-p-c-m from the struct name createPCM. (Matching struct name V0Finder) [name/o2-task]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:85: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:91: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:92: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:93: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:110: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:111: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:112: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:113: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:114: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:115: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/createPCM.cxx:116: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/PhotonMeson/TableProducer/materialBudgetWeights.cxx`
@@ -15774,107 +15847,38 @@ PWGEM/PhotonMeson/TableProducer/materialBudgetWeights.cxx:1: error: Name of a wo
 #### `PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx`
 
 ```text
-PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:1776: error: Specified task name photon-conversion-builder and the struct name PhotonConversionBuilder produce the same device name photon-conversion-builder. TaskName is redundant. [name/o2-task]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:1789: error: Specified task name photon-conversion-builder and the struct name PhotonConversionBuilder produce the same device name photon-conversion-builder. TaskName is redundant. [name/o2-task]
 PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:163: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:171: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:180: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:189: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:192: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:196: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:199: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:200: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:201: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:165: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:170: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:194: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:202: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:203: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:204: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:205: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:206: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:207: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:208: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:209: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:210: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:211: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:212: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:213: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:214: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:215: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:216: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:217: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:218: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:219: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:220: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:221: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:222: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-```
-
-#### `PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx`
-
-```text
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:148: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:300: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:303: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:325: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:328: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:281: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:311: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:343: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:372: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:391: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:145: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:148: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:195: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:405: error: Device names skimmer-dalitz-ee and skimmer-dalitz-e-e generated from the specified task name skimmer-dalitz-ee and from the struct name skimmerDalitzEE, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to SkimmerDalitzEe and removing TaskName. [name/o2-task]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:78: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:82: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:95: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:97: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:101: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:102: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:103: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:104: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:107: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:108: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/skimmerDalitzEE.cxx:109: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-```
-
-#### `PWGEM/PhotonMeson/TableProducer/skimmerGammaConversion.cxx`
-
-```text
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversion.cxx:220: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversion.cxx:223: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversion.cxx:234: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversion.cxx:500: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversion.cxx:151: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversion.cxx:341: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversion.cxx:347: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversion.cxx:372: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversion.cxx:389: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversion.cxx:419: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversion.cxx:487: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversion.cxx:259: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversion.cxx:523: error: Specified task name skimmer-gamma-conversion and the struct name skimmerGammaConversion produce the same device name skimmer-gamma-conversion. TaskName is redundant. [name/o2-task]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversion.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversion.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversion.cxx:82: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversion.cxx:85: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversion.cxx:86: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-```
-
-#### `PWGEM/PhotonMeson/TableProducer/skimmerGammaConversionTruthOnlyMc.cxx`
-
-```text
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversionTruthOnlyMc.cxx:87: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversionTruthOnlyMc.cxx:70: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversionTruthOnlyMc.cxx:65: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversionTruthOnlyMc.cxx:69: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversionTruthOnlyMc.cxx:70: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversionTruthOnlyMc.cxx:89: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversionTruthOnlyMc.cxx:116: error: Device names skimmer-gamma-conversion-truthonlymc and skimmer-gamma-conversion-truth-only-mc generated from the specified task name skimmer-gamma-conversion-truthonlymc and from the struct name skimmerGammaConversionTruthOnlyMc, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to SkimmerGammaConversionTruthonlymc and removing TaskName. [name/o2-task]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversionTruthOnlyMc.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
-PWGEM/PhotonMeson/TableProducer/skimmerGammaConversionTruthOnlyMc.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:223: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:224: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:225: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:226: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:227: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:228: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:229: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:230: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:231: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:233: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:234: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:235: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:236: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:237: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.cxx:238: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/PhotonMeson/TableProducer/skimmerPHOS.cxx`
@@ -15889,80 +15893,78 @@ PWGEM/PhotonMeson/TableProducer/skimmerPHOS.cxx:1: error: Name of a workflow fil
 #### `PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx`
 
 ```text
-PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:357: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:597: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:357: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:443: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:471: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:749: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:872: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:82: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:907: error: Device names skimmer-primary-electron-from-dalitzee and skimmer-primary-electron-from-dalitz-e-e generated from the specified task name skimmer-primary-electron-from-dalitzee and from the struct name skimmerPrimaryElectronFromDalitzEE, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to SkimmerPrimaryElectronFromDalitzee and removing TaskName. [name/o2-task]
+PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:340: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:580: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:340: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:426: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:454: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:732: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:855: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:84: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:890: error: Device names skimmer-primary-electron-from-dalitzee and skimmer-primary-electron-from-dalitz-e-e generated from the specified task name skimmer-primary-electron-from-dalitzee and from the struct name skimmerPrimaryElectronFromDalitzEE, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to SkimmerPrimaryElectronFromDalitzee and removing TaskName. [name/o2-task]
 PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:105: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:112: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:107: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:114: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:115: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:116: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:117: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:124: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:125: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:118: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:119: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:126: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:138: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:139: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:144: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:127: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:128: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:140: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:141: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:146: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/PhotonMeson/Tasks/CMakeLists.txt`
 
 ```text
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:14: error: Workflow name gammaconversions does not match its file name gammaConversions.cxx. (Matches gammaconversions.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:19: error: Workflow name gammaconversionstruthonlymc does not match its file name gammaConversionsTruthOnlyMc.cxx. (Matches gammaconversionstruthonlymc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:29: error: Workflow name emc-bc-wise-gammagamma does not match its file name emcalBcWiseGammaGamma.cxx. (Matches emcBcWiseGammagamma.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:39: error: Workflow name pcm-qc does not match its file name pcmQC.cxx. (Matches pcmQc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:44: error: Workflow name pcm-qc-mc does not match its file name pcmQCMC.cxx. (Matches pcmQcMc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:49: error: Workflow name dalitz-ee-qc does not match its file name dalitzEEQC.cxx. (Matches dalitzEeQc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:54: error: Workflow name dalitz-ee-qc-mc does not match its file name dalitzEEQCMC.cxx. (Matches dalitzEeQcMc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:59: error: Workflow name emcal-qc does not match its file name emcalQC.cxx. (Matches emcalQc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:64: error: Workflow name heavy-neutral-meson does not match its file name HeavyNeutralMeson.cxx. (Matches heavyNeutralMeson.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:69: error: Workflow name omega-meson-emc does not match its file name OmegaMesonEMC.cxx. (Matches omegaMesonEmc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:74: error: Workflow name phos-qc does not match its file name phosQC.cxx. (Matches phosQc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:79: error: Workflow name single-photon does not match its file name SinglePhoton.cxx. (Matches singlePhoton.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:84: error: Workflow name single-photon-mc does not match its file name SinglePhotonMC.cxx. (Matches singlePhotonMc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:89: error: Workflow name pi0eta-to-gammagamma-pcmpcm does not match its file name Pi0EtaToGammaGammaPCMPCM.cxx. (Matches pi0etaToGammagammaPcmpcm.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:94: error: Workflow name pi0eta-to-gammagamma-pcmpcm-ml does not match its file name Pi0EtaToGammaGammaPCMPCMML.cxx. (Matches pi0etaToGammagammaPcmpcmMl.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:99: error: Workflow name pi0eta-to-gammagamma-pcmdalitzee does not match its file name Pi0EtaToGammaGammaPCMDalitzEE.cxx. (Matches pi0etaToGammagammaPcmdalitzee.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:104: error: Workflow name pi0eta-to-gammagamma-emcemc does not match its file name Pi0EtaToGammaGammaEMCEMC.cxx. (Matches pi0etaToGammagammaEmcemc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:109: error: Workflow name pi0eta-to-gammagamma-pcmemc does not match its file name Pi0EtaToGammaGammaPCMEMC.cxx. (Matches pi0etaToGammagammaPcmemc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:114: error: Workflow name pi0eta-to-gammagamma-mc-pcmpcm does not match its file name Pi0EtaToGammaGammaMCPCMPCM.cxx. (Matches pi0etaToGammagammaMcPcmpcm.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:119: error: Workflow name pi0eta-to-gammagamma-mc-pcmpcm-ml does not match its file name Pi0EtaToGammaGammaMCPCMPCMML.cxx. (Matches pi0etaToGammagammaMcPcmpcmMl.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:124: error: Workflow name pi0eta-to-gammagamma-mc-pcmdalitzee does not match its file name Pi0EtaToGammaGammaMCPCMDalitzEE.cxx. (Matches pi0etaToGammagammaMcPcmdalitzee.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:129: error: Workflow name pi0eta-to-gammagamma-mc-emcemc does not match its file name Pi0EtaToGammaGammaMCEMCEMC.cxx. (Matches pi0etaToGammagammaMcEmcemc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:134: error: Workflow name tag-and-probe does not match its file name TagAndProbe.cxx. (Matches tagAndProbe.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:139: error: Workflow name material-budget does not match its file name MaterialBudget.cxx. (Matches materialBudget.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:144: error: Workflow name material-budget-mc does not match its file name MaterialBudgetMC.cxx. (Matches materialBudgetMc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:149: error: Workflow name check-mc-v0 does not match its file name CheckMCV0.cxx. (Matches checkMcV0.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:154: error: Workflow name pi0-flow-emc does not match its file name taskPi0FlowEMC.cxx. (Matches pi0FlowEmc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:169: error: Workflow name tagging-pi0-pcmdalitzee does not match its file name TaggingPi0PCMDalitzEE.cxx. (Matches taggingPi0Pcmdalitzee.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:174: error: Workflow name tagging-pi0-mc-pcmdalitzee does not match its file name TaggingPi0MCPCMDalitzEE.cxx. (Matches taggingPi0McPcmdalitzee.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:19: error: Workflow name emc-bc-wise-gammagamma does not match its file name emcalBcWiseGammaGamma.cxx. (Matches emcBcWiseGammagamma.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:29: error: Workflow name pcm-qc does not match its file name pcmQC.cxx. (Matches pcmQc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:34: error: Workflow name pcm-qc-mc does not match its file name pcmQCMC.cxx. (Matches pcmQcMc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:39: error: Workflow name dalitz-ee-qc does not match its file name dalitzEEQC.cxx. (Matches dalitzEeQc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:44: error: Workflow name dalitz-ee-qc-mc does not match its file name dalitzEEQCMC.cxx. (Matches dalitzEeQcMc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:49: error: Workflow name emcal-qc does not match its file name emcalQC.cxx. (Matches emcalQc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:54: error: Workflow name heavy-neutral-meson does not match its file name HeavyNeutralMeson.cxx. (Matches heavyNeutralMeson.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:59: error: Workflow name omega-meson-emc does not match its file name OmegaMesonEMC.cxx. (Matches omegaMesonEmc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:64: error: Workflow name phos-qc does not match its file name phosQC.cxx. (Matches phosQc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:69: error: Workflow name single-photon does not match its file name SinglePhoton.cxx. (Matches singlePhoton.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:74: error: Workflow name single-photon-mc does not match its file name SinglePhotonMC.cxx. (Matches singlePhotonMc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:79: error: Workflow name pi0eta-to-gammagamma-pcmpcm does not match its file name Pi0EtaToGammaGammaPCMPCM.cxx. (Matches pi0etaToGammagammaPcmpcm.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:84: error: Workflow name pi0eta-to-gammagamma-pcmpcm-ml does not match its file name Pi0EtaToGammaGammaPCMPCMML.cxx. (Matches pi0etaToGammagammaPcmpcmMl.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:89: error: Workflow name pi0eta-to-gammagamma-pcmdalitzee does not match its file name Pi0EtaToGammaGammaPCMDalitzEE.cxx. (Matches pi0etaToGammagammaPcmdalitzee.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:94: error: Workflow name pi0eta-to-gammagamma-emcemc does not match its file name Pi0EtaToGammaGammaEMCEMC.cxx. (Matches pi0etaToGammagammaEmcemc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:99: error: Workflow name pi0eta-to-gammagamma-pcmemc does not match its file name Pi0EtaToGammaGammaPCMEMC.cxx. (Matches pi0etaToGammagammaPcmemc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:104: error: Workflow name pi0eta-to-gammagamma-mc-pcmpcm does not match its file name Pi0EtaToGammaGammaMCPCMPCM.cxx. (Matches pi0etaToGammagammaMcPcmpcm.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:109: error: Workflow name pi0eta-to-gammagamma-mc-pcmpcm-ml does not match its file name Pi0EtaToGammaGammaMCPCMPCMML.cxx. (Matches pi0etaToGammagammaMcPcmpcmMl.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:114: error: Workflow name pi0eta-to-gammagamma-mc-pcmdalitzee does not match its file name Pi0EtaToGammaGammaMCPCMDalitzEE.cxx. (Matches pi0etaToGammagammaMcPcmdalitzee.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:119: error: Workflow name pi0eta-to-gammagamma-mc-emcemc does not match its file name Pi0EtaToGammaGammaMCEMCEMC.cxx. (Matches pi0etaToGammagammaMcEmcemc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:124: error: Workflow name tag-and-probe does not match its file name TagAndProbe.cxx. (Matches tagAndProbe.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:129: error: Workflow name material-budget does not match its file name MaterialBudget.cxx. (Matches materialBudget.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:134: error: Workflow name material-budget-mc does not match its file name MaterialBudgetMC.cxx. (Matches materialBudgetMc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:139: error: Workflow name check-mc-v0 does not match its file name CheckMCV0.cxx. (Matches checkMcV0.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:144: error: Workflow name pi0-flow-emc does not match its file name taskPi0FlowEMC.cxx. (Matches pi0FlowEmc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:159: error: Workflow name tagging-pi0-pcmdalitzee does not match its file name TaggingPi0PCMDalitzEE.cxx. (Matches taggingPi0Pcmdalitzee.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:164: error: Workflow name tagging-pi0-mc-pcmdalitzee does not match its file name TaggingPi0MCPCMDalitzEE.cxx. (Matches taggingPi0McPcmdalitzee.cxx.) [name/o2-workflow]
 PWGEM/PhotonMeson/Tasks/CMakeLists.txt:1: error: Use kebab-case for names of workflows and match the name of the workflow file. [name/o2-workflow]
 ```
 
 #### `PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx`
 
 ```text
-PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:41: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
-PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:491: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
-PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:252: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:366: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:42: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
+PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:492: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
+PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:253: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:367: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:519: error: Device names check-mc-v0 and check-m-c-v0 generated from the specified task name check-mc-v0 and from the struct name CheckMCV0, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to CheckMcV0 and removing TaskName. [name/o2-task]
+PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:368: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:520: error: Device names check-mc-v0 and check-m-c-v0 generated from the specified task name check-mc-v0 and from the struct name CheckMCV0, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to CheckMcV0 and removing TaskName. [name/o2-task]
 PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
-PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:167: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:168: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:169: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:171: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:170: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/CheckMCV0.cxx:172: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/PhotonMeson/Tasks/Converters/CMakeLists.txt`
@@ -15993,25 +15995,25 @@ PWGEM/PhotonMeson/Tasks/Converters/pcmConverter1.cxx:1: error: Name of a workflo
 #### `PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx`
 
 ```text
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:194: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:211: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:228: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:399: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:430: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:435: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:453: error: Device names material-budget-mc and material-budget-m-c generated from the specified task name material-budget-mc and from the struct name MaterialBudgetMC, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to MaterialBudgetMc and removing TaskName. [name/o2-task]
+PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:196: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:213: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:230: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:401: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:432: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:437: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:455: error: Device names material-budget-mc and material-budget-m-c generated from the specified task name material-budget-mc and from the struct name MaterialBudgetMC, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to MaterialBudgetMc and removing TaskName. [name/o2-task]
 PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:79: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:80: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:81: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:82: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:84: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:83: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:85: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/PhotonMeson/Tasks/OmegaMesonEMC.cxx`
 
 ```text
-PWGEM/PhotonMeson/Tasks/OmegaMesonEMC.cxx:358: error: Device names omega-meson-emc and omega-meson-e-m-c generated from the specified task name omega-meson-emc and from the struct name OmegaMesonEMC, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to OmegaMesonEmc and removing TaskName. [name/o2-task]
+PWGEM/PhotonMeson/Tasks/OmegaMesonEMC.cxx:375: error: Device names omega-meson-emc and omega-meson-e-m-c generated from the specified task name omega-meson-emc and from the struct name OmegaMesonEMC, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to OmegaMesonEmc and removing TaskName. [name/o2-task]
 PWGEM/PhotonMeson/Tasks/OmegaMesonEMC.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 ```
 
@@ -16090,20 +16092,18 @@ PWGEM/PhotonMeson/Tasks/Pi0EtaToGammaGammaPCMPCMML.cxx:1: error: Name of a workf
 #### `PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx`
 
 ```text
-PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:317: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:126: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:154: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:191: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:207: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:224: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:275: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:311: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:313: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:365: error: Specified task name single-photon and the struct name SinglePhoton produce the same device name single-photon. TaskName is redundant. [name/o2-task]
+PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:318: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:127: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:192: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:208: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:225: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:276: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:312: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:314: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:366: error: Specified task name single-photon and the struct name SinglePhoton produce the same device name single-photon. TaskName is redundant. [name/o2-task]
 PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
-PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:77: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:78: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:82: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:79: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:83: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:84: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:85: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -16113,7 +16113,8 @@ PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:88: error: Use lowerCamelCase for names
 PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:89: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:90: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:91: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:93: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:92: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/SinglePhoton.cxx:94: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/PhotonMeson/Tasks/SinglePhotonMC.cxx`
@@ -16125,7 +16126,6 @@ PWGEM/PhotonMeson/Tasks/SinglePhotonMC.cxx:326: error: Use std:: prefix for name
 PWGEM/PhotonMeson/Tasks/SinglePhotonMC.cxx:330: error: Use std:: prefix for names from the std namespace. [std-prefix]
 PWGEM/PhotonMeson/Tasks/SinglePhotonMC.cxx:330: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
 PWGEM/PhotonMeson/Tasks/SinglePhotonMC.cxx:114: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/SinglePhotonMC.cxx:141: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGEM/PhotonMeson/Tasks/SinglePhotonMC.cxx:167: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGEM/PhotonMeson/Tasks/SinglePhotonMC.cxx:201: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGEM/PhotonMeson/Tasks/SinglePhotonMC.cxx:223: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
@@ -16147,9 +16147,8 @@ PWGEM/PhotonMeson/Tasks/SinglePhotonMC.cxx:81: error: Use lowerCamelCase for nam
 ```text
 PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:315: error: Use std:: prefix for names from the std namespace. [std-prefix]
 PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:406: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:137: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:136: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:142: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:165: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:261: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:285: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:301: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
@@ -16166,13 +16165,13 @@ PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:496: error: Avoid magic numbers in expre
 PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:507: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:535: error: Specified task name tag-and-probe and the struct name TagAndProbe produce the same device name tag-and-probe. TaskName is redundant. [name/o2-task]
 PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
+PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:81: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:82: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:83: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:84: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:85: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:86: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:87: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:90: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:89: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:347: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:348: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
@@ -16195,22 +16194,21 @@ PWGEM/PhotonMeson/Tasks/TaggingPi0PCMDalitzEE.cxx:1: error: Name of a workflow f
 #### `PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx`
 
 ```text
-PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:364: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:386: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:163: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:166: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:404: error: Device names dalitz-ee-qc and dalitz-e-e-q-c generated from the specified task name dalitz-ee-qc and from the struct name DalitzEEQC, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to DalitzEeQc and removing TaskName. [name/o2-task]
+PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:365: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:387: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:164: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:167: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:405: error: Device names dalitz-ee-qc and dalitz-e-e-q-c generated from the specified task name dalitz-ee-qc and from the struct name DalitzEEQC, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to DalitzEeQc and removing TaskName. [name/o2-task]
 PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
-PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:72: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:76: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:101: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:73: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:77: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:102: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:103: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:104: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:105: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:106: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:107: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:109: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:108: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:110: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:111: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:112: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -16221,14 +16219,15 @@ PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:116: error: Use lowerCamelCase for names 
 PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:117: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:118: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:119: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:121: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:123: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:120: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:122: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:124: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:125: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:126: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:127: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:128: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:129: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx:130: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/PhotonMeson/Tasks/dalitzEEQCMC.cxx`
@@ -16282,58 +16281,32 @@ PWGEM/PhotonMeson/Tasks/dalitzEEQCMC.cxx:148: error: Use lowerCamelCase for name
 #### `PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx`
 
 ```text
-PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:245: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:171: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:198: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:233: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:335: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:247: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:173: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:200: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:235: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/emcalBcWiseGammaGamma.cxx:337: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGEM/PhotonMeson/Tasks/emcalPi0Qc.cxx`
 
 ```text
-PWGEM/PhotonMeson/Tasks/emcalPi0Qc.cxx:84: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/emcalPi0Qc.cxx:292: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/emcalPi0Qc.cxx:551: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/emcalPi0Qc.cxx:682: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/emcalPi0Qc.cxx:875: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/emcalPi0Qc.cxx:98: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/emcalPi0Qc.cxx:290: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/emcalPi0Qc.cxx:549: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/emcalPi0Qc.cxx:680: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/emcalPi0Qc.cxx:874: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGEM/PhotonMeson/Tasks/emcalPi0Qc.cxx:916: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/emcalPi0Qc.cxx:1004: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/emcalPi0Qc.cxx:1006: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/emcalPi0Qc.cxx:1008: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `PWGEM/PhotonMeson/Tasks/gammaConversions.cxx`
-
-```text
-PWGEM/PhotonMeson/Tasks/gammaConversions.cxx:244: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/gammaConversions.cxx:243: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/gammaConversions.cxx:265: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/gammaConversions.cxx:276: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/gammaConversions.cxx:278: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/gammaConversions.cxx:76: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-```
-
-#### `PWGEM/PhotonMeson/Tasks/gammaConversions.h`
-
-```text
-PWGEM/PhotonMeson/Tasks/gammaConversions.h:119: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-```
-
-#### `PWGEM/PhotonMeson/Tasks/gammaConversionsTruthOnlyMc.cxx`
-
-```text
-PWGEM/PhotonMeson/Tasks/gammaConversionsTruthOnlyMc.cxx:152: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/gammaConversionsTruthOnlyMc.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGEM/PhotonMeson/Tasks/gammaConversionsTruthOnlyMc.cxx:40: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/gammaConversionsTruthOnlyMc.cxx:41: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/emcalPi0Qc.cxx:1003: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/emcalPi0Qc.cxx:1005: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/emcalPi0Qc.cxx:1007: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGEM/PhotonMeson/Tasks/mcGeneratorStudies.cxx`
 
 ```text
-PWGEM/PhotonMeson/Tasks/mcGeneratorStudies.cxx:51: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/mcGeneratorStudies.cxx:58: error: Device names mc-generator-studies and m-c-generator-studies generated from the specified task name mc-generator-studies and from the struct name MCGeneratorStudies, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to McGeneratorStudies and removing TaskName. [name/o2-task]
+PWGEM/PhotonMeson/Tasks/mcGeneratorStudies.cxx:48: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Tasks/mcGeneratorStudies.cxx:56: error: Device names mc-generator-studies and m-c-generator-studies generated from the specified task name mc-generator-studies and from the struct name MCGeneratorStudies, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to McGeneratorStudies and removing TaskName. [name/o2-task]
 PWGEM/PhotonMeson/Tasks/mcGeneratorStudies.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGEM/PhotonMeson/Tasks/mcGeneratorStudies.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -16341,19 +16314,18 @@ PWGEM/PhotonMeson/Tasks/mcGeneratorStudies.cxx:1: error: Name of a workflow file
 #### `PWGEM/PhotonMeson/Tasks/pcmQC.cxx`
 
 ```text
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:176: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:179: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:257: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:261: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:397: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:448: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:451: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:555: error: Device names pcm-qc and p-c-m-q-c generated from the specified task name pcm-qc and from the struct name PCMQC, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to PcmQc and removing TaskName. [name/o2-task]
+PWGEM/PhotonMeson/Tasks/pcmQC.cxx:177: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/pcmQC.cxx:180: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/pcmQC.cxx:258: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/pcmQC.cxx:262: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/pcmQC.cxx:398: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/pcmQC.cxx:449: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/pcmQC.cxx:452: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/pcmQC.cxx:556: error: Device names pcm-qc and p-c-m-q-c generated from the specified task name pcm-qc and from the struct name PCMQC, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to PcmQc and removing TaskName. [name/o2-task]
 PWGEM/PhotonMeson/Tasks/pcmQC.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGEM/PhotonMeson/Tasks/pcmQC.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:71: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:75: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:102: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/pcmQC.cxx:72: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/pcmQC.cxx:76: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/pcmQC.cxx:103: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/pcmQC.cxx:104: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/pcmQC.cxx:105: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -16380,7 +16352,7 @@ PWGEM/PhotonMeson/Tasks/pcmQC.cxx:125: error: Use lowerCamelCase for names of co
 PWGEM/PhotonMeson/Tasks/pcmQC.cxx:126: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/pcmQC.cxx:127: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/pcmQC.cxx:128: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:130: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/pcmQC.cxx:129: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/pcmQC.cxx:131: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/pcmQC.cxx:132: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/pcmQC.cxx:133: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -16394,29 +16366,29 @@ PWGEM/PhotonMeson/Tasks/pcmQC.cxx:140: error: Use lowerCamelCase for names of co
 PWGEM/PhotonMeson/Tasks/pcmQC.cxx:141: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/pcmQC.cxx:142: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/pcmQC.cxx:143: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/pcmQC.cxx:144: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx`
 
 ```text
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:195: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:198: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:232: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:235: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:238: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:241: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:325: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:329: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:482: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:556: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:559: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:820: error: Device names pcm-qc-mc and p-c-m-q-c-m-c generated from the specified task name pcm-qc-mc and from the struct name PCMQCMC, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to PcmQcMc and removing TaskName. [name/o2-task]
+PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:196: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:199: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:233: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:236: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:239: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:242: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:326: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:330: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:483: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:557: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:560: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:821: error: Device names pcm-qc-mc and p-c-m-q-c-m-c generated from the specified task name pcm-qc-mc and from the struct name PCMQCMC, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to PcmQcMc and removing TaskName. [name/o2-task]
 PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:85: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:89: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:92: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:121: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:86: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:90: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:93: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:122: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:123: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:124: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -16442,7 +16414,7 @@ PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:143: error: Use lowerCamelCase for names of 
 PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:144: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:145: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:146: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:148: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:147: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:149: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:150: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:151: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -16456,6 +16428,7 @@ PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:158: error: Use lowerCamelCase for names of 
 PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:159: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:160: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:161: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:162: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/PhotonMeson/Tasks/phosQC.cxx`
@@ -16477,16 +16450,18 @@ PWGEM/PhotonMeson/Tasks/phosQC.cxx:52: error: Use lowerCamelCase for names of co
 #### `PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx`
 
 ```text
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:215: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:503: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:531: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:212: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:215: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:648: error: Specified task name prefilter-photon and the struct name prefilterPhoton produce the same device name prefilter-photon. TaskName is redundant. [name/o2-task]
+PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:214: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:485: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:513: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:211: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:214: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:630: error: Specified task name prefilter-photon and the struct name prefilterPhoton produce the same device name prefilter-photon. TaskName is redundant. [name/o2-task]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:77: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:81: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:78: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:79: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:105: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:106: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:107: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:108: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:109: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -16508,15 +16483,15 @@ PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:124: error: Use lowerCamelCase for n
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:125: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:126: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:127: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:128: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:129: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:136: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:134: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:135: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:137: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:138: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:139: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:140: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:141: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:142: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:143: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:144: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:145: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:146: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:147: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -16528,19 +16503,17 @@ PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:152: error: Use lowerCamelCase for n
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:153: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:154: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:155: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:156: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:157: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:158: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:159: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:160: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:161: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:162: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:163: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:164: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:165: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:170: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:171: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:176: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:177: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:168: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:169: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:174: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/Tasks/prefilterPhoton.cxx:175: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/Tasks/phosAlign.cxx`
@@ -16828,10 +16801,10 @@ PWGEM/Tasks/phosTrigQA.cxx:63: error: Use lowerCamelCase for names of configurab
 #### `PWGHF/D2H/TableProducer/candidateCreatorB0Reduced.cxx`
 
 ```text
-PWGHF/D2H/TableProducer/candidateCreatorB0Reduced.cxx:366: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/D2H/TableProducer/candidateCreatorB0Reduced.cxx:400: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/D2H/TableProducer/candidateCreatorB0Reduced.cxx:435: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/D2H/TableProducer/candidateCreatorB0Reduced.cxx:470: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGHF/D2H/TableProducer/candidateCreatorB0Reduced.cxx:368: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGHF/D2H/TableProducer/candidateCreatorB0Reduced.cxx:402: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGHF/D2H/TableProducer/candidateCreatorB0Reduced.cxx:437: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGHF/D2H/TableProducer/candidateCreatorB0Reduced.cxx:472: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGHF/D2H/TableProducer/candidateCreatorBplusReduced.cxx`
@@ -17955,7 +17928,7 @@ PWGJE/TableProducer/CMakeLists.txt:71: error: Workflow name jet-taggerhf does no
 PWGJE/TableProducer/CMakeLists.txt:76: error: Workflow name estimator-rho does not match its file name rhoEstimator.cxx. (Matches estimatorRho.cxx.) [name/o2-workflow]
 PWGJE/TableProducer/CMakeLists.txt:81: error: Workflow name subtractor-eventwiseconstituent does not match its file name eventwiseConstituentSubtractor.cxx. (Matches subtractorEventwiseconstituent.cxx.) [name/o2-workflow]
 PWGJE/TableProducer/CMakeLists.txt:86: error: Workflow name jet-sv-reconstruction does not match its file name secondaryVertexReconstruction.cxx. (Matches jetSvReconstruction.cxx.) [name/o2-workflow]
-PWGJE/TableProducer/CMakeLists.txt:99: error: Workflow name emcal-matchedtracks-writer does not match its file name emcalMatchedTracksTask.cxx. (Matches emcalMatchedtracksWriter.cxx.) [name/o2-workflow]
+PWGJE/TableProducer/CMakeLists.txt:104: error: Workflow name emcal-matchedtracks-writer does not match its file name emcalMatchedTracksTask.cxx. (Matches emcalMatchedtracksWriter.cxx.) [name/o2-workflow]
 PWGJE/TableProducer/CMakeLists.txt:1: error: Use kebab-case for names of workflows and match the name of the workflow file. [name/o2-workflow]
 ```
 
@@ -18720,16 +18693,18 @@ PWGJE/Tasks/bjetTaggingML.cxx:1: error: Name of a workflow file must match the n
 #### `PWGJE/Tasks/bjetTreeCreator.cxx`
 
 ```text
-PWGJE/Tasks/bjetTreeCreator.cxx:470: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/bjetTreeCreator.cxx:476: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/bjetTreeCreator.cxx:477: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/bjetTreeCreator.cxx:668: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/bjetTreeCreator.cxx:747: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/bjetTreeCreator.cxx:482: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/bjetTreeCreator.cxx:488: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/bjetTreeCreator.cxx:489: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/bjetTreeCreator.cxx:683: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/bjetTreeCreator.cxx:762: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/bjetTreeCreator.cxx:61: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/Tasks/bjetTreeCreator.cxx:62: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGJE/Tasks/bjetTreeCreator.cxx:63: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/Tasks/bjetTreeCreator.cxx:64: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/Tasks/bjetTreeCreator.cxx:65: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/Tasks/bjetTreeCreator.cxx:68: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/Tasks/bjetTreeCreator.cxx:69: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/Tasks/bjetTreeCreator.cxx:66: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/Tasks/bjetTreeCreator.cxx:67: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/Tasks/bjetTreeCreator.cxx:93: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/Tasks/bjetTreeCreator.cxx:94: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGJE/Tasks/bjetTreeCreator.cxx:95: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGJE/Tasks/bjetTreeCreator.cxx:96: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGJE/Tasks/bjetTreeCreator.cxx:97: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
@@ -18748,33 +18723,31 @@ PWGJE/Tasks/bjetTreeCreator.cxx:109: error: Use UpperCamelCase for names of O2 c
 PWGJE/Tasks/bjetTreeCreator.cxx:110: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGJE/Tasks/bjetTreeCreator.cxx:111: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGJE/Tasks/bjetTreeCreator.cxx:112: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/Tasks/bjetTreeCreator.cxx:113: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/Tasks/bjetTreeCreator.cxx:114: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGJE/Tasks/bjetTreeCreator.cxx:115: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGJE/Tasks/bjetTreeCreator.cxx:116: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/Tasks/bjetTreeCreator.cxx:163: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/Tasks/bjetTreeCreator.cxx:164: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/Tasks/bjetTreeCreator.cxx:165: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/Tasks/bjetTreeCreator.cxx:166: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/Tasks/bjetTreeCreator.cxx:167: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/Tasks/bjetTreeCreator.cxx:168: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/Tasks/bjetTreeCreator.cxx:169: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/Tasks/bjetTreeCreator.cxx:170: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/Tasks/bjetTreeCreator.cxx:172: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/Tasks/bjetTreeCreator.cxx:173: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/Tasks/bjetTreeCreator.cxx:174: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGJE/Tasks/bjetTreeCreator.cxx:175: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/Tasks/bjetTreeCreator.cxx:198: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/Tasks/bjetTreeCreator.cxx:199: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/Tasks/bjetTreeCreator.cxx:200: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGJE/Tasks/bjetTreeCreator.cxx:74: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
-PWGJE/Tasks/bjetTreeCreator.cxx:87: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
+PWGJE/Tasks/bjetTreeCreator.cxx:176: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/Tasks/bjetTreeCreator.cxx:177: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/Tasks/bjetTreeCreator.cxx:178: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/Tasks/bjetTreeCreator.cxx:179: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/Tasks/bjetTreeCreator.cxx:180: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/Tasks/bjetTreeCreator.cxx:181: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/Tasks/bjetTreeCreator.cxx:182: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/Tasks/bjetTreeCreator.cxx:184: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/Tasks/bjetTreeCreator.cxx:185: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/Tasks/bjetTreeCreator.cxx:186: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/Tasks/bjetTreeCreator.cxx:187: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/Tasks/bjetTreeCreator.cxx:210: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/Tasks/bjetTreeCreator.cxx:211: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/Tasks/bjetTreeCreator.cxx:212: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGJE/Tasks/bjetTreeCreator.cxx:72: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
+PWGJE/Tasks/bjetTreeCreator.cxx:85: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
 PWGJE/Tasks/bjetTreeCreator.cxx:120: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
 PWGJE/Tasks/bjetTreeCreator.cxx:138: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
 PWGJE/Tasks/bjetTreeCreator.cxx:147: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
-PWGJE/Tasks/bjetTreeCreator.cxx:178: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
-PWGJE/Tasks/bjetTreeCreator.cxx:203: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
-PWGJE/Tasks/bjetTreeCreator.cxx:915: error: Device names bjet-tree-creator and b-jet-tree-creator generated from the specified task name bjet-tree-creator and from the struct name BJetTreeCreator, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to BjetTreeCreator and removing TaskName. [name/o2-task]
+PWGJE/Tasks/bjetTreeCreator.cxx:190: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
+PWGJE/Tasks/bjetTreeCreator.cxx:215: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
+PWGJE/Tasks/bjetTreeCreator.cxx:930: error: Device names bjet-tree-creator and b-jet-tree-creator generated from the specified task name bjet-tree-creator and from the struct name BJetTreeCreator, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to BjetTreeCreator and removing TaskName. [name/o2-task]
 PWGJE/Tasks/bjetTreeCreator.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGJE/Tasks/bjetTreeCreator.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -20102,9 +20075,9 @@ PWGLF/DataModel/FilterF1ProtonTables.h:27: error: Use UpperCamelCase for names o
 #### `PWGLF/DataModel/LFAntinCexTables.h`
 
 ```text
-PWGLF/DataModel/LFAntinCexTables.h:101: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFAntinCexTables.h:102: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFAntinCexTables.h:105: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFAntinCexTables.h:107: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFAntinCexTables.h:108: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFAntinCexTables.h:111: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
 #### `PWGLF/DataModel/LFCKSSpinalignmentTables.h`
@@ -20315,19 +20288,6 @@ PWGLF/DataModel/LFParticleIdentification.h:81: error: Use UpperCamelCase for nam
 
 ```text
 PWGLF/DataModel/LFPhiFlowTables.h:49: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-```
-
-#### `PWGLF/DataModel/LFResonanceTables.h`
-
-```text
-PWGLF/DataModel/LFResonanceTables.h:375: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/DataModel/LFResonanceTables.h:381: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/DataModel/LFResonanceTables.h:391: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/DataModel/LFResonanceTables.h:453: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/DataModel/LFResonanceTables.h:458: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/DataModel/LFResonanceTables.h:82: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFResonanceTables.h:178: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFResonanceTables.h:218: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
 #### `PWGLF/DataModel/LFSigmaTables.h`
@@ -20550,31 +20510,31 @@ PWGLF/DataModel/LFStrangenessFinderTables.h:70: error: Use UpperCamelCase for na
 #### `PWGLF/DataModel/LFStrangenessMLTables.h`
 
 ```text
-PWGLF/DataModel/LFStrangenessMLTables.h:37: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessMLTables.h:38: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessMLTables.h:39: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessMLTables.h:40: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessMLTables.h:41: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessMLTables.h:42: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFStrangenessMLTables.h:55: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFStrangenessMLTables.h:43: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessMLTables.h:56: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessMLTables.h:57: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessMLTables.h:58: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessMLTables.h:59: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFStrangenessMLTables.h:68: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFStrangenessMLTables.h:155: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFStrangenessMLTables.h:60: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFStrangenessMLTables.h:69: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessMLTables.h:156: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessMLTables.h:157: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessMLTables.h:158: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessMLTables.h:159: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessMLTables.h:160: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFStrangenessMLTables.h:173: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFStrangenessMLTables.h:161: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessMLTables.h:174: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessMLTables.h:175: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessMLTables.h:176: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessMLTables.h:177: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessMLTables.h:178: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessMLTables.h:179: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFStrangenessMLTables.h:180: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
 #### `PWGLF/DataModel/LFStrangenessPIDTables.h`
@@ -20790,12 +20750,12 @@ PWGLF/DataModel/LFhe3HadronTables.h:38: error: Use UpperCamelCase for names of O
 PWGLF/DataModel/LFhe3HadronTables.h:39: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFhe3HadronTables.h:59: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFhe3HadronTables.h:60: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFhe3HadronTables.h:85: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFhe3HadronTables.h:97: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
-PWGLF/DataModel/LFhe3HadronTables.h:123: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
-PWGLF/DataModel/LFhe3HadronTables.h:133: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
-PWGLF/DataModel/LFhe3HadronTables.h:139: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
-PWGLF/DataModel/LFhe3HadronTables.h:145: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
+PWGLF/DataModel/LFhe3HadronTables.h:86: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFhe3HadronTables.h:99: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
+PWGLF/DataModel/LFhe3HadronTables.h:125: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
+PWGLF/DataModel/LFhe3HadronTables.h:135: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
+PWGLF/DataModel/LFhe3HadronTables.h:143: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
+PWGLF/DataModel/LFhe3HadronTables.h:149: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
 ```
 
 #### `PWGLF/DataModel/QC/strangenessTablesQC.h`
@@ -20927,18 +20887,21 @@ PWGLF/DataModel/Vtx3BodyTables.h:98: error: Use UpperCamelCase for names of O2 c
 PWGLF/DataModel/Vtx3BodyTables.h:99: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/Vtx3BodyTables.h:100: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/Vtx3BodyTables.h:101: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/Vtx3BodyTables.h:102: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/Vtx3BodyTables.h:103: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/Vtx3BodyTables.h:104: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/Vtx3BodyTables.h:105: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/Vtx3BodyTables.h:106: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/Vtx3BodyTables.h:107: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/Vtx3BodyTables.h:108: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/Vtx3BodyTables.h:109: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/Vtx3BodyTables.h:140: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/Vtx3BodyTables.h:144: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/Vtx3BodyTables.h:145: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/Vtx3BodyTables.h:159: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/Vtx3BodyTables.h:165: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/Vtx3BodyTables.h:172: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/Vtx3BodyTables.h:110: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/Vtx3BodyTables.h:111: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/Vtx3BodyTables.h:112: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/Vtx3BodyTables.h:143: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/Vtx3BodyTables.h:147: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/Vtx3BodyTables.h:148: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/Vtx3BodyTables.h:162: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/Vtx3BodyTables.h:168: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/Vtx3BodyTables.h:175: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
 #### `PWGLF/DataModel/ZDCCalTables.h`
@@ -21327,9 +21290,9 @@ PWGLF/TableProducer/Common/lfTPCPID.cxx:487: error: Use lowerCamelCase for names
 
 ```text
 PWGLF/TableProducer/Common/spvector.cxx:52: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-PWGLF/TableProducer/Common/spvector.cxx:878: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Common/spvector.cxx:884: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Common/spvector.cxx:942: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/spvector.cxx:947: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/spvector.cxx:953: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/spvector.cxx:1011: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/TableProducer/Common/spvector.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 PWGLF/TableProducer/Common/spvector.cxx:70: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/TableProducer/Common/spvector.cxx:85: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -21377,6 +21340,9 @@ PWGLF/TableProducer/Common/spvector.cxx:172: error: Use lowerCamelCase for names
 PWGLF/TableProducer/Common/spvector.cxx:173: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/TableProducer/Common/spvector.cxx:174: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/TableProducer/Common/spvector.cxx:175: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Common/spvector.cxx:251: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Common/spvector.cxx:256: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Common/spvector.cxx:261: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGLF/TableProducer/Common/zdcSP.cxx`
@@ -21458,7 +21424,7 @@ PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:538: error: Avoid magic numbers
 PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:598: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:655: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:708: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:1058: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:1059: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:146: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:201: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -21494,14 +21460,14 @@ PWGLF/TableProducer/Nuspex/ebyeMaker.cxx:305: error: Use lowerCamelCase for name
 #### `PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx`
 
 ```text
-PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:454: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:458: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:459: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:463: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:580: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:593: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:773: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:795: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:481: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:485: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:486: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:490: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:686: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:699: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:879: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:901: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/TableProducer/Nuspex/he3HadronFemto.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
@@ -21714,8 +21680,8 @@ PWGLF/TableProducer/Nuspex/threebodymcfinder.cxx:1: error: Name of a workflow fi
 #### `PWGLF/TableProducer/Nuspex/trackedHypertritonRecoTask.cxx`
 
 ```text
-PWGLF/TableProducer/Nuspex/trackedHypertritonRecoTask.cxx:578: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/trackedHypertritonRecoTask.cxx:686: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Nuspex/trackedHypertritonRecoTask.cxx:585: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Nuspex/trackedHypertritonRecoTask.cxx:693: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGLF/TableProducer/QC/CMakeLists.txt`
@@ -22102,28 +22068,6 @@ PWGLF/TableProducer/Resonances/resonanceInitializer.cxx:1415: error: Avoid magic
 ```text
 PWGLF/TableProducer/Resonances/resonanceMergeDF.cxx:484: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/TableProducer/Resonances/resonanceMergeDF.cxx:496: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx`
-
-```text
-PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx:217: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx:221: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx:267: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx:349: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx:384: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx:402: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx:472: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx:476: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx:699: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx:700: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx:701: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx:702: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx:969: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx:1116: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx:1124: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx:1289: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx:1297: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGLF/TableProducer/Resonances/resonanceTreeCreator.cxx`
@@ -22617,26 +22561,24 @@ PWGLF/TableProducer/Strangeness/cascademcfinder.cxx:1: error: Name of a workflow
 #### `PWGLF/TableProducer/Strangeness/cascademlselection.cxx`
 
 ```text
-PWGLF/TableProducer/Strangeness/cascademlselection.cxx:273: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/cascademlselection.cxx:297: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/TableProducer/Strangeness/cascademlselection.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGLF/TableProducer/Strangeness/cascademlselection.cxx:82: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Strangeness/cascademlselection.cxx:92: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Strangeness/cascademlselection.cxx:93: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Strangeness/cascademlselection.cxx:94: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Strangeness/cascademlselection.cxx:95: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Strangeness/cascademlselection.cxx:98: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Strangeness/cascademlselection.cxx:99: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Strangeness/cascademlselection.cxx:100: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Strangeness/cascademlselection.cxx:101: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Strangeness/cascademlselection.cxx:91: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Strangeness/cascademlselection.cxx:102: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Strangeness/cascademlselection.cxx:103: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/TableProducer/Strangeness/cascademlselection.cxx:104: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/TableProducer/Strangeness/cascademlselection.cxx:105: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Strangeness/cascademlselection.cxx:106: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Strangeness/cascademlselection.cxx:107: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Strangeness/cascademlselection.cxx:110: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Strangeness/cascademlselection.cxx:111: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Strangeness/cascademlselection.cxx:109: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/TableProducer/Strangeness/cascademlselection.cxx:112: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/TableProducer/Strangeness/cascademlselection.cxx:113: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Strangeness/cascademlselection.cxx:114: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Strangeness/cascademlselection.cxx:115: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Strangeness/cascademlselection.cxx:116: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Strangeness/cascademlselection.cxx:117: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Strangeness/cascademlselection.cxx:118: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Strangeness/cascademlselection.cxx:121: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Strangeness/cascademlselection.cxx:122: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Strangeness/cascademlselection.cxx:123: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Strangeness/cascademlselection.cxx:124: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/cascadespawner.cxx`
@@ -22719,23 +22661,22 @@ PWGLF/TableProducer/Strangeness/hStrangeCorrelationFilter.cxx:235: error: Avoid 
 #### `PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx`
 
 ```text
-PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:591: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:595: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:599: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:602: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:605: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:608: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:624: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:614: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:618: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:622: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:625: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:626: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:627: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:651: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:652: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:654: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:1142: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:628: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:631: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:647: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:648: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:649: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:650: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:699: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:700: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:702: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:1212: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:362: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:384: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx:317: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/lambdaJetpolarizationbuilder.cxx`
@@ -23436,11 +23377,11 @@ PWGLF/Tasks/GlobalEventProperties/CMakeLists.txt:1: error: Use kebab-case for na
 #### `PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx`
 
 ```text
-PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:507: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:509: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:848: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:851: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:1097: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:516: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:518: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:857: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:860: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/GlobalEventProperties/heavyionMultiplicity.cxx:1106: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGLF/Tasks/Nuspex/AntimatterAbsorptionHMPID.cxx`
@@ -23478,9 +23419,10 @@ PWGLF/Tasks/Nuspex/CMakeLists.txt:128: error: Workflow name hadron-nuclei-correl
 PWGLF/Tasks/Nuspex/CMakeLists.txt:133: error: Workflow name nuclei-efficiency-hist does not match its file name NucleiEfficiencyTask.cxx. (Matches nucleiEfficiencyHist.cxx.) [name/o2-workflow]
 PWGLF/Tasks/Nuspex/CMakeLists.txt:143: error: Workflow name anti-nuclei-hist does not match its file name AntiNucleiTask.cxx. (Matches antiNucleiHist.cxx.) [name/o2-workflow]
 PWGLF/Tasks/Nuspex/CMakeLists.txt:148: error: Workflow name nuclei-toward-transv does not match its file name nuclei_in_toward_transv_regions.cxx. (Matches nucleiTowardTransv.cxx.) [name/o2-workflow]
-PWGLF/Tasks/Nuspex/CMakeLists.txt:169: error: Workflow name kink-pika does not match its file name spectraKinkPiKa.cxx. (Matches kinkPika.cxx.) [name/o2-workflow]
-PWGLF/Tasks/Nuspex/CMakeLists.txt:184: error: Workflow name pikp-raa-analysis does not match its file name piKpRAA.cxx. (Matches pikpRaaAnalysis.cxx.) [name/o2-workflow]
-PWGLF/Tasks/Nuspex/CMakeLists.txt:199: error: Workflow name deuteron-in-jets-trg-pt does not match its file name DeuteronInJetsTrgPt.cxx. (Matches deuteronInJetsTrgPt.cxx.) [name/o2-workflow]
+PWGLF/Tasks/Nuspex/CMakeLists.txt:158: error: Workflow name antinuclei-in-jets-cdf does not match its file name antinucleiInJetsCDF.cxx. (Matches antinucleiInJetsCdf.cxx.) [name/o2-workflow]
+PWGLF/Tasks/Nuspex/CMakeLists.txt:174: error: Workflow name kink-pika does not match its file name spectraKinkPiKa.cxx. (Matches kinkPika.cxx.) [name/o2-workflow]
+PWGLF/Tasks/Nuspex/CMakeLists.txt:189: error: Workflow name pikp-raa-analysis does not match its file name piKpRAA.cxx. (Matches pikpRaaAnalysis.cxx.) [name/o2-workflow]
+PWGLF/Tasks/Nuspex/CMakeLists.txt:204: error: Workflow name deuteron-in-jets-trg-pt does not match its file name DeuteronInJetsTrgPt.cxx. (Matches deuteronInJetsTrgPt.cxx.) [name/o2-workflow]
 PWGLF/Tasks/Nuspex/CMakeLists.txt:1: error: Use kebab-case for names of workflows and match the name of the workflow file. [name/o2-workflow]
 ```
 
@@ -25888,8 +25830,35 @@ PWGLF/Tasks/Resonances/k892hadronphoton.cxx:1: error: Name of a workflow file mu
 #### `PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx`
 
 ```text
-PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:351: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:427: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:209: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:210: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:211: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:212: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:213: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:214: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:215: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:216: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:217: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:218: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:219: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:220: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:221: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:222: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:223: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:224: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:225: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:226: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:227: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:228: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:229: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:230: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:232: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:233: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:234: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:235: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:236: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGLF/Tasks/Resonances/k892pmanalysis.cxx`
@@ -27193,18 +27162,18 @@ PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:1: error: Name of a workf
 #### `PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1375: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1378: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1381: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1632: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1633: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1634: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1671: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1970: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1971: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1972: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:2004: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5436: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1423: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1426: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1429: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1680: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1681: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1682: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1719: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:2018: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:2019: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:2020: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:2052: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5916: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGLF/Tasks/Strangeness/hyperon-reco-test.cxx`
@@ -27297,15 +27266,18 @@ PWGLF/Tasks/Strangeness/k0_mixed_events.cxx:186: error: Use lowerCamelCase for n
 #### `PWGLF/Tasks/Strangeness/lambdaJetPolarizationIonsDerived.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/lambdaJetPolarizationIonsDerived.cxx:526: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaJetPolarizationIonsDerived.cxx:544: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaJetPolarizationIonsDerived.cxx:581: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaJetPolarizationIonsDerived.cxx:582: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaJetPolarizationIonsDerived.cxx:583: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaJetPolarizationIonsDerived.cxx:718: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaJetPolarizationIonsDerived.cxx:1221: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaJetPolarizationIonsDerived.cxx:1241: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaJetPolarizationIonsDerived.cxx:1839: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaJetPolarizationIonsDerived.cxx:1840: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaJetPolarizationIonsDerived.cxx:1841: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaJetPolarizationIonsDerived.cxx:1911: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaJetPolarizationIonsDerived.cxx:1984: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaJetPolarizationIonsDerived.cxx:1985: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaJetPolarizationIonsDerived.cxx:2039: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Strangeness/lambdaJetPolarizationIonsDerived.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGLF/Tasks/Strangeness/lambdaJetPolarizationIonsDerived.cxx:200: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Strangeness/lambdaJetPolarizationIonsDerived.cxx:213: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdaJetPolarizationIonsDerived.cxx:404: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdaJetPolarizationIonsDerived.cxx:433: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGLF/Tasks/Strangeness/lambdaJetpolarization.cxx`
@@ -27658,21 +27630,24 @@ PWGLF/Tasks/Strangeness/lambdapolarization.cxx:147: error: Use lowerCamelCase fo
 #### `PWGLF/Tasks/Strangeness/lambdapolsp.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/lambdapolsp.cxx:742: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
-PWGLF/Tasks/Strangeness/lambdapolsp.cxx:746: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
-PWGLF/Tasks/Strangeness/lambdapolsp.cxx:251: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdapolsp.cxx:744: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdapolsp.cxx:982: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdapolsp.cxx:984: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdapolsp.cxx:1338: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdapolsp.cxx:1443: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdapolsp.cxx:1445: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdapolsp.cxx:1629: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdapolsp.cxx:1795: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdapolsp.cxx:1969: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdapolsp.cxx:2098: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdapolsp.cxx:2110: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdapolsp.cxx:2151: error: Specified task name lambdapolsp and the struct name lambdapolsp produce the same device name lambdapolsp. TaskName is redundant. [name/o2-task]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:1001: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:1005: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:1206: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:347: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:646: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:1003: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:1252: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:1335: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:1337: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:1691: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:1799: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:1801: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:2024: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:2228: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:2402: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:2531: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:2543: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:2584: error: Specified task name lambdapolsp and the struct name lambdapolsp produce the same device name lambdapolsp. TaskName is redundant. [name/o2-task]
 PWGLF/Tasks/Strangeness/lambdapolsp.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGLF/Tasks/Strangeness/lambdapolsp.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 PWGLF/Tasks/Strangeness/lambdapolsp.cxx:73: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -27701,6 +27676,21 @@ PWGLF/Tasks/Strangeness/lambdapolsp.cxx:189: error: Use lowerCamelCase for names
 PWGLF/Tasks/Strangeness/lambdapolsp.cxx:190: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/Tasks/Strangeness/lambdapolsp.cxx:191: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/Tasks/Strangeness/lambdapolsp.cxx:202: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:231: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:235: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:239: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:249: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:253: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:257: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:261: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:265: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:269: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:273: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:277: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:281: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:285: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:289: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:293: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx`
@@ -28143,20 +28133,19 @@ PWGLF/Tasks/Strangeness/zdccalderived.cxx:1: error: Name of a workflow file must
 #### `PWGLF/Utils/decay3bodyBuilderHelper.h`
 
 ```text
-PWGLF/Utils/decay3bodyBuilderHelper.h:507: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Utils/decay3bodyBuilderHelper.h:651: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Utils/decay3bodyBuilderHelper.h:655: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Utils/decay3bodyBuilderHelper.h:684: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Utils/decay3bodyBuilderHelper.h:739: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Utils/decay3bodyBuilderHelper.h:772: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Utils/decay3bodyBuilderHelper.h:835: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Utils/decay3bodyBuilderHelper.h:849: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Utils/decay3bodyBuilderHelper.h:514: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Utils/decay3bodyBuilderHelper.h:658: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Utils/decay3bodyBuilderHelper.h:662: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Utils/decay3bodyBuilderHelper.h:691: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Utils/decay3bodyBuilderHelper.h:746: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Utils/decay3bodyBuilderHelper.h:779: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Utils/decay3bodyBuilderHelper.h:842: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Utils/decay3bodyBuilderHelper.h:856: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGLF/Utils/inelGt.h`
 
 ```text
-PWGLF/Utils/inelGt.h:117: error: Use std:: prefix for names from the std namespace. [std-prefix]
 PWGLF/Utils/inelGt.h:73: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Utils/inelGt.h:145: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Utils/inelGt.h:148: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -28165,7 +28154,7 @@ PWGLF/Utils/inelGt.h:148: error: Avoid magic numbers in expressions. Assign the 
 #### `PWGLF/Utils/nucleiUtils.h`
 
 ```text
-PWGLF/Utils/nucleiUtils.h:507: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Utils/nucleiUtils.h:484: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGLF/Utils/strangenessBuilderHelper.h`

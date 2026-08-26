@@ -13,9 +13,9 @@ To access the full raw file, add `.md` in the URL.
 | `build/include_what_you_use`    | 18 |
 | `readability/alt_tokens`        | 90 |
 | `readability/braces`            | 31 |
-| `readability/casting`           | 227 |
+| `readability/casting`           | 228 |
 | `readability/inheritance`       | 41 |
-| `readability/multiline_comment` | 1 |
+| `readability/multiline_comment` | 2 |
 | `runtime/arrays`                | 13 |
 | `runtime/explicit`              | 13 |
 | `runtime/int`                   | 36 |
@@ -23,27 +23,27 @@ To access the full raw file, add `.md` in the URL.
 | `whitespace/empty_if_body`      | 2 |
 | `whitespace/newline`            | 14 |
 | `whitespace/parens`             | 28 |
-| total                           | 527 |
+| total                           | 529 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 5 | 0.207 |
-| [`Common`](#common)                 | 36 | 0.851 |
+| [`ALICE3`](#alice3)                 | 5 | 0.205 |
+| [`Common`](#common)                 | 36 | 0.844 |
 | [`DPG`](#dpg)                       | 15 | 0.455 |
 | [`EventFiltering`](#eventfiltering) | 7 | 0.411 |
 | [`PWGCF`](#pwgcf)                   | 220 | 1.01 |
-| [`PWGDQ`](#pwgdq)                   | 8 | 0.121 |
+| [`PWGDQ`](#pwgdq)                   | 8 | 0.12 |
 | [`PWGEM`](#pwgem)                   | 33 | 0.385 |
-| [`PWGHF`](#pwghf)                   | 2 | 0.0163 |
-| [`PWGJE`](#pwgje)                   | 27 | 0.353 |
-| [`PWGLF`](#pwglf)                   | 133 | 0.573 |
-| [`PWGMM`](#pwgmm)                   | 18 | 0.817 |
+| [`PWGHF`](#pwghf)                   | 2 | 0.0162 |
+| [`PWGJE`](#pwgje)                   | 27 | 0.345 |
+| [`PWGLF`](#pwglf)                   | 135 | 0.57 |
+| [`PWGMM`](#pwgmm)                   | 18 | 0.812 |
 | [`PWGUD`](#pwgud)                   | 9 | 0.185 |
 | [`Tools`](#tools)                   | 3 | 0.522 |
 | [`Tutorials`](#tutorials)           | 11 | 1.02 |
-| total                               | 527 | 0.525 |
+| total                               | 529 | 0.522 |
 
 ## Issues
 
@@ -61,11 +61,11 @@ ALICE3/Core/DelphesO2LutWriter.cxx:53:  Do not include .C files from other packa
 ALICE3/Core/FlatTrackSmearer.h:67:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
 ```
 
-#### `ALICE3/TableProducer/alice3-centrality.cxx`
+#### `ALICE3/TableProducer/alice3TrackingTranslator.cxx`
 
 ```text
-ALICE3/TableProducer/alice3-centrality.cxx:55:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-ALICE3/TableProducer/alice3-centrality.cxx:48:  Add #include <string> for string  [build/include_what_you_use] [4]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:424:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:473:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 ```
 
 #### `ALICE3/Tasks/alice3-qa-multiplicity.cxx`
@@ -110,14 +110,14 @@ Common/Core/TrackSelection.cxx:40:  For a static/global string constant, use a C
 #### `Common/DataModel/Centrality.h`
 
 ```text
-Common/DataModel/Centrality.h:97:  You don't need a ; after a }  [readability/braces] [4]
-Common/DataModel/Centrality.h:98:  You don't need a ; after a }  [readability/braces] [4]
-Common/DataModel/Centrality.h:99:  You don't need a ; after a }  [readability/braces] [4]
+Common/DataModel/Centrality.h:103:  You don't need a ; after a }  [readability/braces] [4]
 Common/DataModel/Centrality.h:104:  You don't need a ; after a }  [readability/braces] [4]
 Common/DataModel/Centrality.h:105:  You don't need a ; after a }  [readability/braces] [4]
-Common/DataModel/Centrality.h:106:  You don't need a ; after a }  [readability/braces] [4]
-Common/DataModel/Centrality.h:107:  You don't need a ; after a }  [readability/braces] [4]
-Common/DataModel/Centrality.h:108:  You don't need a ; after a }  [readability/braces] [4]
+Common/DataModel/Centrality.h:110:  You don't need a ; after a }  [readability/braces] [4]
+Common/DataModel/Centrality.h:111:  You don't need a ; after a }  [readability/braces] [4]
+Common/DataModel/Centrality.h:112:  You don't need a ; after a }  [readability/braces] [4]
+Common/DataModel/Centrality.h:113:  You don't need a ; after a }  [readability/braces] [4]
+Common/DataModel/Centrality.h:114:  You don't need a ; after a }  [readability/braces] [4]
 ```
 
 #### `Common/TableProducer/match-mft-ft0.cxx`
@@ -157,7 +157,7 @@ Common/Tasks/multiplicityQa.cxx:350:  Using C-style cast.  Use static_cast<uint3
 #### `Common/Tools/Multiplicity/MultModule.h`
 
 ```text
-Common/Tools/Multiplicity/MultModule.h:476:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
+Common/Tools/Multiplicity/MultModule.h:482:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
 ```
 
 #### `Common/Tools/Multiplicity/multCalibrator.cxx`
@@ -765,6 +765,12 @@ PWGLF/TableProducer/Nuspex/threebodymcfinder.cxx:72:  Using C-style cast.  Use s
 PWGLF/TableProducer/Nuspex/threebodymcfinder.cxx:73:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 ```
 
+#### `PWGLF/TableProducer/Resonances/cksspinalignment.cxx`
+
+```text
+PWGLF/TableProducer/Resonances/cksspinalignment.cxx:142:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
+```
+
 #### `PWGLF/TableProducer/Resonances/doublephitable.cxx`
 
 ```text
@@ -909,6 +915,12 @@ PWGLF/Tasks/Resonances/f1protoncorrelation.cxx:1137:  Using C-style cast.  Use s
 ```text
 PWGLF/Tasks/Resonances/lambdav2.cxx:221:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 PWGLF/Tasks/Resonances/lambdav2.cxx:230:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+```
+
+#### `PWGLF/Tasks/Strangeness/lambdapolsp.cxx`
+
+```text
+PWGLF/Tasks/Strangeness/lambdapolsp.cxx:644:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
 ```
 
 #### `PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx`

@@ -8,16 +8,15 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `none` | 3 |
-| total  | 3 |
+| `none` | 2 |
+| total  | 2 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3) | 2 | 0.0829 |
-| [`PWGDQ`](#pwgdq)   | 1 | 0.0151 |
-| total               | 3 | 0.00299 |
+| [`ALICE3`](#alice3) | 2 | 0.0818 |
+| total               | 2 | 0.00197 |
 
 ## Issues
 
@@ -33,12 +32,4 @@ ALICE3/Core/DelphesO2LutWriter.cxx
 
 ```text
 ALICE3/Core/DelphesO2TrackSmearer.cxx
-```
-
-### PWGDQ
-
-#### `PWGDQ/Tasks/tableReader_withAssoc.cxx`
-
-```text
-PWGDQ/Tasks/tableReader_withAssoc.cxx
 ```

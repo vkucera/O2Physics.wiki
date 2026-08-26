@@ -19,17 +19,17 @@ To access the full raw file, add `.md` in the URL.
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 5 | 0.207 |
-| [`Common`](#common)                 | 3 | 0.0709 |
+| [`ALICE3`](#alice3)                 | 5 | 0.205 |
+| [`Common`](#common)                 | 3 | 0.0704 |
 | [`DPG`](#dpg)                       | 1 | 0.0303 |
 | [`EventFiltering`](#eventfiltering) | 11 | 0.646 |
-| [`PWGDQ`](#pwgdq)                   | 7 | 0.106 |
+| [`PWGDQ`](#pwgdq)                   | 7 | 0.105 |
 | [`PWGEM`](#pwgem)                   | 3 | 0.035 |
-| [`PWGHF`](#pwghf)                   | 1 | 0.00814 |
-| [`PWGJE`](#pwgje)                   | 7 | 0.0916 |
-| [`PWGLF`](#pwglf)                   | 8 | 0.0345 |
-| [`PWGMM`](#pwgmm)                   | 12 | 0.545 |
-| total                               | 58 | 0.0578 |
+| [`PWGHF`](#pwghf)                   | 1 | 0.00812 |
+| [`PWGJE`](#pwgje)                   | 7 | 0.0894 |
+| [`PWGLF`](#pwglf)                   | 8 | 0.0338 |
+| [`PWGMM`](#pwgmm)                   | 12 | 0.541 |
+| total                               | 58 | 0.0572 |
 
 ## Issues
 
