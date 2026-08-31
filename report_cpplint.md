@@ -8,42 +8,42 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `build/header_guard`            | 2 |
+| `build/header_guard`            | 3 |
 | `build/include`                 | 1 |
 | `build/include_what_you_use`    | 18 |
 | `readability/alt_tokens`        | 90 |
 | `readability/braces`            | 31 |
-| `readability/casting`           | 228 |
+| `readability/casting`           | 230 |
 | `readability/inheritance`       | 41 |
 | `readability/multiline_comment` | 2 |
-| `runtime/arrays`                | 13 |
+| `runtime/arrays`                | 14 |
 | `runtime/explicit`              | 13 |
 | `runtime/int`                   | 36 |
 | `runtime/string`                | 10 |
 | `whitespace/empty_if_body`      | 2 |
 | `whitespace/newline`            | 14 |
 | `whitespace/parens`             | 28 |
-| total                           | 529 |
+| total                           | 533 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 5 | 0.205 |
+| [`ALICE3`](#alice3)                 | 5 | 0.201 |
 | [`Common`](#common)                 | 36 | 0.844 |
 | [`DPG`](#dpg)                       | 15 | 0.455 |
-| [`EventFiltering`](#eventfiltering) | 7 | 0.411 |
-| [`PWGCF`](#pwgcf)                   | 220 | 1.01 |
+| [`EventFiltering`](#eventfiltering) | 7 | 0.409 |
+| [`PWGCF`](#pwgcf)                   | 220 | 1 |
 | [`PWGDQ`](#pwgdq)                   | 8 | 0.12 |
-| [`PWGEM`](#pwgem)                   | 33 | 0.385 |
+| [`PWGEM`](#pwgem)                   | 33 | 0.382 |
 | [`PWGHF`](#pwghf)                   | 2 | 0.0162 |
-| [`PWGJE`](#pwgje)                   | 27 | 0.345 |
-| [`PWGLF`](#pwglf)                   | 135 | 0.57 |
+| [`PWGJE`](#pwgje)                   | 27 | 0.344 |
+| [`PWGLF`](#pwglf)                   | 139 | 0.582 |
 | [`PWGMM`](#pwgmm)                   | 18 | 0.812 |
-| [`PWGUD`](#pwgud)                   | 9 | 0.185 |
+| [`PWGUD`](#pwgud)                   | 9 | 0.184 |
 | [`Tools`](#tools)                   | 3 | 0.522 |
 | [`Tutorials`](#tutorials)           | 11 | 1.02 |
-| total                               | 529 | 0.522 |
+| total                               | 533 | 0.523 |
 
 ## Issues
 
@@ -970,6 +970,15 @@ PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:2025:  Use int16_t/int64_t/etc
 PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:2073:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:2088:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:2209:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+```
+
+#### `PWGLF/Utils/mcCentralityModule.h`
+
+```text
+PWGLF/Utils/mcCentralityModule.h:736:  #endif line should be "#endif  // PWGLF_UTILS_MCCENTRALITYMODULE_H_"  [build/header_guard] [5]
+PWGLF/Utils/mcCentralityModule.h:260:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
+PWGLF/Utils/mcCentralityModule.h:379:  Using C-style cast.  Use reinterpret_cast<THist*>(...) instead  [readability/casting] [4]
+PWGLF/Utils/mcCentralityModule.h:408:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGLF/Utils/v0SelectionGroup.cxx`
