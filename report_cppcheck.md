@@ -18,10 +18,10 @@ To access the full raw file, add `.md` in the URL.
 | `constParameterCallback`             | 5 |
 | `constParameterPointer`              | 6 |
 | `constParameterReference`            | 58 |
-| `constVariable`                      | 50 |
-| `constVariablePointer`               | 15 |
+| `constVariable`                      | 40 |
+| `constVariablePointer`               | 13 |
 | `constVariableReference`             | 74 |
-| `containerOutOfBounds`               | 3 |
+| `containerOutOfBounds`               | 2 |
 | `cstyleCast`                         | 162 |
 | `ctunullpointer`                     | 2 |
 | `dangerousTypeCast`                  | 2 |
@@ -29,16 +29,16 @@ To access the full raw file, add `.md` in the URL.
 | `duplInheritedMember`                | 2 |
 | `duplicateAssignExpression`          | 19 |
 | `duplicateBreak`                     | 1 |
-| `duplicateCondition`                 | 41 |
+| `duplicateCondition`                 | 39 |
 | `duplicateConditionalAssign`         | 2 |
 | `duplicateExpression`                | 8 |
 | `duplicateExpressionTernary`         | 4 |
 | `identicalConditionAfterEarlyExit`   | 3 |
 | `identicalInnerCondition`            | 3 |
-| `invalidscanf`                       | 4 |
+| `invalidscanf`                       | 2 |
 | `iterateByValue`                     | 11 |
-| `knownConditionTrueFalse`            | 244 |
-| `missingOverride`                    | 17 |
+| `knownConditionTrueFalse`            | 231 |
+| `missingOverride`                    | 4 |
 | `multiCondition`                     | 28 |
 | `negativeContainerIndex`             | 3 |
 | `noConstructor`                      | 9 |
@@ -50,53 +50,53 @@ To access the full raw file, add `.md` in the URL.
 | `nullPointerRedundantCheck`          | 18 |
 | `objectIndex`                        | 1 |
 | `operatorEqVarError`                 | 4 |
-| `passedByValue`                      | 177 |
+| `passedByValue`                      | 121 |
 | `postfixOperator`                    | 6 |
-| `redundantAssignment`                | 42 |
+| `redundantAssignment`                | 39 |
 | `redundantCondition`                 | 18 |
 | `redundantInitialization`            | 17 |
-| `returnByReference`                  | 39 |
+| `returnByReference`                  | 37 |
 | `shadowArgument`                     | 5 |
-| `shadowFunction`                     | 57 |
-| `shadowMember`                       | 226 |
-| `shadowVariable`                     | 146 |
+| `shadowFunction`                     | 54 |
+| `shadowMember`                       | 237 |
+| `shadowVariable`                     | 142 |
 | `shiftTooManyBitsSigned`             | 2 |
-| `stlFindInsert`                      | 6 |
+| `stlFindInsert`                      | 5 |
 | `stlIfStrFind`                       | 1 |
 | `stlcstrAssignment`                  | 8 |
 | `truncLongCastAssignment`            | 17 |
 | `uninitMemberVar`                    | 77 |
-| `uninitMemberVarNoCtor`              | 1058 |
+| `uninitMemberVarNoCtor`              | 1013 |
 | `uninitMemberVarPrivate`             | 28 |
 | `uninitvar`                          | 1 |
-| `unreachableCode`                    | 8 |
+| `unreachableCode`                    | 7 |
 | `unusedPrivateFunction`              | 1 |
-| `unusedStructMember`                 | 37 |
+| `unusedStructMember`                 | 40 |
 | `unusedVariable`                     | 30 |
-| `useInitializationList`              | 16 |
+| `useInitializationList`              | 13 |
 | `uselessAssignmentArg`               | 1 |
 | `virtualCallInConstructor`           | 6 |
-| total                                | 2915 |
+| total                                | 2768 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 84 | 3.37 |
-| [`Common`](#common)                 | 145 | 3.4 |
-| [`DPG`](#dpg)                       | 115 | 3.49 |
+| [`ALICE3`](#alice3)                 | 63 | 2.52 |
+| [`Common`](#common)                 | 155 | 3.64 |
+| [`DPG`](#dpg)                       | 114 | 3.46 |
 | [`EventFiltering`](#eventfiltering) | 62 | 3.62 |
-| [`PWGCF`](#pwgcf)                   | 689 | 3.14 |
-| [`PWGDQ`](#pwgdq)                   | 212 | 3.19 |
-| [`PWGEM`](#pwgem)                   | 205 | 2.38 |
-| [`PWGHF`](#pwghf)                   | 52 | 0.422 |
-| [`PWGJE`](#pwgje)                   | 99 | 1.26 |
-| [`PWGLF`](#pwglf)                   | 810 | 3.39 |
-| [`PWGMM`](#pwgmm)                   | 99 | 4.47 |
-| [`PWGUD`](#pwgud)                   | 264 | 5.4 |
+| [`PWGCF`](#pwgcf)                   | 657 | 3 |
+| [`PWGDQ`](#pwgdq)                   | 209 | 3.14 |
+| [`PWGEM`](#pwgem)                   | 195 | 2.36 |
+| [`PWGHF`](#pwghf)                   | 47 | 0.384 |
+| [`PWGJE`](#pwgje)                   | 95 | 1.21 |
+| [`PWGLF`](#pwglf)                   | 757 | 3.08 |
+| [`PWGMM`](#pwgmm)                   | 99 | 4.46 |
+| [`PWGUD`](#pwgud)                   | 236 | 4.81 |
 | [`Tools`](#tools)                   | 41 | 7.13 |
 | [`Tutorials`](#tutorials)           | 38 | 3.52 |
-| total                               | 2915 | 2.86 |
+| total                               | 2768 | 2.71 |
 
 ## Issues
 
@@ -105,7 +105,7 @@ To access the full raw file, add `.md` in the URL.
 #### `ALICE3/Core/Decayer.h`
 
 ```text
-ALICE3/Core/Decayer.h:124:32: style: Local variable 'particle' shadows outer argument [shadowArgument]
+ALICE3/Core/Decayer.h:106:32: style: Local variable 'particle' shadows outer argument [shadowArgument]
 ```
 
 #### `ALICE3/Core/DetLayer.h`
@@ -121,21 +121,10 @@ ALICE3/Core/DetLayer.h:34:3: warning: Member variable 'DetLayer::mEff' is not in
 ALICE3/Core/DetLayer.h:34:3: warning: Member variable 'DetLayer::mType' is not initialized in the constructor. [uninitMemberVar]
 ```
 
-#### `ALICE3/Core/FastTracker.cxx`
-
-```text
-ALICE3/Core/FastTracker.cxx:157:65: performance: Function parameter 'configMap' should be passed by const reference. [passedByValue]
-```
-
 #### `ALICE3/Core/FastTracker.h`
 
 ```text
 ALICE3/Core/FastTracker.h:57:25: performance: Function 'GetLayers()' should return member 'layers' by const reference. [returnByReference]
-ALICE3/Core/FastTracker.h:62:45: performance: Function parameter 'layerName' should be passed by const reference. [passedByValue]
-ALICE3/Core/FastTracker.h:63:36: performance: Function parameter 'layerName' should be passed by const reference. [passedByValue]
-ALICE3/Core/FastTracker.h:64:44: performance: Function parameter 'layerName' should be passed by const reference. [passedByValue]
-ALICE3/Core/FastTracker.h:65:41: performance: Function parameter 'layerName' should be passed by const reference. [passedByValue]
-ALICE3/Core/FastTracker.h:66:40: performance: Function parameter 'layerName' should be passed by const reference. [passedByValue]
 ```
 
 #### `ALICE3/Core/FlatLutWriter.cxx`
@@ -156,7 +145,6 @@ ALICE3/Core/FlatTrackSmearer.cxx:171:5: style: Exception should be caught by ref
 
 ```text
 ALICE3/Core/GeometryContainer.cxx:97:8: style: Local variable 'cleanLutWhenLoaded' shadows outer function [shadowFunction]
-ALICE3/Core/GeometryContainer.cxx:162:82: performance: Function parameter 'downloadPath' should be passed by const reference. [passedByValue]
 ALICE3/Core/GeometryContainer.cxx:105:21: style: Variable 'configFile' can be declared as reference to const [constVariableReference]
 ALICE3/Core/GeometryContainer.cxx:76:11: performance: Inefficient usage of string::find() in condition; string::starts_with() could be faster. [stlIfStrFind]
 ```
@@ -168,7 +156,6 @@ ALICE3/Core/GeometryContainer.h:38:5: performance: Variable 'mFileName' is assig
 ALICE3/Core/GeometryContainer.h:64:61: performance: Function 'getConfigurations()' should return member 'mConfigurations' by const reference. [returnByReference]
 ALICE3/Core/GeometryContainer.h:66:28: performance: Function 'getLayerNames()' should return member 'mLayerNames' by const reference. [returnByReference]
 ALICE3/Core/GeometryContainer.h:93:47: style: Argument 'cleanLutWhenLoaded' shadows outer function [shadowFunction]
-ALICE3/Core/GeometryContainer.h:36:38: performance: Function parameter 'filename' should be passed by const reference. [passedByValue]
 ```
 
 #### `ALICE3/Core/OTFParticle.h`
@@ -192,12 +179,6 @@ ALICE3/Core/OTFParticle.h:88:79: style: Argument 'e' shadows outer function [sha
 ALICE3/Core/TrackUtilities.cxx:34:74: style: Parameter 'o2track' can be declared as reference to const [constParameterReference]
 ```
 
-#### `ALICE3/Macros/testFastTracker.C`
-
-```text
-ALICE3/Macros/testFastTracker.C:22:34: performance: Function parameter 'geometryFile' should be passed by const reference. [passedByValue]
-```
-
 #### `ALICE3/TableProducer/OTF/onTheFlyRichPid.cxx`
 
 ```text
@@ -211,28 +192,26 @@ ALICE3/TableProducer/OTF/onTheFlyRichPid.cxx:707:21: style: float result is assi
 #### `ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx`
 
 ```text
-ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:330:7: warning: Struct 'TOFLayerEfficiency' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
-ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:330:7: warning: Struct 'TOFLayerEfficiency' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
-ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:169:15: style: Local variable 'pdg' shadows outer member [shadowMember]
-ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:481:47: style: Parameter 'tracks' can be declared as reference to const [constParameterReference]
-ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:255:19: style: Variable 'particleNames' can be declared as const array [constVariable]
-ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:256:19: style: Variable 'particleNames2' can be declared as const array [constVariable]
-ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:549:15: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:389:7: warning: Struct 'TOFLayerEfficiency' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
+ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:389:7: warning: Struct 'TOFLayerEfficiency' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
+ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:222:15: style: Local variable 'pdg' shadows outer member [shadowMember]
+ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:542:47: style: Parameter 'tracks' can be declared as reference to const [constParameterReference]
+ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:610:15: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
 ```
 
 #### `ALICE3/TableProducer/OTF/onTheFlyTracker.cxx`
 
 ```text
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:271:5: warning: Member variable 'TrackAlice3::trackType' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1794:57: style: Redundant condition: extraQAwithoutDecayDaughters. '!A || (A && B)' is equivalent to '!A || B' [redundantCondition]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1356:15: style: Condition 'reconstructedCascade' is always true [knownConditionTrueFalse]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1341:19: style: Redundant initialization for 'kinkVtx'. The initialized value is overwritten before it is read. [redundantInitialization]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1508:15: style: Redundant initialization for 'trackTime'. The initialized value is overwritten before it is read. [redundantInitialization]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1511:15: style: Variable 'trackTime' is reassigned a value before the old one has been used. [redundantAssignment]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1135:21: style: Local variable 'vtx' shadows outer member [shadowMember]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1355:17: style: Local variable 'trackTime' shadows outer variable [shadowVariable]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1625:21: style: Local variable 'vtx' shadows outer member [shadowMember]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1457:25: style: Unused variable: laDecayVertex [unusedVariable]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:272:5: warning: Member variable 'TrackAlice3::trackType' is not initialized in the constructor. [uninitMemberVar]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1797:57: style: Redundant condition: extraQAwithoutDecayDaughters. '!A || (A && B)' is equivalent to '!A || B' [redundantCondition]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1359:15: style: Condition 'reconstructedCascade' is always true [knownConditionTrueFalse]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1344:19: style: Redundant initialization for 'kinkVtx'. The initialized value is overwritten before it is read. [redundantInitialization]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1511:15: style: Redundant initialization for 'trackTime'. The initialized value is overwritten before it is read. [redundantInitialization]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1514:15: style: Variable 'trackTime' is reassigned a value before the old one has been used. [redundantAssignment]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1138:21: style: Local variable 'vtx' shadows outer member [shadowMember]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1358:17: style: Local variable 'trackTime' shadows outer variable [shadowVariable]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1628:21: style: Local variable 'vtx' shadows outer member [shadowMember]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1460:25: style: Unused variable: laDecayVertex [unusedVariable]
 ```
 
 #### `ALICE3/TableProducer/alice3-decayfinder.cxx`
@@ -245,17 +224,7 @@ ALICE3/TableProducer/alice3-decayfinder.cxx:253:5: warning: Member variable 'ali
 #### `ALICE3/TableProducer/alice3TrackingTranslator.cxx`
 
 ```text
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:116:28: performance: Function parameter 'filename' should be passed by const reference. [passedByValue]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:116:50: performance: Function parameter 'treename' should be passed by const reference. [passedByValue]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:140:32: performance: Function parameter 'filename' should be passed by const reference. [passedByValue]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:140:54: performance: Function parameter 'treename' should be passed by const reference. [passedByValue]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:183:30: performance: Function parameter 'filename' should be passed by const reference. [passedByValue]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:183:52: performance: Function parameter 'treename' should be passed by const reference. [passedByValue]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:217:29: performance: Function parameter 'filename' should be passed by const reference. [passedByValue]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:217:51: performance: Function parameter 'treename' should be passed by const reference. [passedByValue]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:291:28: performance: Function parameter 'filename' should be passed by const reference. [passedByValue]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:291:50: performance: Function parameter 'treename' should be passed by const reference. [passedByValue]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:405:27: style: Unused variable: idMCparticles [unusedVariable]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:424:27: style: Unused variable: idMCparticles [unusedVariable]
 ```
 
 #### `ALICE3/Tasks/alice3-lutmaker.cxx`
@@ -464,6 +433,21 @@ Common/TableProducer/trackDcaCovFillerRun2.cxx:105:24: warning: Member variable 
 Common/TableProducer/trackextension.cxx:63:29: warning: Member variable 'TrackExtension::lut' has no initializer. [uninitMemberVarNoCtor]
 Common/TableProducer/trackextension.cxx:64:7: warning: Member variable 'TrackExtension::mRunNumber' has no initializer. [uninitMemberVarNoCtor]
 Common/TableProducer/trackextension.cxx:65:9: warning: Member variable 'TrackExtension::mMagField' has no initializer. [uninitMemberVarNoCtor]
+```
+
+#### `Common/Tasks/centralityQa.cxx`
+
+```text
+Common/Tasks/centralityQa.cxx:935:15: style: Local variable 'centrality' shadows outer member [shadowMember]
+Common/Tasks/centralityQa.cxx:991:15: style: Local variable 'centrality' shadows outer member [shadowMember]
+Common/Tasks/centralityQa.cxx:1047:15: style: Local variable 'centrality' shadows outer member [shadowMember]
+Common/Tasks/centralityQa.cxx:1103:15: style: Local variable 'centrality' shadows outer member [shadowMember]
+Common/Tasks/centralityQa.cxx:1159:15: style: Local variable 'centrality' shadows outer member [shadowMember]
+Common/Tasks/centralityQa.cxx:1215:15: style: Local variable 'centrality' shadows outer member [shadowMember]
+Common/Tasks/centralityQa.cxx:1271:15: style: Local variable 'centrality' shadows outer member [shadowMember]
+Common/Tasks/centralityQa.cxx:1326:15: style: Local variable 'centrality' shadows outer member [shadowMember]
+Common/Tasks/centralityQa.cxx:1382:15: style: Local variable 'centrality' shadows outer member [shadowMember]
+Common/Tasks/centralityQa.cxx:1438:15: style: Local variable 'centrality' shadows outer member [shadowMember]
 ```
 
 #### `Common/Tasks/integrationTestCCDB.cxx`
@@ -732,7 +716,6 @@ DPG/Tasks/AOTTrack/qaEventTrack.cxx:1602:30: portability: Shifting signed 32-bit
 #### `DPG/Tasks/AOTTrack/qaEventTrackLite.cxx`
 
 ```text
-DPG/Tasks/AOTTrack/qaEventTrackLite.cxx:157:43: performance: Function parameter 'str_case' should be passed by const reference. [passedByValue]
 DPG/Tasks/AOTTrack/qaEventTrackLite.cxx:143:31: style: Parameter 'x' can be declared as pointer to const [constParameterPointer]
 DPG/Tasks/AOTTrack/qaEventTrackLite.cxx:143:42: style: Parameter 'par' can be declared as pointer to const [constParameterPointer]
 ```
@@ -841,8 +824,8 @@ EventFiltering/PWGEM/HeavyNeutralMesonFilter.cxx:1213:66: style: Argument 'vHNMs
 #### `EventFiltering/PWGEM/globalDimuonFilter.cxx`
 
 ```text
-EventFiltering/PWGEM/globalDimuonFilter.cxx:356:121: style: Parameter 'l' can be declared as reference to const [constParameterReference]
-EventFiltering/PWGEM/globalDimuonFilter.cxx:356:162: style: Parameter 'r' can be declared as reference to const [constParameterReference]
+EventFiltering/PWGEM/globalDimuonFilter.cxx:382:121: style: Parameter 'l' can be declared as reference to const [constParameterReference]
+EventFiltering/PWGEM/globalDimuonFilter.cxx:382:162: style: Parameter 'r' can be declared as reference to const [constParameterReference]
 ```
 
 #### `EventFiltering/PWGHF/HFFilter.cxx`
@@ -1062,33 +1045,6 @@ PWGCF/EbyEFluctuations/Tasks/netprotonCumulantsMc.cxx:1435:11: style: Same expre
 PWGCF/EbyEFluctuations/Tasks/netprotonCumulantsMc.cxx:2309:11: style: Same expression used in consecutive assignments of 'fQ2122_20' and 'fQ1121_02'. [duplicateAssignExpression]
 PWGCF/EbyEFluctuations/Tasks/netprotonCumulantsMc.cxx:2339:11: style: Same expression used in consecutive assignments of 'fQ1133_30' and 'fQ1121_30'. [duplicateAssignExpression]
 PWGCF/EbyEFluctuations/Tasks/netprotonCumulantsMc.cxx:2365:11: style: Same expression used in consecutive assignments of 'fQ112122_110' and 'fQ1141_11'. [duplicateAssignExpression]
-```
-
-#### `PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx`
-
-```text
-PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:1978:17: style: The if condition is the same as the previous if condition [duplicateCondition]
-PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:1719:24: style: Condition 'isp==kPrAllIdx' is always true [knownConditionTrueFalse]
-PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:1830:26: style: Condition 'isp==kPrAllIdx' is always true [knownConditionTrueFalse]
-PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:2014:24: style: Condition 'isp==kPrAllIdx' is always true [knownConditionTrueFalse]
-PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:2072:26: style: Condition 'isp==kPrAllIdx' is always true [knownConditionTrueFalse]
-PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:2095:26: style: Condition 'isp==kPrAllIdx' is always true [knownConditionTrueFalse]
-PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:2118:26: style: Condition 'isp==kPrAllIdx' is always true [knownConditionTrueFalse]
-PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:2373:24: style: Condition 'isp==kPrAllIdx' is always true [knownConditionTrueFalse]
-PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:2912:26: style: Condition 'isp==kPrAllIdx' is always true [knownConditionTrueFalse]
-PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:3095:24: style: Condition 'isp==kPrAllIdx' is always true [knownConditionTrueFalse]
-PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:3220:24: style: Condition 'isp==kPrAllIdx' is always true [knownConditionTrueFalse]
-PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:3610:26: style: Condition 'isp==kPrAllIdx' is always true [knownConditionTrueFalse]
-PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:672:89: style: Argument 'cfgEff' shadows outer member [shadowMember]
-PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:1505:17: style: Local variable 'pdg' shadows outer member [shadowMember]
-PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:1509:12: style: Variable 'isSpecies' can be declared as const array [constVariable]
-PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:1779:12: style: Variable 'isSpecies' can be declared as const array [constVariable]
-PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:1884:12: style: Variable 'isSpecies' can be declared as const array [constVariable]
-PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:1936:12: style: Variable 'isSpecies' can be declared as const array [constVariable]
-PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:2257:12: style: Variable 'isSpecies' can be declared as const array [constVariable]
-PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:2307:12: style: Variable 'isSpecies' can be declared as const array [constVariable]
-PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:3164:12: style: Variable 'isSpecies' can be declared as const array [constVariable]
-PWGCF/EbyEFluctuations/Tasks/radialFlowDecorr.cxx:3378:12: style: Variable 'isSpecies' can be declared as const array [constVariable]
 ```
 
 #### `PWGCF/EbyEFluctuations/Tasks/v0ptHadPiKaProt.cxx`
@@ -1616,26 +1572,12 @@ PWGCF/FemtoWorld/Core/FemtoWorldTrackSelection.h:75:3: warning: Member variable 
 PWGCF/FemtoWorld/Core/FemtoWorldTrackSelection.h:75:3: warning: Member variable 'FemtoWorldTrackSelection::nITSclsIbMin' is not initialized in the constructor. [uninitMemberVar]
 ```
 
-#### `PWGCF/FemtoWorld/TableProducer/femtoWorldProducerReducedTask.cxx`
-
-```text
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerReducedTask.cxx:98:7: warning: Member variable 'femtoWorldProducerReducedTask::mRunNumber' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerReducedTask.cxx:99:9: warning: Member variable 'femtoWorldProducerReducedTask::mMagField' has no initializer. [uninitMemberVarNoCtor]
-```
-
 #### `PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx`
 
 ```text
 PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:125:19: warning: Member variable 'femtoWorldProducerTask::o2PhysicsTrackSelection' has no initializer. [uninitMemberVarNoCtor]
 PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:240:7: warning: Member variable 'femtoWorldProducerTask::mRunNumber' has no initializer. [uninitMemberVarNoCtor]
 PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:241:9: warning: Member variable 'femtoWorldProducerTask::mMagField' has no initializer. [uninitMemberVarNoCtor]
-```
-
-#### `PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx`
-
-```text
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:139:7: warning: Member variable 'femtoWorldProducerTaskV0Only::mRunNumber' has no initializer. [uninitMemberVarNoCtor]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:140:9: warning: Member variable 'femtoWorldProducerTaskV0Only::mMagField' has no initializer. [uninitMemberVarNoCtor]
 ```
 
 #### `PWGCF/FemtoWorld/Tasks/femtoWorldPairTaskPionPion.cxx`
@@ -1846,13 +1788,7 @@ PWGCF/GenericFramework/Core/BootstrapProfile.cxx:145:58: style: Either there is 
 #### `PWGCF/GenericFramework/Core/FlowContainer.cxx`
 
 ```text
-PWGCF/GenericFramework/Core/FlowContainer.cxx:250:10: warning: fscanf() without field width limits can crash with huge input data. [invalidscanf]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:258:19: warning: fscanf() without field width limits can crash with huge input data. [invalidscanf]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:1201:3: style: Statements following 'return' will never be executed. [unreachableCode]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:1201:7: style: Local variable 'fPtRebin' shadows outer member [shadowMember]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:189:11: style: Variable 'sumw2Targ' can be declared as pointer to const [constVariablePointer]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:191:11: style: Variable 'binsw2Targ' can be declared as pointer to const [constVariablePointer]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:1221:54: style: Either there is a missing override/final keyword, or the parameter 'binedges' can be declared as pointer to const [constParameterPointer]
+PWGCF/GenericFramework/Core/FlowContainer.cxx:1214:54: style: Either there is a missing override/final keyword, or the parameter 'binedges' can be declared as pointer to const [constParameterPointer]
 ```
 
 #### `PWGCF/GenericFramework/Core/GFW.cxx`
@@ -2042,9 +1978,9 @@ PWGCF/TableProducer/dptDptFilter.h:1891:37: style: Parameter 'config' can be dec
 #### `PWGCF/Tasks/correlations.cxx`
 
 ```text
-PWGCF/Tasks/correlations.cxx:850:120: style: C-style pointer casting [cstyleCast]
-PWGCF/Tasks/correlations.cxx:862:126: style: C-style pointer casting [cstyleCast]
-PWGCF/Tasks/correlations.cxx:1258:309: style: Argument 'perCollision2Prong' shadows outer member [shadowMember]
+PWGCF/Tasks/correlations.cxx:865:120: style: C-style pointer casting [cstyleCast]
+PWGCF/Tasks/correlations.cxx:877:126: style: C-style pointer casting [cstyleCast]
+PWGCF/Tasks/correlations.cxx:1273:309: style: Argument 'perCollision2Prong' shadows outer member [shadowMember]
 ```
 
 #### `PWGCF/Tasks/dptDptCorrelations.cxx`
@@ -2408,14 +2344,6 @@ PWGDQ/Core/MuonMatchingMlResponse.h:378:7: style: Statements following 'break' w
 PWGDQ/Core/MuonMatchingMlResponse.h:396:7: style: Statements following 'break' will never be executed. [unreachableCode]
 ```
 
-#### `PWGDQ/Macros/dqFlowAccWeights.C`
-
-```text
-PWGDQ/Macros/dqFlowAccWeights.C:35:95: performance: Function parameter 'Period' should be passed by const reference. [passedByValue]
-PWGDQ/Macros/dqFlowAccWeights.C:35:134: performance: Function parameter 'SubDir' should be passed by const reference. [passedByValue]
-PWGDQ/Macros/dqFlowAccWeights.C:35:176: performance: Function parameter 'FileName' should be passed by const reference. [passedByValue]
-```
-
 #### `PWGDQ/Macros/evalMchTrackingEfficiency.cxx`
 
 ```text
@@ -2624,9 +2552,9 @@ PWGDQ/Tasks/quarkoniaToHyperons.cxx:449:12: warning: Member variable 'QuarkoniaT
 PWGDQ/Tasks/quarkoniaToHyperons.cxx:450:12: warning: Member variable 'QuarkoniaToHyperons::secondaryMaskSelectionAntiLambda' has no initializer. [uninitMemberVarNoCtor]
 PWGDQ/Tasks/quarkoniaToHyperons.cxx:470:49: style: Operator '|' with one operand equal to zero is redundant. [badBitmaskCheck]
 PWGDQ/Tasks/quarkoniaToHyperons.cxx:472:49: style: Operator '|' with one operand equal to zero is redundant. [badBitmaskCheck]
-PWGDQ/Tasks/quarkoniaToHyperons.cxx:1761:80: style: Argument 'selK0ShortIndices' shadows outer member [shadowMember]
-PWGDQ/Tasks/quarkoniaToHyperons.cxx:1761:117: style: Argument 'selLambdaIndices' shadows outer member [shadowMember]
-PWGDQ/Tasks/quarkoniaToHyperons.cxx:1761:153: style: Argument 'selAntiLambdaIndices' shadows outer member [shadowMember]
+PWGDQ/Tasks/quarkoniaToHyperons.cxx:1761:87: style: Argument 'selK0ShortIndices' shadows outer member [shadowMember]
+PWGDQ/Tasks/quarkoniaToHyperons.cxx:1761:124: style: Argument 'selLambdaIndices' shadows outer member [shadowMember]
+PWGDQ/Tasks/quarkoniaToHyperons.cxx:1761:160: style: Argument 'selAntiLambdaIndices' shadows outer member [shadowMember]
 ```
 
 #### `PWGDQ/Tasks/tableReader.cxx`
@@ -2718,33 +2646,10 @@ PWGEM/Dilepton/Core/DielectronCut.h:540:49: performance: Function parameter 'bin
 PWGEM/Dilepton/Core/DielectronCut.h:540:80: performance: Function parameter 'cuts' should be passed by const reference. [passedByValue]
 ```
 
-#### `PWGEM/Dilepton/TableProducer/filterEoI.cxx`
-
-```text
-PWGEM/Dilepton/TableProducer/filterEoI.cxx:129:56: style: Condition 'does_pcm_exist' is always false [knownConditionTrueFalse]
-PWGEM/Dilepton/TableProducer/filterEoI.cxx:132:11: style: Condition 'does_pcm_exist' is always false [knownConditionTrueFalse]
-```
-
 #### `PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx`
 
 ```text
 PWGEM/Dilepton/TableProducer/skimmerPrimaryElectronQC.cxx:337:36: warning: Identical condition '!track.hasITS()', second condition is always false [identicalConditionAfterEarlyExit]
-```
-
-#### `PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx`
-
-```text
-PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx:420:24: style: Variable 'dcaXYinSigma' is reassigned a value before the old one has been used. [redundantAssignment]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx:477:24: style: Variable 'dcaXYinSigma' is reassigned a value before the old one has been used. [redundantAssignment]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx:503:22: style: Variable 'dcaXYinSigma' is reassigned a value before the old one has been used. [redundantAssignment]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx:491:39: style: Local variable 'propmuonAtDCA' shadows outer variable [shadowVariable]
-```
-
-#### `PWGEM/Dilepton/TableProducer/skimmerPrimaryMuonQC.cxx`
-
-```text
-PWGEM/Dilepton/TableProducer/skimmerPrimaryMuonQC.cxx:570:69: performance: Function parameter 'muon' should be passed by const reference. [passedByValue]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryMuonQC.cxx:571:69: performance: Function parameter 'muon' should be passed by const reference. [passedByValue]
 ```
 
 #### `PWGEM/Dilepton/TableProducer/skimmerPrimaryTrack.cxx`
@@ -2966,13 +2871,6 @@ PWGEM/Dilepton/Utils/MomentumSmearer.h:135:21: warning: Null pointer dereference
 PWGEM/Dilepton/Utils/MomentumSmearer.h:148:17: warning: Null pointer dereference: hs_reso [ctunullpointer]
 ```
 
-#### `PWGEM/PhotonMeson/Core/EMPhotonEventCut.h`
-
-```text
-PWGEM/PhotonMeson/Core/EMPhotonEventCut.h:53:21: performance: Function 'getName()' should return member 'name' by const reference. [returnByReference]
-PWGEM/PhotonMeson/Core/EMPhotonEventCut.h:54:21: performance: Function 'getTitle()' should return member 'title' by const reference. [returnByReference]
-```
-
 #### `PWGEM/PhotonMeson/Core/HistogramsLibrary.cxx`
 
 ```text
@@ -3115,6 +3013,12 @@ PWGHF/D2H/Macros/runMassFitter.C:478:35: warning: The address of variable 'canva
 PWGHF/D2H/TableProducer/candidateCreatorLbReduced.cxx:113:59: style: Argument 'invMassWindowLcPiTolerance' shadows outer member [shadowMember]
 ```
 
+#### `PWGHF/D2H/TableProducer/candidateSelectorB0ToDPiReduced.cxx`
+
+```text
+PWGHF/D2H/TableProducer/candidateSelectorB0ToDPiReduced.cxx:272:37: style: Condition '!isDmesInMassRange(hfCandB0)' is always false [knownConditionTrueFalse]
+```
+
 #### `PWGHF/D2H/Tasks/taskBsReduced.cxx`
 
 ```text
@@ -3133,8 +3037,8 @@ PWGHF/D2H/Tasks/taskCharmResoToDV0Reduced.cxx:472:19: style: Condition 'DecayCha
 #### `PWGHF/D2H/Tasks/taskFlowCharmHadrons.cxx`
 
 ```text
-PWGHF/D2H/Tasks/taskFlowCharmHadrons.cxx:387:37: style: Argument 'qVecDetector' shadows outer member [shadowMember]
-PWGHF/D2H/Tasks/taskFlowCharmHadrons.cxx:429:40: style: Argument 'qVecDetector' shadows outer member [shadowMember]
+PWGHF/D2H/Tasks/taskFlowCharmHadrons.cxx:388:37: style: Argument 'qVecDetector' shadows outer member [shadowMember]
+PWGHF/D2H/Tasks/taskFlowCharmHadrons.cxx:430:40: style: Argument 'qVecDetector' shadows outer member [shadowMember]
 ```
 
 #### `PWGHF/D2H/Tasks/taskLbReduced.cxx`
@@ -3146,8 +3050,8 @@ PWGHF/D2H/Tasks/taskLbReduced.cxx:519:25: warning: Identical inner 'if' conditio
 #### `PWGHF/D2H/Tasks/taskNetCharmFluctuations.cxx`
 
 ```text
-PWGHF/D2H/Tasks/taskNetCharmFluctuations.cxx:252:89: style: Parameter 'acceptedCands' can be declared as reference to const [constParameterReference]
-PWGHF/D2H/Tasks/taskNetCharmFluctuations.cxx:294:92: style: Parameter 'acceptedCands' can be declared as reference to const [constParameterReference]
+PWGHF/D2H/Tasks/taskNetCharmFluctuations.cxx:253:89: style: Parameter 'acceptedCands' can be declared as reference to const [constParameterReference]
+PWGHF/D2H/Tasks/taskNetCharmFluctuations.cxx:295:92: style: Parameter 'acceptedCands' can be declared as reference to const [constParameterReference]
 ```
 
 #### `PWGHF/D2H/Tasks/taskXic0ToXiPi.cxx`
@@ -3182,10 +3086,10 @@ PWGHF/HFC/Macros/FitCorrel.C:274:14: style: Variable 'tpT' can be declared as po
 #### `PWGHF/HFC/TableProducer/correlatorD0Hadrons.cxx`
 
 ```text
-PWGHF/HFC/TableProducer/correlatorD0Hadrons.cxx:812:67: style: Condition '!isSoftPiD0' is always true [knownConditionTrueFalse]
-PWGHF/HFC/TableProducer/correlatorD0Hadrons.cxx:815:70: style: Condition '!isSoftPiD0' is always true [knownConditionTrueFalse]
-PWGHF/HFC/TableProducer/correlatorD0Hadrons.cxx:822:76: style: Condition '!isSoftPiD0bar' is always true [knownConditionTrueFalse]
-PWGHF/HFC/TableProducer/correlatorD0Hadrons.cxx:825:73: style: Condition '!isSoftPiD0bar' is always true [knownConditionTrueFalse]
+PWGHF/HFC/TableProducer/correlatorD0Hadrons.cxx:862:67: style: Condition '!isSoftPiD0' is always true [knownConditionTrueFalse]
+PWGHF/HFC/TableProducer/correlatorD0Hadrons.cxx:865:70: style: Condition '!isSoftPiD0' is always true [knownConditionTrueFalse]
+PWGHF/HFC/TableProducer/correlatorD0Hadrons.cxx:872:76: style: Condition '!isSoftPiD0bar' is always true [knownConditionTrueFalse]
+PWGHF/HFC/TableProducer/correlatorD0Hadrons.cxx:875:73: style: Condition '!isSoftPiD0bar' is always true [knownConditionTrueFalse]
 ```
 
 #### `PWGHF/HFC/TableProducer/correlatorDplusHadrons.cxx`
@@ -3219,37 +3123,26 @@ PWGHF/HFL/Tasks/taskSingleMuonMultMc.cxx:470:20: style: Local variable 'pdg' sha
 PWGHF/HFL/Tasks/taskSingleMuonMultMc.cxx:508:12: style: Local variable 'charge' shadows outer member [shadowMember]
 ```
 
-#### `PWGHF/Macros/computeFonllPlusPythiaPredictions.C`
-
-```text
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:163:75: performance: Function parameter 'inFileFonllBhad' should be passed by const reference. [passedByValue]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:163:149: performance: Function parameter 'inFileFonllPromptDzero' should be passed by const reference. [passedByValue]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:163:185: performance: Function parameter 'inFileFonllPromptDplus' should be passed by const reference. [passedByValue]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:163:221: performance: Function parameter 'inFileFonllPromptDstarPlus' should be passed by const reference. [passedByValue]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:163:261: performance: Function parameter 'outFileName' should be passed by const reference. [passedByValue]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:210:55: error: Out of bounds access in expression 'hFonllPythiaNonPromptChad[charmHadPdgs[iChad]][iBHad]' because 'hFonllPythiaNonPromptChad[charmHadPdgs[iChad]]' is empty. [containerOutOfBounds]
-```
-
 #### `PWGHF/TableProducer/candidateCreatorXic0Omegac0.cxx`
 
 ```text
-PWGHF/TableProducer/candidateCreatorXic0Omegac0.cxx:621:28: style: Redundant initialization for 'arrMassCharmBaryon'. The initialized value is overwritten before it is read. [redundantInitialization]
-PWGHF/TableProducer/candidateCreatorXic0Omegac0.cxx:882:26: style: Local variable 'kfV0' shadows outer variable [shadowVariable]
-PWGHF/TableProducer/candidateCreatorXic0Omegac0.cxx:923:26: style: Local variable 'kfOmega' shadows outer variable [shadowVariable]
-PWGHF/TableProducer/candidateCreatorXic0Omegac0.cxx:1416:26: style: Local variable 'kfXi' shadows outer variable [shadowVariable]
+PWGHF/TableProducer/candidateCreatorXic0Omegac0.cxx:622:28: style: Redundant initialization for 'arrMassCharmBaryon'. The initialized value is overwritten before it is read. [redundantInitialization]
+PWGHF/TableProducer/candidateCreatorXic0Omegac0.cxx:883:26: style: Local variable 'kfV0' shadows outer variable [shadowVariable]
+PWGHF/TableProducer/candidateCreatorXic0Omegac0.cxx:924:26: style: Local variable 'kfOmega' shadows outer variable [shadowVariable]
+PWGHF/TableProducer/candidateCreatorXic0Omegac0.cxx:1417:26: style: Local variable 'kfXi' shadows outer variable [shadowVariable]
 ```
 
 #### `PWGHF/TableProducer/candidateCreatorXic0Omegac0Qa.cxx`
 
 ```text
-PWGHF/TableProducer/candidateCreatorXic0Omegac0Qa.cxx:236:29: warning: Member variable 'HfCandidateCreatorXic0Omegac0Qa::lut' has no initializer. [uninitMemberVarNoCtor]
+PWGHF/TableProducer/candidateCreatorXic0Omegac0Qa.cxx:237:29: warning: Member variable 'HfCandidateCreatorXic0Omegac0Qa::lut' has no initializer. [uninitMemberVarNoCtor]
 ```
 
 #### `PWGHF/TableProducer/candidateSelectorCd.cxx`
 
 ```text
-PWGHF/TableProducer/candidateSelectorCd.cxx:353:50: style: Condition 'trackQualitySel' is always true [knownConditionTrueFalse]
-PWGHF/TableProducer/candidateSelectorCd.cxx:356:50: style: Condition 'trackQualitySel' is always true [knownConditionTrueFalse]
+PWGHF/TableProducer/candidateSelectorCd.cxx:341:50: style: Condition 'trackQualitySel' is always true [knownConditionTrueFalse]
+PWGHF/TableProducer/candidateSelectorCd.cxx:344:50: style: Condition 'trackQualitySel' is always true [knownConditionTrueFalse]
 ```
 
 #### `PWGHF/TableProducer/candidateSelectorDstarToD0Pi.cxx`
@@ -3469,12 +3362,6 @@ PWGJE/Tasks/hadronPhotonCorrelation.cxx:866:9: style: Local variable 'nHadrons' 
 PWGJE/Tasks/hadronPhotonCorrelation.cxx:341:27: style: struct member 'HasHasMcParticle::Value' is never used. [unusedStructMember]
 ```
 
-#### `PWGJE/Tasks/jetBackgroundAnalysis.cxx`
-
-```text
-PWGJE/Tasks/jetBackgroundAnalysis.cxx:192:33: style: Condition 'hasLead' is always true [knownConditionTrueFalse]
-```
-
 #### `PWGJE/Tasks/jetChCorr.cxx`
 
 ```text
@@ -3491,12 +3378,12 @@ PWGJE/Tasks/jetCrossSectionEfficiency.cxx:421:10: style: Variable 'pass' can be 
 #### `PWGJE/Tasks/jetFinderQA.cxx`
 
 ```text
-PWGJE/Tasks/jetFinderQA.cxx:407:16: style: Local variable 'trackEtaAxis' shadows outer variable [shadowVariable]
-PWGJE/Tasks/jetFinderQA.cxx:409:16: style: Local variable 'jetPtAxis' shadows outer variable [shadowVariable]
-PWGJE/Tasks/jetFinderQA.cxx:410:16: style: Local variable 'jetPtAxisRhoAreaSub' shadows outer variable [shadowVariable]
-PWGJE/Tasks/jetFinderQA.cxx:411:16: style: Local variable 'jetEtaAxis' shadows outer variable [shadowVariable]
-PWGJE/Tasks/jetFinderQA.cxx:900:69: style: Argument 'fillHistograms' shadows outer function [shadowFunction]
-PWGJE/Tasks/jetFinderQA.cxx:1544:10: style: Local variable 'fillHistograms' shadows outer function [shadowFunction]
+PWGJE/Tasks/jetFinderQA.cxx:406:16: style: Local variable 'trackEtaAxis' shadows outer variable [shadowVariable]
+PWGJE/Tasks/jetFinderQA.cxx:408:16: style: Local variable 'jetPtAxis' shadows outer variable [shadowVariable]
+PWGJE/Tasks/jetFinderQA.cxx:409:16: style: Local variable 'jetPtAxisRhoAreaSub' shadows outer variable [shadowVariable]
+PWGJE/Tasks/jetFinderQA.cxx:410:16: style: Local variable 'jetEtaAxis' shadows outer variable [shadowVariable]
+PWGJE/Tasks/jetFinderQA.cxx:904:69: style: Argument 'fillHistograms' shadows outer function [shadowFunction]
+PWGJE/Tasks/jetFinderQA.cxx:1549:10: style: Local variable 'fillHistograms' shadows outer function [shadowFunction]
 ```
 
 #### `PWGJE/Tasks/jetFormationTimeReclustering.cxx`
@@ -3518,14 +3405,6 @@ PWGJE/Tasks/jetHadronRecoil.cxx:225:50: style: Same expression on both sides of 
 
 ```text
 PWGJE/Tasks/jetPlanarFlow.cxx:127:12: warning: Member variable 'JetPlanarFlowTask::precisionMask' has no initializer. [uninitMemberVarNoCtor]
-```
-
-#### `PWGJE/Tasks/jetSpectraCharged.cxx`
-
-```text
-PWGJE/Tasks/jetSpectraCharged.cxx:404:15: style: Local variable 'centrality' shadows outer variable [shadowVariable]
-PWGJE/Tasks/jetSpectraCharged.cxx:1050:15: style: Local variable 'centrality' shadows outer variable [shadowVariable]
-PWGJE/Tasks/jetSpectraCharged.cxx:1133:15: style: Local variable 'centrality' shadows outer variable [shadowVariable]
 ```
 
 #### `PWGJE/Tasks/jetSubstructure.cxx`
@@ -3741,22 +3620,6 @@ PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:441:54: style: Parameter 'posVec
 PWGLF/TableProducer/Nuspex/hypKfTreeCreator.cxx:406:31: style: Unused variable: hypNucDaughter [unusedVariable]
 ```
 
-#### `PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx`
-
-```text
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:142:7: warning: Member variable 'hyperCandidate::heTrackID' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:143:7: warning: Member variable 'hyperCandidate::piTrackID' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:151:24: warning: Member variable 'hyperCandidate::momHe3' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:152:24: warning: Member variable 'hyperCandidate::momPi' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:153:24: warning: Member variable 'hyperCandidate::decVtx' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:154:24: warning: Member variable 'hyperCandidate::gMom' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:155:24: warning: Member variable 'hyperCandidate::gMomHe3' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:156:24: warning: Member variable 'hyperCandidate::gDecVtx' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:276:7: warning: Member variable 'hyperRecoTask::mRunNumber' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:277:9: warning: Member variable 'hyperRecoTask::d_bz' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:278:24: warning: Member variable 'hyperRecoTask::mBBparamsHe' has no initializer. [uninitMemberVarNoCtor]
-```
-
 #### `PWGLF/TableProducer/Nuspex/hyperkinkRecoTask.cxx`
 
 ```text
@@ -3767,20 +3630,16 @@ PWGLF/TableProducer/Nuspex/hyperkinkRecoTask.cxx:412:9: warning: Member variable
 #### `PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx`
 
 ```text
-PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:156:7: warning: Member variable 'LnnCandidate::posTrackID' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:157:7: warning: Member variable 'LnnCandidate::negTrackID' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:170:24: warning: Member variable 'LnnCandidate::mom3H' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:171:24: warning: Member variable 'LnnCandidate::momPi' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:172:24: warning: Member variable 'LnnCandidate::decVtx' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:173:24: warning: Member variable 'LnnCandidate::gMom' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:174:24: warning: Member variable 'LnnCandidate::gMom3H' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:175:24: warning: Member variable 'LnnCandidate::gMomPi' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:176:24: warning: Member variable 'LnnCandidate::gDecVtx' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:282:7: warning: Member variable 'lnnRecoTask::mRunNumber' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:283:9: warning: Member variable 'lnnRecoTask::d_bz' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:284:24: warning: Member variable 'lnnRecoTask::mBBparams3H' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:502:13: style: Variable 'h3Rigidity' can be declared as reference to const [constVariableReference]
-PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:503:13: style: Variable 'piRigidity' can be declared as reference to const [constVariableReference]
+PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:185:7: warning: Member variable 'LnnCandidate::posTrackID' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:186:7: warning: Member variable 'LnnCandidate::negTrackID' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:199:24: warning: Member variable 'LnnCandidate::mom3H' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:200:24: warning: Member variable 'LnnCandidate::momPi' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:201:24: warning: Member variable 'LnnCandidate::decVtx' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:202:24: warning: Member variable 'LnnCandidate::gMom' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:203:24: warning: Member variable 'LnnCandidate::gMom3H' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:204:24: warning: Member variable 'LnnCandidate::gDecVtx' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:588:13: style: Variable 'h3Rigidity' can be declared as reference to const [constVariableReference]
+PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:589:13: style: Variable 'piRigidity' can be declared as reference to const [constVariableReference]
 ```
 
 #### `PWGLF/TableProducer/Nuspex/nucleiSpectra.cxx`
@@ -3818,13 +3677,6 @@ PWGLF/TableProducer/Nuspex/reduced3bodyCreator.cxx:368:18: style: Expression is 
 
 ```text
 PWGLF/TableProducer/Nuspex/trHeAnalysis.cxx:423:22: style: Local variable 'collision' shadows outer argument [shadowArgument]
-```
-
-#### `PWGLF/TableProducer/Nuspex/trackedHypertritonRecoTask.cxx`
-
-```text
-PWGLF/TableProducer/Nuspex/trackedHypertritonRecoTask.cxx:913:18: style: Local variable 'v0' shadows outer member [shadowMember]
-PWGLF/TableProducer/Nuspex/trackedHypertritonRecoTask.cxx:995:18: style: Local variable 'v0' shadows outer member [shadowMember]
 ```
 
 #### `PWGLF/TableProducer/QC/nucleiQC.cxx`
@@ -3918,18 +3770,18 @@ PWGLF/TableProducer/Strangeness/cascadeflow.cxx:652:9: warning: Member variable 
 PWGLF/TableProducer/Strangeness/cascadeflow.cxx:428:9: style: The if condition is the same as the previous if condition [duplicateCondition]
 PWGLF/TableProducer/Strangeness/cascadeflow.cxx:431:9: style: The if condition is the same as the previous if condition [duplicateCondition]
 PWGLF/TableProducer/Strangeness/cascadeflow.cxx:585:75: style: Argument 'shiftprofile' shadows outer member [shadowMember]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1233:13: style: Variable 'sigmaRangeXi' can be declared as const array [constVariable]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1234:13: style: Variable 'sigmaRangeOmega' can be declared as const array [constVariable]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1531:26: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1532:29: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1534:30: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1856:26: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1857:29: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1859:30: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2237:25: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2241:25: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2245:25: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2135:24: style: Unused variable: bdtScore [unusedVariable]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1235:13: style: Variable 'sigmaRangeXi' can be declared as const array [constVariable]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1236:13: style: Variable 'sigmaRangeOmega' can be declared as const array [constVariable]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1533:26: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1534:29: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1536:30: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1858:26: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1859:29: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1861:30: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2239:25: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2243:25: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2247:25: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2137:24: style: Unused variable: bdtScore [unusedVariable]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/cascademcbuilder.cxx`
@@ -3972,12 +3824,6 @@ PWGLF/TableProducer/Strangeness/cascademcfinder.cxx:151:30: style: The if condit
 
 ```text
 PWGLF/TableProducer/Strangeness/cascderivedqaanalysis.cxx:56:8: warning: Member variable 'CascDerivedQAanalysis::isMC' has no initializer. [uninitMemberVarNoCtor]
-```
-
-#### `PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx`
-
-```text
-PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:80:7: warning: Member variable 'doubleCascTreeCreator::mRunNumber' has no initializer. [uninitMemberVarNoCtor]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx`
@@ -4089,14 +3935,9 @@ PWGLF/TableProducer/Strangeness/strangenessbuilder.cxx:688:11: style: Variable '
 
 ```text
 PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:229:8: warning: Member variable 'strangenesstofpid::nSigmaCalibLoaded' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:248:7: warning: Member variable 'strangenesstofpid::mRunNumber' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:249:9: warning: Member variable 'strangenesstofpid::d_bz' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:250:9: warning: Member variable 'strangenesstofpid::maxSnp' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:251:9: warning: Member variable 'strangenesstofpid::maxStep' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:1303:16: style: Local variable 'successPropag' shadows outer variable [shadowVariable]
-PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:1440:16: style: Local variable 'successPropag' shadows outer variable [shadowVariable]
-PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:1577:16: style: Local variable 'successPropag' shadows outer variable [shadowVariable]
-PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:1687:64: performance: Searching before insertion is not necessary. Instead of 'mapCollisionTime[track.collisionId()]=track.tofEvTime()' consider using 'mapCollisionTime.try_emplace(track.collisionId(), track.tofEvTime());'. [stlFindInsert]
+PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:1318:16: style: Local variable 'successPropag' shadows outer variable [shadowVariable]
+PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:1436:16: style: Local variable 'successPropag' shadows outer variable [shadowVariable]
+PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:1554:16: style: Local variable 'successPropag' shadows outer variable [shadowVariable]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/v0selector.cxx`
@@ -4152,14 +3993,6 @@ PWGLF/Tasks/Nuspex/AntimatterAbsorptionHMPID.cxx:588:13: style: Condition 'hmpid
 PWGLF/Tasks/Nuspex/AntimatterAbsorptionHMPID.cxx:594:13: style: Condition 'hmpidAbs4cm' is always true [knownConditionTrueFalse]
 ```
 
-#### `PWGLF/Tasks/Nuspex/DeuteronInJetsTrgPt.cxx`
-
-```text
-PWGLF/Tasks/Nuspex/DeuteronInJetsTrgPt.cxx:76:17: style: struct member 'Anonymous0::prefix' is never used. [unusedStructMember]
-PWGLF/Tasks/Nuspex/DeuteronInJetsTrgPt.cxx:108:17: style: struct member 'Anonymous1::prefix' is never used. [unusedStructMember]
-PWGLF/Tasks/Nuspex/DeuteronInJetsTrgPt.cxx:118:17: style: struct member 'Anonymous2::prefix' is never used. [unusedStructMember]
-```
-
 #### `PWGLF/Tasks/Nuspex/NucleiHistTask.cxx`
 
 ```text
@@ -4171,30 +4004,6 @@ PWGLF/Tasks/Nuspex/NucleiHistTask.cxx:125:25: style: Local variable 'ptBinning' 
 ```text
 PWGLF/Tasks/Nuspex/angularCorrelationsInJets.cxx:140:7: warning: Member variable 'AngularCorrelationsInJets::mRunNumber' has no initializer. [uninitMemberVarNoCtor]
 PWGLF/Tasks/Nuspex/angularCorrelationsInJets.cxx:1358:25: style: Local variable 'index' shadows outer variable [shadowVariable]
-```
-
-#### `PWGLF/Tasks/Nuspex/antinucleiInJets.cxx`
-
-```text
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:228:9: warning: Member variable 'AntinucleiInJets::primaryAntiprotons' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:229:9: warning: Member variable 'AntinucleiInJets::primaryAntiLambda' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:230:9: warning: Member variable 'AntinucleiInJets::primaryAntiSigma' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:231:9: warning: Member variable 'AntinucleiInJets::primaryAntiXi' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:232:9: warning: Member variable 'AntinucleiInJets::primaryAntiOmega' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:233:9: warning: Member variable 'AntinucleiInJets::antiprotonsInsideJets' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:234:9: warning: Member variable 'AntinucleiInJets::antiprotonsPerpCone' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:773:97: style: Argument 'mRand' shadows outer member [shadowMember]
-```
-
-#### `PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx`
-
-```text
-PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:171:7: warning: Member variable 'HadronNucleiCorrelation::nBinspT' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:172:9: warning: Member variable 'HadronNucleiCorrelation::hEffpTEta_proton' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:173:9: warning: Member variable 'HadronNucleiCorrelation::hEffpTEta_antiproton' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:174:9: warning: Member variable 'HadronNucleiCorrelation::hEffpTEta_deuteron' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:175:9: warning: Member variable 'HadronNucleiCorrelation::hEffpTEta_antideuteron' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:1820:30: style: The if condition is the same as the previous if condition [duplicateCondition]
 ```
 
 #### `PWGLF/Tasks/Nuspex/hypertritonAnalysis.cxx`
@@ -4387,16 +4196,16 @@ PWGLF/Tasks/Resonances/chk892pp.cxx:1391:19: style: Local variable 'lCentrality'
 #### `PWGLF/Tasks/Resonances/doublephimeson.cxx`
 
 ```text
-PWGLF/Tasks/Resonances/doublephimeson.cxx:382:35: style: Condition 'ptcand>=0.5' is always true [knownConditionTrueFalse]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:438:39: style: Condition 'ptcand<1.2' is always true [knownConditionTrueFalse]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:502:39: style: Condition 'ptcand<1.2' is always true [knownConditionTrueFalse]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:532:39: style: Condition 'ptcand<1.0' is always true [knownConditionTrueFalse]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:536:25: style: Condition 'ptcand>=1.0' is always true [knownConditionTrueFalse]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:573:25: style: Condition 'ptcand>=0.4' is always true [knownConditionTrueFalse]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:585:20: style: Condition 'ptcand>=0.5' is always true [knownConditionTrueFalse]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:616:25: style: Condition 'ptcand>=0.4' is always true [knownConditionTrueFalse]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:640:22: style: Condition 'ptcand>=0.5' is always true [knownConditionTrueFalse]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:698:25: style: Condition 'ptcand>0.5f' is always true [knownConditionTrueFalse]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:638:35: style: Condition 'ptcand>=0.5' is always true [knownConditionTrueFalse]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:694:39: style: Condition 'ptcand<1.2' is always true [knownConditionTrueFalse]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:756:39: style: Condition 'ptcand<1.2' is always true [knownConditionTrueFalse]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:785:39: style: Condition 'ptcand<1.0' is always true [knownConditionTrueFalse]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:789:25: style: Condition 'ptcand>=1.0' is always true [knownConditionTrueFalse]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:825:25: style: Condition 'ptcand>=0.4' is always true [knownConditionTrueFalse]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:837:20: style: Condition 'ptcand>=0.5' is always true [knownConditionTrueFalse]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:868:25: style: Condition 'ptcand>=0.4' is always true [knownConditionTrueFalse]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:892:22: style: Condition 'ptcand>=0.5' is always true [knownConditionTrueFalse]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:950:25: style: Condition 'ptcand>0.5f' is always true [knownConditionTrueFalse]
 ```
 
 #### `PWGLF/Tasks/Resonances/f0980pbpbanalysis.cxx`
@@ -4516,21 +4325,6 @@ PWGLF/Tasks/Resonances/lstarpbpbv2.cxx:469:28: style: Condition '!track2proton' 
 ```text
 PWGLF/Tasks/Resonances/omega2012Analysis.cxx:689:24: warning: Member variable 'SelectedXiCandidate::daughterIds' has no initializer. [uninitMemberVarNoCtor]
 PWGLF/Tasks/Resonances/omega2012Analysis.cxx:695:24: warning: Member variable 'SelectedK0sCandidate::daughterIds' has no initializer. [uninitMemberVarNoCtor]
-```
-
-#### `PWGLF/Tasks/Resonances/phianalysisTHnSparse.cxx`
-
-```text
-PWGLF/Tasks/Resonances/phianalysisTHnSparse.cxx:157:8: warning: Member variable 'PhianalysisTHnSparse::produceTrue' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Resonances/phianalysisTHnSparse.cxx:157:21: warning: Member variable 'PhianalysisTHnSparse::produceLikesign' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Resonances/phianalysisTHnSparse.cxx:157:38: warning: Member variable 'PhianalysisTHnSparse::produceQA' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Resonances/phianalysisTHnSparse.cxx:157:49: warning: Member variable 'PhianalysisTHnSparse::produceStats' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Resonances/phianalysisTHnSparse.cxx:157:63: warning: Member variable 'PhianalysisTHnSparse::produceRotational' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Resonances/phianalysisTHnSparse.cxx:157:82: warning: Member variable 'PhianalysisTHnSparse::dataQA' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Resonances/phianalysisTHnSparse.cxx:157:90: warning: Member variable 'PhianalysisTHnSparse::MCTruthQA' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Resonances/phianalysisTHnSparse.cxx:157:101: warning: Member variable 'PhianalysisTHnSparse::globalTrack' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Resonances/phianalysisTHnSparse.cxx:157:114: warning: Member variable 'PhianalysisTHnSparse::inelGrater0' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Resonances/phianalysisTHnSparse.cxx:584:58: style: Argument 'mother' shadows outer member [shadowMember]
 ```
 
 #### `PWGLF/Tasks/Resonances/phianalysisrun3.cxx`
@@ -4656,7 +4450,7 @@ PWGLF/Tasks/Strangeness/derivedupcanalysis.cxx:352:45: style: Argument 'histos' 
 #### `PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4752:78: style: Condition 'masterConfigurations.doCorrelationK0Short' is always true [knownConditionTrueFalse]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4790:78: style: Condition 'masterConfigurations.doCorrelationK0Short' is always true [knownConditionTrueFalse]
 ```
 
 #### `PWGLF/Tasks/Strangeness/k0_mixed_events.cxx`
@@ -4752,32 +4546,46 @@ PWGLF/Tasks/Strangeness/lambdapolsp.cxx:1034:10: style: Local variable 'fourVecD
 #### `PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:213:9: warning: Member variable 'lambdaspincorrderived::hweight1' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:214:9: warning: Member variable 'lambdaspincorrderived::hweight2' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:215:9: warning: Member variable 'lambdaspincorrderived::hweight3' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:216:9: warning: Member variable 'lambdaspincorrderived::hweight4' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:218:9: warning: Member variable 'lambdaspincorrderived::hweight12' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:219:9: warning: Member variable 'lambdaspincorrderived::hweight22' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:220:9: warning: Member variable 'lambdaspincorrderived::hweight32' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:221:9: warning: Member variable 'lambdaspincorrderived::hweight42' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1342:31: warning: Member variable 'PV::pool' has no initializer. [uninitMemberVarNoCtor]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1434:22: style: Local variable 'proton' shadows outer member [shadowMember]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1436:22: style: Local variable 'lambda' shadows outer member [shadowMember]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1438:22: style: Local variable 'proton2' shadows outer member [shadowMember]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1440:22: style: Local variable 'lambda2' shadows outer member [shadowMember]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1462:22: style: Local variable 'proton' shadows outer member [shadowMember]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1464:22: style: Local variable 'lambda' shadows outer member [shadowMember]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1466:22: style: Local variable 'proton2' shadows outer member [shadowMember]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1468:22: style: Local variable 'lambda2' shadows outer member [shadowMember]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2592:18: style: Local variable 'proton' shadows outer member [shadowMember]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2593:18: style: Local variable 'lambda' shadows outer member [shadowMember]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2594:18: style: Local variable 'proton2' shadows outer member [shadowMember]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2595:18: style: Local variable 'lambda2' shadows outer member [shadowMember]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2643:18: style: Local variable 'proton' shadows outer member [shadowMember]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2644:18: style: Local variable 'lambda' shadows outer member [shadowMember]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2645:18: style: Local variable 'proton2' shadows outer member [shadowMember]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2646:18: style: Local variable 'lambda2' shadows outer member [shadowMember]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1420:20: style: Variable 'pv' can be declared as reference to const [constVariableReference]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:214:9: warning: Member variable 'lambdaspincorrderived::hweight1' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:215:9: warning: Member variable 'lambdaspincorrderived::hweight2' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:216:9: warning: Member variable 'lambdaspincorrderived::hweight3' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:217:9: warning: Member variable 'lambdaspincorrderived::hweight4' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:219:9: warning: Member variable 'lambdaspincorrderived::hweight12' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:220:9: warning: Member variable 'lambdaspincorrderived::hweight22' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:221:9: warning: Member variable 'lambdaspincorrderived::hweight32' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:222:9: warning: Member variable 'lambdaspincorrderived::hweight42' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1798:31: warning: Member variable 'PV::pool' has no initializer. [uninitMemberVarNoCtor]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1890:22: style: Local variable 'proton' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1892:22: style: Local variable 'lambda' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1894:22: style: Local variable 'proton2' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1896:22: style: Local variable 'lambda2' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1918:22: style: Local variable 'proton' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1920:22: style: Local variable 'lambda' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1922:22: style: Local variable 'proton2' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1924:22: style: Local variable 'lambda2' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3048:18: style: Local variable 'proton' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3049:18: style: Local variable 'lambda' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3050:18: style: Local variable 'proton2' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3051:18: style: Local variable 'lambda2' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3099:18: style: Local variable 'proton' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3100:18: style: Local variable 'lambda' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3101:18: style: Local variable 'proton2' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3102:18: style: Local variable 'lambda2' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3622:18: style: Local variable 'proton' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3623:18: style: Local variable 'lambda' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3624:18: style: Local variable 'proton2' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3625:18: style: Local variable 'lambda2' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3675:18: style: Local variable 'proton' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3676:18: style: Local variable 'lambda' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3677:18: style: Local variable 'proton2' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3678:18: style: Local variable 'lambda2' shadows outer member [shadowMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1877:17: style: Variable 'poolB' can be declared as reference to const [constVariableReference]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:325:11: style: struct member 'SysFromDeltaPtDeltaEtaDeltaPhi::minDeltaPt' is never used. [unusedStructMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:326:11: style: struct member 'SysFromDeltaPtDeltaEtaDeltaPhi::maxDelatPt' is never used. [unusedStructMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:328:11: style: struct member 'SysFromDeltaPtDeltaEtaDeltaPhi::minDeltaEta' is never used. [unusedStructMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:329:11: style: struct member 'SysFromDeltaPtDeltaEtaDeltaPhi::maxDeltaEta' is never used. [unusedStructMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:331:11: style: struct member 'SysFromDeltaPtDeltaEtaDeltaPhi::minDeltaPhi' is never used. [unusedStructMember]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:332:11: style: struct member 'SysFromDeltaPtDeltaEtaDeltaPhi::maxDeltaPhi' is never used. [unusedStructMember]
 ```
 
 #### `PWGLF/Tasks/Strangeness/nonPromptCascade.cxx`
@@ -4886,25 +4694,8 @@ PWGLF/Utils/pidTOFGeneric.h:78:87: performance: Function parameter 'task' should
 #### `PWGLF/Utils/rsnOutput.h`
 
 ```text
-PWGLF/Utils/rsnOutput.h:296:5: style: The function 'fill' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
-PWGLF/Utils/rsnOutput.h:307:16: style: The function 'fill' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
-PWGLF/Utils/rsnOutput.h:345:16: style: The function 'fillUnlikepm' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
-PWGLF/Utils/rsnOutput.h:349:16: style: The function 'fillUnlikemp' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
-PWGLF/Utils/rsnOutput.h:353:16: style: The function 'fillLikepp' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
-PWGLF/Utils/rsnOutput.h:357:16: style: The function 'fillLikemm' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
-PWGLF/Utils/rsnOutput.h:361:16: style: The function 'fillUnliketrue' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
-PWGLF/Utils/rsnOutput.h:365:16: style: The function 'fillUnlikegen' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
-PWGLF/Utils/rsnOutput.h:369:16: style: The function 'fillUnlikegenOld' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
-PWGLF/Utils/rsnOutput.h:373:16: style: The function 'fillMixingpm' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
-PWGLF/Utils/rsnOutput.h:377:16: style: The function 'fillMixingmp' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
-PWGLF/Utils/rsnOutput.h:381:16: style: The function 'fillRotationpm' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
-PWGLF/Utils/rsnOutput.h:385:16: style: The function 'fillSystematics' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
-PWGLF/Utils/rsnOutput.h:220:33: style: Argument 'name' shadows outer function [shadowFunction]
-PWGLF/Utils/rsnOutput.h:229:43: style: Argument 'name' shadows outer function [shadowFunction]
-PWGLF/Utils/rsnOutput.h:238:33: style: Argument 'type' shadows outer function [shadowFunction]
-PWGLF/Utils/rsnOutput.h:243:43: style: Argument 'type' shadows outer function [shadowFunction]
-PWGLF/Utils/rsnOutput.h:248:98: style: Argument 'type' shadows outer function [shadowFunction]
-PWGLF/Utils/rsnOutput.h:83:39: performance: Function parameter 'name' should be passed by const reference. [passedByValue]
+PWGLF/Utils/rsnOutput.h:225:40: style: Argument 'name' shadows outer function [shadowFunction]
+PWGLF/Utils/rsnOutput.h:234:50: style: Argument 'name' shadows outer function [shadowFunction]
 ```
 
 #### `PWGLF/Utils/strangenessBuilderHelper.h`
@@ -5226,49 +5017,37 @@ PWGUD/AQC/udQCmidRap.cxx:181:9: style: Condition 'isDGcandidate' is always true 
 #### `PWGUD/Core/DGCutparHolder.h`
 
 ```text
-PWGUD/Core/DGCutparHolder.h:24:3: style: Class 'DGCutparHolder' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-PWGUD/Core/DGCutparHolder.h:43:35: performance: Function parameter 'collisionSel' should be passed by const reference. [passedByValue]
+PWGUD/Core/DGCutparHolder.h:25:3: style: Class 'DGCutparHolder' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `PWGUD/Core/DGPIDSelector.cxx`
 
 ```text
-PWGUD/Core/DGPIDSelector.cxx:347:15: style: Local variable 'ii' shadows outer variable [shadowVariable]
-PWGUD/Core/DGPIDSelector.cxx:350:15: style: Local variable 'ii' shadows outer variable [shadowVariable]
-PWGUD/Core/DGPIDSelector.cxx:479:17: style: Local variable 'ii' shadows outer variable [shadowVariable]
-PWGUD/Core/DGPIDSelector.cxx:88:41: performance: Function parameter 'PIDCutValues' should be passed by const reference. [passedByValue]
-PWGUD/Core/DGPIDSelector.cxx:199:52: performance: Function parameter 'vetoes' should be passed by const reference. [passedByValue]
-PWGUD/Core/DGPIDSelector.cxx:255:53: performance: Function parameter 'charges' should be passed by const reference. [passedByValue]
-PWGUD/Core/DGPIDSelector.cxx:260:56: performance: Function parameter 'charges' should be passed by const reference. [passedByValue]
-PWGUD/Core/DGPIDSelector.cxx:265:54: performance: Function parameter 'charges' should be passed by const reference. [passedByValue]
-PWGUD/Core/DGPIDSelector.cxx:270:47: performance: Function parameter 'pids' should be passed by const reference. [passedByValue]
-PWGUD/Core/DGPIDSelector.cxx:299:13: performance: Range variable 'perm' should be declared as const reference. [iterateByValue]
-PWGUD/Core/DGPIDSelector.cxx:438:41: performance: Function parameter 'anaPars' should be passed by const reference. [passedByValue]
-PWGUD/Core/DGPIDSelector.cxx:534:13: performance: Range variable 'comb' should be declared as const reference. [iterateByValue]
-PWGUD/Core/DGPIDSelector.cxx:335:53: style: Parameter 'ref' can be declared as reference to const [constParameterReference]
-PWGUD/Core/DGPIDSelector.cxx:466:60: style: Parameter 'pool' can be declared as reference to const [constParameterReference]
-PWGUD/Core/DGPIDSelector.cxx:49:27: style: Parameter 'cutValues' can be declared as pointer to const [constParameterPointer]
+PWGUD/Core/DGPIDSelector.cxx:348:15: style: Local variable 'ii' shadows outer variable [shadowVariable]
+PWGUD/Core/DGPIDSelector.cxx:351:15: style: Local variable 'ii' shadows outer variable [shadowVariable]
+PWGUD/Core/DGPIDSelector.cxx:480:17: style: Local variable 'ii' shadows outer variable [shadowVariable]
+PWGUD/Core/DGPIDSelector.cxx:300:13: performance: Range variable 'perm' should be declared as const reference. [iterateByValue]
+PWGUD/Core/DGPIDSelector.cxx:535:13: performance: Range variable 'comb' should be declared as const reference. [iterateByValue]
+PWGUD/Core/DGPIDSelector.cxx:336:53: style: Parameter 'ref' can be declared as reference to const [constParameterReference]
+PWGUD/Core/DGPIDSelector.cxx:467:60: style: Parameter 'pool' can be declared as reference to const [constParameterReference]
+PWGUD/Core/DGPIDSelector.cxx:50:27: style: Parameter 'cutValues' can be declared as pointer to const [constParameterPointer]
 ```
 
 #### `PWGUD/Core/DGPIDSelector.h`
 
 ```text
-PWGUD/Core/DGPIDSelector.h:111:3: style: Struct 'DGAnaparHolder' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-PWGUD/Core/DGPIDSelector.h:98:25: performance: Function 'Cuts()' should return member 'mDGPIDCuts' by const reference. [returnByReference]
-PWGUD/Core/DGPIDSelector.h:173:20: performance: Function 'FITvetoes()' should return member 'mFITvetoes' by const reference. [returnByReference]
-PWGUD/Core/DGPIDSelector.h:188:20: performance: Function 'netCharges()' should return member 'mNetCharges' by const reference. [returnByReference]
-PWGUD/Core/DGPIDSelector.h:189:20: performance: Function 'unlikeCharges()' should return member 'mUnlikeCharges' by const reference. [returnByReference]
-PWGUD/Core/DGPIDSelector.h:190:20: performance: Function 'likeCharges()' should return member 'mLikeCharges' by const reference. [returnByReference]
-PWGUD/Core/DGPIDSelector.h:191:20: performance: Function 'PIDs()' should return member 'mDGPIDs' by const reference. [returnByReference]
-PWGUD/Core/DGPIDSelector.h:265:20: performance: Function 'trkinds()' should return member 'mtrkinds' by const reference. [returnByReference]
-PWGUD/Core/DGPIDSelector.h:462:18: performance: Function 'getAnaPars()' should return member 'mAnaPars' by const reference. [returnByReference]
-PWGUD/Core/DGPIDSelector.h:501:27: performance: Function 'unlikeIVMs()' should return member 'mUnlikeIVMs' by const reference. [returnByReference]
-PWGUD/Core/DGPIDSelector.h:502:27: performance: Function 'likeIVMs()' should return member 'mLikeIVMs' by const reference. [returnByReference]
-PWGUD/Core/DGPIDSelector.h:127:37: performance: Function parameter 'DGPIDCutValues' should be passed by const reference. [passedByValue]
-PWGUD/Core/DGPIDSelector.h:242:48: performance: Function parameter 'anaPars' should be passed by const reference. [passedByValue]
-PWGUD/Core/DGPIDSelector.h:242:96: performance: Function parameter 'comb' should be passed by const reference. [passedByValue]
-PWGUD/Core/DGPIDSelector.h:292:43: performance: Function parameter 'comb' should be passed by const reference. [passedByValue]
-PWGUD/Core/DGPIDSelector.h:434:15: performance: Range variable 'comb' should be declared as const reference. [iterateByValue]
+PWGUD/Core/DGPIDSelector.h:112:3: style: Struct 'DGAnaparHolder' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+PWGUD/Core/DGPIDSelector.h:99:25: performance: Function 'Cuts()' should return member 'mDGPIDCuts' by const reference. [returnByReference]
+PWGUD/Core/DGPIDSelector.h:174:20: performance: Function 'FITvetoes()' should return member 'mFITvetoes' by const reference. [returnByReference]
+PWGUD/Core/DGPIDSelector.h:189:20: performance: Function 'netCharges()' should return member 'mNetCharges' by const reference. [returnByReference]
+PWGUD/Core/DGPIDSelector.h:190:20: performance: Function 'unlikeCharges()' should return member 'mUnlikeCharges' by const reference. [returnByReference]
+PWGUD/Core/DGPIDSelector.h:191:20: performance: Function 'likeCharges()' should return member 'mLikeCharges' by const reference. [returnByReference]
+PWGUD/Core/DGPIDSelector.h:192:20: performance: Function 'PIDs()' should return member 'mDGPIDs' by const reference. [returnByReference]
+PWGUD/Core/DGPIDSelector.h:266:20: performance: Function 'trkinds()' should return member 'mtrkinds' by const reference. [returnByReference]
+PWGUD/Core/DGPIDSelector.h:463:18: performance: Function 'getAnaPars()' should return member 'mAnaPars' by const reference. [returnByReference]
+PWGUD/Core/DGPIDSelector.h:502:27: performance: Function 'unlikeIVMs()' should return member 'mUnlikeIVMs' by const reference. [returnByReference]
+PWGUD/Core/DGPIDSelector.h:503:27: performance: Function 'likeIVMs()' should return member 'mLikeIVMs' by const reference. [returnByReference]
+PWGUD/Core/DGPIDSelector.h:435:15: performance: Range variable 'comb' should be declared as const reference. [iterateByValue]
 ```
 
 #### `PWGUD/Core/DGSelector.h`
@@ -5299,8 +5078,7 @@ PWGUD/Core/FITCutParHolder.h:26:3: style: Class 'FITCutParHolder' has a construc
 #### `PWGUD/Core/SGCutParHolder.h`
 
 ```text
-PWGUD/Core/SGCutParHolder.h:24:3: style: Class 'SGCutParHolder' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-PWGUD/Core/SGCutParHolder.h:35:37: performance: Function parameter 'FITAmpLimits' should be passed by const reference. [passedByValue]
+PWGUD/Core/SGCutParHolder.h:25:3: style: Class 'SGCutParHolder' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `PWGUD/Core/SGSelector.h`
@@ -5312,7 +5090,6 @@ PWGUD/Core/SGSelector.h:37:7: warning: Member variable 'SelectionResult::value' 
 #### `PWGUD/Core/UDFSParser.cxx`
 
 ```text
-PWGUD/Core/UDFSParser.cxx:141:42: performance: Function parameter 'str' should be passed by const reference. [passedByValue]
 PWGUD/Core/UDFSParser.cxx:156:59: performance: Function parameter 'separator' should be passed by const reference. [passedByValue]
 ```
 
@@ -5372,10 +5149,7 @@ PWGUD/Core/decayTree.cxx:1157:56: style: Parameter 'pool' can be declared as ref
 
 ```text
 PWGUD/Core/decayTree.h:197:5: performance: Variable 'fName' is assigned in constructor body. Consider performing initialization in initialization list. [useInitializationList]
-PWGUD/Core/decayTree.h:198:5: performance: Variable 'fIVM' is assigned in constructor body. Consider performing initialization in initialization list. [useInitializationList]
-PWGUD/Core/decayTree.h:199:5: performance: Variable 'fComb' is assigned in constructor body. Consider performing initialization in initialization list. [useInitializationList]
 PWGUD/Core/decayTree.h:222:5: performance: Variable 'fRecs' is assigned in constructor body. Consider performing initialization in initialization list. [useInitializationList]
-PWGUD/Core/decayTree.h:223:5: performance: Variable 'fComb' is assigned in constructor body. Consider performing initialization in initialization list. [useInitializationList]
 PWGUD/Core/decayTree.h:203:15: performance: Function 'name()' should return member 'fName' by const reference. [returnByReference]
 PWGUD/Core/decayTree.h:205:20: performance: Function 'comb()' should return member 'fComb' by const reference. [returnByReference]
 PWGUD/Core/decayTree.h:228:14: performance: Function 'recResonances()' should return member 'fRecs' by const reference. [returnByReference]
@@ -5393,13 +5167,7 @@ PWGUD/Core/decayTree.h:253:28: style: Argument 'name' shadows outer function [sh
 PWGUD/Core/decayTree.h:254:22: style: Argument 'status' shadows outer function [shadowFunction]
 PWGUD/Core/decayTree.h:255:19: style: Argument 'pid' shadows outer function [shadowFunction]
 PWGUD/Core/decayTree.h:269:22: style: Argument 'charge' shadows outer function [shadowFunction]
-PWGUD/Core/decayTree.h:195:46: performance: Function parameter 'name' should be passed by const reference. [passedByValue]
-PWGUD/Core/decayTree.h:220:42: performance: Function parameter 'recs' should be passed by const reference. [passedByValue]
-PWGUD/Core/decayTree.h:253:28: performance: Function parameter 'name' should be passed by const reference. [passedByValue]
-PWGUD/Core/decayTree.h:262:30: performance: Function parameter 'parent' should be passed by const reference. [passedByValue]
-PWGUD/Core/decayTree.h:302:35: performance: Function parameter 'pidcuts' should be passed by const reference. [passedByValue]
-PWGUD/Core/decayTree.h:303:44: performance: Function parameter 'anglecuts' should be passed by const reference. [passedByValue]
-PWGUD/Core/decayTree.h:195:90: style: Parameter 'comb' can be declared as reference to const [constParameterReference]
+PWGUD/Core/decayTree.h:195:97: style: Parameter 'comb' can be declared as reference to const [constParameterReference]
 PWGUD/Core/decayTree.h:220:83: style: Parameter 'comb' can be declared as reference to const [constParameterReference]
 PWGUD/Core/decayTree.h:263:47: style: Parameter 'daughters' can be declared as reference to const [constParameterReference]
 ```
@@ -5420,9 +5188,6 @@ PWGUD/TableProducer/UPCCandidateProducer.cxx:307:70: style: Parameter 'bcs' can 
 
 ```text
 PWGUD/TableProducer/dgCandProducer.cxx:94:7: warning: Member variable 'DgCandProducer::mRunNumber' has no initializer. [uninitMemberVarNoCtor]
-PWGUD/TableProducer/dgCandProducer.cxx:193:37: performance: Function parameter 'histdir' should be passed by const reference. [passedByValue]
-PWGUD/TableProducer/dgCandProducer.cxx:240:53: performance: Function parameter 'histdir' should be passed by const reference. [passedByValue]
-PWGUD/TableProducer/dgCandProducer.cxx:298:32: performance: Function parameter 'histdir' should be passed by const reference. [passedByValue]
 ```
 
 #### `PWGUD/TableProducer/fwdTrackPropagation.cxx`
@@ -5567,9 +5332,9 @@ PWGUD/Tasks/sgTwoPiAnalyzer.cxx:139:22: style: Local variable 'a' shadows outer 
 #### `PWGUD/Tasks/sginclusivePhiKstarSD.cxx`
 
 ```text
-PWGUD/Tasks/sginclusivePhiKstarSD.cxx:517:62: style: Argument 'fourpion' shadows outer member [shadowMember]
+PWGUD/Tasks/sginclusivePhiKstarSD.cxx:517:69: style: Argument 'fourpion' shadows outer member [shadowMember]
 PWGUD/Tasks/sginclusivePhiKstarSD.cxx:568:12: style: Local variable 'phi' shadows outer member [shadowMember]
-PWGUD/Tasks/sginclusivePhiKstarSD.cxx:543:123: style: Argument 'fourpion' shadows outer member [shadowMember]
+PWGUD/Tasks/sginclusivePhiKstarSD.cxx:543:144: style: Argument 'fourpion' shadows outer member [shadowMember]
 ```
 
 #### `PWGUD/Tasks/upcCandidateAnalyzer.cxx`
@@ -5646,13 +5411,6 @@ PWGUD/Tasks/upcPionAnalysis.cxx:483:26: style: Unused variable: tracksign [unuse
 PWGUD/Tasks/upcPolarisationJpsiIncoh.cxx:170:13: style: struct member 'ZDCinfo::id' is never used. [unusedStructMember]
 ```
 
-#### `PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx`
-
-```text
-PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx:480:111: performance: Function parameter 'selProtonIndices' should be passed by const reference. [passedByValue]
-PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx:480:147: performance: Function parameter 'selAntiProtonIndices' should be passed by const reference. [passedByValue]
-```
-
 #### `PWGUD/Tasks/upcRhoAnalysis.cxx`
 
 ```text
@@ -5710,15 +5468,15 @@ Tools/KFparticle/qaKFEventTrack.cxx:70:7: warning: Member variable 'qaKFEventTra
 Tools/KFparticle/qaKFEventTrack.cxx:525:29: warning: Member variable 'qaKFEvent::lut' has no initializer. [uninitMemberVarNoCtor]
 Tools/KFparticle/qaKFEventTrack.cxx:527:7: warning: Member variable 'qaKFEvent::runNumber' has no initializer. [uninitMemberVarNoCtor]
 Tools/KFparticle/qaKFEventTrack.cxx:119:88: style: Argument 'ccdb' shadows outer member [shadowMember]
-Tools/KFparticle/qaKFEventTrack.cxx:119:106: style: Argument 'ccdbPathGrp' shadows outer member [shadowMember]
-Tools/KFparticle/qaKFEventTrack.cxx:119:145: style: Argument 'lut' shadows outer member [shadowMember]
+Tools/KFparticle/qaKFEventTrack.cxx:119:113: style: Argument 'ccdbPathGrp' shadows outer member [shadowMember]
+Tools/KFparticle/qaKFEventTrack.cxx:119:152: style: Argument 'lut' shadows outer member [shadowMember]
 Tools/KFparticle/qaKFEventTrack.cxx:120:35: style: Argument 'isRun3' shadows outer member [shadowMember]
 Tools/KFparticle/qaKFEventTrack.cxx:248:108: style: Argument 'source' shadows outer member [shadowMember]
 Tools/KFparticle/qaKFEventTrack.cxx:248:126: style: Argument 'pVContrib' shadows outer member [shadowMember]
 Tools/KFparticle/qaKFEventTrack.cxx:248:147: style: Argument 'runNumber' shadows outer member [shadowMember]
 Tools/KFparticle/qaKFEventTrack.cxx:539:88: style: Argument 'ccdb' shadows outer member [shadowMember]
-Tools/KFparticle/qaKFEventTrack.cxx:539:106: style: Argument 'ccdbPathGrp' shadows outer member [shadowMember]
-Tools/KFparticle/qaKFEventTrack.cxx:539:145: style: Argument 'lut' shadows outer member [shadowMember]
+Tools/KFparticle/qaKFEventTrack.cxx:539:113: style: Argument 'ccdbPathGrp' shadows outer member [shadowMember]
+Tools/KFparticle/qaKFEventTrack.cxx:539:152: style: Argument 'lut' shadows outer member [shadowMember]
 Tools/KFparticle/qaKFEventTrack.cxx:540:35: style: Argument 'isRun3' shadows outer member [shadowMember]
 Tools/KFparticle/qaKFEventTrack.cxx:589:104: style: Argument 'tfID' shadows outer member [shadowMember]
 ```
@@ -5729,8 +5487,8 @@ Tools/KFparticle/qaKFEventTrack.cxx:589:104: style: Argument 'tfID' shadows oute
 Tools/KFparticle/qaKFParticle.cxx:74:29: warning: Member variable 'qaKFParticle::lut' has no initializer. [uninitMemberVarNoCtor]
 Tools/KFparticle/qaKFParticle.cxx:76:7: warning: Member variable 'qaKFParticle::runNumber' has no initializer. [uninitMemberVarNoCtor]
 Tools/KFparticle/qaKFParticle.cxx:159:88: style: Argument 'ccdb' shadows outer member [shadowMember]
-Tools/KFparticle/qaKFParticle.cxx:159:106: style: Argument 'ccdbPathGrp' shadows outer member [shadowMember]
-Tools/KFparticle/qaKFParticle.cxx:159:145: style: Argument 'lut' shadows outer member [shadowMember]
+Tools/KFparticle/qaKFParticle.cxx:159:113: style: Argument 'ccdbPathGrp' shadows outer member [shadowMember]
+Tools/KFparticle/qaKFParticle.cxx:159:152: style: Argument 'lut' shadows outer member [shadowMember]
 Tools/KFparticle/qaKFParticle.cxx:160:35: style: Argument 'isRun3' shadows outer member [shadowMember]
 ```
 
@@ -5740,8 +5498,8 @@ Tools/KFparticle/qaKFParticle.cxx:160:35: style: Argument 'isRun3' shadows outer
 Tools/KFparticle/qaKFParticleLc.cxx:67:29: warning: Member variable 'qaKFParticleLc::lut' has no initializer. [uninitMemberVarNoCtor]
 Tools/KFparticle/qaKFParticleLc.cxx:69:7: warning: Member variable 'qaKFParticleLc::runNumber' has no initializer. [uninitMemberVarNoCtor]
 Tools/KFparticle/qaKFParticleLc.cxx:155:88: style: Argument 'ccdb' shadows outer member [shadowMember]
-Tools/KFparticle/qaKFParticleLc.cxx:155:106: style: Argument 'ccdbPathGrp' shadows outer member [shadowMember]
-Tools/KFparticle/qaKFParticleLc.cxx:155:145: style: Argument 'lut' shadows outer member [shadowMember]
+Tools/KFparticle/qaKFParticleLc.cxx:155:113: style: Argument 'ccdbPathGrp' shadows outer member [shadowMember]
+Tools/KFparticle/qaKFParticleLc.cxx:155:152: style: Argument 'lut' shadows outer member [shadowMember]
 Tools/KFparticle/qaKFParticleLc.cxx:156:35: style: Argument 'isRun3' shadows outer member [shadowMember]
 Tools/KFparticle/qaKFParticleLc.cxx:272:37: style: Argument 'KFPion' shadows outer member [shadowMember]
 Tools/KFparticle/qaKFParticleLc.cxx:272:54: style: Argument 'KFKaon' shadows outer member [shadowMember]

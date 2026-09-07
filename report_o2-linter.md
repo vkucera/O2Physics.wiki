@@ -8,48 +8,48 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `const-ref-in-for-loop`     | 2235 |
+| `const-ref-in-for-loop`     | 2080 |
 | `const-ref-in-process`      | 458 |
 | `include-iostream`          | 37 |
-| `logging`                   | 374 |
-| `magic-number`              | 7057 |
-| `name/configurable`         | 7265 |
-| `name/o2-column`            | 2513 |
+| `logging`                   | 337 |
+| `magic-number`              | 7038 |
+| `name/configurable`         | 7116 |
+| `name/o2-column`            | 2504 |
 | `name/o2-table`             | 97 |
-| `name/o2-task`              | 820 |
-| `name/o2-workflow`          | 715 |
-| `name/workflow-file`        | 835 |
-| `o2-workflow-options`       | 12 |
+| `name/o2-task`              | 806 |
+| `name/o2-workflow`          | 705 |
+| `name/workflow-file`        | 824 |
+| `o2-workflow-options`       | 11 |
 | `pdg/database`              | 122 |
-| `pdg/explicit-code`         | 1391 |
+| `pdg/explicit-code`         | 1390 |
 | `pdg/explicit-mass`         | 140 |
 | `pdg/known-mass`            | 37 |
 | `pwghf/name/struct-class`   | 7 |
 | `pwghf/struct-member-order` | 38 |
-| `root/lorentz-vector`       | 760 |
-| `std-prefix`                | 971 |
-| `two-pi-add-subtract`       | 101 |
-| total                       | 25985 |
+| `root/lorentz-vector`       | 768 |
+| `std-prefix`                | 963 |
+| `two-pi-add-subtract`       | 95 |
+| total                       | 25573 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 352 | 14.1 |
-| [`Common`](#common)                 | 1106 | 25.9 |
-| [`DPG`](#dpg)                       | 971 | 29.5 |
-| [`EventFiltering`](#eventfiltering) | 589 | 34.4 |
-| [`PWGCF`](#pwgcf)                   | 3442 | 15.7 |
-| [`PWGDQ`](#pwgdq)                   | 2387 | 35.9 |
-| [`PWGEM`](#pwgem)                   | 4577 | 53 |
-| [`PWGHF`](#pwghf)                   | 223 | 1.81 |
-| [`PWGJE`](#pwgje)                   | 1743 | 22.2 |
-| [`PWGLF`](#pwglf)                   | 6721 | 28.1 |
+| [`ALICE3`](#alice3)                 | 322 | 12.9 |
+| [`Common`](#common)                 | 1105 | 25.9 |
+| [`DPG`](#dpg)                       | 964 | 29.2 |
+| [`EventFiltering`](#eventfiltering) | 585 | 34.1 |
+| [`PWGCF`](#pwgcf)                   | 3379 | 15.4 |
+| [`PWGDQ`](#pwgdq)                   | 2367 | 35.6 |
+| [`PWGEM`](#pwgem)                   | 4359 | 52.8 |
+| [`PWGHF`](#pwghf)                   | 195 | 1.59 |
+| [`PWGJE`](#pwgje)                   | 1744 | 22.1 |
+| [`PWGLF`](#pwglf)                   | 6744 | 27.5 |
 | [`PWGMM`](#pwgmm)                   | 518 | 23.4 |
-| [`PWGUD`](#pwgud)                   | 2135 | 43.6 |
+| [`PWGUD`](#pwgud)                   | 2070 | 42.2 |
 | [`Tools`](#tools)                   | 207 | 36 |
-| [`Tutorials`](#tutorials)           | 1014 | 93.9 |
-| total                               | 25985 | 25.5 |
+| [`Tutorials`](#tutorials)           | 1014 | 94 |
+| total                               | 25573 | 25.1 |
 
 ## Issues
 
@@ -59,8 +59,8 @@ To access the full raw file, add `.md` in the URL.
 
 ```text
 ALICE3/Core/Decayer.h:31: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/Core/Decayer.h:117: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/Core/Decayer.h:125: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/Core/Decayer.h:99: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/Core/Decayer.h:107: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 ```
 
 #### `ALICE3/Core/DelphesO2LutWriter.cxx`
@@ -197,17 +197,6 @@ ALICE3/DataModel/OTFTOF.h:37: error: Use UpperCamelCase for names of O2 columns 
 ALICE3/DataModel/OTFTOF.h:38: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
-#### `ALICE3/DataModel/ReducedTablesAlice3.h`
-
-```text
-ALICE3/DataModel/ReducedTablesAlice3.h:41: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-ALICE3/DataModel/ReducedTablesAlice3.h:42: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-ALICE3/DataModel/ReducedTablesAlice3.h:43: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-ALICE3/DataModel/ReducedTablesAlice3.h:75: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-ALICE3/DataModel/ReducedTablesAlice3.h:226: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-ALICE3/DataModel/ReducedTablesAlice3.h:227: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-```
-
 #### `ALICE3/ML/HfMlResponse3Prong.cxx`
 
 ```text
@@ -258,48 +247,40 @@ ALICE3/TableProducer/OTF/onTheFlyDetectorGeometryProvider.cxx:58: error: Use con
 ALICE3/TableProducer/OTF/onTheFlyDetectorGeometryProvider.cxx:69: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
-#### `ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx`
-
-```text
-ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:336: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:341: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:367: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
 #### `ALICE3/TableProducer/OTF/onTheFlyTracker.cxx`
 
 ```text
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:80: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:812: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:835: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:840: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:863: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:897: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:972: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1002: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1004: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1006: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1456: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1490: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1491: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:81: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:815: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:838: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:843: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:866: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:900: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:975: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1005: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1007: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1009: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1459: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1493: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1494: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1495: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1497: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1498: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1499: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:985: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1093: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1136: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1152: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1192: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1236: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1250: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1292: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1459: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1626: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:2018: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:2248: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:248: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1501: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1502: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:988: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1096: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1139: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1155: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1195: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1239: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1253: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1295: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1462: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:1629: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:2029: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:2258: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:249: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:250: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `ALICE3/TableProducer/alice3-correlatorDDbar.cxx`
@@ -414,25 +395,7 @@ ALICE3/TableProducer/alice3Multiplicity.cxx:152: error: Avoid magic numbers in e
 
 ```text
 ALICE3/TableProducer/alice3TrackingTranslator.cxx:54: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:500: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:539: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:552: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:583: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:584: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:641: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:652: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:658: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:674: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:691: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:695: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:699: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:702: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:705: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:710: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:715: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:738: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:747: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:765: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:544: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 ALICE3/TableProducer/alice3TrackingTranslator.cxx:1: error: Do not use workflow options to customise workflow topology composition in defineDataProcessing. Use process function switches or metadata instead. [o2-workflow-options]
 ```
 
@@ -504,26 +467,23 @@ ALICE3/Tasks/alice3-cdeuteron.cxx:1: error: Name of a workflow file must match t
 #### `ALICE3/Tasks/alice3-dilepton.cxx`
 
 ```text
-ALICE3/Tasks/alice3-dilepton.cxx:195: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-ALICE3/Tasks/alice3-dilepton.cxx:661: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-ALICE3/Tasks/alice3-dilepton.cxx:173: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Tasks/alice3-dilepton.cxx:177: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Tasks/alice3-dilepton.cxx:182: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Tasks/alice3-dilepton.cxx:195: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Tasks/alice3-dilepton.cxx:200: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Tasks/alice3-dilepton.cxx:293: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Tasks/alice3-dilepton.cxx:296: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Tasks/alice3-dilepton.cxx:408: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Tasks/alice3-dilepton.cxx:434: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Tasks/alice3-dilepton.cxx:437: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Tasks/alice3-dilepton.cxx:661: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Tasks/alice3-dilepton.cxx:693: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Tasks/alice3-dilepton.cxx:705: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Tasks/alice3-dilepton.cxx:707: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Tasks/alice3-dilepton.cxx:716: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Tasks/alice3-dilepton.cxx:717: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Tasks/alice3-dilepton.cxx:756: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-ALICE3/Tasks/alice3-dilepton.cxx:757: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Tasks/alice3-dilepton.cxx:197: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+ALICE3/Tasks/alice3-dilepton.cxx:690: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+ALICE3/Tasks/alice3-dilepton.cxx:175: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Tasks/alice3-dilepton.cxx:179: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Tasks/alice3-dilepton.cxx:184: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Tasks/alice3-dilepton.cxx:197: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Tasks/alice3-dilepton.cxx:202: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Tasks/alice3-dilepton.cxx:407: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Tasks/alice3-dilepton.cxx:645: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Tasks/alice3-dilepton.cxx:690: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Tasks/alice3-dilepton.cxx:724: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Tasks/alice3-dilepton.cxx:736: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Tasks/alice3-dilepton.cxx:738: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Tasks/alice3-dilepton.cxx:747: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Tasks/alice3-dilepton.cxx:748: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Tasks/alice3-dilepton.cxx:789: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+ALICE3/Tasks/alice3-dilepton.cxx:790: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ALICE3/Tasks/alice3-dilepton.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ALICE3/Tasks/alice3-dilepton.cxx:545: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
@@ -2307,12 +2267,6 @@ Common/Tools/TrackTuner.h:78: error: Use lowerCamelCase for names of configurabl
 Common/Tools/TrackTuner.h:79: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
-#### `Common/Tools/aodDataModelGraph.cxx`
-
-```text
-Common/Tools/aodDataModelGraph.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-```
-
 #### `Common/Tools/trackSelectionRequest.cxx`
 
 ```text
@@ -2801,9 +2755,6 @@ DPG/Tasks/AOTTrack/PID/TOF/CMakeLists.txt:1: error: Use kebab-case for names of 
 #### `DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOF.cxx`
 
 ```text
-DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOF.cxx:382: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOF.cxx:532: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOF.cxx:546: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOF.cxx:259: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOF.cxx:320: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOF.cxx:366: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -2854,9 +2805,6 @@ DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFBetaImp.cxx:63: error: Use lowerCamelCase for
 #### `DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFDynamic.cxx`
 
 ```text
-DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFDynamic.cxx:404: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFDynamic.cxx:557: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFDynamic.cxx:571: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFDynamic.cxx:264: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFDynamic.cxx:326: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFDynamic.cxx:388: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -3412,7 +3360,6 @@ DPG/Tasks/AOTTrack/qaTrackSelection.cxx:1: error: Name of a workflow file must m
 #### `DPG/Tasks/AOTTrack/qaTrackSplitting.cxx`
 
 ```text
-DPG/Tasks/AOTTrack/qaTrackSplitting.cxx:140: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 DPG/Tasks/AOTTrack/qaTrackSplitting.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
@@ -3721,14 +3668,10 @@ EventFiltering/PWGEM/EMPhotonFilterQC.cxx:1: error: Specify task name only when 
 #### `EventFiltering/PWGEM/globalDimuonFilter.cxx`
 
 ```text
-EventFiltering/PWGEM/globalDimuonFilter.cxx:872: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-EventFiltering/PWGEM/globalDimuonFilter.cxx:883: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-EventFiltering/PWGEM/globalDimuonFilter.cxx:905: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-EventFiltering/PWGEM/globalDimuonFilter.cxx:916: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-EventFiltering/PWGEM/globalDimuonFilter.cxx:1317: error: Specified task name em-global-dimuon-filter produces device name em-global-dimuon-filter which does not match the device name global-dimuon-filter from the struct name globalDimuonFilter. (Matching struct name EmGlobalDimuonFilter) [name/o2-task]
+EventFiltering/PWGEM/globalDimuonFilter.cxx:1352: error: Specified task name em-global-dimuon-filter produces device name em-global-dimuon-filter which does not match the device name global-dimuon-filter from the struct name globalDimuonFilter. (Matching struct name EmGlobalDimuonFilter) [name/o2-task]
 EventFiltering/PWGEM/globalDimuonFilter.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 EventFiltering/PWGEM/globalDimuonFilter.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-EventFiltering/PWGEM/globalDimuonFilter.cxx:67: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+EventFiltering/PWGEM/globalDimuonFilter.cxx:64: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `EventFiltering/PWGHF/H2fromLbFilter.cxx`
@@ -4964,18 +4907,6 @@ PWGCF/Femto3D/DataModel/singletrackselector.h:425: error: Use UpperCamelCase for
 ```text
 PWGCF/Femto3D/TableProducer/CMakeLists.txt:24: error: Workflow name single-track-selector-pid-dummy does not match its file name singleTrackSelectorPIDMaker.cxx. (Matches singleTrackSelectorPidDummy.cxx.) [name/o2-workflow]
 PWGCF/Femto3D/TableProducer/CMakeLists.txt:1: error: Use kebab-case for names of workflows and match the name of the workflow file. [name/o2-workflow]
-```
-
-#### `PWGCF/Femto3D/TableProducer/Converters/singleTrackSelectorConverter.cxx`
-
-```text
-PWGCF/Femto3D/TableProducer/Converters/singleTrackSelectorConverter.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-```
-
-#### `PWGCF/Femto3D/TableProducer/Converters/singleTrackSelectorConverterV1.cxx`
-
-```text
-PWGCF/Femto3D/TableProducer/Converters/singleTrackSelectorConverterV1.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
 #### `PWGCF/Femto3D/TableProducer/singleTrackSelector.cxx`
@@ -7245,21 +7176,6 @@ PWGCF/FemtoWorld/TableProducer/CMakeLists.txt:17: error: Workflow name femto-wor
 PWGCF/FemtoWorld/TableProducer/CMakeLists.txt:1: error: Use kebab-case for names of workflows and match the name of the workflow file. [name/o2-workflow]
 ```
 
-#### `PWGCF/FemtoWorld/TableProducer/femtoWorldProducerReducedTask.cxx`
-
-```text
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerReducedTask.cxx:186: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerReducedTask.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerReducedTask.cxx:65: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerReducedTask.cxx:68: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerReducedTask.cxx:71: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerReducedTask.cxx:75: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerReducedTask.cxx:76: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerReducedTask.cxx:77: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerReducedTask.cxx:78: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerReducedTask.cxx:94: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-```
-
 #### `PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx`
 
 ```text
@@ -7326,33 +7242,6 @@ PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:200: error: Use lowerC
 PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:201: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:203: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:218: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-```
-
-#### `PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx`
-
-```text
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:241: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:85: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:89: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:92: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:96: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:97: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:98: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:99: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:101: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:103: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:116: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:117: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:118: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:119: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:120: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:122: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:124: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:125: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:127: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:128: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTaskV0Only.cxx:129: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGCF/FemtoWorld/Tasks/CMakeLists.txt`
@@ -7864,40 +7753,6 @@ PWGCF/GenericFramework/Core/BootstrapProfile.cxx:182: error: Use O2 logging (LOG
 PWGCF/GenericFramework/Core/BootstrapProfile.cxx:223: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 ```
 
-#### `PWGCF/GenericFramework/Core/FlowContainer.cxx`
-
-```text
-PWGCF/GenericFramework/Core/FlowContainer.cxx:76: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:80: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:84: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:104: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:108: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:141: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:164: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:179: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:183: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:195: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:254: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:262: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:274: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:316: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:322: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:348: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:396: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:438: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:482: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:895: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:897: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:899: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:905: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:907: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:909: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:1059: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:1080: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:1135: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/GenericFramework/Core/FlowContainer.cxx:1159: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
 #### `PWGCF/GenericFramework/Core/GFW.cxx`
 
 ```text
@@ -8246,8 +8101,8 @@ PWGCF/TableProducer/filterCorrelations.cxx:1: error: Name of a workflow file mus
 #### `PWGCF/Tasks/correlations.cxx`
 
 ```text
-PWGCF/Tasks/correlations.cxx:442: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGCF/Tasks/correlations.cxx:736: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/Tasks/correlations.cxx:457: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGCF/Tasks/correlations.cxx:751: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGCF/Tasks/correlations.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
@@ -8859,14 +8714,14 @@ PWGDQ/Core/MCProng.cxx:445: error: Avoid magic numbers in expressions. Assign th
 
 ```text
 PWGDQ/Core/MCSignal.cxx:21: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-PWGDQ/Core/MCSignal.cxx:89: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 PWGDQ/Core/MCSignal.cxx:90: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 PWGDQ/Core/MCSignal.cxx:91: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 PWGDQ/Core/MCSignal.cxx:92: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 PWGDQ/Core/MCSignal.cxx:93: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 PWGDQ/Core/MCSignal.cxx:94: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-PWGDQ/Core/MCSignal.cxx:97: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-PWGDQ/Core/MCSignal.cxx:96: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGDQ/Core/MCSignal.cxx:95: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+PWGDQ/Core/MCSignal.cxx:98: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+PWGDQ/Core/MCSignal.cxx:97: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 ```
 
 #### `PWGDQ/Core/MCSignal.h`
@@ -8943,55 +8798,49 @@ PWGDQ/Core/MixingLibrary.cxx:243: error: Use constant references for non-modifie
 #### `PWGDQ/Core/VarManager.cxx`
 
 ```text
-PWGDQ/Core/VarManager.cxx:203: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGDQ/Core/VarManager.cxx:204: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGDQ/Core/VarManager.cxx:545: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGDQ/Core/VarManager.cxx:584: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGDQ/Core/VarManager.cxx:303: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.cxx:538: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.cxx:308: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.cxx:542: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGDQ/Core/VarManager.h`
 
 ```text
-PWGDQ/Core/VarManager.h:4056: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
-PWGDQ/Core/VarManager.h:4058: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
-PWGDQ/Core/VarManager.h:1567: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:1802: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:1827: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:1889: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:2690: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:2778: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:2780: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:2782: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:2784: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:2786: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:2788: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:2989: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:3029: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:3050: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:3156: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:3167: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:3230: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:4049: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:4051: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:5081: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:5085: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:5089: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:5498: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:5502: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:5506: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:5758: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:5762: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:5766: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:6012: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:6013: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:6016: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:1595: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:1838: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:1863: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:1925: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:2734: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:2822: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:2824: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:2826: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:2828: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:2830: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:2832: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:3033: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:3073: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:3094: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:3200: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:3211: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:3274: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:4097: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:4099: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:5125: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:5129: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:5133: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:5542: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:5546: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:5550: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:5802: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:5806: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:5810: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGDQ/Core/VarManager.h:6056: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:6893: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:6897: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:6901: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGDQ/Core/VarManager.h:7092: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:6057: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:6060: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:6100: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:6937: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:6941: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:6945: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/Core/VarManager.h:7136: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGDQ/DataModel/ReducedInfoTables.h`
@@ -9553,6 +9402,7 @@ PWGDQ/TableProducer/tableMaker_withAssoc.cxx:1694: error: Avoid magic numbers in
 PWGDQ/TableProducer/tableMaker_withAssoc.cxx:1790: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGDQ/TableProducer/tableMaker_withAssoc.cxx:1844: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGDQ/TableProducer/tableMaker_withAssoc.cxx:1871: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGDQ/TableProducer/tableMaker_withAssoc.cxx:1873: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGDQ/TableProducer/tableMaker_withAssoc.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 PWGDQ/TableProducer/tableMaker_withAssoc.cxx:232: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGDQ/TableProducer/tableMaker_withAssoc.cxx:233: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -9748,9 +9598,7 @@ PWGDQ/Tasks/TagAndProbe.cxx:128: error: Use lowerCamelCase for names of configur
 #### `PWGDQ/Tasks/dqCorrelation.cxx`
 
 ```text
-PWGDQ/Tasks/dqCorrelation.cxx:289: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/dqCorrelation.cxx:293: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGDQ/Tasks/dqCorrelation.cxx:319: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/dqCorrelation.cxx:374: error: Argument MyEvents& is not const&. [const-ref-in-process]
 PWGDQ/Tasks/dqCorrelation.cxx:1: error: Use constant references for table subscriptions in process functions. [const-ref-in-process]
 PWGDQ/Tasks/dqCorrelation.cxx:309: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -9795,13 +9643,9 @@ PWGDQ/Tasks/dqEfficiency.cxx:917: error: Use constant references for non-modifie
 PWGDQ/Tasks/dqEfficiency.cxx:922: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/dqEfficiency.cxx:940: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/dqEfficiency.cxx:944: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGDQ/Tasks/dqEfficiency.cxx:1200: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGDQ/Tasks/dqEfficiency.cxx:1205: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/dqEfficiency.cxx:1254: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/dqEfficiency.cxx:1296: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/dqEfficiency.cxx:1301: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGDQ/Tasks/dqEfficiency.cxx:1507: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGDQ/Tasks/dqEfficiency.cxx:1514: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/dqEfficiency.cxx:1537: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/dqEfficiency.cxx:1619: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/dqEfficiency.cxx:1621: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
@@ -10165,7 +10009,6 @@ PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2655: error: Use constant referenc
 PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2664: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2676: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2680: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2740: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2786: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3008: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3034: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
@@ -10455,9 +10298,7 @@ PWGDQ/Tasks/dqFlow.cxx:139: error: Use lowerCamelCase for names of configurables
 PWGDQ/Tasks/filterPP.cxx:222: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/filterPP.cxx:262: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/filterPP.cxx:348: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGDQ/Tasks/filterPP.cxx:524: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/filterPP.cxx:557: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGDQ/Tasks/filterPP.cxx:588: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/filterPP.cxx:621: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/filterPP.cxx:171: error: Argument MyEvents& is not const&. [const-ref-in-process]
 PWGDQ/Tasks/filterPP.cxx:289: error: Argument MyBarrelTracks& is not const&. [const-ref-in-process]
@@ -10495,7 +10336,6 @@ PWGDQ/Tasks/filterPPwithAssociation.cxx:51: error: Do not include iostream. Use 
 PWGDQ/Tasks/filterPPwithAssociation.cxx:132: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 PWGDQ/Tasks/filterPPwithAssociation.cxx:1087: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 PWGDQ/Tasks/filterPPwithAssociation.cxx:1206: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-PWGDQ/Tasks/filterPPwithAssociation.cxx:723: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/filterPPwithAssociation.cxx:197: error: Argument MyEvents& is not const&. [const-ref-in-process]
 PWGDQ/Tasks/filterPPwithAssociation.cxx:473: error: Argument MyBarrelTracks& is not const&. [const-ref-in-process]
 PWGDQ/Tasks/filterPPwithAssociation.cxx:1210: error: Argument MyEvents& is not const&. [const-ref-in-process]
@@ -10781,14 +10621,9 @@ PWGDQ/Tasks/tableReader.cxx:965: error: Use constant references for non-modified
 PWGDQ/Tasks/tableReader.cxx:1413: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/tableReader.cxx:1425: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/tableReader.cxx:1445: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGDQ/Tasks/tableReader.cxx:1987: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGDQ/Tasks/tableReader.cxx:1993: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/tableReader.cxx:2021: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/tableReader.cxx:2055: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGDQ/Tasks/tableReader.cxx:2065: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/tableReader.cxx:2066: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGDQ/Tasks/tableReader.cxx:2192: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGDQ/Tasks/tableReader.cxx:2199: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/tableReader.cxx:2221: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGDQ/Tasks/tableReader.cxx:312: error: Argument MyEvents& is not const&. [const-ref-in-process]
 PWGDQ/Tasks/tableReader.cxx:461: error: Argument MyEvents& is not const&. [const-ref-in-process]
@@ -12311,10 +12146,10 @@ PWGEM/Dilepton/Core/DileptonSVMC.h:367: error: Use lowerCamelCase for names of c
 #### `PWGEM/Dilepton/Core/SingleTrackQC.h`
 
 ```text
-PWGEM/Dilepton/Core/SingleTrackQC.h:404: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/SingleTrackQC.h:407: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/SingleTrackQC.h:548: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/SingleTrackQC.h:1007: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/SingleTrackQC.h:406: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/SingleTrackQC.h:409: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/SingleTrackQC.h:550: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/SingleTrackQC.h:1013: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGEM/Dilepton/Core/SingleTrackQC.h:90: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:94: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQC.h:99: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -12394,32 +12229,32 @@ PWGEM/Dilepton/Core/SingleTrackQC.h:246: error: Use lowerCamelCase for names of 
 #### `PWGEM/Dilepton/Core/SingleTrackQCMC.h`
 
 ```text
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:437: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:440: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:922: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:928: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:944: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:1028: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:1034: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:1192: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:1193: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:1219: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:1220: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:466: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:469: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:594: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:658: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:705: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:922: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:928: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:944: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:1028: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:1034: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:1192: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:1193: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:1219: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:1220: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/Core/SingleTrackQCMC.h:1274: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:438: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:441: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:925: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:931: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:947: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:1031: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:1037: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:1195: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:1196: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:1222: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:1223: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:467: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:470: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:595: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:659: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:706: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:925: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:931: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:947: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:1031: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:1037: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:1195: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:1196: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:1222: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:1223: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/Core/SingleTrackQCMC.h:1277: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGEM/Dilepton/Core/SingleTrackQCMC.h:93: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQCMC.h:97: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/Dilepton/Core/SingleTrackQCMC.h:105: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -12666,15 +12501,14 @@ PWGEM/Dilepton/TableProducer/CMakeLists.txt:19: error: Workflow name tree-creato
 PWGEM/Dilepton/TableProducer/CMakeLists.txt:24: error: Workflow name tree-creator-muon-ml does not match its file name treeCreatorMuonML.cxx. (Matches treeCreatorMuonMl.cxx.) [name/o2-workflow]
 PWGEM/Dilepton/TableProducer/CMakeLists.txt:34: error: Workflow name skimmer-primary-electron-sv does not match its file name skimmerPrimaryElectronSV.cxx. (Matches skimmerPrimaryElectronSv.cxx.) [name/o2-workflow]
 PWGEM/Dilepton/TableProducer/CMakeLists.txt:39: error: Workflow name skimmer-primary-electron-qc does not match its file name skimmerPrimaryElectronQC.cxx. (Matches skimmerPrimaryElectronQc.cxx.) [name/o2-workflow]
-PWGEM/Dilepton/TableProducer/CMakeLists.txt:49: error: Workflow name skimmer-primary-muon-qc does not match its file name skimmerPrimaryMuonQC.cxx. (Matches skimmerPrimaryMuonQc.cxx.) [name/o2-workflow]
-PWGEM/Dilepton/TableProducer/CMakeLists.txt:59: error: Workflow name skimmer-primary-mfttrack does not match its file name skimmerPrimaryMFTTrack.cxx. (Matches skimmerPrimaryMfttrack.cxx.) [name/o2-workflow]
-PWGEM/Dilepton/TableProducer/CMakeLists.txt:64: error: Workflow name create-emevent-dilepton does not match its file name createEMEventDilepton.cxx. (Matches createEmeventDilepton.cxx.) [name/o2-workflow]
-PWGEM/Dilepton/TableProducer/CMakeLists.txt:69: error: Workflow name skimmer-ots does not match its file name skimmerOTS.cxx. (Matches skimmerOts.cxx.) [name/o2-workflow]
-PWGEM/Dilepton/TableProducer/CMakeLists.txt:74: error: Workflow name associate-mc-info-dilepton does not match its file name associateMCinfoDilepton.cxx. (Matches associateMcInfoDilepton.cxx.) [name/o2-workflow]
-PWGEM/Dilepton/TableProducer/CMakeLists.txt:84: error: Workflow name filter-eoi does not match its file name filterEoI.cxx. (Matches filterEoi.cxx.) [name/o2-workflow]
-PWGEM/Dilepton/TableProducer/CMakeLists.txt:89: error: Workflow name qvector-dummy-otf does not match its file name qVectorDummyOTF.cxx. (Matches qvectorDummyOtf.cxx.) [name/o2-workflow]
-PWGEM/Dilepton/TableProducer/CMakeLists.txt:94: error: Workflow name qvector2-dummy-otf does not match its file name qVector2DummyOTF.cxx. (Matches qvector2DummyOtf.cxx.) [name/o2-workflow]
-PWGEM/Dilepton/TableProducer/CMakeLists.txt:99: error: Workflow name qvector3-dummy-otf does not match its file name qVector3DummyOTF.cxx. (Matches qvector3DummyOtf.cxx.) [name/o2-workflow]
+PWGEM/Dilepton/TableProducer/CMakeLists.txt:54: error: Workflow name skimmer-primary-mfttrack does not match its file name skimmerPrimaryMFTTrack.cxx. (Matches skimmerPrimaryMfttrack.cxx.) [name/o2-workflow]
+PWGEM/Dilepton/TableProducer/CMakeLists.txt:59: error: Workflow name create-emevent-dilepton does not match its file name createEMEventDilepton.cxx. (Matches createEmeventDilepton.cxx.) [name/o2-workflow]
+PWGEM/Dilepton/TableProducer/CMakeLists.txt:64: error: Workflow name skimmer-ots does not match its file name skimmerOTS.cxx. (Matches skimmerOts.cxx.) [name/o2-workflow]
+PWGEM/Dilepton/TableProducer/CMakeLists.txt:69: error: Workflow name associate-mc-info-dilepton does not match its file name associateMCinfoDilepton.cxx. (Matches associateMcInfoDilepton.cxx.) [name/o2-workflow]
+PWGEM/Dilepton/TableProducer/CMakeLists.txt:79: error: Workflow name filter-eoi does not match its file name filterEoI.cxx. (Matches filterEoi.cxx.) [name/o2-workflow]
+PWGEM/Dilepton/TableProducer/CMakeLists.txt:84: error: Workflow name qvector-dummy-otf does not match its file name qVectorDummyOTF.cxx. (Matches qvectorDummyOtf.cxx.) [name/o2-workflow]
+PWGEM/Dilepton/TableProducer/CMakeLists.txt:89: error: Workflow name qvector2-dummy-otf does not match its file name qVector2DummyOTF.cxx. (Matches qvector2DummyOtf.cxx.) [name/o2-workflow]
+PWGEM/Dilepton/TableProducer/CMakeLists.txt:94: error: Workflow name qvector3-dummy-otf does not match its file name qVector3DummyOTF.cxx. (Matches qvector3DummyOtf.cxx.) [name/o2-workflow]
 PWGEM/Dilepton/TableProducer/CMakeLists.txt:1: error: Use kebab-case for names of workflows and match the name of the workflow file. [name/o2-workflow]
 ```
 
@@ -12937,8 +12771,8 @@ PWGEM/Dilepton/TableProducer/eventSelection.cxx:1: error: Name of a workflow fil
 #### `PWGEM/Dilepton/TableProducer/filterEoI.cxx`
 
 ```text
-PWGEM/Dilepton/TableProducer/filterEoI.cxx:118: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/TableProducer/filterEoI.cxx:195: error: Device names filter-eoi and filter-eo-i generated from the specified task name filter-eoi and from the struct name filterEoI, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to FilterEoi and removing TaskName. [name/o2-task]
+PWGEM/Dilepton/TableProducer/filterEoI.cxx:120: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/TableProducer/filterEoI.cxx:197: error: Device names filter-eoi and filter-eo-i generated from the specified task name filter-eoi and from the struct name filterEoI, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to FilterEoi and removing TaskName. [name/o2-task]
 PWGEM/Dilepton/TableProducer/filterEoI.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGEM/Dilepton/TableProducer/filterEoI.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
@@ -13185,24 +13019,13 @@ PWGEM/Dilepton/TableProducer/skimmerPrimaryMFTTrack.cxx:79: error: Use lowerCame
 #### `PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx`
 
 ```text
-PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx:702: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx:1626: error: Specified task name skimmer-primary-muon and the struct name skimmerPrimaryMuon produce the same device name skimmer-primary-muon. TaskName is redundant. [name/o2-task]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx:1627: error: Specified task name associate-ambiguous-muon and the struct name associateAmbiguousMuon produce the same device name associate-ambiguous-muon. TaskName is redundant. [name/o2-task]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx:1628: error: Specified task name associate-same-muon-element and the struct name associateSameMuonElement produce the same device name associate-same-muon-element. TaskName is redundant. [name/o2-task]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx:672: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx:1596: error: Specified task name skimmer-primary-muon and the struct name skimmerPrimaryMuon produce the same device name skimmer-primary-muon. TaskName is redundant. [name/o2-task]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx:1597: error: Specified task name associate-ambiguous-muon and the struct name associateAmbiguousMuon produce the same device name associate-ambiguous-muon. TaskName is redundant. [name/o2-task]
+PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx:1598: error: Specified task name associate-same-muon-element and the struct name associateSameMuonElement produce the same device name associate-same-muon-element. TaskName is redundant. [name/o2-task]
 PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 PWGEM/Dilepton/TableProducer/skimmerPrimaryMuon.cxx:83: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-```
-
-#### `PWGEM/Dilepton/TableProducer/skimmerPrimaryMuonQC.cxx`
-
-```text
-PWGEM/Dilepton/TableProducer/skimmerPrimaryMuonQC.cxx:794: error: Device names skimmer-primary-muon-qc and skimmer-primary-muon-q-c generated from the specified task name skimmer-primary-muon-qc and from the struct name skimmerPrimaryMuonQC, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to SkimmerPrimaryMuonQc and removing TaskName. [name/o2-task]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryMuonQC.cxx:795: error: Specified task name associate-ambiguous-muon and the struct name associateAmbiguousMuon produce the same device name associate-ambiguous-muon. TaskName is redundant. [name/o2-task]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryMuonQC.cxx:796: error: Specified task name associate-same-muon-element and the struct name associateSameMuonElement produce the same device name associate-same-muon-element. TaskName is redundant. [name/o2-task]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryMuonQC.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryMuonQC.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGEM/Dilepton/TableProducer/skimmerPrimaryMuonQC.cxx:77: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/Dilepton/TableProducer/skimmerPrimaryTrack.cxx`
@@ -15530,8 +15353,8 @@ PWGEM/PhotonMeson/DataModel/ConversionMl.h:28: error: Use UpperCamelCase for nam
 #### `PWGEM/PhotonMeson/DataModel/EventTables.h`
 
 ```text
-PWGEM/PhotonMeson/DataModel/EventTables.h:82: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGEM/PhotonMeson/DataModel/EventTables.h:92: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/EventTables.h:94: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGEM/PhotonMeson/DataModel/EventTables.h:104: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
 #### `PWGEM/PhotonMeson/DataModel/bcWiseTables.h`
@@ -15634,140 +15457,6 @@ PWGEM/PhotonMeson/DataModel/mcV0Tables.h:105: error: Use UpperCamelCase for name
 PWGEM/PhotonMeson/DataModel/mcV0Tables.h:106: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
-#### `PWGEM/PhotonMeson/Legacy/CMakeLists.txt`
-
-```text
-PWGEM/PhotonMeson/Legacy/CMakeLists.txt:17: error: Workflow name skimmer-gamma-conversion-truthonlymc does not match its file name skimmerGammaConversionTruthOnlyMc.cxx. (Matches skimmerGammaConversionTruthonlymc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Legacy/CMakeLists.txt:22: error: Workflow name skimmer-dalitz-ee does not match its file name skimmerDalitzEE.cxx. (Matches skimmerDalitzEe.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Legacy/CMakeLists.txt:27: error: Workflow name create-pcm does not match its file name createPCM.cxx. (Matches createPcm.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Legacy/CMakeLists.txt:32: error: Workflow name gammaconversions does not match its file name gammaConversions.cxx. (Matches gammaconversions.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Legacy/CMakeLists.txt:37: error: Workflow name gammaconversionstruthonlymc does not match its file name gammaConversionsTruthOnlyMc.cxx. (Matches gammaconversionstruthonlymc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Legacy/CMakeLists.txt:1: error: Use kebab-case for names of workflows and match the name of the workflow file. [name/o2-workflow]
-```
-
-#### `PWGEM/PhotonMeson/Legacy/createPCM.cxx`
-
-```text
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:147: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:164: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:177: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:181: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:211: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:241: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:295: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:379: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:400: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:579: error: Specified task name v0-finder produces device name v0-finder which does not match the device name create-p-c-m from the struct name createPCM. (Matching struct name V0Finder) [name/o2-task]
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:85: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:91: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:92: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:93: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:110: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:111: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:112: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:113: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:114: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:115: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/createPCM.cxx:116: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-```
-
-#### `PWGEM/PhotonMeson/Legacy/gammaConversions.cxx`
-
-```text
-PWGEM/PhotonMeson/Legacy/gammaConversions.cxx:244: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Legacy/gammaConversions.cxx:243: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Legacy/gammaConversions.cxx:265: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Legacy/gammaConversions.cxx:276: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Legacy/gammaConversions.cxx:278: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Legacy/gammaConversions.cxx:76: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-```
-
-#### `PWGEM/PhotonMeson/Legacy/gammaConversions.h`
-
-```text
-PWGEM/PhotonMeson/Legacy/gammaConversions.h:119: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-```
-
-#### `PWGEM/PhotonMeson/Legacy/gammaConversionsTruthOnlyMc.cxx`
-
-```text
-PWGEM/PhotonMeson/Legacy/gammaConversionsTruthOnlyMc.cxx:152: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Legacy/gammaConversionsTruthOnlyMc.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGEM/PhotonMeson/Legacy/gammaConversionsTruthOnlyMc.cxx:40: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/gammaConversionsTruthOnlyMc.cxx:41: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-```
-
-#### `PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx`
-
-```text
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:150: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:302: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:305: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:327: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:330: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:283: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:313: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:345: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:374: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:393: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:147: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:150: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:197: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:407: error: Device names skimmer-dalitz-ee and skimmer-dalitz-e-e generated from the specified task name skimmer-dalitz-ee and from the struct name skimmerDalitzEE, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to SkimmerDalitzEe and removing TaskName. [name/o2-task]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:80: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:84: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:97: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:99: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:103: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:104: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:105: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:106: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:109: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:110: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/skimmerDalitzEE.cxx:111: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-```
-
-#### `PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx`
-
-```text
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:220: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:223: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:234: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:500: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:151: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:341: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:347: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:372: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:389: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:419: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:487: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:259: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:523: error: Specified task name skimmer-gamma-conversion and the struct name skimmerGammaConversion produce the same device name skimmer-gamma-conversion. TaskName is redundant. [name/o2-task]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:82: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:85: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversion.cxx:86: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-```
-
-#### `PWGEM/PhotonMeson/Legacy/skimmerGammaConversionTruthOnlyMc.cxx`
-
-```text
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversionTruthOnlyMc.cxx:87: error: Use std:: prefix for names from the std namespace. [std-prefix]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversionTruthOnlyMc.cxx:70: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversionTruthOnlyMc.cxx:65: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversionTruthOnlyMc.cxx:69: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversionTruthOnlyMc.cxx:70: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversionTruthOnlyMc.cxx:89: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversionTruthOnlyMc.cxx:116: error: Device names skimmer-gamma-conversion-truthonlymc and skimmer-gamma-conversion-truth-only-mc generated from the specified task name skimmer-gamma-conversion-truthonlymc and from the struct name skimmerGammaConversionTruthOnlyMc, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to SkimmerGammaConversionTruthonlymc and removing TaskName. [name/o2-task]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversionTruthOnlyMc.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
-PWGEM/PhotonMeson/Legacy/skimmerGammaConversionTruthOnlyMc.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-```
-
 #### `PWGEM/PhotonMeson/TableProducer/CMakeLists.txt`
 
 ```text
@@ -15776,6 +15465,7 @@ PWGEM/PhotonMeson/TableProducer/CMakeLists.txt:19: error: Workflow name create-e
 PWGEM/PhotonMeson/TableProducer/CMakeLists.txt:24: error: Workflow name associate-mc-info-photon does not match its file name associateMCinfoPhoton.cxx. (Matches associateMcInfoPhoton.cxx.) [name/o2-workflow]
 PWGEM/PhotonMeson/TableProducer/CMakeLists.txt:39: error: Workflow name skimmer-phos does not match its file name skimmerPHOS.cxx. (Matches skimmerPhos.cxx.) [name/o2-workflow]
 PWGEM/PhotonMeson/TableProducer/CMakeLists.txt:44: error: Workflow name skimmer-primary-electron-from-dalitzee does not match its file name skimmerPrimaryElectronFromDalitzEE.cxx. (Matches skimmerPrimaryElectronFromDalitzee.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/TableProducer/CMakeLists.txt:64: error: Workflow name event-selection-photon does not match its file name eventSelection.cxx. (Matches eventSelectionPhoton.cxx.) [name/o2-workflow]
 PWGEM/PhotonMeson/TableProducer/CMakeLists.txt:1: error: Use kebab-case for names of workflows and match the name of the workflow file. [name/o2-workflow]
 ```
 
@@ -15815,16 +15505,16 @@ PWGEM/PhotonMeson/TableProducer/Converters/v0photonIdConverter1.cxx:1: error: Na
 #### `PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx`
 
 ```text
-PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:327: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:331: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:574: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:674: error: Device names associate-mc-info-photon and associate-m-c-info-photon generated from the specified task name associate-mc-info-photon and from the struct name AssociateMCInfoPhoton, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to AssociateMcInfoPhoton and removing TaskName. [name/o2-task]
+PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:328: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:332: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:575: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:675: error: Device names associate-mc-info-photon and associate-m-c-info-photon generated from the specified task name associate-mc-info-photon and from the struct name AssociateMCInfoPhoton, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to AssociateMcInfoPhoton and removing TaskName. [name/o2-task]
 PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:88: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:89: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:90: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:92: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:91: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx:93: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/PhotonMeson/TableProducer/bcWiseClusterSkimmer.cxx`
@@ -15838,10 +15528,18 @@ PWGEM/PhotonMeson/TableProducer/bcWiseClusterSkimmer.cxx:1: error: Name of a wor
 #### `PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx`
 
 ```text
-PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:166: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:346: error: Device names create-emevent-photon and create-e-m-event-photon generated from the specified task name create-emevent-photon and from the struct name CreateEMEventPhoton, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to CreateEmeventPhoton and removing TaskName. [name/o2-task]
-PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:347: error: Device names associate-photon-to-emevent and associate-photon-to-e-m-event generated from the specified task name associate-photon-to-emevent and from the struct name AssociatePhotonToEMEvent, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to AssociatePhotonToEmevent and removing TaskName. [name/o2-task]
+PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:167: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:347: error: Device names create-emevent-photon and create-e-m-event-photon generated from the specified task name create-emevent-photon and from the struct name CreateEMEventPhoton, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to CreateEmeventPhoton and removing TaskName. [name/o2-task]
+PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:348: error: Device names associate-photon-to-emevent and associate-photon-to-e-m-event generated from the specified task name associate-photon-to-emevent and from the struct name AssociatePhotonToEMEvent, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to AssociatePhotonToEmevent and removing TaskName. [name/o2-task]
 PWGEM/PhotonMeson/TableProducer/createEMEventPhoton.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
+```
+
+#### `PWGEM/PhotonMeson/TableProducer/eventSelection.cxx`
+
+```text
+PWGEM/PhotonMeson/TableProducer/eventSelection.cxx:195: error: Specified task name em-event-selection produces device name em-event-selection which does not match the device name p-m-event-selection from the struct name PMEventSelection. (Matching struct name EmEventSelection) [name/o2-task]
+PWGEM/PhotonMeson/TableProducer/eventSelection.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
+PWGEM/PhotonMeson/TableProducer/eventSelection.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
 #### `PWGEM/PhotonMeson/TableProducer/materialBudgetWeights.cxx`
@@ -15927,31 +15625,28 @@ PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.cxx:157: erro
 ```text
 PWGEM/PhotonMeson/Tasks/CMakeLists.txt:19: error: Workflow name emc-bc-wise-gammagamma does not match its file name emcalBcWiseGammaGamma.cxx. (Matches emcBcWiseGammagamma.cxx.) [name/o2-workflow]
 PWGEM/PhotonMeson/Tasks/CMakeLists.txt:29: error: Workflow name pcm-qc does not match its file name pcmQC.cxx. (Matches pcmQc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:34: error: Workflow name pcm-qc-mc does not match its file name pcmQCMC.cxx. (Matches pcmQcMc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:39: error: Workflow name dalitz-ee-qc does not match its file name dalitzEEQC.cxx. (Matches dalitzEeQc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:44: error: Workflow name dalitz-ee-qc-mc does not match its file name dalitzEEQCMC.cxx. (Matches dalitzEeQcMc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:49: error: Workflow name emcal-qc does not match its file name emcalQC.cxx. (Matches emcalQc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:54: error: Workflow name heavy-neutral-meson does not match its file name HeavyNeutralMeson.cxx. (Matches heavyNeutralMeson.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:59: error: Workflow name omega-meson-emc does not match its file name OmegaMesonEMC.cxx. (Matches omegaMesonEmc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:64: error: Workflow name phos-qc does not match its file name phosQC.cxx. (Matches phosQc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:69: error: Workflow name single-photon does not match its file name SinglePhoton.cxx. (Matches singlePhoton.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:74: error: Workflow name single-photon-mc does not match its file name SinglePhotonMC.cxx. (Matches singlePhotonMc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:79: error: Workflow name pi0eta-to-gammagamma-pcmpcm does not match its file name Pi0EtaToGammaGammaPCMPCM.cxx. (Matches pi0etaToGammagammaPcmpcm.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:84: error: Workflow name pi0eta-to-gammagamma-pcmpcm-ml does not match its file name Pi0EtaToGammaGammaPCMPCMML.cxx. (Matches pi0etaToGammagammaPcmpcmMl.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:89: error: Workflow name pi0eta-to-gammagamma-pcmdalitzee does not match its file name Pi0EtaToGammaGammaPCMDalitzEE.cxx. (Matches pi0etaToGammagammaPcmdalitzee.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:94: error: Workflow name pi0eta-to-gammagamma-emcemc does not match its file name Pi0EtaToGammaGammaEMCEMC.cxx. (Matches pi0etaToGammagammaEmcemc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:99: error: Workflow name pi0eta-to-gammagamma-pcmemc does not match its file name Pi0EtaToGammaGammaPCMEMC.cxx. (Matches pi0etaToGammagammaPcmemc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:104: error: Workflow name pi0eta-to-gammagamma-mc-pcmpcm does not match its file name Pi0EtaToGammaGammaMCPCMPCM.cxx. (Matches pi0etaToGammagammaMcPcmpcm.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:109: error: Workflow name pi0eta-to-gammagamma-mc-pcmpcm-ml does not match its file name Pi0EtaToGammaGammaMCPCMPCMML.cxx. (Matches pi0etaToGammagammaMcPcmpcmMl.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:114: error: Workflow name pi0eta-to-gammagamma-mc-pcmdalitzee does not match its file name Pi0EtaToGammaGammaMCPCMDalitzEE.cxx. (Matches pi0etaToGammagammaMcPcmdalitzee.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:119: error: Workflow name pi0eta-to-gammagamma-mc-emcemc does not match its file name Pi0EtaToGammaGammaMCEMCEMC.cxx. (Matches pi0etaToGammagammaMcEmcemc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:124: error: Workflow name tag-and-probe does not match its file name TagAndProbe.cxx. (Matches tagAndProbe.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:129: error: Workflow name material-budget does not match its file name MaterialBudget.cxx. (Matches materialBudget.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:134: error: Workflow name material-budget-mc does not match its file name MaterialBudgetMC.cxx. (Matches materialBudgetMc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:139: error: Workflow name check-mc-v0 does not match its file name CheckMCV0.cxx. (Matches checkMcV0.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:144: error: Workflow name pi0-flow-emc does not match its file name taskPi0FlowEMC.cxx. (Matches pi0FlowEmc.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:159: error: Workflow name tagging-pi0-pcmdalitzee does not match its file name TaggingPi0PCMDalitzEE.cxx. (Matches taggingPi0Pcmdalitzee.cxx.) [name/o2-workflow]
-PWGEM/PhotonMeson/Tasks/CMakeLists.txt:164: error: Workflow name tagging-pi0-mc-pcmdalitzee does not match its file name TaggingPi0MCPCMDalitzEE.cxx. (Matches taggingPi0McPcmdalitzee.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:34: error: Workflow name dalitz-ee-qc does not match its file name dalitzEEQC.cxx. (Matches dalitzEeQc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:39: error: Workflow name dalitz-ee-qc-mc does not match its file name dalitzEEQCMC.cxx. (Matches dalitzEeQcMc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:44: error: Workflow name emcal-qc does not match its file name emcalQC.cxx. (Matches emcalQc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:49: error: Workflow name heavy-neutral-meson does not match its file name HeavyNeutralMeson.cxx. (Matches heavyNeutralMeson.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:54: error: Workflow name omega-meson-emc does not match its file name OmegaMesonEMC.cxx. (Matches omegaMesonEmc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:59: error: Workflow name phos-qc does not match its file name phosQC.cxx. (Matches phosQc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:64: error: Workflow name single-photon does not match its file name SinglePhoton.cxx. (Matches singlePhoton.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:69: error: Workflow name single-photon-mc does not match its file name SinglePhotonMC.cxx. (Matches singlePhotonMc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:74: error: Workflow name pi0eta-to-gammagamma-pcmpcm does not match its file name Pi0EtaToGammaGammaPCMPCM.cxx. (Matches pi0etaToGammagammaPcmpcm.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:79: error: Workflow name pi0eta-to-gammagamma-pcmpcm-ml does not match its file name Pi0EtaToGammaGammaPCMPCMML.cxx. (Matches pi0etaToGammagammaPcmpcmMl.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:84: error: Workflow name pi0eta-to-gammagamma-pcmdalitzee does not match its file name Pi0EtaToGammaGammaPCMDalitzEE.cxx. (Matches pi0etaToGammagammaPcmdalitzee.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:89: error: Workflow name pi0eta-to-gammagamma-emcemc does not match its file name Pi0EtaToGammaGammaEMCEMC.cxx. (Matches pi0etaToGammagammaEmcemc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:94: error: Workflow name pi0eta-to-gammagamma-pcmemc does not match its file name Pi0EtaToGammaGammaPCMEMC.cxx. (Matches pi0etaToGammagammaPcmemc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:99: error: Workflow name pi0eta-to-gammagamma-mc-pcmpcm does not match its file name Pi0EtaToGammaGammaMCPCMPCM.cxx. (Matches pi0etaToGammagammaMcPcmpcm.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:104: error: Workflow name pi0eta-to-gammagamma-mc-pcmpcm-ml does not match its file name Pi0EtaToGammaGammaMCPCMPCMML.cxx. (Matches pi0etaToGammagammaMcPcmpcmMl.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:109: error: Workflow name pi0eta-to-gammagamma-mc-pcmdalitzee does not match its file name Pi0EtaToGammaGammaMCPCMDalitzEE.cxx. (Matches pi0etaToGammagammaMcPcmdalitzee.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:114: error: Workflow name pi0eta-to-gammagamma-mc-emcemc does not match its file name Pi0EtaToGammaGammaMCEMCEMC.cxx. (Matches pi0etaToGammagammaMcEmcemc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:119: error: Workflow name tag-and-probe does not match its file name TagAndProbe.cxx. (Matches tagAndProbe.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:124: error: Workflow name check-mc-v0 does not match its file name CheckMCV0.cxx. (Matches checkMcV0.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:129: error: Workflow name pi0-flow-emc does not match its file name taskPi0FlowEMC.cxx. (Matches pi0FlowEmc.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:144: error: Workflow name tagging-pi0-pcmdalitzee does not match its file name TaggingPi0PCMDalitzEE.cxx. (Matches taggingPi0Pcmdalitzee.cxx.) [name/o2-workflow]
+PWGEM/PhotonMeson/Tasks/CMakeLists.txt:149: error: Workflow name tagging-pi0-mc-pcmdalitzee does not match its file name TaggingPi0MCPCMDalitzEE.cxx. (Matches taggingPi0McPcmdalitzee.cxx.) [name/o2-workflow]
 PWGEM/PhotonMeson/Tasks/CMakeLists.txt:1: error: Use kebab-case for names of workflows and match the name of the workflow file. [name/o2-workflow]
 ```
 
@@ -15994,24 +15689,6 @@ PWGEM/PhotonMeson/Tasks/Converters/pcmConverter1.cxx:61: error: Use constant ref
 PWGEM/PhotonMeson/Tasks/Converters/pcmConverter1.cxx:89: error: Specified task name pcm-converter1 and the struct name pcmConverter1 produce the same device name pcm-converter1. TaskName is redundant. [name/o2-task]
 PWGEM/PhotonMeson/Tasks/Converters/pcmConverter1.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGEM/PhotonMeson/Tasks/Converters/pcmConverter1.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-```
-
-#### `PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx`
-
-```text
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:196: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:213: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:230: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:401: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:432: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:437: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:455: error: Device names material-budget-mc and material-budget-m-c generated from the specified task name material-budget-mc and from the struct name MaterialBudgetMC, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to MaterialBudgetMc and removing TaskName. [name/o2-task]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:80: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:81: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:82: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:83: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/MaterialBudgetMC.cxx:85: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/PhotonMeson/Tasks/OmegaMesonEMC.cxx`
@@ -16326,121 +16003,11 @@ PWGEM/PhotonMeson/Tasks/mcGeneratorStudies.cxx:1: error: Name of a workflow file
 #### `PWGEM/PhotonMeson/Tasks/pcmQC.cxx`
 
 ```text
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:177: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:180: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:258: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:262: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:398: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:449: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:452: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:556: error: Device names pcm-qc and p-c-m-q-c generated from the specified task name pcm-qc and from the struct name PCMQC, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to PcmQc and removing TaskName. [name/o2-task]
+PWGEM/PhotonMeson/Tasks/pcmQC.cxx:1381: error: Device names pcm-qc and p-c-m-q-c generated from the specified task name pcm-qc and from the struct name PCMQC, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to PcmQc and removing TaskName. [name/o2-task]
 PWGEM/PhotonMeson/Tasks/pcmQC.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGEM/PhotonMeson/Tasks/pcmQC.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:72: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:76: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:103: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:104: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:105: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:106: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:107: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:108: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:109: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:110: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:111: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:112: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:113: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/pcmQC.cxx:114: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:115: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:116: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:117: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGEM/PhotonMeson/Tasks/pcmQC.cxx:118: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:119: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:120: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:121: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:122: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:123: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:124: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:125: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:126: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:127: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:128: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:129: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:131: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:132: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:133: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:134: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:135: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:136: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:137: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:138: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:139: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:140: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:141: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:142: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:143: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQC.cxx:144: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-```
-
-#### `PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx`
-
-```text
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:196: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:199: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:233: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:236: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:239: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:242: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:326: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:330: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:483: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:557: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:560: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:821: error: Device names pcm-qc-mc and p-c-m-q-c-m-c generated from the specified task name pcm-qc-mc and from the struct name PCMQCMC, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to PcmQcMc and removing TaskName. [name/o2-task]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:86: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:90: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:93: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:122: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:123: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:124: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:125: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:126: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:127: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:128: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:129: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:130: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:131: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:132: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:133: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:134: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:135: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:136: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:137: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:138: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:139: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:140: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:141: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:142: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:143: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:144: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:145: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:146: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:147: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:149: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:150: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:151: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:152: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:153: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:154: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:155: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:156: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:157: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:158: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:159: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:160: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:161: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGEM/PhotonMeson/Tasks/pcmQCMC.cxx:162: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGEM/PhotonMeson/Tasks/phosQC.cxx`
@@ -17027,36 +16594,6 @@ PWGHF/HFL/Tasks/taskSingleMuonReader.cxx:166: error: Avoid magic numbers in expr
 PWGHF/HFL/Tasks/taskSingleMuonReaderAssoc.cxx:164: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
-#### `PWGHF/Macros/computeFonllPlusPythiaPredictions.C`
-
-```text
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:196: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:142: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:196: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:199: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:209: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:226: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:233: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:234: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:235: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:236: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:237: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:238: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:239: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:240: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:250: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:285: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:288: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:289: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:296: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:297: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:305: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:318: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:331: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:342: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Macros/computeFonllPlusPythiaPredictions.C:356: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
 #### `PWGHF/TableProducer/candidateCreatorB0.cxx`
 
 ```text
@@ -17151,12 +16688,6 @@ PWGHF/TableProducer/treeCreatorBplusToD0Pi.cxx:234: error: Use lowerCamelCase fo
 PWGHF/TableProducer/treeCreatorBsToDsPi.cxx:173: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
-#### `PWGHF/Tasks/taskLcCentrality.cxx`
-
-```text
-PWGHF/Tasks/taskLcCentrality.cxx:1: error: Do not use workflow options to customise workflow topology composition in defineDataProcessing. Use process function switches or metadata instead. [o2-workflow-options]
-```
-
 #### `PWGHF/Tasks/taskMcEfficiency.cxx`
 
 ```text
@@ -17175,27 +16706,27 @@ PWGHF/Tasks/taskMcEfficiency.cxx:1: error: Declare struct members in the convent
 #### `PWGHF/Tasks/taskMcValidation.cxx`
 
 ```text
-PWGHF/Tasks/taskMcValidation.cxx:300: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGHF/Tasks/taskMcValidation.cxx:532: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGHF/Tasks/taskMcValidation.cxx:437: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Tasks/taskMcValidation.cxx:443: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Tasks/taskMcValidation.cxx:471: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Tasks/taskMcValidation.cxx:507: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Tasks/taskMcValidation.cxx:541: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Tasks/taskMcValidation.cxx:571: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Tasks/taskMcValidation.cxx:581: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Tasks/taskMcValidation.cxx:592: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Tasks/taskMcValidation.cxx:600: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Tasks/taskMcValidation.cxx:610: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Tasks/taskMcValidation.cxx:881: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Tasks/taskMcValidation.cxx:901: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Tasks/taskMcValidation.cxx:1034: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Tasks/taskMcValidation.cxx:222: error: HfTaskMcValidationGen: using appears too early (before end of Configurable<). [pwghf/struct-member-order]
-PWGHF/Tasks/taskMcValidation.cxx:227: error: HfTaskMcValidationGen: PresliceUnsorted< appears too early (before end of Preslice<). [pwghf/struct-member-order]
-PWGHF/Tasks/taskMcValidation.cxx:720: error: HfTaskMcValidationRec: SliceCache appears too early (before end of Configurable<). [pwghf/struct-member-order]
-PWGHF/Tasks/taskMcValidation.cxx:735: error: HfTaskMcValidationRec: using appears too early (before end of Service<). [pwghf/struct-member-order]
-PWGHF/Tasks/taskMcValidation.cxx:721: error: HfTaskMcValidationRec: Preslice< appears too early (before end of using). [pwghf/struct-member-order]
-PWGHF/Tasks/taskMcValidation.cxx:743: error: HfTaskMcValidationRec: Partition< appears too early (before end of Preslice<). [pwghf/struct-member-order]
+PWGHF/Tasks/taskMcValidation.cxx:301: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGHF/Tasks/taskMcValidation.cxx:533: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGHF/Tasks/taskMcValidation.cxx:438: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGHF/Tasks/taskMcValidation.cxx:444: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGHF/Tasks/taskMcValidation.cxx:472: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGHF/Tasks/taskMcValidation.cxx:508: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGHF/Tasks/taskMcValidation.cxx:542: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGHF/Tasks/taskMcValidation.cxx:572: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGHF/Tasks/taskMcValidation.cxx:582: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGHF/Tasks/taskMcValidation.cxx:593: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGHF/Tasks/taskMcValidation.cxx:601: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGHF/Tasks/taskMcValidation.cxx:611: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGHF/Tasks/taskMcValidation.cxx:882: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGHF/Tasks/taskMcValidation.cxx:902: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGHF/Tasks/taskMcValidation.cxx:1035: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGHF/Tasks/taskMcValidation.cxx:223: error: HfTaskMcValidationGen: using appears too early (before end of Configurable<). [pwghf/struct-member-order]
+PWGHF/Tasks/taskMcValidation.cxx:228: error: HfTaskMcValidationGen: PresliceUnsorted< appears too early (before end of Preslice<). [pwghf/struct-member-order]
+PWGHF/Tasks/taskMcValidation.cxx:721: error: HfTaskMcValidationRec: SliceCache appears too early (before end of Configurable<). [pwghf/struct-member-order]
+PWGHF/Tasks/taskMcValidation.cxx:736: error: HfTaskMcValidationRec: using appears too early (before end of Service<). [pwghf/struct-member-order]
+PWGHF/Tasks/taskMcValidation.cxx:722: error: HfTaskMcValidationRec: Preslice< appears too early (before end of using). [pwghf/struct-member-order]
+PWGHF/Tasks/taskMcValidation.cxx:744: error: HfTaskMcValidationRec: Partition< appears too early (before end of Preslice<). [pwghf/struct-member-order]
 PWGHF/Tasks/taskMcValidation.cxx:1: error: Declare struct members in the conventional order. See the PWGHF coding guidelines. [pwghf/struct-member-order]
 ```
 
@@ -17207,13 +16738,6 @@ PWGHF/Tasks/taskMultiplicityEstimatorCorrelation.cxx:68: error: HfTaskMultiplici
 PWGHF/Tasks/taskMultiplicityEstimatorCorrelation.cxx:56: error: HfTaskMultiplicityEstimatorCorrelation: ConfigurableAxis appears too early (before end of PresliceUnsorted<). [pwghf/struct-member-order]
 PWGHF/Tasks/taskMultiplicityEstimatorCorrelation.cxx:45: error: HfTaskMultiplicityEstimatorCorrelation: HistogramRegistry appears too early (before end of ConfigurableAxis). [pwghf/struct-member-order]
 PWGHF/Tasks/taskMultiplicityEstimatorCorrelation.cxx:1: error: Declare struct members in the conventional order. See the PWGHF coding guidelines. [pwghf/struct-member-order]
-```
-
-#### `PWGHF/Tasks/taskSelOptimisation.cxx`
-
-```text
-PWGHF/Tasks/taskSelOptimisation.cxx:142: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGHF/Tasks/taskSelOptimisation.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
 ### PWGJE
@@ -18978,7 +18502,8 @@ PWGJE/Tasks/hfDebug.cxx:1: error: Name of a workflow file must match the name of
 #### `PWGJE/Tasks/jetBackgroundAnalysis.cxx`
 
 ```text
-PWGJE/Tasks/jetBackgroundAnalysis.cxx:152: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetBackgroundAnalysis.cxx:169: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetBackgroundAnalysis.cxx:253: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGJE/Tasks/jetChCorr.cxx`
@@ -19141,39 +18666,39 @@ PWGJE/Tasks/jetFinderLcQA.cxx:1: error: Name of a workflow file must match the n
 #### `PWGJE/Tasks/jetFinderQA.cxx`
 
 ```text
-PWGJE/Tasks/jetFinderQA.cxx:552: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderQA.cxx:589: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderQA.cxx:619: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderQA.cxx:650: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderQA.cxx:669: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderQA.cxx:682: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderQA.cxx:711: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderQA.cxx:724: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderQA.cxx:749: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderQA.cxx:764: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderQA.cxx:981: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderQA.cxx:1003: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderQA.cxx:1075: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderQA.cxx:1200: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderQA.cxx:1233: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderQA.cxx:1290: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderQA.cxx:1338: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderQA.cxx:1361: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGJE/Tasks/jetFinderQA.cxx:132: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/jetFinderQA.cxx:137: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/jetFinderQA.cxx:478: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/jetFinderQA.cxx:484: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/jetFinderQA.cxx:485: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/jetFinderQA.cxx:694: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/jetFinderQA.cxx:1122: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/jetFinderQA.cxx:1162: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGJE/Tasks/jetFinderQA.cxx:1617: error: Specified task name jet-finder-charged-qa produces device name jet-finder-charged-qa which does not match the device name jet-finder-q-a-task from the struct name JetFinderQATask. (Matching struct name JetFinderChargedQa) [name/o2-task]
+PWGJE/Tasks/jetFinderQA.cxx:556: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderQA.cxx:593: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderQA.cxx:623: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderQA.cxx:654: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderQA.cxx:673: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderQA.cxx:686: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderQA.cxx:715: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderQA.cxx:728: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderQA.cxx:753: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderQA.cxx:768: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderQA.cxx:985: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderQA.cxx:1007: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderQA.cxx:1079: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderQA.cxx:1204: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderQA.cxx:1237: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderQA.cxx:1294: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderQA.cxx:1342: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderQA.cxx:1365: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGJE/Tasks/jetFinderQA.cxx:131: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetFinderQA.cxx:136: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetFinderQA.cxx:482: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetFinderQA.cxx:488: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetFinderQA.cxx:489: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetFinderQA.cxx:698: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetFinderQA.cxx:1126: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetFinderQA.cxx:1166: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGJE/Tasks/jetFinderQA.cxx:1632: error: Specified task name jet-finder-charged-qa produces device name jet-finder-charged-qa which does not match the device name jet-finder-q-a-task from the struct name JetFinderQATask. (Matching struct name JetFinderChargedQa) [name/o2-task]
 PWGJE/Tasks/jetFinderQA.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
+PWGJE/Tasks/jetFinderQA.cxx:89: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGJE/Tasks/jetFinderQA.cxx:90: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGJE/Tasks/jetFinderQA.cxx:91: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGJE/Tasks/jetFinderQA.cxx:92: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGJE/Tasks/jetFinderQA.cxx:93: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGJE/Tasks/jetFinderQA.cxx:94: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGJE/Tasks/jetFinderQA.cxx:95: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGJE/Tasks/jetFinderV0QA.cxx`
@@ -20131,6 +19656,17 @@ PWGLF/DataModel/LFClusterStudiesTable.h:87: error: Use UpperCamelCase for names 
 PWGLF/DataModel/LFClusterStudiesTable.h:97: error: Use UpperCamelCase for names of O2 tables. [name/o2-table]
 ```
 
+#### `PWGLF/DataModel/LFDoubleOmegaTables.h`
+
+```text
+PWGLF/DataModel/LFDoubleOmegaTables.h:31: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFDoubleOmegaTables.h:32: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFDoubleOmegaTables.h:33: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFDoubleOmegaTables.h:34: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFDoubleOmegaTables.h:35: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFDoubleOmegaTables.h:36: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+```
+
 #### `PWGLF/DataModel/LFEbyeTables.h`
 
 ```text
@@ -20194,29 +19730,6 @@ PWGLF/DataModel/LFHyperhelium4Tables.h:76: error: Use UpperCamelCase for names o
 PWGLF/DataModel/LFHyperhelium4Tables.h:77: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFHyperhelium4Tables.h:80: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFHyperhelium4Tables.h:81: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-```
-
-#### `PWGLF/DataModel/LFHypernucleiTables.h`
-
-```text
-PWGLF/DataModel/LFHypernucleiTables.h:65: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFHypernucleiTables.h:66: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFHypernucleiTables.h:67: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFHypernucleiTables.h:68: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFHypernucleiTables.h:69: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFHypernucleiTables.h:72: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFHypernucleiTables.h:73: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFHypernucleiTables.h:74: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFHypernucleiTables.h:75: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFHypernucleiTables.h:76: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFHypernucleiTables.h:77: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFHypernucleiTables.h:190: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFHypernucleiTables.h:191: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFHypernucleiTables.h:192: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFHypernucleiTables.h:193: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFHypernucleiTables.h:195: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFHypernucleiTables.h:196: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFHypernucleiTables.h:203: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
 #### `PWGLF/DataModel/LFInJets.h`
@@ -20291,7 +19804,7 @@ PWGLF/DataModel/LFNonPromptCascadeTables.h:109: error: Use UpperCamelCase for na
 PWGLF/DataModel/LFNonPromptCascadeTables.h:110: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFNonPromptCascadeTables.h:111: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFNonPromptCascadeTables.h:112: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFNonPromptCascadeTables.h:477: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFNonPromptCascadeTables.h:492: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
 #### `PWGLF/DataModel/LFParticleIdentification.h`
@@ -20321,6 +19834,14 @@ PWGLF/DataModel/LFParticleIdentification.h:81: error: Use UpperCamelCase for nam
 
 ```text
 PWGLF/DataModel/LFPhiFlowTables.h:49: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+```
+
+#### `PWGLF/DataModel/LFReducedXi1530KaonTables.h`
+
+```text
+PWGLF/DataModel/LFReducedXi1530KaonTables.h:120: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/DataModel/LFReducedXi1530KaonTables.h:218: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/DataModel/LFReducedXi1530KaonTables.h:324: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGLF/DataModel/LFSigmaTables.h`
@@ -20640,18 +20161,26 @@ PWGLF/DataModel/LFStrangenessPIDTables.h:417: error: Use UpperCamelCase for name
 PWGLF/DataModel/LFStrangenessPIDTables.h:418: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessPIDTables.h:419: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessPIDTables.h:420: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFStrangenessPIDTables.h:421: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessPIDTables.h:422: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFStrangenessPIDTables.h:423: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessPIDTables.h:424: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessPIDTables.h:425: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFStrangenessPIDTables.h:426: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessPIDTables.h:427: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessPIDTables.h:428: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessPIDTables.h:429: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/LFStrangenessPIDTables.h:430: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFStrangenessPIDTables.h:431: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessPIDTables.h:432: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessPIDTables.h:433: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessPIDTables.h:434: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/LFStrangenessPIDTables.h:435: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFStrangenessPIDTables.h:436: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFStrangenessPIDTables.h:438: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFStrangenessPIDTables.h:439: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFStrangenessPIDTables.h:440: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFStrangenessPIDTables.h:441: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFStrangenessPIDTables.h:442: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/LFStrangenessPIDTables.h:443: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
 #### `PWGLF/DataModel/LFStrangenessTables.h`
@@ -21014,9 +20543,10 @@ PWGLF/DataModel/cascqaanalysis.h:89: error: Use UpperCamelCase for names of O2 c
 PWGLF/DataModel/cascqaanalysis.h:120: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/cascqaanalysis.h:121: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/cascqaanalysis.h:122: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/cascqaanalysis.h:128: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/cascqaanalysis.h:123: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 PWGLF/DataModel/cascqaanalysis.h:129: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-PWGLF/DataModel/cascqaanalysis.h:196: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/cascqaanalysis.h:130: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+PWGLF/DataModel/cascqaanalysis.h:197: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
 #### `PWGLF/DataModel/kfStrangenessStudy.h`
@@ -21383,6 +20913,30 @@ PWGLF/TableProducer/Common/spvector.cxx:256: error: Use lowerCamelCase for names
 PWGLF/TableProducer/Common/spvector.cxx:261: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
+#### `PWGLF/TableProducer/Common/zdc2stagecalibration.cxx`
+
+```text
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:168: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:174: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:194: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:250: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:287: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:308: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:309: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:315: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:321: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:330: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:346: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:369: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:373: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:392: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:408: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:425: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:459: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:474: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
+```
+
 #### `PWGLF/TableProducer/Common/zdcSP.cxx`
 
 ```text
@@ -21471,12 +21025,6 @@ PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:203: error: Use lowerCamelCase 
 PWGLF/TableProducer/Nuspex/decay3bodybuilder.cxx:204: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
-#### `PWGLF/TableProducer/Nuspex/deuteronInTriggeredEvents.cxx`
-
-```text
-PWGLF/TableProducer/Nuspex/deuteronInTriggeredEvents.cxx:996: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-```
-
 #### `PWGLF/TableProducer/Nuspex/ebyeMaker.cxx`
 
 ```text
@@ -21544,41 +21092,10 @@ PWGLF/TableProducer/Nuspex/hyhe4builder.cxx:89: error: Use lowerCamelCase for na
 PWGLF/TableProducer/Nuspex/hyhe4builder.cxx:396: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
-#### `PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx`
+#### `PWGLF/TableProducer/Nuspex/nucleiAntineutronCex.cxx`
 
 ```text
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:786: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:411: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:424: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:436: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:482: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:527: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:602: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:614: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:667: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:807: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:1010: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:1061: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:1075: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:197: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:198: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:202: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:203: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:204: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:205: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:206: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:208: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:209: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:240: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Nuspex/hyperRecoTask.cxx:241: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-```
-
-#### `PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx`
-
-```text
-PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:677: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/TableProducer/Nuspex/lnnRecoTask.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
+PWGLF/TableProducer/Nuspex/nucleiAntineutronCex.cxx:243: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGLF/TableProducer/Nuspex/nucleiFlowTree.cxx`
@@ -21713,13 +21230,6 @@ PWGLF/TableProducer/Nuspex/threebodymcfinder.cxx:247: error: Avoid magic numbers
 PWGLF/TableProducer/Nuspex/threebodymcfinder.cxx:275: error: Specified task name lf-threebodymcfinder produces device name lf-threebodymcfinder which does not match the device name threebodymcfinder from the struct name threebodymcfinder. (Matching struct name LfThreebodymcfinder) [name/o2-task]
 PWGLF/TableProducer/Nuspex/threebodymcfinder.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGLF/TableProducer/Nuspex/threebodymcfinder.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-```
-
-#### `PWGLF/TableProducer/Nuspex/trackedHypertritonRecoTask.cxx`
-
-```text
-PWGLF/TableProducer/Nuspex/trackedHypertritonRecoTask.cxx:585: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Nuspex/trackedHypertritonRecoTask.cxx:693: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGLF/TableProducer/QC/CMakeLists.txt`
@@ -22123,6 +21633,12 @@ PWGLF/TableProducer/Resonances/resonanceTreeCreator.cxx:138: error: Use UpperCam
 PWGLF/TableProducer/Resonances/resonanceTreeCreator.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
+#### `PWGLF/TableProducer/Resonances/xi1530kaonreducedtable.cxx`
+
+```text
+PWGLF/TableProducer/Resonances/xi1530kaonreducedtable.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
+```
+
 #### `PWGLF/TableProducer/Strangeness/Converters/stracentconverter.cxx`
 
 ```text
@@ -22425,21 +21941,21 @@ PWGLF/TableProducer/Strangeness/cascadefinder.cxx:150: error: Use lowerCamelCase
 ```text
 PWGLF/TableProducer/Strangeness/cascadeflow.cxx:590: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/TableProducer/Strangeness/cascadeflow.cxx:608: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1350: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1653: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1660: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1682: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2018: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2052: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2297: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2304: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2337: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2531: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1352: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1655: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1662: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1684: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2020: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2054: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2299: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2306: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2339: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2533: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2537: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2535: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2539: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2663: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2912: error: Specified task name lf-cascade-flow produces device name lf-cascade-flow which does not match the device name cascade-flow from the struct name cascadeFlow. (Matching struct name LfCascadeFlow) [name/o2-task]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2541: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2665: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2914: error: Specified task name lf-cascade-flow produces device name lf-cascade-flow which does not match the device name cascade-flow from the struct name cascadeFlow. (Matching struct name LfCascadeFlow) [name/o2-task]
 PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
 PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 PWGLF/TableProducer/Strangeness/cascadeflow.cxx:192: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -22667,19 +22183,17 @@ PWGLF/TableProducer/Strangeness/cascderivedqaanalysis.cxx:131: error: Use lowerC
 PWGLF/TableProducer/Strangeness/cascderivedqaanalysis.cxx:132: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
-#### `PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx`
+#### `PWGLF/TableProducer/Strangeness/doubleOmegaTreeCreator.cxx`
 
 ```text
-PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:235: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:241: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:252: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:253: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:320: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:125: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:86: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:89: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/TableProducer/Strangeness/doubleCascTreeCreator.cxx:97: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Strangeness/doubleOmegaTreeCreator.cxx:136: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGLF/TableProducer/Strangeness/doubleOmegaTreeCreator.cxx:210: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/doubleOmegaTreeCreator.cxx:1115: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/doubleOmegaTreeCreator.cxx:1131: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/doubleOmegaTreeCreator.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
+PWGLF/TableProducer/Strangeness/doubleOmegaTreeCreator.cxx:163: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Strangeness/doubleOmegaTreeCreator.cxx:166: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/TableProducer/Strangeness/doubleOmegaTreeCreator.cxx:170: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/hStrangeCorrelationFilter.cxx`
@@ -23265,16 +22779,16 @@ PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:376: error: Avoid magic nu
 PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:390: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:625: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:628: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:933: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:1049: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:1284: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:1420: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:1557: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:1999: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:2021: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:2086: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:2107: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:2128: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:948: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:1064: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:1299: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:1416: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:1534: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:1961: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:1983: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:2060: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:2081: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:2102: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:134: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/TableProducer/Strangeness/strangenesstofpid.cxx:165: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -23456,25 +22970,7 @@ PWGLF/Tasks/Nuspex/CMakeLists.txt:148: error: Workflow name nuclei-toward-transv
 PWGLF/Tasks/Nuspex/CMakeLists.txt:158: error: Workflow name antinuclei-in-jets-cdf does not match its file name antinucleiInJetsCDF.cxx. (Matches antinucleiInJetsCdf.cxx.) [name/o2-workflow]
 PWGLF/Tasks/Nuspex/CMakeLists.txt:174: error: Workflow name kink-pika does not match its file name spectraKinkPiKa.cxx. (Matches kinkPika.cxx.) [name/o2-workflow]
 PWGLF/Tasks/Nuspex/CMakeLists.txt:189: error: Workflow name pikp-raa-analysis does not match its file name piKpRAA.cxx. (Matches pikpRaaAnalysis.cxx.) [name/o2-workflow]
-PWGLF/Tasks/Nuspex/CMakeLists.txt:204: error: Workflow name deuteron-in-jets-trg-pt does not match its file name DeuteronInJetsTrgPt.cxx. (Matches deuteronInJetsTrgPt.cxx.) [name/o2-workflow]
 PWGLF/Tasks/Nuspex/CMakeLists.txt:1: error: Use kebab-case for names of workflows and match the name of the workflow file. [name/o2-workflow]
-```
-
-#### `PWGLF/Tasks/Nuspex/DeuteronInJetsTrgPt.cxx`
-
-```text
-PWGLF/Tasks/Nuspex/DeuteronInJetsTrgPt.cxx:79: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Nuspex/DeuteronInJetsTrgPt.cxx:84: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Nuspex/DeuteronInJetsTrgPt.cxx:85: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Nuspex/DeuteronInJetsTrgPt.cxx:93: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Nuspex/DeuteronInJetsTrgPt.cxx:94: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Nuspex/DeuteronInJetsTrgPt.cxx:95: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Nuspex/DeuteronInJetsTrgPt.cxx:96: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Nuspex/DeuteronInJetsTrgPt.cxx:97: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Nuspex/DeuteronInJetsTrgPt.cxx:98: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Nuspex/DeuteronInJetsTrgPt.cxx:125: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Nuspex/DeuteronInJetsTrgPt.cxx:126: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Nuspex/DeuteronInJetsTrgPt.cxx:127: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGLF/Tasks/Nuspex/NucleiEfficiencyTask.cxx`
@@ -24090,8 +23586,8 @@ PWGLF/Tasks/Nuspex/spectraKinkPiKa.cxx:924: error: Avoid magic numbers in expres
 #### `PWGLF/Tasks/Nuspex/spectraTOF.cxx`
 
 ```text
-PWGLF/Tasks/Nuspex/spectraTOF.cxx:1535: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Nuspex/spectraTOF.cxx:2661: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Nuspex/spectraTOF.cxx:1537: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Nuspex/spectraTOF.cxx:2663: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Nuspex/spectraTOF.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
@@ -25143,263 +24639,305 @@ PWGLF/Tasks/Resonances/doubleResonanceScan.cxx:472: error: Avoid magic numbers i
 
 ```text
 PWGLF/Tasks/Resonances/doublephimeson.cxx:34: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:243: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:244: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:245: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:279: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:280: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:294: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:296: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:297: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:745: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:746: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1264: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1295: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1308: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1336: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1454: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1486: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1511: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1537: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1597: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1677: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1678: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1679: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1712: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1713: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1714: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1727: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1776: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1777: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1778: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1980: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1981: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1982: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2025: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2026: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2027: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2054: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2055: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2056: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2064: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2065: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2066: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2075: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2227: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2257: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2281: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2285: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2292: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:881: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:882: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:909: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:910: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1022: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1023: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1047: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1048: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1073: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1074: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1075: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1076: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1266: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1267: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1297: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1298: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1313: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1314: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1315: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1316: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1323: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1324: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:407: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:408: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:409: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:442: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:443: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:456: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:458: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:459: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:997: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:998: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1516: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1547: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1560: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1588: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1706: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1738: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1763: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1789: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1845: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1846: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1847: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1904: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1905: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1906: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1929: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1930: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1933: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2083: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2084: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2085: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2118: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2119: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2120: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2132: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2210: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2211: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2212: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2430: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2431: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2432: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2475: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2476: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2477: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2504: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2505: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2506: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2514: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2515: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2516: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2525: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2677: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2707: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2731: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2735: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2742: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1133: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1134: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1161: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1162: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1274: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1275: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1299: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1300: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:1325: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:1326: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2229: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2230: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2239: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2240: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2259: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2260: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2269: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2270: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:840: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:860: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:883: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:976: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:996: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1024: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1937: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2197: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1878: error: Argument aod::RedPhiEvents& collisions is not const&. [const-ref-in-process]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1878: error: Argument aod::PhiTracks& phitracks is not const&. [const-ref-in-process]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2137: error: Argument aod::RedPhiEvents& collisions is not const&. [const-ref-in-process]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2137: error: Argument aod::PhiTracks& phitracks is not const&. [const-ref-in-process]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1327: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1328: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1518: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1519: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1549: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1550: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1565: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1566: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1567: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1568: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1575: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1576: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1577: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1578: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2679: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2680: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2689: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2690: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2709: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2710: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2719: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2720: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2387: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2647: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2328: error: Argument aod::RedPhiEvents& collisions is not const&. [const-ref-in-process]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2328: error: Argument aod::PhiTracks& phitracks is not const&. [const-ref-in-process]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2587: error: Argument aod::RedPhiEvents& collisions is not const&. [const-ref-in-process]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2587: error: Argument aod::PhiTracks& phitracks is not const&. [const-ref-in-process]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:1: error: Use constant references for table subscriptions in process functions. [const-ref-in-process]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:314: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:315: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:317: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:322: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:323: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:325: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:327: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:332: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:333: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:335: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:340: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:341: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:344: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:347: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:348: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:357: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:358: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:361: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:364: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:365: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:368: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:374: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:375: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:378: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:381: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:382: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:385: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:388: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:391: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:394: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:400: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:402: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:407: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:408: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:413: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:418: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:419: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:420: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:423: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:426: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:429: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:432: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:435: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:438: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:443: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:445: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:447: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:453: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:456: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:457: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:458: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:461: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:463: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:466: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:471: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:476: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:482: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:483: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:484: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:487: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:490: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:493: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:496: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:499: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:502: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:485: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:500: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:507: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:509: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:515: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:517: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:520: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:523: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:526: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:529: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:510: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:513: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:516: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:519: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:532: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:536: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:538: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:539: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:541: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:547: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:543: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:548: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:549: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:552: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:555: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:550: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:553: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:558: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:562: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:569: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:570: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:573: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:560: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:563: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:565: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:574: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:577: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:578: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:575: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:576: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:581: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:582: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:583: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:584: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:585: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:588: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:589: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:590: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:591: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:594: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:596: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:597: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:600: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:603: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:606: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:612: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:616: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:604: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:613: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:614: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:617: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:620: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:621: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:624: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:627: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:632: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:633: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:630: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:631: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:634: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:637: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:638: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:640: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:643: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:646: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:649: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:652: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:655: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:641: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:644: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:647: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:650: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:656: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:658: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:663: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:664: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:669: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:670: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:674: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:675: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:676: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:679: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:682: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:685: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:688: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:690: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:691: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:692: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:695: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:698: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:694: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:699: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:700: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:701: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:704: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:705: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:707: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:708: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:710: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:711: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:714: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:718: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:721: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:724: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:727: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:730: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:733: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:712: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:715: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:717: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:720: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:725: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:736: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:737: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:738: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:741: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:744: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:747: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:750: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:753: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:756: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:761: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:762: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:768: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:770: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:773: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:776: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:779: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:782: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:785: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:789: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:791: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:792: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:793: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:799: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:801: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:804: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:807: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:810: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:814: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:821: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:822: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:825: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:826: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:829: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:830: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:833: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:836: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:971: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1087: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1180: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1207: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1361: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1391: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1579: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1620: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:837: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:840: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:843: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:846: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:849: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:852: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:855: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:858: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:864: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:868: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:869: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:872: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:873: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:876: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:879: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:884: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:885: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:890: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:892: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:895: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:898: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:901: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:904: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:907: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:910: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:921: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:922: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:927: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:940: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:942: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:943: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:944: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:947: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:950: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:953: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:956: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:957: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:959: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:960: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:962: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:963: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:966: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:970: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:973: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:976: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:979: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:982: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:985: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:990: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1005: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1088: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1223: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1339: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1432: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1459: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1613: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1643: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:1832: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1944: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:1947: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2088: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2205: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:2208: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:1960: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2282: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2394: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2397: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2538: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2655: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:2658: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:92: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:104: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:78: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:82: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:85: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:88: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:91: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:107: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:110: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:113: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:116: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:119: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:122: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:125: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/Tasks/Resonances/doublephimeson.cxx:128: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:133: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:138: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:145: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Resonances/doublephimeson.cxx:146: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:131: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:148: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:160: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:172: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:184: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:189: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:194: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:201: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:202: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:240: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:247: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:253: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:257: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:261: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Resonances/doublephimeson.cxx:271: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGLF/Tasks/Resonances/f0980analysis.cxx`
@@ -25864,7 +25402,7 @@ PWGLF/Tasks/Resonances/k892hadronphoton.cxx:1: error: Name of a workflow file mu
 #### `PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx`
 
 ```text
-PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:447: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:443: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:211: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/Tasks/Resonances/k892hadronphotonBkg.cxx:212: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -27157,58 +26695,63 @@ PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:991: error: Avoid magic n
 PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:996: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:1065: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:1070: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:1666: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:1963: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:1986: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:1991: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:2051: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:2074: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:2079: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:2137: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:2160: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:2165: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:2511: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:2671: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:2749: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:2806: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:3073: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:3185: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:1675: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:1972: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:1995: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:2000: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:2060: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:2083: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:2088: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:2146: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:2169: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:2174: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:2520: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:2680: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:2758: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:2815: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:3082: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:3195: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:3302: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:3360: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:3435: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Strangeness/derivedlambdakzeroanalysis.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
 #### `PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:1332: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:1491: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:1558: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:1624: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:1690: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:1756: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:1829: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:1974: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:2078: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:2125: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:2641: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:1256: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:1282: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:1431: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:1606: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:1673: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:1739: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:1805: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:1871: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:1944: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:2103: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:2207: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:2254: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:2791: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
 #### `PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:744: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1501: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1504: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1507: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1758: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:745: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1502: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1505: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1508: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1759: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1760: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1797: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:2096: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1761: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1798: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:2097: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:2098: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:2130: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6145: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:2099: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:2131: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6216: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGLF/Tasks/Strangeness/hyperon-reco-test.cxx`
@@ -27645,74 +27188,74 @@ PWGLF/Tasks/Strangeness/lambdapolsp.cxx:293: error: Use lowerCamelCase for names
 #### `PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1312: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1329: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1364: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1420: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1423: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2243: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2244: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2245: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2299: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2300: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2301: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2783: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2784: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2785: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2838: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2839: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2840: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:506: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:538: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:711: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:719: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:720: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:764: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:775: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:893: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:637: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:669: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:887: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:895: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:900: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:916: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:918: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:923: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:932: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:933: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:934: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:938: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:939: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:896: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:940: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:941: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1020: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1208: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1220: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1277: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1338: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1339: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1576: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2089: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2105: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2112: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2402: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2441: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2442: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2556: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2948: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2987: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2988: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3101: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:951: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1069: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1071: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1076: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1092: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1094: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1099: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1108: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1109: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1110: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1114: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1115: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1116: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1117: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1196: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1358: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1360: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1365: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1381: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1383: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1388: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1397: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1398: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1399: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1403: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1404: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1405: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1406: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1664: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1676: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1733: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1794: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1795: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2032: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2545: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2561: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2568: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2858: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2897: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2898: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3012: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3421: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3467: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3468: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3591: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3985: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4024: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4025: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4138: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:194: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:196: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:200: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:228: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:195: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:197: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:201: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:229: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:249: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:230: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:250: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:276: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:251: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:277: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:297: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:278: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:298: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:299: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:300: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGLF/Tasks/Strangeness/nonPromptCascade.cxx`
@@ -27722,32 +27265,32 @@ PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:158: error: Avoid hard-coded PDG co
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:159: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:163: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:164: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:582: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:585: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:588: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:701: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:781: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:583: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:586: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:589: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:702: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:782: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:158: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:159: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:163: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:164: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:311: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:312: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:324: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:329: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:411: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:568: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:582: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:585: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:588: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:701: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:769: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:781: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:874: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:877: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:1178: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:227: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
-PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:234: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:313: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:325: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:330: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:412: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:569: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:583: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:586: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:589: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:702: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:770: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:782: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:876: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:879: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:1230: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:228: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+PWGLF/Tasks/Strangeness/nonPromptCascade.cxx:235: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 ```
 
 #### `PWGLF/Tasks/Strangeness/phik0shortanalysis.cxx`
@@ -27764,23 +27307,23 @@ PWGLF/Tasks/Strangeness/phik0shortanalysis.cxx:3291: error: Avoid magic numbers 
 #### `PWGLF/Tasks/Strangeness/sigmaanalysis.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1259: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1277: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1287: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1371: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1379: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:751: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:865: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:943: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1005: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1007: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1015: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1017: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1259: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1277: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1287: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1371: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1379: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1266: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1284: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1294: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1376: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1384: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:760: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:874: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:952: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1014: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1016: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1024: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1026: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1266: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1284: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1294: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1376: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1384: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:139: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGLF/Tasks/Strangeness/sigmaanalysis.cxx:140: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
@@ -28965,9 +28508,6 @@ PWGUD/AQC/FITtest.cxx:1: error: Specify task name only when it cannot be derived
 PWGUD/AQC/udQC.cxx:41: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/AQC/udQC.cxx:426: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/AQC/udQC.cxx:427: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGUD/AQC/udQC.cxx:714: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/AQC/udQC.cxx:741: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/AQC/udQC.cxx:763: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/AQC/udQC.cxx:216: error: Argument aod::Zdcs& zdcs is not const&. [const-ref-in-process]
 PWGUD/AQC/udQC.cxx:216: error: Argument aod::Calos& calos is not const&. [const-ref-in-process]
 PWGUD/AQC/udQC.cxx:1: error: Use constant references for table subscriptions in process functions. [const-ref-in-process]
@@ -29029,45 +28569,45 @@ PWGUD/AQC/udQcMuon.cxx:1: error: Use constant references for table subscriptions
 #### `PWGUD/Core/DGPIDSelector.cxx`
 
 ```text
-PWGUD/Core/DGPIDSelector.cxx:448: error: Use std:: prefix for names from the std namespace. [std-prefix]
+PWGUD/Core/DGPIDSelector.cxx:449: error: Use std:: prefix for names from the std namespace. [std-prefix]
 PWGUD/Core/DGPIDSelector.cxx:15: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
-PWGUD/Core/DGPIDSelector.cxx:28: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
-PWGUD/Core/DGPIDSelector.cxx:422: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
-PWGUD/Core/DGPIDSelector.cxx:102: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Core/DGPIDSelector.cxx:160: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Core/DGPIDSelector.cxx:164: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Core/DGPIDSelector.cxx:168: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Core/DGPIDSelector.cxx:299: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Core/DGPIDSelector.cxx:301: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Core/DGPIDSelector.cxx:306: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Core/DGPIDSelector.cxx:411: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Core/DGPIDSelector.cxx:534: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Core/DGPIDSelector.cxx:202: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGUD/Core/DGPIDSelector.cxx:362: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGUD/Core/DGPIDSelector.cxx:29: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
+PWGUD/Core/DGPIDSelector.cxx:423: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
+PWGUD/Core/DGPIDSelector.cxx:103: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGUD/Core/DGPIDSelector.cxx:161: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGUD/Core/DGPIDSelector.cxx:165: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGUD/Core/DGPIDSelector.cxx:169: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGUD/Core/DGPIDSelector.cxx:300: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGUD/Core/DGPIDSelector.cxx:302: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGUD/Core/DGPIDSelector.cxx:307: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGUD/Core/DGPIDSelector.cxx:412: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGUD/Core/DGPIDSelector.cxx:535: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGUD/Core/DGPIDSelector.cxx:203: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGUD/Core/DGPIDSelector.cxx:363: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGUD/Core/DGPIDSelector.h`
 
 ```text
 PWGUD/Core/DGPIDSelector.h:18: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGUD/Core/DGPIDSelector.h:245: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGUD/Core/DGPIDSelector.h:249: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGUD/Core/DGPIDSelector.h:271: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGUD/Core/DGPIDSelector.h:246: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGUD/Core/DGPIDSelector.h:250: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+PWGUD/Core/DGPIDSelector.h:272: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Core/DGPIDSelector.h:17: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
-PWGUD/Core/DGPIDSelector.h:27: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
-PWGUD/Core/DGPIDSelector.h:242: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
-PWGUD/Core/DGPIDSelector.h:515: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
-PWGUD/Core/DGPIDSelector.h:251: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Core/DGPIDSelector.h:358: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Core/DGPIDSelector.h:434: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Core/DGPIDSelector.h:438: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Core/DGPIDSelector.h:129: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGUD/Core/DGPIDSelector.h:131: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGUD/Core/DGPIDSelector.h:134: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGUD/Core/DGPIDSelector.h:136: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGUD/Core/DGPIDSelector.h:371: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGUD/Core/DGPIDSelector.h:375: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-PWGUD/Core/DGPIDSelector.h:394: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGUD/Core/DGPIDSelector.h:28: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
+PWGUD/Core/DGPIDSelector.h:243: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
+PWGUD/Core/DGPIDSelector.h:516: error: Do not use TDatabasePDG directly. Use o2::constants::physics::Mass... or Service<o2::framework::O2DatabasePDG> instead. [pdg/database]
+PWGUD/Core/DGPIDSelector.h:252: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGUD/Core/DGPIDSelector.h:359: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGUD/Core/DGPIDSelector.h:435: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGUD/Core/DGPIDSelector.h:439: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
+PWGUD/Core/DGPIDSelector.h:130: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGUD/Core/DGPIDSelector.h:132: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGUD/Core/DGPIDSelector.h:135: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGUD/Core/DGPIDSelector.h:137: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGUD/Core/DGPIDSelector.h:372: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGUD/Core/DGPIDSelector.h:376: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGUD/Core/DGPIDSelector.h:395: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `PWGUD/Core/DGSelector.h`
@@ -29534,7 +29074,7 @@ PWGUD/Tasks/CMakeLists.txt:87: error: Workflow name diff-mcdatascanner does not 
 PWGUD/Tasks/CMakeLists.txt:92: error: Workflow name diff-mcqa does not match its file name diffMCQA.cxx. (Matches diffMcqa.cxx.) [name/o2-workflow]
 PWGUD/Tasks/CMakeLists.txt:97: error: Workflow name diff-qa does not match its file name diffQA.cxx. (Matches diffQa.cxx.) [name/o2-workflow]
 PWGUD/Tasks/CMakeLists.txt:107: error: Workflow name upc-cand-analyzer does not match its file name upcCandidateAnalyzer.cxx. (Matches upcCandAnalyzer.cxx.) [name/o2-workflow]
-PWGUD/Tasks/CMakeLists.txt:112: error: Workflow name upc-cand-producer-qa does not match its file name upcCandidateProducerQa.cpp. (Matches upcCandProducerQa.cxx.) [name/o2-workflow]
+PWGUD/Tasks/CMakeLists.txt:112: error: Workflow name upc-cand-producer-qa does not match its file name upcCandidateProducerQa.cxx. (Matches upcCandProducerQa.cxx.) [name/o2-workflow]
 PWGUD/Tasks/CMakeLists.txt:127: error: Workflow name tautau13topo does not match its file name upcTauTau13topo.cxx. (Matches tautau13topo.cxx.) [name/o2-workflow]
 PWGUD/Tasks/CMakeLists.txt:152: error: Workflow name upc-photonuclear-jmg does not match its file name upcPhotonuclearAnalysisJMG.cxx. (Matches upcPhotonuclearJmg.cxx.) [name/o2-workflow]
 PWGUD/Tasks/CMakeLists.txt:162: error: Workflow name exclusive-two-protons-sg does not match its file name exclusiveTwoProtonsSG.cxx. (Matches exclusiveTwoProtonsSg.cxx.) [name/o2-workflow]
@@ -29596,15 +29136,6 @@ PWGUD/Tasks/dgCandAnalyzer.cxx:70: error: Use lowerCamelCase for names of config
 PWGUD/Tasks/diffMCDataScanner.cxx:402: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
 PWGUD/Tasks/diffMCDataScanner.cxx:65: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/diffMCDataScanner.cxx:153: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/diffMCDataScanner.cxx:166: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/diffMCDataScanner.cxx:201: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/diffMCDataScanner.cxx:216: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/diffMCDataScanner.cxx:254: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/diffMCDataScanner.cxx:314: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/diffMCDataScanner.cxx:356: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/diffMCDataScanner.cxx:382: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/diffMCDataScanner.cxx:400: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/diffMCDataScanner.cxx:459: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/diffMCDataScanner.cxx:142: error: Argument TCs& tracks is not const&. [const-ref-in-process]
 PWGUD/Tasks/diffMCDataScanner.cxx:142: error: Argument FWs& fwdtracks is not const&. [const-ref-in-process]
 PWGUD/Tasks/diffMCDataScanner.cxx:142: error: Argument globalTracks& goodTracks is not const&. [const-ref-in-process]
@@ -29658,10 +29189,6 @@ PWGUD/Tasks/diffMCQA.cxx:61: error: Use lowerCamelCase for names of configurable
 PWGUD/Tasks/diffQA.cxx:40: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/diffQA.cxx:445: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/diffQA.cxx:446: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGUD/Tasks/diffQA.cxx:660: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/diffQA.cxx:695: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/diffQA.cxx:886: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/diffQA.cxx:950: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/diffQA.cxx:262: error: Argument aod::Zdcs& zdcs is not const&. [const-ref-in-process]
 PWGUD/Tasks/diffQA.cxx:262: error: Argument aod::Calos& calos is not const&. [const-ref-in-process]
 PWGUD/Tasks/diffQA.cxx:1: error: Use constant references for table subscriptions in process functions. [const-ref-in-process]
@@ -29688,10 +29215,6 @@ PWGUD/Tasks/eventByevent.cxx:231: error: Do not use the TLorentzVector legacy cl
 PWGUD/Tasks/eventByevent.cxx:253: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/eventByevent.cxx:282: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/eventByevent.cxx:295: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGUD/Tasks/eventByevent.cxx:245: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/eventByevent.cxx:273: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/eventByevent.cxx:280: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/eventByevent.cxx:296: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/eventByevent.cxx:177: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/eventByevent.cxx:201: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/eventByevent.cxx:268: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -29757,7 +29280,6 @@ PWGUD/Tasks/exclusivePentaquark.cxx:185: error: Do not use the TLorentzVector le
 PWGUD/Tasks/exclusivePentaquark.cxx:187: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/exclusivePentaquark.cxx:233: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/exclusivePentaquark.cxx:243: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGUD/Tasks/exclusivePentaquark.cxx:138: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/exclusivePentaquark.cxx:88: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/exclusivePentaquark.cxx:110: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/exclusivePentaquark.cxx:149: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -29812,13 +29334,6 @@ PWGUD/Tasks/exclusivePhi.cxx:420: error: Do not use the TLorentzVector legacy cl
 PWGUD/Tasks/exclusivePhi.cxx:422: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/exclusivePhi.cxx:621: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/exclusivePhi.cxx:653: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGUD/Tasks/exclusivePhi.cxx:269: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/exclusivePhi.cxx:326: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/exclusivePhi.cxx:376: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/exclusivePhi.cxx:469: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/exclusivePhi.cxx:474: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/exclusivePhi.cxx:478: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/exclusivePhi.cxx:622: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/exclusivePhi.cxx:118: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/exclusivePhi.cxx:163: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/exclusivePhi.cxx:280: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -29876,7 +29391,6 @@ PWGUD/Tasks/exclusivePhiLeptons.cxx:147: error: Do not use the TLorentzVector le
 PWGUD/Tasks/exclusivePhiLeptons.cxx:152: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/exclusivePhiLeptons.cxx:153: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/exclusivePhiLeptons.cxx:204: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGUD/Tasks/exclusivePhiLeptons.cxx:160: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/exclusivePhiLeptons.cxx:90: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/exclusivePhiLeptons.cxx:134: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/exclusivePhiLeptons.cxx:172: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -29933,7 +29447,6 @@ PWGUD/Tasks/exclusivePhiLeptonsTrees.cxx:133: error: Do not use the TLorentzVect
 PWGUD/Tasks/exclusivePhiLeptonsTrees.cxx:134: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/exclusivePhiLeptonsTrees.cxx:194: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/exclusivePhiLeptonsTrees.cxx:230: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGUD/Tasks/exclusivePhiLeptonsTrees.cxx:147: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/exclusivePhiLeptonsTrees.cxx:101: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/exclusivePhiLeptonsTrees.cxx:168: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/exclusivePhiLeptonsTrees.cxx:171: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -29989,7 +29502,6 @@ PWGUD/Tasks/exclusiveTwoProtons.cxx:187: error: Do not use the TLorentzVector le
 PWGUD/Tasks/exclusiveTwoProtons.cxx:233: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/exclusiveTwoProtons.cxx:235: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/exclusiveTwoProtons.cxx:270: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGUD/Tasks/exclusiveTwoProtons.cxx:193: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/exclusiveTwoProtons.cxx:140: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/exclusiveTwoProtons.cxx:204: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/exclusiveTwoProtons.cxx:207: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -30051,7 +29563,6 @@ PWGUD/Tasks/exclusiveTwoProtonsSG.cxx:208: error: Do not use the TLorentzVector 
 PWGUD/Tasks/exclusiveTwoProtonsSG.cxx:258: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/exclusiveTwoProtonsSG.cxx:260: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/exclusiveTwoProtonsSG.cxx:295: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGUD/Tasks/exclusiveTwoProtonsSG.cxx:214: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/exclusiveTwoProtonsSG.cxx:148: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/exclusiveTwoProtonsSG.cxx:189: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/exclusiveTwoProtonsSG.cxx:225: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -30128,17 +29639,6 @@ PWGUD/Tasks/polarisationRho.cxx:349: error: Do not use the TLorentzVector legacy
 PWGUD/Tasks/polarisationRho.cxx:431: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/polarisationRho.cxx:36: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
 PWGUD/Tasks/polarisationRho.cxx:37: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-PWGUD/Tasks/polarisationRho.cxx:244: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/polarisationRho.cxx:263: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/polarisationRho.cxx:279: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/polarisationRho.cxx:307: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/polarisationRho.cxx:310: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/polarisationRho.cxx:313: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/polarisationRho.cxx:339: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/polarisationRho.cxx:364: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/polarisationRho.cxx:372: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/polarisationRho.cxx:388: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/polarisationRho.cxx:397: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/polarisationRho.cxx:130: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/polarisationRho.cxx:253: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/polarisationRho.cxx:262: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -30234,7 +29734,6 @@ PWGUD/Tasks/sgD0Analyzer.cxx:60: error: Use lowerCamelCase for names of configur
 
 ```text
 PWGUD/Tasks/sgExcUniverse.cxx:144: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGUD/Tasks/sgExcUniverse.cxx:143: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/sgExcUniverse.cxx:118: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/sgExcUniverse.cxx:120: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/sgExcUniverse.cxx:122: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -30359,13 +29858,6 @@ PWGUD/Tasks/sgExclusivePhi.cxx:463: error: Do not use the TLorentzVector legacy 
 PWGUD/Tasks/sgExclusivePhi.cxx:465: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/sgExclusivePhi.cxx:676: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/sgExclusivePhi.cxx:722: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGUD/Tasks/sgExclusivePhi.cxx:299: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/sgExclusivePhi.cxx:360: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/sgExclusivePhi.cxx:412: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/sgExclusivePhi.cxx:524: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/sgExclusivePhi.cxx:529: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/sgExclusivePhi.cxx:533: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/sgExclusivePhi.cxx:677: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/sgExclusivePhi.cxx:127: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/sgExclusivePhi.cxx:178: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/sgExclusivePhi.cxx:271: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -30432,9 +29924,6 @@ PWGUD/Tasks/sgExclusivePhiITSselections.cxx:170: error: Do not use the TLorentzV
 PWGUD/Tasks/sgExclusivePhiITSselections.cxx:232: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/sgExclusivePhiITSselections.cxx:316: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/sgExclusivePhiITSselections.cxx:359: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-PWGUD/Tasks/sgExclusivePhiITSselections.cxx:171: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/sgExclusivePhiITSselections.cxx:270: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/sgExclusivePhiITSselections.cxx:317: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/sgExclusivePhiITSselections.cxx:65: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/sgExclusivePhiITSselections.cxx:109: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/sgExclusivePhiITSselections.cxx:185: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -30477,10 +29966,6 @@ PWGUD/Tasks/sgFITAnalyzer.cxx:379: error: Avoid hard-coded PDG codes. Use named 
 PWGUD/Tasks/sgFITAnalyzer.cxx:380: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
 PWGUD/Tasks/sgFITAnalyzer.cxx:379: error: Use o2::constants::physics::Mass... instead of calling a database method for a known PDG code. [pdg/known-mass]
 PWGUD/Tasks/sgFITAnalyzer.cxx:380: error: Use o2::constants::physics::Mass... instead of calling a database method for a known PDG code. [pdg/known-mass]
-PWGUD/Tasks/sgFITAnalyzer.cxx:414: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/sgFITAnalyzer.cxx:427: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/sgFITAnalyzer.cxx:433: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/sgFITAnalyzer.cxx:740: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/sgFITAnalyzer.cxx:818: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/sgFITAnalyzer.cxx:824: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/sgFITAnalyzer.cxx:830: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
@@ -30554,8 +30039,6 @@ PWGUD/Tasks/sgFourPiAnalyzer.cxx:115: error: Do not use the TLorentzVector legac
 PWGUD/Tasks/sgFourPiAnalyzer.cxx:122: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/sgFourPiAnalyzer.cxx:99: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
 PWGUD/Tasks/sgFourPiAnalyzer.cxx:99: error: Use o2::constants::physics::Mass... instead of calling a database method for a known PDG code. [pdg/known-mass]
-PWGUD/Tasks/sgFourPiAnalyzer.cxx:117: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/sgFourPiAnalyzer.cxx:131: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/sgFourPiAnalyzer.cxx:102: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/sgFourPiAnalyzer.cxx:130: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/sgFourPiAnalyzer.cxx:140: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -30636,7 +30119,6 @@ PWGUD/Tasks/sgPIDAnalyzer.cxx:42: error: Use lowerCamelCase for names of configu
 #### `PWGUD/Tasks/sgPIDSpectra.cxx`
 
 ```text
-PWGUD/Tasks/sgPIDSpectra.cxx:156: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/sgPIDSpectra.cxx:274: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/sgPIDSpectra.cxx:363: error: Device names sgpidspectra and s-g-p-i-d-spectra generated from the specified task name sgpidspectra and from the struct name SGPIDSpectra, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to Sgpidspectra and removing TaskName. [name/o2-task]
 PWGUD/Tasks/sgPIDSpectra.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
@@ -30660,8 +30142,6 @@ PWGUD/Tasks/sgPIDSpectra.cxx:58: error: Use lowerCamelCase for names of configur
 #### `PWGUD/Tasks/sgPIDSpectraTable.cxx`
 
 ```text
-PWGUD/Tasks/sgPIDSpectraTable.cxx:107: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/sgPIDSpectraTable.cxx:116: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/sgPIDSpectraTable.cxx:83: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/sgPIDSpectraTable.cxx:140: error: Device names sgpidspectratable and s-g-p-i-d-spectra-table generated from the specified task name sgpidspectratable and from the struct name SGPIDSpectraTable, respectively, differ in hyphenation. Consider fixing capitalisation of the struct name to Sgpidspectratable and removing TaskName. [name/o2-task]
 PWGUD/Tasks/sgPIDSpectraTable.cxx:1: error: Specify task name only when it cannot be derived from the struct name. Only append to the default name. [name/o2-task]
@@ -30698,8 +30178,6 @@ PWGUD/Tasks/sgSixPiAnalyzer.cxx:114: error: Do not use the TLorentzVector legacy
 PWGUD/Tasks/sgSixPiAnalyzer.cxx:121: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/sgSixPiAnalyzer.cxx:98: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
 PWGUD/Tasks/sgSixPiAnalyzer.cxx:98: error: Use o2::constants::physics::Mass... instead of calling a database method for a known PDG code. [pdg/known-mass]
-PWGUD/Tasks/sgSixPiAnalyzer.cxx:116: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/sgSixPiAnalyzer.cxx:130: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/sgSixPiAnalyzer.cxx:101: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/sgSixPiAnalyzer.cxx:129: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/sgSixPiAnalyzer.cxx:139: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -30816,8 +30294,6 @@ PWGUD/Tasks/sgTwoPiAnalyzer.cxx:131: error: Do not use the TLorentzVector legacy
 PWGUD/Tasks/sgTwoPiAnalyzer.cxx:139: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/sgTwoPiAnalyzer.cxx:115: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
 PWGUD/Tasks/sgTwoPiAnalyzer.cxx:115: error: Use o2::constants::physics::Mass... instead of calling a database method for a known PDG code. [pdg/known-mass]
-PWGUD/Tasks/sgTwoPiAnalyzer.cxx:134: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/sgTwoPiAnalyzer.cxx:148: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/sgTwoPiAnalyzer.cxx:118: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/sgTwoPiAnalyzer.cxx:147: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/sgTwoPiAnalyzer.cxx:157: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -30933,6 +30409,21 @@ PWGUD/Tasks/upcCandidateAnalyzer.cxx:68: error: Use lowerCamelCase for names of 
 PWGUD/Tasks/upcCandidateAnalyzer.cxx:69: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGUD/Tasks/upcCandidateAnalyzer.cxx:70: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
 PWGUD/Tasks/upcCandidateAnalyzer.cxx:71: error: Use lowerCamelCase for names of configurables and use the same name for the struct member as for the JSON string. (Declare the type and names on the same line.) [name/configurable]
+```
+
+#### `PWGUD/Tasks/upcCandidateProducerQa.cxx`
+
+```text
+PWGUD/Tasks/upcCandidateProducerQa.cxx:99: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGUD/Tasks/upcCandidateProducerQa.cxx:122: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGUD/Tasks/upcCandidateProducerQa.cxx:128: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGUD/Tasks/upcCandidateProducerQa.cxx:134: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGUD/Tasks/upcCandidateProducerQa.cxx:140: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGUD/Tasks/upcCandidateProducerQa.cxx:146: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGUD/Tasks/upcCandidateProducerQa.cxx:152: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGUD/Tasks/upcCandidateProducerQa.cxx:158: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGUD/Tasks/upcCandidateProducerQa.cxx:168: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+PWGUD/Tasks/upcCandidateProducerQa.cxx:1: error: Name of a workflow file must match the name of the main struct in it (without the PWG prefix). (Class implementation files should be in "Core" directories.) [name/workflow-file]
 ```
 
 #### `PWGUD/Tasks/upcForward.cxx`
@@ -31064,14 +30555,6 @@ PWGUD/Tasks/upcPionAnalysis.cxx:616: error: Do not use the TLorentzVector legacy
 PWGUD/Tasks/upcPionAnalysis.cxx:669: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/upcPionAnalysis.cxx:746: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 PWGUD/Tasks/upcPionAnalysis.cxx:275: error: Use RecoDecay::constrainAngle to restrict angle to a given range. [two-pi-add-subtract]
-PWGUD/Tasks/upcPionAnalysis.cxx:495: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/upcPionAnalysis.cxx:530: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/upcPionAnalysis.cxx:561: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/upcPionAnalysis.cxx:603: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/upcPionAnalysis.cxx:617: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/upcPionAnalysis.cxx:658: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/upcPionAnalysis.cxx:671: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
-PWGUD/Tasks/upcPionAnalysis.cxx:716: error: Use constant references for non-modified iterators in range-based for loops. [const-ref-in-for-loop]
 PWGUD/Tasks/upcPionAnalysis.cxx:329: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/upcPionAnalysis.cxx:456: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 PWGUD/Tasks/upcPionAnalysis.cxx:534: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]

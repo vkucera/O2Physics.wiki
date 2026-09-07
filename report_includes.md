@@ -12,24 +12,24 @@ To access the full raw file, add `.md` in the URL.
 | `explicit-relative-path`   | 11 |
 | `incomplete-absolute-path` | 30 |
 | `incomplete-relative-path` | 1 |
-| `wrong-format-external`    | 15 |
-| total                      | 58 |
+| `wrong-format-external`    | 16 |
+| total                      | 59 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 5 | 0.201 |
+| [`ALICE3`](#alice3)                 | 5 | 0.2 |
 | [`Common`](#common)                 | 3 | 0.0704 |
 | [`DPG`](#dpg)                       | 1 | 0.0303 |
-| [`EventFiltering`](#eventfiltering) | 11 | 0.643 |
+| [`EventFiltering`](#eventfiltering) | 11 | 0.642 |
 | [`PWGDQ`](#pwgdq)                   | 7 | 0.105 |
-| [`PWGEM`](#pwgem)                   | 3 | 0.0348 |
-| [`PWGHF`](#pwghf)                   | 1 | 0.00812 |
-| [`PWGJE`](#pwgje)                   | 7 | 0.0892 |
-| [`PWGLF`](#pwglf)                   | 8 | 0.0335 |
+| [`PWGEM`](#pwgem)                   | 3 | 0.0363 |
+| [`PWGHF`](#pwghf)                   | 1 | 0.00816 |
+| [`PWGJE`](#pwgje)                   | 7 | 0.0889 |
+| [`PWGLF`](#pwglf)                   | 9 | 0.0367 |
 | [`PWGMM`](#pwgmm)                   | 12 | 0.541 |
-| total                               | 58 | 0.057 |
+| total                               | 59 | 0.0578 |
 
 ## Issues
 
@@ -278,6 +278,12 @@ PWGJE/Tasks/v0QA.cxx:17: Incomplete absolute path JetDerivedDataUtilities.h to P
 ```
 
 ### PWGLF
+
+#### `PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx`
+
+```text
+PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx:520: Wrong include format for external header PWGLF/Utils/EventSelectionFlagsMapping.def [wrong-format-external]
+```
 
 #### `PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx`
 
