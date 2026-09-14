@@ -12,24 +12,23 @@ To access the full raw file, add `.md` in the URL.
 | `explicit-relative-path`   | 11 |
 | `incomplete-absolute-path` | 30 |
 | `incomplete-relative-path` | 1 |
-| `wrong-format-external`    | 16 |
-| total                      | 59 |
+| `wrong-format-external`    | 9 |
+| total                      | 52 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`ALICE3`](#alice3)                 | 5 | 0.2 |
-| [`Common`](#common)                 | 3 | 0.0704 |
-| [`DPG`](#dpg)                       | 1 | 0.0303 |
+| [`Common`](#common)                 | 3 | 0.0712 |
+| [`DPG`](#dpg)                       | 1 | 0.0301 |
 | [`EventFiltering`](#eventfiltering) | 11 | 0.642 |
-| [`PWGDQ`](#pwgdq)                   | 7 | 0.105 |
-| [`PWGEM`](#pwgem)                   | 3 | 0.0363 |
-| [`PWGHF`](#pwghf)                   | 1 | 0.00816 |
-| [`PWGJE`](#pwgje)                   | 7 | 0.0889 |
-| [`PWGLF`](#pwglf)                   | 9 | 0.0367 |
-| [`PWGMM`](#pwgmm)                   | 12 | 0.541 |
-| total                               | 59 | 0.0578 |
+| [`PWGEM`](#pwgem)                   | 3 | 0.0358 |
+| [`PWGHF`](#pwghf)                   | 1 | 0.00815 |
+| [`PWGJE`](#pwgje)                   | 7 | 0.0882 |
+| [`PWGLF`](#pwglf)                   | 9 | 0.0364 |
+| [`PWGMM`](#pwgmm)                   | 12 | 0.545 |
+| total                               | 52 | 0.0506 |
 
 ## Issues
 
@@ -159,50 +158,6 @@ EventFiltering/PWGUD/diffractionBCFilter.cxx:16: Explicit relative path ../filte
 
 ```text
 EventFiltering/PWGUD/diffractionFilter.cxx:16: Explicit relative path ../filterTables.h [explicit-relative-path]
-```
-
-### PWGDQ
-
-#### `PWGDQ/Tasks/tableReader_withAssoc_AsymmetricPairing_workflowSpec.cxx`
-
-```text
-PWGDQ/Tasks/tableReader_withAssoc_AsymmetricPairing_workflowSpec.cxx:15: Wrong include format for external header PWGDQ/Tasks/tableReader_withAssoc.cxx [wrong-format-external]
-```
-
-#### `PWGDQ/Tasks/tableReader_withAssoc_DileptonTrackPairing_workflowSpec.cxx`
-
-```text
-PWGDQ/Tasks/tableReader_withAssoc_DileptonTrackPairing_workflowSpec.cxx:15: Wrong include format for external header PWGDQ/Tasks/tableReader_withAssoc.cxx [wrong-format-external]
-```
-
-#### `PWGDQ/Tasks/tableReader_withAssoc_DileptonTrackTrackPairing_workflowSpec.cxx`
-
-```text
-PWGDQ/Tasks/tableReader_withAssoc_DileptonTrackTrackPairing_workflowSpec.cxx:15: Wrong include format for external header PWGDQ/Tasks/tableReader_withAssoc.cxx [wrong-format-external]
-```
-
-#### `PWGDQ/Tasks/tableReader_withAssoc_SameEventPairingBarrelOnly_workflowSpec.cxx`
-
-```text
-PWGDQ/Tasks/tableReader_withAssoc_SameEventPairingBarrelOnly_workflowSpec.cxx:15: Wrong include format for external header PWGDQ/Tasks/tableReader_withAssoc.cxx [wrong-format-external]
-```
-
-#### `PWGDQ/Tasks/tableReader_withAssoc_SameEventPairingMuonOnly_workflowSpec.cxx`
-
-```text
-PWGDQ/Tasks/tableReader_withAssoc_SameEventPairingMuonOnly_workflowSpec.cxx:15: Wrong include format for external header PWGDQ/Tasks/tableReader_withAssoc.cxx [wrong-format-external]
-```
-
-#### `PWGDQ/Tasks/tableReader_withAssoc_SameEventPairing_workflowSpec.cxx`
-
-```text
-PWGDQ/Tasks/tableReader_withAssoc_SameEventPairing_workflowSpec.cxx:15: Wrong include format for external header PWGDQ/Tasks/tableReader_withAssoc.cxx [wrong-format-external]
-```
-
-#### `PWGDQ/Tasks/tableReader_withAssoc_workflowSpec.cxx`
-
-```text
-PWGDQ/Tasks/tableReader_withAssoc_workflowSpec.cxx:15: Wrong include format for external header PWGDQ/Tasks/tableReader_withAssoc.cxx [wrong-format-external]
 ```
 
 ### PWGEM

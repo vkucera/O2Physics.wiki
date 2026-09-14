@@ -8,42 +8,42 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `build/header_guard`            | 3 |
+| `build/header_guard`            | 2 |
 | `build/include`                 | 1 |
-| `build/include_what_you_use`    | 16 |
+| `build/include_what_you_use`    | 14 |
 | `readability/alt_tokens`        | 90 |
-| `readability/braces`            | 31 |
-| `readability/casting`           | 241 |
+| `readability/braces`            | 30 |
+| `readability/casting`           | 237 |
 | `readability/inheritance`       | 41 |
 | `readability/multiline_comment` | 2 |
-| `runtime/arrays`                | 14 |
+| `runtime/arrays`                | 13 |
 | `runtime/explicit`              | 13 |
-| `runtime/int`                   | 37 |
+| `runtime/int`                   | 39 |
 | `runtime/string`                | 10 |
 | `whitespace/empty_if_body`      | 2 |
 | `whitespace/newline`            | 14 |
 | `whitespace/parens`             | 28 |
-| total                           | 543 |
+| total                           | 536 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`ALICE3`](#alice3)                 | 5 | 0.2 |
-| [`Common`](#common)                 | 36 | 0.845 |
-| [`DPG`](#dpg)                       | 15 | 0.455 |
+| [`Common`](#common)                 | 36 | 0.855 |
+| [`DPG`](#dpg)                       | 15 | 0.451 |
 | [`EventFiltering`](#eventfiltering) | 7 | 0.408 |
-| [`PWGCF`](#pwgcf)                   | 216 | 0.987 |
-| [`PWGDQ`](#pwgdq)                   | 8 | 0.12 |
-| [`PWGEM`](#pwgem)                   | 33 | 0.4 |
+| [`PWGCF`](#pwgcf)                   | 216 | 0.979 |
+| [`PWGDQ`](#pwgdq)                   | 8 | 0.119 |
+| [`PWGEM`](#pwgem)                   | 33 | 0.394 |
 | [`PWGHF`](#pwghf)                   | 2 | 0.0163 |
-| [`PWGJE`](#pwgje)                   | 27 | 0.343 |
-| [`PWGLF`](#pwglf)                   | 153 | 0.623 |
-| [`PWGMM`](#pwgmm)                   | 18 | 0.812 |
-| [`PWGUD`](#pwgud)                   | 9 | 0.183 |
-| [`Tools`](#tools)                   | 3 | 0.522 |
+| [`PWGJE`](#pwgje)                   | 27 | 0.34 |
+| [`PWGLF`](#pwglf)                   | 146 | 0.59 |
+| [`PWGMM`](#pwgmm)                   | 18 | 0.817 |
+| [`PWGUD`](#pwgud)                   | 9 | 0.182 |
+| [`Tools`](#tools)                   | 3 | 0.504 |
 | [`Tutorials`](#tutorials)           | 11 | 1.02 |
-| total                               | 543 | 0.532 |
+| total                               | 536 | 0.522 |
 
 ## Issues
 
@@ -64,8 +64,8 @@ ALICE3/Core/FlatTrackSmearer.h:67:  Do not use variable-length arrays.  Use an a
 #### `ALICE3/TableProducer/alice3TrackingTranslator.cxx`
 
 ```text
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:443:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:491:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:441:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:489:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 ```
 
 #### `ALICE3/Tasks/alice3-qa-multiplicity.cxx`
@@ -157,7 +157,7 @@ Common/Tasks/multiplicityQa.cxx:350:  Using C-style cast.  Use static_cast<uint3
 #### `Common/Tools/Multiplicity/MultModule.h`
 
 ```text
-Common/Tools/Multiplicity/MultModule.h:482:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
+Common/Tools/Multiplicity/MultModule.h:483:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
 ```
 
 #### `Common/Tools/Multiplicity/multCalibrator.cxx`
@@ -202,7 +202,7 @@ DPG/Tasks/AOTTrack/qaEventTrackLite.h:109:  Use int16_t/int64_t/etc, rather than
 #### `DPG/Tasks/AOTTrack/qaTrackSplitting.cxx`
 
 ```text
-DPG/Tasks/AOTTrack/qaTrackSplitting.cxx:103:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+DPG/Tasks/AOTTrack/qaTrackSplitting.cxx:102:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 ```
 
 #### `DPG/Tasks/Monitor/MC/taskMcSimpleQC.cxx`
@@ -741,8 +741,15 @@ PWGLF/TableProducer/Common/lfTPCPID.cxx:92:  Single-parameter constructors shoul
 #### `PWGLF/TableProducer/Common/zdc2stagecalibration.cxx`
 
 ```text
-PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:171:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:178:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:217:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:224:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:230:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+```
+
+#### `PWGLF/TableProducer/Common/zdcvector.cxx`
+
+```text
+PWGLF/TableProducer/Common/zdcvector.cxx:243:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
 #### `PWGLF/TableProducer/Nuspex/hyhe4builder.cxx`
@@ -781,17 +788,6 @@ PWGLF/TableProducer/Resonances/xi1530kaonreducedtable.cxx:512:  Use int16_t/int6
 ```text
 PWGLF/TableProducer/Strangeness/cascadefinder.cxx:226:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 PWGLF/TableProducer/Strangeness/cascadefinder.cxx:316:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-```
-
-#### `PWGLF/TableProducer/Strangeness/cascadeflow.cxx`
-
-```text
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1407:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:1738:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2189:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2214:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2395:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/TableProducer/Strangeness/cascadeflow.cxx:2554:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/lambdakzerofinder.cxx`
@@ -910,18 +906,6 @@ PWGLF/Tasks/Resonances/lambdav2.cxx:221:  If an else has a brace on one side, it
 PWGLF/Tasks/Resonances/lambdav2.cxx:230:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 ```
 
-#### `PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx`
-
-```text
-PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:1254:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-```
-
-#### `PWGLF/Tasks/Strangeness/lambdapolsp.cxx`
-
-```text
-PWGLF/Tasks/Strangeness/lambdapolsp.cxx:644:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-```
-
 #### `PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx`
 
 ```text
@@ -985,7 +969,6 @@ PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:2209:  Use int16_t/int64_t/etc
 #### `PWGLF/Utils/mcCentralityModule.h`
 
 ```text
-PWGLF/Utils/mcCentralityModule.h:736:  #endif line should be "#endif  // PWGLF_UTILS_MCCENTRALITYMODULE_H_"  [build/header_guard] [5]
 PWGLF/Utils/mcCentralityModule.h:260:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
 PWGLF/Utils/mcCentralityModule.h:379:  Using C-style cast.  Use reinterpret_cast<THist*>(...) instead  [readability/casting] [4]
 PWGLF/Utils/mcCentralityModule.h:408:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
