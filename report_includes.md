@@ -12,33 +12,27 @@ To access the full raw file, add `.md` in the URL.
 | `explicit-relative-path`   | 11 |
 | `incomplete-absolute-path` | 30 |
 | `incomplete-relative-path` | 1 |
-| `wrong-format-external`    | 9 |
-| total                      | 52 |
+| `wrong-format-external`    | 8 |
+| total                      | 51 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 5 | 0.2 |
-| [`Common`](#common)                 | 3 | 0.0712 |
+| [`ALICE3`](#alice3)                 | 4 | 0.166 |
+| [`Common`](#common)                 | 3 | 0.0707 |
 | [`DPG`](#dpg)                       | 1 | 0.0301 |
 | [`EventFiltering`](#eventfiltering) | 11 | 0.642 |
-| [`PWGEM`](#pwgem)                   | 3 | 0.0358 |
-| [`PWGHF`](#pwghf)                   | 1 | 0.00815 |
-| [`PWGJE`](#pwgje)                   | 7 | 0.0882 |
-| [`PWGLF`](#pwglf)                   | 9 | 0.0364 |
+| [`PWGEM`](#pwgem)                   | 3 | 0.0348 |
+| [`PWGHF`](#pwghf)                   | 1 | 0.00802 |
+| [`PWGJE`](#pwgje)                   | 7 | 0.0869 |
+| [`PWGLF`](#pwglf)                   | 9 | 0.0356 |
 | [`PWGMM`](#pwgmm)                   | 12 | 0.545 |
-| total                               | 52 | 0.0506 |
+| total                               | 51 | 0.0487 |
 
 ## Issues
 
 ### ALICE3
-
-#### `ALICE3/Core/DelphesO2LutWriter.cxx`
-
-```text
-ALICE3/Core/DelphesO2LutWriter.cxx:53: Wrong include format for external header fwdRes.C [wrong-format-external]
-```
 
 #### `ALICE3/TableProducer/OTF/onTheFlyDetectorGeometryProvider.cxx`
 
