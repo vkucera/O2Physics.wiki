@@ -24,11 +24,11 @@ To access the full raw file, add `.md` in the URL.
 | [`DPG`](#dpg)                       | 1 | 0.0301 |
 | [`EventFiltering`](#eventfiltering) | 11 | 0.642 |
 | [`PWGEM`](#pwgem)                   | 3 | 0.0348 |
-| [`PWGHF`](#pwghf)                   | 1 | 0.00802 |
-| [`PWGJE`](#pwgje)                   | 7 | 0.0869 |
-| [`PWGLF`](#pwglf)                   | 9 | 0.0356 |
-| [`PWGMM`](#pwgmm)                   | 12 | 0.545 |
-| total                               | 51 | 0.0487 |
+| [`PWGHF`](#pwghf)                   | 1 | 0.0079 |
+| [`PWGJE`](#pwgje)                   | 7 | 0.0866 |
+| [`PWGLF`](#pwglf)                   | 9 | 0.035 |
+| [`PWGMM`](#pwgmm)                   | 12 | 0.562 |
+| total                               | 51 | 0.0484 |
 
 ## Issues
 
