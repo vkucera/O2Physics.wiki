@@ -8,41 +8,36 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `build/header_guard`            | 2 |
-| `build/include_what_you_use`    | 15 |
-| `readability/alt_tokens`        | 90 |
-| `readability/braces`            | 32 |
-| `readability/casting`           | 237 |
-| `readability/inheritance`       | 41 |
-| `readability/multiline_comment` | 3 |
-| `runtime/arrays`                | 12 |
-| `runtime/explicit`              | 13 |
-| `runtime/int`                   | 39 |
-| `runtime/string`                | 10 |
-| `whitespace/empty_if_body`      | 2 |
-| `whitespace/newline`            | 14 |
-| `whitespace/parens`             | 28 |
-| total                           | 538 |
+| `build/include_what_you_use` | 1 |
+| `readability/braces`         | 6 |
+| `readability/casting`        | 237 |
+| `readability/inheritance`    | 41 |
+| `runtime/arrays`             | 12 |
+| `runtime/explicit`           | 13 |
+| `runtime/int`                | 39 |
+| `runtime/string`             | 10 |
+| `whitespace/empty_if_body`   | 2 |
+| total                        | 361 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 3 | 0.124 |
-| [`Common`](#common)                 | 36 | 0.849 |
-| [`DPG`](#dpg)                       | 15 | 0.451 |
+| [`ALICE3`](#alice3)                 | 3 | 0.123 |
+| [`Common`](#common)                 | 28 | 0.659 |
+| [`DPG`](#dpg)                       | 8 | 0.241 |
 | [`EventFiltering`](#eventfiltering) | 7 | 0.408 |
-| [`PWGCF`](#pwgcf)                   | 217 | 0.94 |
-| [`PWGDQ`](#pwgdq)                   | 8 | 0.119 |
-| [`PWGEM`](#pwgem)                   | 33 | 0.383 |
+| [`PWGCF`](#pwgcf)                   | 97 | 0.415 |
+| [`PWGDQ`](#pwgdq)                   | 1 | 0.0148 |
+| [`PWGEM`](#pwgem)                   | 30 | 0.348 |
 | [`PWGHF`](#pwghf)                   | 2 | 0.0158 |
-| [`PWGJE`](#pwgje)                   | 27 | 0.334 |
-| [`PWGLF`](#pwglf)                   | 149 | 0.579 |
-| [`PWGMM`](#pwgmm)                   | 18 | 0.844 |
-| [`PWGUD`](#pwgud)                   | 9 | 0.18 |
-| [`Tools`](#tools)                   | 3 | 0.504 |
-| [`Tutorials`](#tutorials)           | 11 | 1.02 |
-| total                               | 538 | 0.51 |
+| [`PWGJE`](#pwgje)                   | 18 | 0.221 |
+| [`PWGLF`](#pwglf)                   | 136 | 0.517 |
+| [`PWGMM`](#pwgmm)                   | 14 | 0.656 |
+| [`PWGUD`](#pwgud)                   | 7 | 0.135 |
+| [`Tools`](#tools)                   | 3 | 0.493 |
+| [`Tutorials`](#tutorials)           | 7 | 0.648 |
+| total                               | 361 | 0.339 |
 
 ## Issues
 
@@ -94,19 +89,6 @@ Common/Core/PID/TPCPIDResponse.h:191:  Use int16_t/int64_t/etc, rather than the 
 Common/Core/TrackSelection.cxx:40:  For a static/global string constant, use a C style string instead: "const char TrackSelection::mCutNames[]".  [runtime/string] [4]
 ```
 
-#### `Common/DataModel/Centrality.h`
-
-```text
-Common/DataModel/Centrality.h:103:  You don't need a ; after a }  [readability/braces] [4]
-Common/DataModel/Centrality.h:104:  You don't need a ; after a }  [readability/braces] [4]
-Common/DataModel/Centrality.h:105:  You don't need a ; after a }  [readability/braces] [4]
-Common/DataModel/Centrality.h:110:  You don't need a ; after a }  [readability/braces] [4]
-Common/DataModel/Centrality.h:111:  You don't need a ; after a }  [readability/braces] [4]
-Common/DataModel/Centrality.h:112:  You don't need a ; after a }  [readability/braces] [4]
-Common/DataModel/Centrality.h:113:  You don't need a ; after a }  [readability/braces] [4]
-Common/DataModel/Centrality.h:114:  You don't need a ; after a }  [readability/braces] [4]
-```
-
 #### `Common/TableProducer/match-mft-ft0.cxx`
 
 ```text
@@ -155,23 +137,6 @@ Common/Tools/Multiplicity/multCalibrator.cxx:357:  Do not use variable-length ar
 ```
 
 ### DPG
-
-#### `DPG/Tasks/AOTEvent/detectorOccupancyQa.cxx`
-
-```text
-DPG/Tasks/AOTEvent/detectorOccupancyQa.cxx:1103:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-DPG/Tasks/AOTEvent/detectorOccupancyQa.cxx:1103:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-DPG/Tasks/AOTEvent/detectorOccupancyQa.cxx:1115:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-DPG/Tasks/AOTEvent/detectorOccupancyQa.cxx:1115:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-DPG/Tasks/AOTEvent/detectorOccupancyQa.cxx:1404:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-DPG/Tasks/AOTEvent/detectorOccupancyQa.cxx:1466:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-```
-
-#### `DPG/Tasks/AOTEvent/lightIonsEvSelQa.cxx`
-
-```text
-DPG/Tasks/AOTEvent/lightIonsEvSelQa.cxx:996:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-```
 
 #### `DPG/Tasks/AOTTrack/qaEventTrackLite.cxx`
 
@@ -254,18 +219,6 @@ PWGCF/Core/CorrelationContainer.cxx:1432:  Using C-style cast.  Use reinterpret_
 PWGCF/EbyEFluctuations/Tasks/NetProtonCumulants.cxx:197:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
-#### `PWGCF/Femto3D/Tasks/multEstimator.cxx`
-
-```text
-PWGCF/Femto3D/Tasks/multEstimator.cxx:176:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
-```
-
-#### `PWGCF/FemtoWorld/Core/FemtoWorldObjectSelection.h`
-
-```text
-PWGCF/FemtoWorld/Core/FemtoWorldObjectSelection.h:183:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-```
-
 #### `PWGCF/FemtoWorld/Core/FemtoWorldTrackSelection.h`
 
 ```text
@@ -276,12 +229,6 @@ PWGCF/FemtoWorld/Core/FemtoWorldTrackSelection.h:99:  You don't need a ; after a
 
 ```text
 PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:91:  You don't need a ; after a }  [readability/braces] [4]
-PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:345:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:345:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:345:  Use operator && instead of and  [readability/alt_tokens] [2]
-PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:392:  Use operator && instead of and  [readability/alt_tokens] [2]
-PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:418:  Use operator && instead of and  [readability/alt_tokens] [2]
-PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:477:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 ```
 
 #### `PWGCF/FemtoWorld/Tasks/femtoWorldPairTaskTrackTrack.cxx`
@@ -304,31 +251,9 @@ PWGCF/MultiparticleCorrelations/Tasks/multiparticle-correlations-ar.cxx:206:  Fo
 PWGCF/MultiparticleCorrelations/Tasks/multiparticle-correlations-ar.cxx:1307:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
 ```
 
-#### `PWGCF/Tutorial/CFTutorialTask4.cxx`
-
-```text
-PWGCF/Tutorial/CFTutorialTask4.cxx:126:  Use operator || instead of or  [readability/alt_tokens] [2]
-```
-
-#### `PWGCF/Tutorial/CFTutorialTask5.cxx`
-
-```text
-PWGCF/Tutorial/CFTutorialTask5.cxx:136:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/Tutorial/CFTutorialTask5.cxx:159:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/Tutorial/CFTutorialTask5.cxx:187:  Use operator || instead of or  [readability/alt_tokens] [2]
-```
-
 #### `PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx`
 
 ```text
-PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:69:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:87:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:315:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:315:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:315:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:338:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:338:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:338:  Use operator || instead of or  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:477:  If statement had no body and no else clause  [whitespace/empty_if_body] [4]
 ```
 
@@ -336,23 +261,7 @@ PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:477:  If 
 
 ```text
 PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:114:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:144:  Use operator && instead of and  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:234:  If statement had no body and no else clause  [whitespace/empty_if_body] [4]
-```
-
-#### `PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx`
-
-```text
-PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:79:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:238:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:238:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:238:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:260:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:260:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:260:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:284:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:284:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.cxx:284:  Use operator || instead of or  [readability/alt_tokens] [2]
 ```
 
 #### `PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.h`
@@ -363,60 +272,15 @@ PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.h:136:  "virtua
 PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.h:137:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 ```
 
-#### `PWGCF/TwoParticleCorrelations/Core/SelectionFilterAndAnalysis.cxx`
-
-```text
-PWGCF/TwoParticleCorrelations/Core/SelectionFilterAndAnalysis.cxx:56:  Use operator ! instead of not  [readability/alt_tokens] [2]
-```
-
 #### `PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx`
 
 ```text
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:54:  Use operator ! instead of not  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:120:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:151:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:151:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:224:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:224:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:230:  Use operator ! instead of not  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:254:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:285:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:285:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:358:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:358:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:364:  Use operator ! instead of not  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:390:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:423:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:423:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:501:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:501:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:508:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:508:  Use operator || instead of or  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:534:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:567:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:567:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:644:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:644:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:651:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:651:  Use operator || instead of or  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:682:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:684:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:719:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:719:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:719:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:761:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:761:  Use operator && instead of and  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:843:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:843:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:843:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:861:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:861:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:970:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:970:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:1029:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:1029:  Use operator && instead of and  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:1041:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:1042:  Use operator ! instead of not  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:1191:  For a static/global string constant, use a C style string instead: "const char TrackSelectionBrick::mCutNames[]".  [runtime/string] [4]
 ```
 
@@ -446,8 +310,6 @@ PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:256:  "virtual" is
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:260:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:261:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:262:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:281:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:281:  Use operator && instead of and  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:300:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:301:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:306:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
@@ -456,8 +318,6 @@ PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:330:  "virtual" is
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:334:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:335:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:336:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:355:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:355:  Use operator || instead of or  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:374:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:375:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:380:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
@@ -476,55 +336,12 @@ PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:470:  "virtual" is
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:513:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:514:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:535:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:540:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:540:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:540:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:541:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:541:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:541:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:542:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:542:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:542:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:543:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:543:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:543:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:544:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:544:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:544:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:545:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:545:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:545:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:580:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:581:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:582:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:583:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:584:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:585:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:586:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:587:  Use operator ! instead of not  [readability/alt_tokens] [2]
 ```
 
 #### `PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx`
 
 ```text
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:79:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:97:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:181:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:182:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:183:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:184:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:185:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:186:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:187:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:188:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:189:  Use operator || instead of or  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:235:  Using C-style cast.  Use reinterpret_cast<SpecialCutBrick*>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:297:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:297:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:297:  Use operator || instead of or  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:342:  Extra space before ( in function call  [whitespace/parens] [4]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:342:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:342:  Use operator || instead of or  [readability/alt_tokens] [2]
 PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:361:  Using C-style cast.  Use reinterpret_cast<TrackSelectionBrick*>(...) instead  [readability/casting] [4]
 PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:366:  Using C-style cast.  Use reinterpret_cast<TrackSelectionBrick*>(...) instead  [readability/casting] [4]
 PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:371:  Using C-style cast.  Use reinterpret_cast<TrackSelectionBrick*>(...) instead  [readability/casting] [4]
@@ -540,8 +357,6 @@ PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:445:  Usi
 
 ```text
 PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.h:170:  Using C-style cast.  Use reinterpret_cast<TrackSelectionBrick*>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.h:197:  Use operator ! instead of not  [readability/alt_tokens] [2]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.h:202:  Use operator ! instead of not  [readability/alt_tokens] [2]
 ```
 
 ### PWGDQ
@@ -552,56 +367,7 @@ PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.h:202:  Use o
 PWGDQ/Core/AnalysisCompositeCut.h:30:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
 ```
 
-#### `PWGDQ/Core/MCSignal.h`
-
-```text
-PWGDQ/Core/MCSignal.h:334:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
-```
-
-#### `PWGDQ/Macros/fit_library/CB2Pdf.cxx`
-
-```text
-PWGDQ/Macros/fit_library/CB2Pdf.cxx:67:  Use operator && instead of and  [readability/alt_tokens] [2]
-```
-
-#### `PWGDQ/Macros/fit_library/CB2Pdf.h`
-
-```text
-PWGDQ/Macros/fit_library/CB2Pdf.h:28:  You don't need a ; after a }  [readability/braces] [4]
-```
-
-#### `PWGDQ/Macros/fit_library/ExpPdf.h`
-
-```text
-PWGDQ/Macros/fit_library/ExpPdf.h:28:  You don't need a ; after a }  [readability/braces] [4]
-```
-
-#### `PWGDQ/Macros/fit_library/GausPdf.h`
-
-```text
-PWGDQ/Macros/fit_library/GausPdf.h:28:  You don't need a ; after a }  [readability/braces] [4]
-```
-
-#### `PWGDQ/Macros/fit_library/Pol4ExpPdf.h`
-
-```text
-PWGDQ/Macros/fit_library/Pol4ExpPdf.h:31:  You don't need a ; after a }  [readability/braces] [4]
-```
-
-#### `PWGDQ/Macros/fit_library/VWGPdf.h`
-
-```text
-PWGDQ/Macros/fit_library/VWGPdf.h:28:  You don't need a ; after a }  [readability/braces] [4]
-```
-
 ### PWGEM
-
-#### `PWGEM/Dilepton/DataModel/EvSelFlags.h`
-
-```text
-PWGEM/Dilepton/DataModel/EvSelFlags.h:12:  #ifndef header guard has wrong style, please use: PWGEM_DILEPTON_DATAMODEL_EVSELFLAGS_H_  [build/header_guard] [5]
-PWGEM/Dilepton/DataModel/EvSelFlags.h:40:  #endif line should be "#endif  // PWGEM_DILEPTON_DATAMODEL_EVSELFLAGS_H_"  [build/header_guard] [5]
-```
 
 #### `PWGEM/Dilepton/DataModel/dileptonTables.h`
 
@@ -653,12 +419,6 @@ PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1811:  Using deprecated casting style.  
 PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1819:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `PWGEM/Tasks/phosCalibration.cxx`
-
-```text
-PWGEM/Tasks/phosCalibration.cxx:106:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
 ### PWGHF
 
 #### `PWGHF/HFC/Macros/FitCorrel.C`
@@ -669,30 +429,6 @@ PWGHF/HFC/Macros/FitCorrel.C:132:  Do not use variable-length arrays.  Use an ap
 ```
 
 ### PWGJE
-
-#### `PWGJE/DataModel/JetReducedData.h`
-
-```text
-PWGJE/DataModel/JetReducedData.h:397:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-PWGJE/DataModel/JetReducedData.h:399:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-PWGJE/DataModel/JetReducedData.h:401:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-```
-
-#### `PWGJE/DataModel/JetReducedDataDQ.h`
-
-```text
-PWGJE/DataModel/JetReducedDataDQ.h:103:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-PWGJE/DataModel/JetReducedDataDQ.h:105:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-PWGJE/DataModel/JetReducedDataDQ.h:107:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-```
-
-#### `PWGJE/DataModel/JetReducedDataV0.h`
-
-```text
-PWGJE/DataModel/JetReducedDataV0.h:91:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-PWGJE/DataModel/JetReducedDataV0.h:93:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-PWGJE/DataModel/JetReducedDataV0.h:95:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-```
 
 #### `PWGJE/Tasks/jetOutlierQA.cxx`
 
@@ -734,21 +470,15 @@ PWGLF/TableProducer/Common/lfTPCPID.cxx:92:  Single-parameter constructors shoul
 #### `PWGLF/TableProducer/Common/zdc2stagecalibration.cxx`
 
 ```text
-PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:271:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:278:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:287:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:289:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:296:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:305:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
 #### `PWGLF/TableProducer/Common/zdcvector.cxx`
 
 ```text
-PWGLF/TableProducer/Common/zdcvector.cxx:243:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-```
-
-#### `PWGLF/TableProducer/Nuspex/hyhe4builder.cxx`
-
-```text
-PWGLF/TableProducer/Nuspex/hyhe4builder.cxx:93:  Add #include <string> for string  [build/include_what_you_use] [4]
+PWGLF/TableProducer/Common/zdcvector.cxx:242:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
 #### `PWGLF/TableProducer/Nuspex/threebodymcfinder.cxx`
@@ -756,12 +486,6 @@ PWGLF/TableProducer/Nuspex/hyhe4builder.cxx:93:  Add #include <string> for strin
 ```text
 PWGLF/TableProducer/Nuspex/threebodymcfinder.cxx:72:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 PWGLF/TableProducer/Nuspex/threebodymcfinder.cxx:73:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-```
-
-#### `PWGLF/TableProducer/Resonances/cksspinalignment.cxx`
-
-```text
-PWGLF/TableProducer/Resonances/cksspinalignment.cxx:142:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
 ```
 
 #### `PWGLF/TableProducer/Resonances/doublephitable.cxx`
@@ -773,7 +497,7 @@ PWGLF/TableProducer/Resonances/doublephitable.cxx:462:  Use int16_t/int64_t/etc,
 #### `PWGLF/TableProducer/Resonances/xi1530kaonreducedtable.cxx`
 
 ```text
-PWGLF/TableProducer/Resonances/xi1530kaonreducedtable.cxx:512:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+PWGLF/TableProducer/Resonances/xi1530kaonreducedtable.cxx:516:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/cascadefinder.cxx`
@@ -783,28 +507,10 @@ PWGLF/TableProducer/Strangeness/cascadefinder.cxx:226:  Using C-style cast.  Use
 PWGLF/TableProducer/Strangeness/cascadefinder.cxx:316:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 ```
 
-#### `PWGLF/TableProducer/Strangeness/lambdakzerofinder.cxx`
-
-```text
-PWGLF/TableProducer/Strangeness/lambdakzerofinder.cxx:161:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
-#### `PWGLF/TableProducer/Strangeness/strangederivedbuilder.cxx`
-
-```text
-PWGLF/TableProducer/Strangeness/strangederivedbuilder.cxx:582:  Complex multi-line /*...*/-style comment found. Lint may give bogus warnings.  Consider replacing these with //-style comments, with #if 0...#endif, or with more clearly structured multi-line comments.  [readability/multiline_comment] [5]
-```
-
 #### `PWGLF/TableProducer/Strangeness/strangenessbuilder.cxx`
 
 ```text
 PWGLF/TableProducer/Strangeness/strangenessbuilder.cxx:690:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-```
-
-#### `PWGLF/Tasks/Nuspex/AntimatterAbsorptionHMPID.cxx`
-
-```text
-PWGLF/Tasks/Nuspex/AntimatterAbsorptionHMPID.cxx:94:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `PWGLF/Tasks/Nuspex/hyhe4analysis.cxx`
@@ -821,9 +527,8 @@ PWGLF/Tasks/Nuspex/hyhe4analysis.cxx:69:  Using C-style cast.  Use static_cast<i
 #### `PWGLF/Tasks/Nuspex/hypertritonAnalysis.cxx`
 
 ```text
-PWGLF/Tasks/Nuspex/hypertritonAnalysis.cxx:194:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 PWGLF/Tasks/Nuspex/hypertritonAnalysis.cxx:195:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/Tasks/Nuspex/hypertritonAnalysis.cxx:121:  Add #include <string> for string  [build/include_what_you_use] [4]
+PWGLF/Tasks/Nuspex/hypertritonAnalysis.cxx:196:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
 #### `PWGLF/Tasks/QC/efficiencyQA.cxx`
@@ -898,13 +603,6 @@ PWGLF/Tasks/Resonances/f1protoncorrelation.cxx:991:  Using C-style cast.  Use st
 PWGLF/Tasks/Resonances/f1protoncorrelation.cxx:1137:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `PWGLF/Tasks/Resonances/lambdav2.cxx`
-
-```text
-PWGLF/Tasks/Resonances/lambdav2.cxx:221:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-PWGLF/Tasks/Resonances/lambdav2.cxx:230:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-```
-
 #### `PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx`
 
 ```text
@@ -912,47 +610,37 @@ PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:456:  Using C-style cast.  Use
 PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:531:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:533:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:932:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1745:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1961:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2128:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2153:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2342:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2358:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2447:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2462:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2560:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2561:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2931:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2986:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2991:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3105:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3113:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3238:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3288:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3486:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3549:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3554:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3673:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3681:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3810:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3863:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4051:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4113:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4118:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4231:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4238:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4366:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4421:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-```
-
-#### `PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx`
-
-```text
-PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx:1306:  You don't need a ; after a }  [readability/braces] [4]
-PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx:1340:  You don't need a ; after a }  [readability/braces] [4]
-PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx:1355:  You don't need a ; after a }  [readability/braces] [4]
-PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx:1407:  You don't need a ; after a }  [readability/braces] [4]
-PWGLF/Tasks/Strangeness/phiStrangeCorrelation.cxx:1413:  You don't need a ; after a }  [readability/braces] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1757:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1973:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2140:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2165:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2354:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2370:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2459:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2474:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2572:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2573:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2943:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2998:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3003:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3117:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3125:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3250:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3300:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3498:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3561:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3566:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3685:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3693:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3822:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3875:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4063:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4125:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4130:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4243:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4250:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4378:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4433:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx`
@@ -1005,12 +693,6 @@ PWGLF/Utils/v0SelectionGroup.cxx:82:  Using deprecated casting style.  Use stati
 
 ### PWGMM
 
-#### `PWGMM/Mult/TableProducer/percentiles.cxx`
-
-```text
-PWGMM/Mult/TableProducer/percentiles.cxx:62:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
 #### `PWGMM/Mult/TableProducer/reducer.cxx`
 
 ```text
@@ -1024,26 +706,18 @@ PWGMM/Mult/TableProducer/reducer.cxx:124:  Using C-style cast.  Use static_cast<
 PWGMM/Mult/TableProducer/reducer.cxx:125:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 PWGMM/Mult/TableProducer/reducer.cxx:150:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 PWGMM/Mult/TableProducer/reducer.cxx:154:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGMM/Mult/TableProducer/reducer.cxx:218:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 ```
 
 #### `PWGMM/Mult/Tasks/dndeta.cxx`
 
 ```text
-PWGMM/Mult/Tasks/dndeta.cxx:476:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGMM/Mult/Tasks/dndeta.cxx:296:  Add #include <string> for string  [build/include_what_you_use] [4]
+PWGMM/Mult/Tasks/dndeta.cxx:477:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGMM/Mult/Tasks/effpt-mft.cxx`
 
 ```text
 PWGMM/Mult/Tasks/effpt-mft.cxx:115:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-```
-
-#### `PWGMM/Mult/Tasks/puremc-dndeta.cxx`
-
-```text
-PWGMM/Mult/Tasks/puremc-dndeta.cxx:81:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `PWGMM/Mult/Tasks/run2dndeta.cxx`
@@ -1062,18 +736,6 @@ PWGUD/TableProducer/DGBCCandProducer.cxx:134:  Using C-style cast.  Use static_c
 PWGUD/TableProducer/DGBCCandProducer.cxx:150:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 PWGUD/TableProducer/DGBCCandProducer.cxx:218:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
 PWGUD/TableProducer/DGBCCandProducer.cxx:234:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `PWGUD/Tasks/sgFITAnalyzer.cxx`
-
-```text
-PWGUD/Tasks/sgFITAnalyzer.cxx:88:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
-#### `PWGUD/Tasks/sgSpectraAnalyzer.cxx`
-
-```text
-PWGUD/Tasks/sgSpectraAnalyzer.cxx:333:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx`
@@ -1101,23 +763,11 @@ Tools/KFparticle/qaKFParticleLc.cxx:419:  Using C-style cast.  Use static_cast<i
 
 ### Tutorials
 
-#### `Tutorials/ML/applyMlSelection.cxx`
-
-```text
-Tutorials/ML/applyMlSelection.cxx:63:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
 #### `Tutorials/OpenData/flowAnalysis.cxx`
 
 ```text
 Tutorials/OpenData/flowAnalysis.cxx:90:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
 Tutorials/OpenData/flowAnalysis.cxx:289:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-```
-
-#### `Tutorials/src/associatedExample.cxx`
-
-```text
-Tutorials/src/associatedExample.cxx:153:  You don't need a ; after a }  [readability/braces] [4]
 ```
 
 #### `Tutorials/src/ccdbaccess.cxx`
@@ -1148,16 +798,4 @@ Tutorials/src/efficiencyPerRun.cxx:43:  Use int16_t/int64_t/etc, rather than the
 
 ```text
 Tutorials/src/extendedTables.cxx:124:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-```
-
-#### `Tutorials/src/preprocess.cxx`
-
-```text
-Tutorials/src/preprocess.cxx:44:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
-#### `Tutorials/src/reweighting.cxx`
-
-```text
-Tutorials/src/reweighting.cxx:109:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
