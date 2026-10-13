@@ -8,36 +8,32 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `build/include_what_you_use` | 1 |
-| `readability/braces`         | 6 |
-| `readability/casting`        | 237 |
-| `readability/inheritance`    | 41 |
-| `runtime/arrays`             | 12 |
-| `runtime/explicit`           | 13 |
-| `runtime/int`                | 39 |
-| `runtime/string`             | 10 |
-| `whitespace/empty_if_body`   | 2 |
-| total                        | 361 |
+| `readability/casting` | 237 |
+| `runtime/arrays`      | 12 |
+| `runtime/explicit`    | 13 |
+| `runtime/int`         | 39 |
+| `runtime/string`      | 10 |
+| total                 | 311 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`ALICE3`](#alice3)                 | 3 | 0.123 |
-| [`Common`](#common)                 | 28 | 0.659 |
-| [`DPG`](#dpg)                       | 8 | 0.241 |
+| [`Common`](#common)                 | 28 | 0.652 |
+| [`DPG`](#dpg)                       | 8 | 0.24 |
 | [`EventFiltering`](#eventfiltering) | 7 | 0.408 |
-| [`PWGCF`](#pwgcf)                   | 97 | 0.415 |
-| [`PWGDQ`](#pwgdq)                   | 1 | 0.0148 |
+| [`PWGCF`](#pwgcf)                   | 47 | 0.195 |
+| [`PWGDQ`](#pwgdq)                   | 1 | 0.0147 |
 | [`PWGEM`](#pwgem)                   | 30 | 0.348 |
-| [`PWGHF`](#pwghf)                   | 2 | 0.0158 |
-| [`PWGJE`](#pwgje)                   | 18 | 0.221 |
-| [`PWGLF`](#pwglf)                   | 136 | 0.517 |
-| [`PWGMM`](#pwgmm)                   | 14 | 0.656 |
+| [`PWGHF`](#pwghf)                   | 2 | 0.0156 |
+| [`PWGJE`](#pwgje)                   | 18 | 0.217 |
+| [`PWGLF`](#pwglf)                   | 136 | 0.509 |
+| [`PWGMM`](#pwgmm)                   | 14 | 0.653 |
 | [`PWGUD`](#pwgud)                   | 7 | 0.135 |
 | [`Tools`](#tools)                   | 3 | 0.493 |
 | [`Tutorials`](#tutorials)           | 7 | 0.648 |
-| total                               | 361 | 0.339 |
+| total                               | 311 | 0.287 |
 
 ## Issues
 
@@ -213,33 +209,6 @@ PWGCF/Core/CorrelationContainer.cxx:1179:  Using C-style cast.  Use reinterpret_
 PWGCF/Core/CorrelationContainer.cxx:1432:  Using C-style cast.  Use reinterpret_cast<THnBase*>(...) instead  [readability/casting] [4]
 ```
 
-#### `PWGCF/EbyEFluctuations/Tasks/NetProtonCumulants.cxx`
-
-```text
-PWGCF/EbyEFluctuations/Tasks/NetProtonCumulants.cxx:197:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
-#### `PWGCF/FemtoWorld/Core/FemtoWorldTrackSelection.h`
-
-```text
-PWGCF/FemtoWorld/Core/FemtoWorldTrackSelection.h:99:  You don't need a ; after a }  [readability/braces] [4]
-```
-
-#### `PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h`
-
-```text
-PWGCF/FemtoWorld/Core/FemtoWorldV0Selection.h:91:  You don't need a ; after a }  [readability/braces] [4]
-```
-
-#### `PWGCF/FemtoWorld/Tasks/femtoWorldPairTaskTrackTrack.cxx`
-
-```text
-PWGCF/FemtoWorld/Tasks/femtoWorldPairTaskTrackTrack.cxx:219:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-PWGCF/FemtoWorld/Tasks/femtoWorldPairTaskTrackTrack.cxx:231:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-PWGCF/FemtoWorld/Tasks/femtoWorldPairTaskTrackTrack.cxx:237:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-PWGCF/FemtoWorld/Tasks/femtoWorldPairTaskTrackTrack.cxx:241:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-```
-
 #### `PWGCF/MultiparticleCorrelations/Tasks/multiparticle-correlations-ar.cxx`
 
 ```text
@@ -249,27 +218,6 @@ PWGCF/MultiparticleCorrelations/Tasks/multiparticle-correlations-ar.cxx:204:  Fo
 PWGCF/MultiparticleCorrelations/Tasks/multiparticle-correlations-ar.cxx:205:  For a static/global string constant, use a C style string instead: "const char CutSuffix[]".  [runtime/string] [4]
 PWGCF/MultiparticleCorrelations/Tasks/multiparticle-correlations-ar.cxx:206:  For a static/global string constant, use a C style string instead: "const char CorrelatorHistPrefix[]".  [runtime/string] [4]
 PWGCF/MultiparticleCorrelations/Tasks/multiparticle-correlations-ar.cxx:1307:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-```
-
-#### `PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx`
-
-```text
-PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.cxx:477:  If statement had no body and no else clause  [whitespace/empty_if_body] [4]
-```
-
-#### `PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h`
-
-```text
-PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:114:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:234:  If statement had no body and no else clause  [whitespace/empty_if_body] [4]
-```
-
-#### `PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.h`
-
-```text
-PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.h:101:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.h:136:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/PIDSelectionFilterAndAnalysis.h:137:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 ```
 
 #### `PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx`
@@ -287,55 +235,18 @@ PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:1191:  For a sta
 #### `PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h`
 
 ```text
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:49:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:79:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:113:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:114:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:118:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:119:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:120:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:157:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:158:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:163:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:184:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:185:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:189:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:190:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:191:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:228:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:229:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:234:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:255:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:256:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:260:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:261:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:262:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:300:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:301:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:306:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:329:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:330:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:334:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:335:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:336:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:374:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:375:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:380:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:405:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:406:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:410:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:411:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:415:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:435:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:436:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:444:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:445:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:446:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:447:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:470:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:513:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:514:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:535:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 ```
 
 #### `PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx`
@@ -470,9 +381,9 @@ PWGLF/TableProducer/Common/lfTPCPID.cxx:92:  Single-parameter constructors shoul
 #### `PWGLF/TableProducer/Common/zdc2stagecalibration.cxx`
 
 ```text
-PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:289:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:296:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:305:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:316:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:323:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:332:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
 #### `PWGLF/TableProducer/Common/zdcvector.cxx`
@@ -606,41 +517,41 @@ PWGLF/Tasks/Resonances/f1protoncorrelation.cxx:1137:  Using C-style cast.  Use s
 #### `PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:456:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:531:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:533:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:932:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1757:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1973:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2140:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2165:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2354:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2370:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2459:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2474:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2572:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2573:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2943:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2998:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3003:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3117:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3125:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3250:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3300:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3498:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3561:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3566:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3685:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3693:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3822:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3875:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4063:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4125:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4130:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4243:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4250:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4378:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4433:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:528:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:603:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:605:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1035:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:1860:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2076:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2243:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2268:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2457:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2473:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2562:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2577:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2675:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:2676:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3046:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3101:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3106:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3220:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3228:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3355:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3405:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3603:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3666:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3671:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3790:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3798:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3927:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:3980:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4168:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4230:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4235:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4348:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4355:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4483:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4538:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx`

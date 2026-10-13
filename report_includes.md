@@ -12,23 +12,24 @@ To access the full raw file, add `.md` in the URL.
 | `explicit-relative-path`   | 11 |
 | `incomplete-absolute-path` | 32 |
 | `incomplete-relative-path` | 1 |
+| `unused`                   | 1 |
 | `wrong-format-external`    | 8 |
-| total                      | 53 |
+| total                      | 54 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`ALICE3`](#alice3)                 | 4 | 0.164 |
-| [`Common`](#common)                 | 3 | 0.0706 |
-| [`DPG`](#dpg)                       | 1 | 0.0301 |
+| [`Common`](#common)                 | 3 | 0.0698 |
+| [`DPG`](#dpg)                       | 1 | 0.03 |
 | [`EventFiltering`](#eventfiltering) | 11 | 0.642 |
 | [`PWGEM`](#pwgem)                   | 5 | 0.058 |
-| [`PWGHF`](#pwghf)                   | 1 | 0.0079 |
-| [`PWGJE`](#pwgje)                   | 7 | 0.0859 |
-| [`PWGLF`](#pwglf)                   | 9 | 0.0342 |
-| [`PWGMM`](#pwgmm)                   | 12 | 0.562 |
-| total                               | 53 | 0.0497 |
+| [`PWGHF`](#pwghf)                   | 1 | 0.00779 |
+| [`PWGJE`](#pwgje)                   | 7 | 0.0844 |
+| [`PWGLF`](#pwglf)                   | 10 | 0.0375 |
+| [`PWGMM`](#pwgmm)                   | 12 | 0.56 |
+| total                               | 54 | 0.0499 |
 
 ## Issues
 
@@ -239,6 +240,12 @@ PWGJE/Tasks/v0QA.cxx:17: Incomplete absolute path JetDerivedDataUtilities.h to P
 ```
 
 ### PWGLF
+
+#### `PWGLF/DataModel/LFEventTopologyTables.h`
+
+```text
+PWGLF/DataModel/LFEventTopologyTables.h:0: Unused header [unused]
+```
 
 #### `PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx`
 
