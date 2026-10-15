@@ -18,7 +18,7 @@ To access the full raw file, add `.md` in the URL.
 | `constParameterReference`            | 46 |
 | `constVariable`                      | 30 |
 | `constVariablePointer`               | 12 |
-| `constVariableReference`             | 70 |
+| `constVariableReference`             | 69 |
 | `containerOutOfBounds`               | 8 |
 | `cstyleCast`                         | 154 |
 | `ctunullpointer`                     | 2 |
@@ -52,48 +52,48 @@ To access the full raw file, add `.md` in the URL.
 | `redundantAssignment`                | 38 |
 | `redundantCondition`                 | 15 |
 | `redundantInitialization`            | 44 |
-| `returnByReference`                  | 37 |
+| `returnByReference`                  | 34 |
 | `shadowArgument`                     | 4 |
-| `shadowFunction`                     | 56 |
+| `shadowFunction`                     | 55 |
 | `shadowMember`                       | 206 |
-| `shadowVariable`                     | 117 |
+| `shadowVariable`                     | 115 |
 | `shiftTooManyBitsSigned`             | 1 |
 | `stlFindInsert`                      | 5 |
 | `stlIfStrFind`                       | 1 |
 | `stlcstrAssignment`                  | 8 |
 | `truncLongCastAssignment`            | 6 |
-| `uninitMemberVar`                    | 72 |
+| `uninitMemberVar`                    | 64 |
 | `uninitMemberVarNoCtor`              | 917 |
 | `uninitMemberVarPrivate`             | 28 |
 | `uninitvar`                          | 1 |
 | `unreachableCode`                    | 7 |
 | `unusedPrivateFunction`              | 1 |
 | `unusedStructMember`                 | 24 |
-| `unusedVariable`                     | 24 |
-| `useInitializationList`              | 12 |
+| `unusedVariable`                     | 23 |
+| `useInitializationList`              | 11 |
 | `uselessAssignmentArg`               | 1 |
 | `virtualCallInConstructor`           | 6 |
-| total                                | 2388 |
+| total                                | 2371 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 38 | 1.56 |
+| [`ALICE3`](#alice3)                 | 23 | 0.941 |
 | [`Common`](#common)                 | 135 | 3.14 |
 | [`DPG`](#dpg)                       | 107 | 3.22 |
 | [`EventFiltering`](#eventfiltering) | 56 | 3.27 |
-| [`PWGCF`](#pwgcf)                   | 528 | 2.19 |
+| [`PWGCF`](#pwgcf)                   | 528 | 2.18 |
 | [`PWGDQ`](#pwgdq)                   | 135 | 1.99 |
-| [`PWGEM`](#pwgem)                   | 192 | 2.23 |
+| [`PWGEM`](#pwgem)                   | 192 | 2.34 |
 | [`PWGHF`](#pwghf)                   | 37 | 0.288 |
-| [`PWGJE`](#pwgje)                   | 87 | 1.05 |
-| [`PWGLF`](#pwglf)                   | 677 | 2.54 |
+| [`PWGJE`](#pwgje)                   | 87 | 1.03 |
+| [`PWGLF`](#pwglf)                   | 675 | 2.53 |
 | [`PWGMM`](#pwgmm)                   | 99 | 4.62 |
-| [`PWGUD`](#pwgud)                   | 222 | 4.27 |
+| [`PWGUD`](#pwgud)                   | 222 | 4.24 |
 | [`Tools`](#tools)                   | 42 | 6.9 |
 | [`Tutorials`](#tutorials)           | 33 | 3.06 |
-| total                               | 2388 | 2.21 |
+| total                               | 2371 | 2.19 |
 
 ## Issues
 
@@ -105,38 +105,9 @@ To access the full raw file, add `.md` in the URL.
 ALICE3/Core/ConfigurationParser.cxx:72:11: performance: Inefficient usage of string::find() in condition; string::starts_with() could be faster. [stlIfStrFind]
 ```
 
-#### `ALICE3/Core/DetLayer.h`
-
-```text
-ALICE3/Core/DetLayer.h:34:3: warning: Member variable 'DetLayer::mR' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/Core/DetLayer.h:34:3: warning: Member variable 'DetLayer::mZ' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/Core/DetLayer.h:34:3: warning: Member variable 'DetLayer::mX0' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/Core/DetLayer.h:34:3: warning: Member variable 'DetLayer::mXrho' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/Core/DetLayer.h:34:3: warning: Member variable 'DetLayer::mResRPhi' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/Core/DetLayer.h:34:3: warning: Member variable 'DetLayer::mResZ' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/Core/DetLayer.h:34:3: warning: Member variable 'DetLayer::mEff' is not initialized in the constructor. [uninitMemberVar]
-ALICE3/Core/DetLayer.h:34:3: warning: Member variable 'DetLayer::mType' is not initialized in the constructor. [uninitMemberVar]
-```
-
-#### `ALICE3/Core/FastTracker.h`
-
-```text
-ALICE3/Core/FastTracker.h:61:39: performance: Function 'getLayers()' should return member 'layers' by const reference. [returnByReference]
-```
-
-#### `ALICE3/Core/GeometryContainer.cxx`
-
-```text
-ALICE3/Core/GeometryContainer.cxx:44:8: style: Local variable 'cleanLutWhenLoaded' shadows outer function [shadowFunction]
-ALICE3/Core/GeometryContainer.cxx:52:21: style: Variable 'configFile' can be declared as reference to const [constVariableReference]
-```
-
 #### `ALICE3/Core/GeometryContainer.h`
 
 ```text
-ALICE3/Core/GeometryContainer.h:40:5: performance: Variable 'mFileName' is assigned in constructor body. Consider performing initialization in initialization list. [useInitializationList]
-ALICE3/Core/GeometryContainer.h:48:61: performance: Function 'getConfigurations()' should return member 'mConfigurations' by const reference. [returnByReference]
-ALICE3/Core/GeometryContainer.h:50:28: performance: Function 'getLayerNames()' should return member 'mLayerNames' by const reference. [returnByReference]
 ALICE3/Core/GeometryContainer.h:77:47: style: Argument 'cleanLutWhenLoaded' shadows outer function [shadowFunction]
 ```
 
@@ -166,12 +137,6 @@ ALICE3/Core/TrackUtilities.cxx:34:74: style: Parameter 'o2track' can be declared
 ```text
 ALICE3/TableProducer/alice3-decayfinder.cxx:221:5: warning: Member variable 'alice3decayFinder::dmeson' has no initializer. [uninitMemberVarNoCtor]
 ALICE3/TableProducer/alice3-decayfinder.cxx:253:5: warning: Member variable 'alice3decayFinder::mCandidate3Prong' has no initializer. [uninitMemberVarNoCtor]
-```
-
-#### `ALICE3/TableProducer/alice3TrackingTranslator.cxx`
-
-```text
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:422:27: style: Unused variable: idMCparticles [unusedVariable]
 ```
 
 #### `ALICE3/Tasks/alice3-lutmaker.cxx`
@@ -3490,8 +3455,8 @@ PWGLF/Tasks/Nuspex/angularCorrelationsInJets.cxx:1358:25: style: Local variable 
 #### `PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx`
 
 ```text
-PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:212:51: style: Argument 'mass' shadows outer function [shadowFunction]
-PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:213:53: style: Argument 'mass' shadows outer function [shadowFunction]
+PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:213:51: style: Argument 'mass' shadows outer function [shadowFunction]
+PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:214:53: style: Argument 'mass' shadows outer function [shadowFunction]
 ```
 
 #### `PWGLF/Tasks/Nuspex/hypertritonAnalysis.cxx`
@@ -3894,7 +3859,7 @@ PWGLF/Tasks/Strangeness/derivedcascadeanalysis.cxx:1225:83: style: Argument 'sel
 #### `PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5011:78: style: Condition 'masterConfigurations.doCorrelationK0Short' is always true [knownConditionTrueFalse]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5050:78: style: Condition 'masterConfigurations.doCorrelationK0Short' is always true [knownConditionTrueFalse]
 ```
 
 #### `PWGLF/Tasks/Strangeness/k0_mixed_events.cxx`
@@ -4081,13 +4046,6 @@ PWGLF/Tasks/Strangeness/phik0shortanalysis.cxx:984:38: style: Argument 'posTrack
 PWGLF/Tasks/Strangeness/phik0shortanalysis.cxx:984:59: style: Argument 'negTracks' shadows outer member [shadowMember]
 PWGLF/Tasks/Strangeness/phik0shortanalysis.cxx:2667:13: style: Variable 'collIndexesThisMcColl' can be declared as reference to const [constVariableReference]
 PWGLF/Tasks/Strangeness/phik0shortanalysis.cxx:3162:13: style: Variable 'collIndexesThisMcColl' can be declared as reference to const [constVariableReference]
-```
-
-#### `PWGLF/Tasks/Strangeness/strangenessInJets.cxx`
-
-```text
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1894:18: style: Local variable 'maxPseudorap' shadows outer variable [shadowVariable]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1914:16: style: Local variable 'maxPseudorap' shadows outer variable [shadowVariable]
 ```
 
 #### `PWGLF/Tasks/Strangeness/strangenessderivedbinnedinfo.cxx`

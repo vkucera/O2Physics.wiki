@@ -8,43 +8,36 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `readability/casting` | 237 |
+| `readability/casting` | 235 |
 | `runtime/arrays`      | 12 |
 | `runtime/explicit`    | 13 |
 | `runtime/int`         | 39 |
 | `runtime/string`      | 10 |
-| total                 | 311 |
+| total                 | 309 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 3 | 0.123 |
+| [`ALICE3`](#alice3)                 | 1 | 0.0409 |
 | [`Common`](#common)                 | 28 | 0.652 |
 | [`DPG`](#dpg)                       | 8 | 0.24 |
 | [`EventFiltering`](#eventfiltering) | 7 | 0.408 |
-| [`PWGCF`](#pwgcf)                   | 47 | 0.195 |
+| [`PWGCF`](#pwgcf)                   | 47 | 0.194 |
 | [`PWGDQ`](#pwgdq)                   | 1 | 0.0147 |
-| [`PWGEM`](#pwgem)                   | 30 | 0.348 |
+| [`PWGEM`](#pwgem)                   | 30 | 0.366 |
 | [`PWGHF`](#pwghf)                   | 2 | 0.0156 |
-| [`PWGJE`](#pwgje)                   | 18 | 0.217 |
+| [`PWGJE`](#pwgje)                   | 18 | 0.213 |
 | [`PWGLF`](#pwglf)                   | 136 | 0.509 |
 | [`PWGMM`](#pwgmm)                   | 14 | 0.653 |
-| [`PWGUD`](#pwgud)                   | 7 | 0.135 |
+| [`PWGUD`](#pwgud)                   | 7 | 0.134 |
 | [`Tools`](#tools)                   | 3 | 0.493 |
 | [`Tutorials`](#tutorials)           | 7 | 0.648 |
-| total                               | 311 | 0.287 |
+| total                               | 309 | 0.286 |
 
 ## Issues
 
 ### ALICE3
-
-#### `ALICE3/TableProducer/alice3TrackingTranslator.cxx`
-
-```text
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:441:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:489:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-```
 
 #### `ALICE3/Tasks/alice3-qa-multiplicity.cxx`
 
@@ -381,9 +374,9 @@ PWGLF/TableProducer/Common/lfTPCPID.cxx:92:  Single-parameter constructors shoul
 #### `PWGLF/TableProducer/Common/zdc2stagecalibration.cxx`
 
 ```text
-PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:316:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:323:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:332:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:317:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:324:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:333:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
 #### `PWGLF/TableProducer/Common/zdcvector.cxx`

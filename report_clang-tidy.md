@@ -9,13 +9,13 @@ To access the full raw file, add `.md` in the URL.
 | category | issues |
 |---|---|
 | `bugprone-assignment-in-if-condition`                  | 2 |
-| `bugprone-branch-clone`                                | 302 |
+| `bugprone-branch-clone`                                | 294 |
 | `bugprone-casting-through-void`                        | 3 |
 | `bugprone-copy-constructor-init`                       | 1 |
 | `bugprone-empty-catch`                                 | 4 |
 | `bugprone-exception-escape`                            | 1 |
 | `bugprone-fold-init-type`                              | 1 |
-| `bugprone-incorrect-roundings`                         | 5 |
+| `bugprone-incorrect-roundings`                         | 6 |
 | `bugprone-integer-division`                            | 39 |
 | `bugprone-macro-parentheses`                           | 103 |
 | `bugprone-narrowing-conversions`                       | 468 |
@@ -39,7 +39,7 @@ To access the full raw file, add `.md` in the URL.
 | `clang-analyzer-optin.cplusplus.UninitializedObject`   | 1 |
 | `clang-analyzer-optin.cplusplus.VirtualCall`           | 5 |
 | `clang-analyzer-optin.performance.Padding`             | 1 |
-| `clang-analyzer-security.FloatLoopCounter`             | 22 |
+| `clang-analyzer-security.FloatLoopCounter`             | 20 |
 | `clang-analyzer-unix.Malloc`                           | 1 |
 | `clang-analyzer-unix.Stream`                           | 1 |
 | `clang-diagnostic-error`                               | 58 |
@@ -50,37 +50,37 @@ To access the full raw file, add `.md` in the URL.
 | `clang-diagnostic-unused-parameter`                    | 3 |
 | `clang-diagnostic-unused-variable`                     | 16 |
 | `clang-diagnostic-vla-cxx-extension`                   | 60 |
-| `cppcoreguidelines-avoid-const-or-ref-data-members`    | 88 |
+| `cppcoreguidelines-avoid-const-or-ref-data-members`    | 90 |
 | `cppcoreguidelines-avoid-non-const-global-variables`   | 1464 |
 | `cppcoreguidelines-init-variables`                     | 1025 |
 | `cppcoreguidelines-macro-usage`                        | 226 |
 | `cppcoreguidelines-missing-std-forward`                | 4 |
 | `cppcoreguidelines-prefer-member-initializer`          | 132 |
-| `cppcoreguidelines-pro-bounds-array-to-pointer-decay`  | 1625 |
+| `cppcoreguidelines-pro-bounds-array-to-pointer-decay`  | 1615 |
 | `cppcoreguidelines-pro-type-const-cast`                | 2 |
 | `cppcoreguidelines-pro-type-cstyle-cast`               | 59 |
-| `cppcoreguidelines-pro-type-member-init`               | 776 |
-| `cppcoreguidelines-pro-type-reinterpret-cast`          | 587 |
+| `cppcoreguidelines-pro-type-member-init`               | 771 |
+| `cppcoreguidelines-pro-type-reinterpret-cast`          | 586 |
 | `cppcoreguidelines-pro-type-static-cast-downcast`      | 136 |
 | `cppcoreguidelines-pro-type-union-access`              | 3 |
 | `cppcoreguidelines-slicing`                            | 2 |
 | `cppcoreguidelines-virtual-class-destructor`           | 4 |
 | `google-default-arguments`                             | 4 |
-| `misc-include-cleaner`                                 | 87 |
+| `misc-include-cleaner`                                 | 98 |
 | `misc-redundant-expression`                            | 8 |
 | `misc-unused-parameters`                               | 3 |
-| `modernize-avoid-c-arrays`                             | 2888 |
+| `modernize-avoid-c-arrays`                             | 2863 |
 | `modernize-concat-nested-namespaces`                   | 46 |
-| `modernize-deprecated-headers`                         | 113 |
+| `modernize-deprecated-headers`                         | 111 |
 | `modernize-make-shared`                                | 2 |
 | `modernize-redundant-void-arg`                         | 1 |
 | `modernize-return-braced-init-list`                    | 17 |
-| `modernize-use-auto`                                   | 567 |
+| `modernize-use-auto`                                   | 560 |
 | `modernize-use-default-member-init`                    | 511 |
-| `modernize-use-designated-initializers`                | 157 |
-| `modernize-use-equals-default`                         | 76 |
+| `modernize-use-designated-initializers`                | 154 |
+| `modernize-use-equals-default`                         | 75 |
 | `modernize-use-nodiscard`                              | 556 |
-| `modernize-use-nullptr`                                | 329 |
+| `modernize-use-nullptr`                                | 325 |
 | `modernize-use-override`                               | 40 |
 | `modernize-use-starts-ends-with`                       | 7 |
 | `performance-for-range-copy`                           | 1 |
@@ -89,53 +89,53 @@ To access the full raw file, add `.md` in the URL.
 | `performance-move-const-arg`                           | 17 |
 | `performance-no-automatic-move`                        | 7 |
 | `performance-type-promotion-in-math-fn`                | 2 |
-| `performance-unnecessary-copy-initialization`          | 1 |
+| `performance-unnecessary-copy-initialization`          | 2 |
 | `performance-unnecessary-value-param`                  | 3 |
 | `readability-avoid-unconditional-preprocessor-if`      | 1 |
 | `readability-braces-around-statements`                 | 17506 |
 | `readability-const-return-type`                        | 6 |
-| `readability-container-contains`                       | 186 |
+| `readability-container-contains`                       | 170 |
 | `readability-container-data-pointer`                   | 171 |
-| `readability-container-size-empty`                     | 250 |
+| `readability-container-size-empty`                     | 232 |
 | `readability-delete-null-pointer`                      | 21 |
-| `readability-else-after-return`                        | 652 |
+| `readability-else-after-return`                        | 650 |
 | `readability-enum-initial-value`                       | 41 |
-| `readability-implicit-bool-conversion`                 | 3005 |
+| `readability-implicit-bool-conversion`                 | 3009 |
 | `readability-inconsistent-declaration-parameter-name`  | 22 |
 | `readability-non-const-parameter`                      | 10 |
 | `readability-redundant-access-specifiers`              | 14 |
-| `readability-redundant-casting`                        | 203 |
+| `readability-redundant-casting`                        | 176 |
 | `readability-redundant-control-flow`                   | 85 |
 | `readability-redundant-declaration`                    | 4 |
 | `readability-redundant-member-init`                    | 200 |
 | `readability-redundant-string-cstr`                    | 44 |
 | `readability-redundant-string-init`                    | 81 |
 | `readability-reference-to-constructed-temporary`       | 3 |
-| `readability-simplify-boolean-expr`                    | 1060 |
+| `readability-simplify-boolean-expr`                    | 1055 |
 | `readability-static-definition-in-anonymous-namespace` | 127 |
 | `readability-string-compare`                           | 138 |
 | `readability-suspicious-call-argument`                 | 52 |
-| total                                                  | 36918 |
+| total                                                  | 36801 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 364 | 14.9 |
+| [`ALICE3`](#alice3)                 | 362 | 14.8 |
 | [`Common`](#common)                 | 1932 | 45 |
 | [`DPG`](#dpg)                       | 1544 | 46.4 |
 | [`EventFiltering`](#eventfiltering) | 769 | 44.8 |
-| [`PWGCF`](#pwgcf)                   | 8635 | 35.8 |
-| [`PWGDQ`](#pwgdq)                   | 1186 | 17.5 |
-| [`PWGEM`](#pwgem)                   | 1965 | 22.8 |
-| [`PWGHF`](#pwghf)                   | 1116 | 8.69 |
-| [`PWGJE`](#pwgje)                   | 1526 | 18.4 |
-| [`PWGLF`](#pwglf)                   | 12691 | 47.5 |
+| [`PWGCF`](#pwgcf)                   | 8635 | 35.7 |
+| [`PWGDQ`](#pwgdq)                   | 1184 | 17.4 |
+| [`PWGEM`](#pwgem)                   | 1908 | 23.3 |
+| [`PWGHF`](#pwghf)                   | 1116 | 8.68 |
+| [`PWGJE`](#pwgje)                   | 1529 | 18.1 |
+| [`PWGLF`](#pwglf)                   | 12622 | 47.3 |
 | [`PWGMM`](#pwgmm)                   | 773 | 36.1 |
-| [`PWGUD`](#pwgud)                   | 3809 | 73.2 |
-| [`Tools`](#tools)                   | 210 | 34.5 |
-| [`Tutorials`](#tutorials)           | 398 | 36.9 |
-| total                               | 36918 | 34.1 |
+| [`PWGUD`](#pwgud)                   | 3821 | 72.9 |
+| [`Tools`](#tools)                   | 212 | 34.8 |
+| [`Tutorials`](#tutorials)           | 394 | 36.5 |
+| total                               | 36801 | 34.1 |
 
 ## Issues
 
@@ -165,7 +165,6 @@ ALICE3/Core/DetLayer.cxx:119:15: warning: redundant string initialization [reada
 #### `ALICE3/Core/DetLayer.h`
 
 ```text
-ALICE3/Core/DetLayer.h:31:8: warning: constructor does not initialize these fields: mR, mZ, mX0, mXrho, mResRPhi, mResZ, mEff, mType [cppcoreguidelines-pro-type-member-init]
 ALICE3/Core/DetLayer.h:64:3: warning: function 'getRadius' should be marked [[nodiscard]] [modernize-use-nodiscard]
 ALICE3/Core/DetLayer.h:65:3: warning: function 'getZ' should be marked [[nodiscard]] [modernize-use-nodiscard]
 ALICE3/Core/DetLayer.h:66:3: warning: function 'getRadiationLength' should be marked [[nodiscard]] [modernize-use-nodiscard]
@@ -191,9 +190,9 @@ ALICE3/Core/DetLayer.h:95:36: warning: statement should be inside braces [readab
 
 ```text
 ALICE3/Core/FastTracker.h:50:11: warning: use '= default' to define a trivial destructor [modernize-use-equals-default]
-ALICE3/Core/FastTracker.h:138:3: warning: function 'getCovMatOK' should be marked [[nodiscard]] [modernize-use-nodiscard]
-ALICE3/Core/FastTracker.h:139:3: warning: function 'getCovMatNotOK' should be marked [[nodiscard]] [modernize-use-nodiscard]
-ALICE3/Core/FastTracker.h:152:15: warning: member 'mCrossSectionMinB' of type 'const float' is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
+ALICE3/Core/FastTracker.h:140:3: warning: function 'getCovMatOK' should be marked [[nodiscard]] [modernize-use-nodiscard]
+ALICE3/Core/FastTracker.h:141:3: warning: function 'getCovMatNotOK' should be marked [[nodiscard]] [modernize-use-nodiscard]
+ALICE3/Core/FastTracker.h:154:15: warning: member 'mCrossSectionMinB' of type 'const float' is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
 ```
 
 #### `ALICE3/Core/FlatLutEntry.cxx`
@@ -225,10 +224,9 @@ ALICE3/Core/FlatTrackSmearer.cxx:174:25: warning: do not use reinterpret_cast [c
 #### `ALICE3/Core/GeometryContainer.cxx`
 
 ```text
-ALICE3/Core/GeometryContainer.cxx:22:1: error: included header BasicCCDBManager.h is not used directly [misc-include-cleaner,-warnings-as-errors]
-ALICE3/Core/GeometryContainer.cxx:44:8: warning: variable 'cleanLutWhenLoaded' is not initialized [cppcoreguidelines-init-variables]
-ALICE3/Core/GeometryContainer.cxx:71:5: warning: do not use 'else' after 'return' [readability-else-after-return]
-ALICE3/Core/GeometryContainer.cxx:93:5: warning: do not use 'else' after 'return' [readability-else-after-return]
+ALICE3/Core/GeometryContainer.cxx:43:8: warning: variable 'cleanLut' is not initialized [cppcoreguidelines-init-variables]
+ALICE3/Core/GeometryContainer.cxx:70:5: warning: do not use 'else' after 'return' [readability-else-after-return]
+ALICE3/Core/GeometryContainer.cxx:92:5: warning: do not use 'else' after 'return' [readability-else-after-return]
 ```
 
 #### `ALICE3/Core/GeometryContainer.h`
@@ -284,7 +282,7 @@ ALICE3/TableProducer/OTF/onTheFlyRichPid.cxx:840:24: warning: do not declare C-s
 
 ```text
 ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:262:20: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:796:7: warning: switch has 2 consecutive identical branches [bugprone-branch-clone]
+ALICE3/TableProducer/OTF/onTheFlyTracker.cxx:798:7: warning: switch has 2 consecutive identical branches [bugprone-branch-clone]
 ```
 
 #### `ALICE3/TableProducer/alice3-correlatorDDbar.cxx`
@@ -524,9 +522,9 @@ ALICE3/TableProducer/alice3TrackingTranslator.cxx:363:22: warning: do not use st
 ALICE3/TableProducer/alice3TrackingTranslator.cxx:491:34: warning: use 'contains' to check for membership [readability-container-contains]
 ALICE3/TableProducer/alice3TrackingTranslator.cxx:496:37: warning: use 'contains' to check for membership [readability-container-contains]
 ALICE3/TableProducer/alice3TrackingTranslator.cxx:498:15: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:670:31: warning: statement should be inside braces [readability-braces-around-statements]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:672:13: warning: statement should be inside braces [readability-braces-around-statements]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:735:5: warning: use auto when initializing with a template cast to avoid duplicating the type name [modernize-use-auto]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:672:31: warning: statement should be inside braces [readability-braces-around-statements]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:674:13: warning: statement should be inside braces [readability-braces-around-statements]
+ALICE3/TableProducer/alice3TrackingTranslator.cxx:737:5: warning: use auto when initializing with a template cast to avoid duplicating the type name [modernize-use-auto]
 ```
 
 #### `ALICE3/Tasks/alice3-cdeuteron.cxx`
@@ -16608,8 +16606,6 @@ PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3452:15: error: loop variable is c
 PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3481:55: warning: statement should be inside braces [readability-braces-around-statements]
 PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3573:26: warning: statement should be inside braces [readability-braces-around-statements]
 PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3575:25: warning: statement should be inside braces [readability-braces-around-statements]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3677:98: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3684:74: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 ```
 
 #### `PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx`
@@ -17226,11 +17222,11 @@ PWGDQ/Tasks/taskFwdTrackPid.cxx:185:74: warning: do not implicitly decay an arra
 #### `PWGDQ/Tasks/taskJpsiHf.cxx`
 
 ```text
-PWGDQ/Tasks/taskJpsiHf.cxx:52:11: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 PWGDQ/Tasks/taskJpsiHf.cxx:53:11: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGDQ/Tasks/taskJpsiHf.cxx:74:92: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGDQ/Tasks/taskJpsiHf.cxx:74:109: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGDQ/Tasks/taskJpsiHf.cxx:75:65: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
+PWGDQ/Tasks/taskJpsiHf.cxx:54:11: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGDQ/Tasks/taskJpsiHf.cxx:81:92: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
+PWGDQ/Tasks/taskJpsiHf.cxx:81:109: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
+PWGDQ/Tasks/taskJpsiHf.cxx:82:65: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 ```
 
 #### `PWGDQ/Tasks/taskMuonMchTrkEfficiency.cxx`
@@ -17414,73 +17410,6 @@ PWGEM/Dilepton/Core/DileptonMC.h:2211:13: warning: do not declare C-style arrays
 PWGEM/Dilepton/Core/DileptonMC.h:2471:9: warning: switch has 4 consecutive identical branches [bugprone-branch-clone]
 PWGEM/Dilepton/Core/DileptonMC.h:2495:7: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 PWGEM/Dilepton/Core/DileptonMC.h:2635:7: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-```
-
-#### `PWGEM/Dilepton/Core/DileptonSV.h`
-
-```text
-PWGEM/Dilepton/Core/DileptonSV.h:95:10: warning: inclusion of deprecated C++ header 'math.h'; consider using 'cmath' instead [modernize-deprecated-headers]
-PWGEM/Dilepton/Core/DileptonSV.h:122:8: warning: constructor does not initialize these fields: ccdb [cppcoreguidelines-pro-type-member-init]
-PWGEM/Dilepton/Core/DileptonSV.h:388:20: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGEM/Dilepton/Core/DileptonSV.h:430:7: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGEM/Dilepton/Core/DileptonSV.h:431:7: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGEM/Dilepton/Core/DileptonSV.h:447:7: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGEM/Dilepton/Core/DileptonSV.h:448:7: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGEM/Dilepton/Core/DileptonSV.h:464:7: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGEM/Dilepton/Core/DileptonSV.h:465:7: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGEM/Dilepton/Core/DileptonSV.h:482:7: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGEM/Dilepton/Core/DileptonSV.h:483:7: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGEM/Dilepton/Core/DileptonSV.h:592:39: warning: use nullptr [modernize-use-nullptr]
-PWGEM/Dilepton/Core/DileptonSV.h:593:43: warning: use nullptr [modernize-use-nullptr]
-PWGEM/Dilepton/Core/DileptonSV.h:648:25: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-PWGEM/Dilepton/Core/DileptonSV.h:669:11: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGEM/Dilepton/Core/DileptonSV.h:965:7: warning: do not use 'else' after 'return' [readability-else-after-return]
-PWGEM/Dilepton/Core/DileptonSV.h:1115:9: warning: if with identical then and else branches [bugprone-branch-clone]
-PWGEM/Dilepton/Core/DileptonSV.h:1156:105: warning: repeated branch body in conditional chain [bugprone-branch-clone]
-PWGEM/Dilepton/Core/DileptonSV.h:1535:13: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGEM/Dilepton/Core/DileptonSV.h:1548:13: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGEM/Dilepton/Core/DileptonSV.h:1658:36: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
-PWGEM/Dilepton/Core/DileptonSV.h:1763:7: warning: if with identical then and else branches [bugprone-branch-clone]
-PWGEM/Dilepton/Core/DileptonSV.h:1795:105: warning: repeated branch body in conditional chain [bugprone-branch-clone]
-PWGEM/Dilepton/Core/DileptonSV.h:1816:13: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-```
-
-#### `PWGEM/Dilepton/Core/DileptonSVMC.h`
-
-```text
-PWGEM/Dilepton/Core/DileptonSVMC.h:88:10: warning: inclusion of deprecated C++ header 'math.h'; consider using 'cmath' instead [modernize-deprecated-headers]
-PWGEM/Dilepton/Core/DileptonSVMC.h:114:8: warning: constructor does not initialize these fields: ccdb [cppcoreguidelines-pro-type-member-init]
-PWGEM/Dilepton/Core/DileptonSVMC.h:371:20: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGEM/Dilepton/Core/DileptonSVMC.h:372:20: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGEM/Dilepton/Core/DileptonSVMC.h:373:20: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGEM/Dilepton/Core/DileptonSVMC.h:395:20: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGEM/Dilepton/Core/DileptonSVMC.h:397:3: warning: use '= default' to define a trivial destructor [modernize-use-equals-default]
-PWGEM/Dilepton/Core/DileptonSVMC.h:493:22: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGEM/Dilepton/Core/DileptonSVMC.h:494:22: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGEM/Dilepton/Core/DileptonSVMC.h:496:22: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGEM/Dilepton/Core/DileptonSVMC.h:497:22: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGEM/Dilepton/Core/DileptonSVMC.h:499:22: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGEM/Dilepton/Core/DileptonSVMC.h:500:22: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGEM/Dilepton/Core/DileptonSVMC.h:556:32: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGEM/Dilepton/Core/DileptonSVMC.h:731:39: warning: use nullptr [modernize-use-nullptr]
-PWGEM/Dilepton/Core/DileptonSVMC.h:732:43: warning: use nullptr [modernize-use-nullptr]
-PWGEM/Dilepton/Core/DileptonSVMC.h:886:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGEM/Dilepton/Core/DileptonSVMC.h:900:38: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGEM/Dilepton/Core/DileptonSVMC.h:908:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGEM/Dilepton/Core/DileptonSVMC.h:915:38: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGEM/Dilepton/Core/DileptonSVMC.h:923:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGEM/Dilepton/Core/DileptonSVMC.h:930:38: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGEM/Dilepton/Core/DileptonSVMC.h:972:14: warning: redundant boolean literal in conditional return statement [readability-simplify-boolean-expr]
-PWGEM/Dilepton/Core/DileptonSVMC.h:973:7: warning: do not use 'else' after 'return' [readability-else-after-return]
-PWGEM/Dilepton/Core/DileptonSVMC.h:1602:7: warning: if with identical then and else branches [bugprone-branch-clone]
-PWGEM/Dilepton/Core/DileptonSVMC.h:2225:7: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGEM/Dilepton/Core/DileptonSVMC.h:2273:7: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGEM/Dilepton/Core/DileptonSVMC.h:2325:7: warning: if with identical then and else branches [bugprone-branch-clone]
-PWGEM/Dilepton/Core/DileptonSVMC.h:2349:105: warning: repeated branch body in conditional chain [bugprone-branch-clone]
-PWGEM/Dilepton/Core/DileptonSVMC.h:2370:13: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGEM/Dilepton/Core/DileptonSVMC.h:2630:9: warning: switch has 4 consecutive identical branches [bugprone-branch-clone]
-PWGEM/Dilepton/Core/DileptonSVMC.h:2654:7: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGEM/Dilepton/Core/DileptonSVMC.h:2794:7: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 ```
 
 #### `PWGEM/Dilepton/Core/DimuonCut.h`
@@ -21829,14 +21758,6 @@ PWGJE/TableProducer/derivedDataProducerEmbedding.cxx:749:17: warning: variable '
 PWGJE/TableProducer/derivedDataProducerEmbedding.cxx:803:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 ```
 
-#### `PWGJE/TableProducer/derivedDataWriter.cxx`
-
-```text
-PWGJE/TableProducer/derivedDataWriter.cxx:56:8: warning: constructor does not initialize these fields: precisionPositionMask, precisionMomentumMask [cppcoreguidelines-pro-type-member-init]
-PWGJE/TableProducer/derivedDataWriter.cxx:750:11: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGJE/TableProducer/derivedDataWriter.cxx:970:9: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-```
-
 #### `PWGJE/TableProducer/diffWakeTreeProducer.cxx`
 
 ```text
@@ -21915,6 +21836,17 @@ PWGJE/TableProducer/rhoEstimator.cxx:209:9: warning: the 'empty' method should b
 PWGJE/TableProducer/secondaryVertexReconstruction.cxx:57:8: warning: constructor does not initialize these fields: ccdb [cppcoreguidelines-pro-type-member-init]
 PWGJE/TableProducer/secondaryVertexReconstruction.cxx:240:14: warning: variable 'phi' is not initialized [cppcoreguidelines-init-variables]
 PWGJE/TableProducer/secondaryVertexReconstruction.cxx:240:19: warning: variable 'theta' is not initialized [cppcoreguidelines-init-variables]
+```
+
+#### `PWGJE/Tasks/baryonPairInJets.cxx`
+
+```text
+PWGJE/Tasks/baryonPairInJets.cxx:31:1: error: included header ASoAHelpers.h is not used directly [misc-include-cleaner,-warnings-as-errors]
+PWGJE/Tasks/baryonPairInJets.cxx:204:46: error: no header providing "o2::framework::OutputObjHandlingPolicy" is directly included [misc-include-cleaner,-warnings-as-errors]
+PWGJE/Tasks/baryonPairInJets.cxx:212:25: error: no header providing "o2::framework::ColumnBinningPolicy" is directly included [misc-include-cleaner,-warnings-as-errors]
+PWGJE/Tasks/baryonPairInJets.cxx:726:10: error: no header providing "size_t" is directly included [misc-include-cleaner,-warnings-as-errors]
+PWGJE/Tasks/baryonPairInJets.cxx:878:5: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGJE/Tasks/baryonPairInJets.cxx:941:5: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
 ```
 
 #### `PWGJE/Tasks/bjetCentMult.cxx`
@@ -22567,11 +22499,11 @@ PWGJE/Tasks/jetSpectraCharged.cxx:1110:31: warning: boolean expression can be si
 #### `PWGJE/Tasks/jetSpectraEseTask.cxx`
 
 ```text
-PWGJE/Tasks/jetSpectraEseTask.cxx:1107:21: warning: statement should be inside braces [readability-braces-around-statements]
-PWGJE/Tasks/jetSpectraEseTask.cxx:1109:58: warning: statement should be inside braces [readability-braces-around-statements]
-PWGJE/Tasks/jetSpectraEseTask.cxx:1111:115: warning: statement should be inside braces [readability-braces-around-statements]
-PWGJE/Tasks/jetSpectraEseTask.cxx:1203:21: warning: statement should be inside braces [readability-braces-around-statements]
-PWGJE/Tasks/jetSpectraEseTask.cxx:1204:76: warning: statement should be inside braces [readability-braces-around-statements]
+PWGJE/Tasks/jetSpectraEseTask.cxx:1164:21: warning: statement should be inside braces [readability-braces-around-statements]
+PWGJE/Tasks/jetSpectraEseTask.cxx:1166:58: warning: statement should be inside braces [readability-braces-around-statements]
+PWGJE/Tasks/jetSpectraEseTask.cxx:1168:115: warning: statement should be inside braces [readability-braces-around-statements]
+PWGJE/Tasks/jetSpectraEseTask.cxx:1260:21: warning: statement should be inside braces [readability-braces-around-statements]
+PWGJE/Tasks/jetSpectraEseTask.cxx:1261:76: warning: statement should be inside braces [readability-braces-around-statements]
 ```
 
 #### `PWGJE/Tasks/jetSubstructure.cxx`
@@ -22706,11 +22638,11 @@ PWGJE/Tasks/jetTriggerChargedQa.cxx:208:74: warning: statement should be inside 
 #### `PWGJE/Tasks/jetUpcQa.cxx`
 
 ```text
-PWGJE/Tasks/jetUpcQa.cxx:711:31: warning: statement should be inside braces [readability-braces-around-statements]
-PWGJE/Tasks/jetUpcQa.cxx:723:34: warning: statement should be inside braces [readability-braces-around-statements]
-PWGJE/Tasks/jetUpcQa.cxx:725:46: warning: statement should be inside braces [readability-braces-around-statements]
-PWGJE/Tasks/jetUpcQa.cxx:727:34: warning: statement should be inside braces [readability-braces-around-statements]
-PWGJE/Tasks/jetUpcQa.cxx:733:20: warning: statement should be inside braces [readability-braces-around-statements]
+PWGJE/Tasks/jetUpcQa.cxx:762:31: warning: statement should be inside braces [readability-braces-around-statements]
+PWGJE/Tasks/jetUpcQa.cxx:774:34: warning: statement should be inside braces [readability-braces-around-statements]
+PWGJE/Tasks/jetUpcQa.cxx:776:46: warning: statement should be inside braces [readability-braces-around-statements]
+PWGJE/Tasks/jetUpcQa.cxx:778:34: warning: statement should be inside braces [readability-braces-around-statements]
+PWGJE/Tasks/jetUpcQa.cxx:784:20: warning: statement should be inside braces [readability-braces-around-statements]
 ```
 
 #### `PWGJE/Tasks/jetValidationQA.cxx`
@@ -23627,12 +23559,12 @@ PWGLF/TableProducer/Common/spvector.cxx:1171:35: warning: implicit conversion 'b
 #### `PWGLF/TableProducer/Common/zdc2stagecalibration.cxx`
 
 ```text
-PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:309:13: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:342:11: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:368:11: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:498:9: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
-PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:509:15: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:510:15: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:310:13: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:350:11: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:376:11: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:506:9: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:517:15: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:518:15: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 ```
 
 #### `PWGLF/TableProducer/Common/zdcSP.cxx`
@@ -28425,9 +28357,9 @@ PWGLF/Tasks/Nuspex/flattenicityPtSpectra.cxx:284:31: warning: statement should b
 #### `PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx`
 
 ```text
-PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:1751:22: warning: use designated initializer list to initialize 'GenCandidate' [modernize-use-designated-initializers]
-PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:1972:40: error: std::move of the expression of the trivially-copyable type 'value_type' (aka 'GenCoalescenceCandidate') has no effect [performance-move-const-arg,-warnings-as-errors]
-PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:1977:38: error: std::move of the variable 'deuteron' of the trivially-copyable type 'GenCoalescenceCandidate' has no effect [performance-move-const-arg,-warnings-as-errors]
+PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:1752:22: warning: use designated initializer list to initialize 'GenCandidate' [modernize-use-designated-initializers]
+PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:1973:40: error: std::move of the expression of the trivially-copyable type 'value_type' (aka 'GenCoalescenceCandidate') has no effect [performance-move-const-arg,-warnings-as-errors]
+PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:1978:38: error: std::move of the variable 'deuteron' of the trivially-copyable type 'GenCoalescenceCandidate' has no effect [performance-move-const-arg,-warnings-as-errors]
 ```
 
 #### `PWGLF/Tasks/Nuspex/he3LambdaDerivedAnalysis.cxx`
@@ -31245,8 +31177,6 @@ PWGLF/Tasks/Resonances/hResonanceCorrelation.cxx:1357:21: warning: statement sho
 PWGLF/Tasks/Resonances/hResonanceCorrelation.cxx:1372:9: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 PWGLF/Tasks/Resonances/hResonanceCorrelation.cxx:1373:60: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 PWGLF/Tasks/Resonances/hResonanceCorrelation.cxx:1373:82: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGLF/Tasks/Resonances/hResonanceCorrelation.cxx:1376:86: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGLF/Tasks/Resonances/hResonanceCorrelation.cxx:1383:86: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 PWGLF/Tasks/Resonances/hResonanceCorrelation.cxx:1395:88: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 PWGLF/Tasks/Resonances/hResonanceCorrelation.cxx:1399:87: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 PWGLF/Tasks/Resonances/hResonanceCorrelation.cxx:1401:87: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
@@ -34095,78 +34025,7 @@ PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:2924:42: warning: stateme
 #### `PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:99:8: warning: constructor does not initialize these fields: ccdb, pdgDB [cppcoreguidelines-pro-type-member-init]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:884:5: error: Variable 'radius' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter,-warnings-as-errors]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1260:5: error: Variable 'r' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter,-warnings-as-errors]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1713:75: warning: use designated initializer list to initialize 'PairLossPairKey' [modernize-use-designated-initializers]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:3453:9: warning: the 'empty' method should be used to check for emptiness instead of comparing to an empty object [readability-container-size-empty]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:3642:9: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:3887:9: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:3927:9: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4082:9: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4167:11: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4224:13: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4283:13: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4333:11: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4446:13: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4476:9: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4739:15: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4741:41: warning: use 'contains' to check for membership [readability-container-contains]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4750:30: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4751:57: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4752:56: warning: use 'contains' to check for membership [readability-container-contains]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4785:36: warning: use 'contains' to check for membership [readability-container-contains]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4794:28: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4796:51: warning: use 'contains' to check for membership [readability-container-contains]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4872:15: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4874:30: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4888:26: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4899:28: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4983:13: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:4987:31: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5112:26: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5113:30: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5114:30: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5139:32: warning: use 'contains' to check for membership [readability-container-contains]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5192:61: warning: use designated initializer list to initialize 'PairLossFinalRecord' [modernize-use-designated-initializers]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5193:32: warning: use designated initializer list to initialize 'PairLossPairKey' [modernize-use-designated-initializers]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5267:13: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5362:26: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5376:11: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5410:26: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5427:15: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5427:42: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5474:28: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5475:32: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5476:32: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5534:28: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5547:26: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5558:28: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5638:9: warning: uninitialized record type: 'triggerStageFills' [cppcoreguidelines-pro-type-member-init]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5994:13: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6058:28: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6059:32: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6060:32: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6077:38: warning: use 'contains' to check for membership [readability-container-contains]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6080:33: warning: use 'contains' to check for membership [readability-container-contains]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6112:13: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6161:58: warning: use 'contains' to check for membership [readability-container-contains]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6183:72: warning: use 'contains' to check for membership [readability-container-contains]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6244:17: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6246:32: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6261:28: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6271:30: warning: redundant explicit casting to the same type 'int64_t' (aka 'long') as the sub-expression, remove this casting [readability-redundant-casting]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6299:128: warning: use 'contains' to check for membership [readability-container-contains]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6303:45: warning: use 'contains' to check for membership [readability-container-contains]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6314:42: warning: use 'contains' to check for membership [readability-container-contains]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6324:73: warning: use 'contains' to check for membership [readability-container-contains]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6339:64: warning: use 'contains' to check for membership [readability-container-contains]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6449:15: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6456:11: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6527:110: warning: use 'contains' to check for membership [readability-container-contains]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6593:140: warning: use 'contains' to check for membership [readability-container-contains]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6751:9: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:6781:9: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1271:45: warning: casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include <cmath>) instead [bugprone-incorrect-roundings]
 ```
 
 #### `PWGLF/Tasks/Strangeness/k0_mixed_events.cxx`
@@ -35754,318 +35613,322 @@ PWGLF/Tasks/Strangeness/strangenessInJets.cxx:375:11: warning: implicit conversi
 PWGLF/Tasks/Strangeness/strangenessInJets.cxx:376:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
 PWGLF/Tasks/Strangeness/strangenessInJets.cxx:403:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
 PWGLF/Tasks/Strangeness/strangenessInJets.cxx:438:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:453:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:457:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:461:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:465:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:462:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
 PWGLF/Tasks/Strangeness/strangenessInJets.cxx:466:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:467:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:483:16: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:487:16: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:491:16: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:502:9: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:502:138: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:608:25: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:610:105: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:612:25: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:614:47: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:616:41: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:618:41: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:620:52: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:622:33: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:624:118: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:626:48: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:636:84: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:644:68: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:646:60: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:650:35: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:652:76: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:654:60: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:656:52: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:658:52: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:662:84: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:664:84: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:667:98: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:670:85: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:675:86: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:677:86: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:688:84: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:696:68: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:698:60: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:702:35: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:704:76: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:706:60: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:708:52: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:710:52: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:713:98: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:716:89: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:720:84: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:722:84: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:727:86: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:729:86: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:740:84: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:748:66: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:750:66: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:754:35: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:756:76: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:758:60: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:760:52: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:762:52: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:766:84: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:768:84: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:771:180: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:774:87: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:779:86: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:781:86: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:792:45: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:794:45: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:796:45: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:801:70: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:803:66: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:807:86: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:809:86: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:814:88: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:816:88: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:826:86: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:832:70: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:834:66: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:838:86: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:840:86: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:845:88: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:847:88: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:857:86: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:862:74: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:864:80: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:866:62: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:868:54: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:870:54: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:874:88: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:876:78: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:878:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:880:89: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:882:66: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:886:84: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:891:86: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:896:92: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:906:45: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:908:45: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:910:45: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:915:70: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:917:66: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:921:86: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:923:86: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:928:88: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:930:88: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:940:86: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:946:70: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:948:66: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:952:86: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:954:86: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:959:88: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:961:88: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:971:86: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:976:74: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:978:80: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:980:62: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:982:54: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:984:54: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:988:88: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:990:78: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:992:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:994:89: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:996:66: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1000:84: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1005:86: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1010:83: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1019:41: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1021:52: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1023:25: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1025:57: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1027:41: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1029:54: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1031:41: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1059:65: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1070:60: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1079:9: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1079:32: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1100:67: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1106:39: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1126:34: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1140:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1179:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1228:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1229:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1230:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1240:17: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1243:17: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1246:17: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1251:17: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1254:17: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1257:17: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1342:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1347:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1352:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1357:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1362:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1367:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1372:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1377:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1382:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1387:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1392:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1397:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1402:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1425:11: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1484:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1489:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1494:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1499:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1504:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1509:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1514:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1524:23: warning: variable 'particleId' is not initialized [cppcoreguidelines-init-variables]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1524:35: warning: variable 'chargeId' is not initialized [cppcoreguidelines-init-variables]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1538:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1543:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1548:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1553:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1558:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1563:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1568:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1578:23: warning: variable 'particleId' is not initialized [cppcoreguidelines-init-variables]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1578:35: warning: variable 'chargeId' is not initialized [cppcoreguidelines-init-variables]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1625:29: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1630:46: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1646:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1652:62: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1656:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1662:38: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1664:46: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1668:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1687:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1694:88: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1699:103: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1706:38: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1708:57: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1710:47: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1733:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1734:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1735:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1755:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1760:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1765:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1770:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1775:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1780:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1796:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1801:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1806:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1818:60: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1827:11: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1827:34: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1843:69: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1849:41: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1866:36: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1874:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1880:62: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1884:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1890:38: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1892:46: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1895:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1918:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1923:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1928:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1948:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1958:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1968:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1984:13: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1990:64: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2069:13: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2076:90: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2081:105: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2088:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2090:59: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2092:49: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2138:13: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2139:13: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2140:13: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2157:19: warning: variable 'particleId' is not initialized [cppcoreguidelines-init-variables]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2157:31: warning: variable 'chargeId' is not initialized [cppcoreguidelines-init-variables]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2179:96: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2181:106: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2183:76: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2187:37: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2189:78: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2191:64: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2193:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2195:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2227:25: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2229:25: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2231:26: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2236:25: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2238:25: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2240:26: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2248:137: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2251:58: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2253:115: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2257:39: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2259:43: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2261:82: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2263:90: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2265:66: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2267:58: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2269:58: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2271:58: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2273:54: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2275:68: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2297:36: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2301:96: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2317:51: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2319:48: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2322:50: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2324:47: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2329:26: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2331:25: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2333:26: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2335:25: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2338:26: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2340:25: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2342:26: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2344:25: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2371:67: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2375:73: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2379:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2383:69: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2387:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2391:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2403:37: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2407:62: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2417:31: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2429:69: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2435:41: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2451:64: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2455:28: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2459:54: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2466:58: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2472:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2474:54: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2489:62: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2493:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2497:74: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2501:44: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2509:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2533:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2542:67: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2554:60: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2574:11: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2574:34: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2580:24: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2591:69: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2597:41: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2605:36: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2615:62: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2619:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2625:38: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:470:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:474:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:475:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:476:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:492:16: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:496:16: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:500:16: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:511:9: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:511:138: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:617:25: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:619:105: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:621:25: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:623:47: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:625:41: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:627:41: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:629:52: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:631:33: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:633:118: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:635:48: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:645:84: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:653:68: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:655:60: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:659:35: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:661:76: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:663:60: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:665:52: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:667:52: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:671:84: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:673:84: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:676:98: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:679:85: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:684:86: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:686:86: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:697:84: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:705:68: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:707:60: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:711:35: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:713:76: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:715:60: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:717:52: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:719:52: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:722:98: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:725:89: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:729:84: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:731:84: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:736:86: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:738:86: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:749:84: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:757:66: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:759:66: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:763:35: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:765:76: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:767:60: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:769:52: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:771:52: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:775:84: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:777:84: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:780:180: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:783:87: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:788:86: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:790:86: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:801:45: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:803:45: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:805:45: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:810:70: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:812:66: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:816:86: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:818:86: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:823:88: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:825:88: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:835:86: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:841:70: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:843:66: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:847:86: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:849:86: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:854:88: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:856:88: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:866:86: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:871:74: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:873:80: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:875:62: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:877:54: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:879:54: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:883:88: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:885:78: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:887:56: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:889:89: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:891:66: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:895:84: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:900:86: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:905:92: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:915:45: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:917:45: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:919:45: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:924:70: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:926:66: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:930:86: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:932:86: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:937:88: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:939:88: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:949:86: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:955:70: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:957:66: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:961:86: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:963:86: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:968:88: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:970:88: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:980:86: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:985:74: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:987:80: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:989:62: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:991:54: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:993:54: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:997:88: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:999:78: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1001:56: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1003:89: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1005:66: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1009:84: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1014:86: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1019:83: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1028:41: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1030:52: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1032:25: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1034:57: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1036:41: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1038:54: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1040:41: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1068:65: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1079:60: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1088:9: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1088:32: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1109:67: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1115:39: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1135:34: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1149:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1188:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1237:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1238:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1239:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1249:17: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1252:17: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1255:17: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1260:17: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1263:17: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1266:17: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1351:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1356:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1361:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1366:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1371:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1376:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1381:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1386:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1391:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1396:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1401:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1406:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1411:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1434:11: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1493:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1498:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1503:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1508:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1513:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1518:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1523:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1533:23: warning: variable 'particleId' is not initialized [cppcoreguidelines-init-variables]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1533:35: warning: variable 'chargeId' is not initialized [cppcoreguidelines-init-variables]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1547:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1552:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1557:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1562:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1567:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1572:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1577:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1587:23: warning: variable 'particleId' is not initialized [cppcoreguidelines-init-variables]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1587:35: warning: variable 'chargeId' is not initialized [cppcoreguidelines-init-variables]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1634:29: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1639:46: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1655:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1661:62: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1665:72: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1671:38: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1673:46: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1677:56: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1696:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1703:88: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1708:103: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1715:38: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1717:57: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1719:47: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1742:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1743:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1744:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1764:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1769:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1774:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1779:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1784:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1789:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1805:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1810:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1815:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1827:60: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1836:11: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1836:34: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1852:69: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1858:41: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1875:36: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1883:11: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1889:62: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1893:72: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1899:38: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1901:46: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1903:56: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1925:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1930:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1935:19: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1955:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1965:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1975:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1988:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:1998:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2008:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2018:21: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2035:13: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2041:64: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2120:13: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2127:90: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2132:105: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2139:40: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2141:59: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2143:49: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2189:13: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2190:13: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2191:13: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2208:19: warning: variable 'particleId' is not initialized [cppcoreguidelines-init-variables]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2208:31: warning: variable 'chargeId' is not initialized [cppcoreguidelines-init-variables]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2230:96: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2232:106: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2234:76: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2238:37: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2240:78: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2242:64: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2244:56: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2246:56: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2278:25: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2280:25: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2282:26: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2287:25: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2289:25: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2291:26: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2299:137: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2302:58: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2304:115: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2308:39: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2310:43: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2312:82: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2314:90: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2316:66: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2318:58: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2320:58: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2322:58: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2324:54: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2326:68: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2348:36: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2352:96: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2368:51: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2370:48: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2373:50: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2375:47: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2380:26: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2382:25: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2384:26: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2386:25: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2389:26: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2391:25: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2393:26: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2395:25: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2422:67: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2426:73: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2430:72: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2434:69: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2438:72: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2442:72: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2454:37: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2458:62: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2468:31: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2480:69: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2486:41: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2502:64: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2506:28: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2510:54: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2517:58: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2523:56: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2525:54: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2540:62: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2544:72: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2548:74: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2552:44: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2560:72: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2584:40: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2593:67: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2605:60: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2625:11: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2625:34: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2631:24: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2642:69: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2648:41: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2656:36: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2666:62: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2670:72: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Strangeness/strangenessInJets.cxx:2676:38: warning: statement should be inside braces [readability-braces-around-statements]
 ```
 
 #### `PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx`
@@ -42630,6 +42493,23 @@ PWGUD/Tasks/upcTestRctTables.cxx:72:58: warning: statement should be inside brac
 PWGUD/Tasks/upcTestRctTables.cxx:75:61: warning: statement should be inside braces [readability-braces-around-statements]
 ```
 
+#### `PWGUD/Tasks/upcTrackVertexingQA.cxx`
+
+```text
+PWGUD/Tasks/upcTrackVertexingQA.cxx:17:1: error: included header EventSelectionParams.h is not used directly [misc-include-cleaner,-warnings-as-errors]
+PWGUD/Tasks/upcTrackVertexingQA.cxx:33:1: error: included header Vector4D.h is not used directly [misc-include-cleaner,-warnings-as-errors]
+PWGUD/Tasks/upcTrackVertexingQA.cxx:34:1: error: included header TH1.h is not used directly [misc-include-cleaner,-warnings-as-errors]
+PWGUD/Tasks/upcTrackVertexingQA.cxx:35:1: error: included header TH2.h is not used directly [misc-include-cleaner,-warnings-as-errors]
+PWGUD/Tasks/upcTrackVertexingQA.cxx:36:1: error: included header TPDGCode.h is not used directly [misc-include-cleaner,-warnings-as-errors]
+PWGUD/Tasks/upcTrackVertexingQA.cxx:53:8: warning: constructor does not initialize these fields: ccdb [cppcoreguidelines-pro-type-member-init]
+PWGUD/Tasks/upcTrackVertexingQA.cxx:75:3: error: no header providing "o2::framework::Service" is directly included [misc-include-cleaner,-warnings-as-errors]
+PWGUD/Tasks/upcTrackVertexingQA.cxx:88:22: warning: member 'twoTracks' of type 'const unsigned int' is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
+PWGUD/Tasks/upcTrackVertexingQA.cxx:89:13: warning: member 'unassignedDCA' of type 'const int' is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
+PWGUD/Tasks/upcTrackVertexingQA.cxx:198:44: error: no header providing "o2::constants::lhc::LHCMaxBunches" is directly included [misc-include-cleaner,-warnings-as-errors]
+PWGUD/Tasks/upcTrackVertexingQA.cxx:341:17: error: no header providing "ROOT::Math::PxPyPzMVector" is directly included [misc-include-cleaner,-warnings-as-errors]
+PWGUD/Tasks/upcTrackVertexingQA.cxx:416:10: error: the variable 'motherPart' is copy-constructed from a const reference but is only used as const reference; consider making it a const reference [performance-unnecessary-copy-initialization,-warnings-as-errors]
+```
+
 #### `PWGUD/Tasks/upcVetoAnalysis.cxx`
 
 ```text
@@ -42658,19 +42538,19 @@ PWGUD/Tasks/upcVetoAnalysis.cxx:413:36: warning: statement should be inside brac
 #### `PWGUD/Tasks/upcVmRof.cxx`
 
 ```text
-PWGUD/Tasks/upcVmRof.cxx:346:19: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/upcVmRof.cxx:358:57: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/upcVmRof.cxx:369:21: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/upcVmRof.cxx:373:22: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/upcVmRof.cxx:891:13: warning: do not use 'else' after 'break' [readability-else-after-return]
-PWGUD/Tasks/upcVmRof.cxx:906:13: warning: do not use 'else' after 'break' [readability-else-after-return]
-PWGUD/Tasks/upcVmRof.cxx:980:17: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGUD/Tasks/upcVmRof.cxx:999:17: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGUD/Tasks/upcVmRof.cxx:1045:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGUD/Tasks/upcVmRof.cxx:1101:10: warning: variable 'isTwoBody' is not initialized [cppcoreguidelines-init-variables]
-PWGUD/Tasks/upcVmRof.cxx:1101:21: warning: variable 'isFourBody' is not initialized [cppcoreguidelines-init-variables]
-PWGUD/Tasks/upcVmRof.cxx:1118:10: warning: variable 'isTwoBody' is not initialized [cppcoreguidelines-init-variables]
-PWGUD/Tasks/upcVmRof.cxx:1118:21: warning: variable 'isFourBody' is not initialized [cppcoreguidelines-init-variables]
+PWGUD/Tasks/upcVmRof.cxx:348:19: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/upcVmRof.cxx:360:57: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/upcVmRof.cxx:371:21: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/upcVmRof.cxx:375:22: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/upcVmRof.cxx:893:13: warning: do not use 'else' after 'break' [readability-else-after-return]
+PWGUD/Tasks/upcVmRof.cxx:908:13: warning: do not use 'else' after 'break' [readability-else-after-return]
+PWGUD/Tasks/upcVmRof.cxx:982:17: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
+PWGUD/Tasks/upcVmRof.cxx:1001:17: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
+PWGUD/Tasks/upcVmRof.cxx:1047:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGUD/Tasks/upcVmRof.cxx:1103:10: warning: variable 'isTwoBody' is not initialized [cppcoreguidelines-init-variables]
+PWGUD/Tasks/upcVmRof.cxx:1103:21: warning: variable 'isFourBody' is not initialized [cppcoreguidelines-init-variables]
+PWGUD/Tasks/upcVmRof.cxx:1120:10: warning: variable 'isTwoBody' is not initialized [cppcoreguidelines-init-variables]
+PWGUD/Tasks/upcVmRof.cxx:1120:21: warning: variable 'isFourBody' is not initialized [cppcoreguidelines-init-variables]
 ```
 
 ### Tools
@@ -42924,7 +42804,9 @@ Tools/PIDML/qaPid.cxx:538:13: warning: do not declare C-style arrays, use 'std::
 Tools/PIDML/qaPid.cxx:539:13: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 Tools/PIDML/qaPid.cxx:544:40: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 Tools/PIDML/qaPid.cxx:544:52: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+Tools/PIDML/qaPid.cxx:549:48: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 Tools/PIDML/qaPid.cxx:549:48: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+Tools/PIDML/qaPid.cxx:549:60: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 Tools/PIDML/qaPid.cxx:549:60: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 Tools/PIDML/qaPid.cxx:554:54: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 Tools/PIDML/qaPid.cxx:554:54: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
@@ -43496,10 +43378,6 @@ Tutorials/Skimming/spectraTPCReference.cxx:48:20: warning: do not declare C-styl
 Tutorials/Skimming/spectraTPCReference.cxx:49:20: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 Tutorials/Skimming/spectraTPCReference.cxx:72:49: warning: do not declare C-style arrays, use 'std::span' instead [modernize-avoid-c-arrays]
 Tutorials/Skimming/spectraTPCReference.cxx:89:13: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-Tutorials/Skimming/spectraTPCReference.cxx:100:36: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-Tutorials/Skimming/spectraTPCReference.cxx:101:36: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-Tutorials/Skimming/spectraTPCReference.cxx:102:36: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-Tutorials/Skimming/spectraTPCReference.cxx:103:36: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 ```
 
 #### `Tutorials/include/configurableCut.h`
