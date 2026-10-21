@@ -12,24 +12,23 @@ To access the full raw file, add `.md` in the URL.
 | `explicit-relative-path`   | 11 |
 | `incomplete-absolute-path` | 32 |
 | `incomplete-relative-path` | 1 |
-| `unused`                   | 1 |
 | `wrong-format-external`    | 8 |
-| total                      | 54 |
+| total                      | 53 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 4 | 0.164 |
-| [`Common`](#common)                 | 3 | 0.0698 |
-| [`DPG`](#dpg)                       | 1 | 0.03 |
+| [`ALICE3`](#alice3)                 | 4 | 0.159 |
+| [`Common`](#common)                 | 3 | 0.0697 |
+| [`DPG`](#dpg)                       | 1 | 0.0299 |
 | [`EventFiltering`](#eventfiltering) | 11 | 0.642 |
-| [`PWGEM`](#pwgem)                   | 5 | 0.061 |
-| [`PWGHF`](#pwghf)                   | 1 | 0.00778 |
-| [`PWGJE`](#pwgje)                   | 7 | 0.0828 |
-| [`PWGLF`](#pwglf)                   | 10 | 0.0374 |
-| [`PWGMM`](#pwgmm)                   | 12 | 0.56 |
-| total                               | 54 | 0.05 |
+| [`PWGEM`](#pwgem)                   | 5 | 0.0601 |
+| [`PWGHF`](#pwghf)                   | 1 | 0.00776 |
+| [`PWGJE`](#pwgje)                   | 7 | 0.0825 |
+| [`PWGLF`](#pwglf)                   | 9 | 0.0333 |
+| [`PWGMM`](#pwgmm)                   | 12 | 0.559 |
+| total                               | 53 | 0.0486 |
 
 ## Issues
 
@@ -39,6 +38,12 @@ To access the full raw file, add `.md` in the URL.
 
 ```text
 ALICE3/TableProducer/OTF/onTheFlyDetectorGeometryProvider.cxx:19: Incomplete absolute path GeometryContainer.h to ALICE3/Core/GeometryContainer.h [incomplete-absolute-path]
+```
+
+#### `ALICE3/TableProducer/OTF/onTheFlyMidPid.cxx`
+
+```text
+ALICE3/TableProducer/OTF/onTheFlyMidPid.cxx:23: Incomplete absolute path GeometryContainer.h to ALICE3/Core/GeometryContainer.h [incomplete-absolute-path]
 ```
 
 #### `ALICE3/TableProducer/OTF/onTheFlyRichPid.cxx`
@@ -51,12 +56,6 @@ ALICE3/TableProducer/OTF/onTheFlyRichPid.cxx:33: Incomplete absolute path Geomet
 
 ```text
 ALICE3/TableProducer/OTF/onTheFlyTofPid.cxx:27: Incomplete absolute path GeometryContainer.h to ALICE3/Core/GeometryContainer.h [incomplete-absolute-path]
-```
-
-#### `ALICE3/TableProducer/OTF/onTheFlyTrackerPid.cxx`
-
-```text
-ALICE3/TableProducer/OTF/onTheFlyTrackerPid.cxx:23: Incomplete absolute path GeometryContainer.h to ALICE3/Core/GeometryContainer.h [incomplete-absolute-path]
 ```
 
 ### Common
@@ -240,12 +239,6 @@ PWGJE/Tasks/v0QA.cxx:17: Incomplete absolute path JetDerivedDataUtilities.h to P
 ```
 
 ### PWGLF
-
-#### `PWGLF/DataModel/LFEventTopologyTables.h`
-
-```text
-PWGLF/DataModel/LFEventTopologyTables.h:0: Unused header [unused]
-```
 
 #### `PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx`
 

@@ -9,31 +9,25 @@ To access the full raw file, add `.md` in the URL.
 | category | issues |
 |---|---|
 | `readability/casting` | 235 |
-| `runtime/arrays`      | 12 |
-| `runtime/explicit`    | 13 |
-| `runtime/int`         | 39 |
-| `runtime/string`      | 10 |
-| total                 | 309 |
+| total                 | 235 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 1 | 0.0409 |
-| [`Common`](#common)                 | 28 | 0.652 |
-| [`DPG`](#dpg)                       | 8 | 0.24 |
+| [`ALICE3`](#alice3)                 | 1 | 0.0397 |
+| [`Common`](#common)                 | 11 | 0.256 |
+| [`DPG`](#dpg)                       | 6 | 0.179 |
 | [`EventFiltering`](#eventfiltering) | 7 | 0.408 |
-| [`PWGCF`](#pwgcf)                   | 47 | 0.194 |
-| [`PWGDQ`](#pwgdq)                   | 1 | 0.0147 |
-| [`PWGEM`](#pwgem)                   | 30 | 0.366 |
-| [`PWGHF`](#pwghf)                   | 2 | 0.0156 |
-| [`PWGJE`](#pwgje)                   | 18 | 0.213 |
-| [`PWGLF`](#pwglf)                   | 136 | 0.509 |
-| [`PWGMM`](#pwgmm)                   | 14 | 0.653 |
+| [`PWGCF`](#pwgcf)                   | 29 | 0.119 |
+| [`PWGEM`](#pwgem)                   | 24 | 0.289 |
+| [`PWGJE`](#pwgje)                   | 15 | 0.177 |
+| [`PWGLF`](#pwglf)                   | 116 | 0.429 |
+| [`PWGMM`](#pwgmm)                   | 14 | 0.652 |
 | [`PWGUD`](#pwgud)                   | 7 | 0.134 |
 | [`Tools`](#tools)                   | 3 | 0.493 |
-| [`Tutorials`](#tutorials)           | 7 | 0.648 |
-| total                               | 309 | 0.286 |
+| [`Tutorials`](#tutorials)           | 2 | 0.185 |
+| total                               | 235 | 0.216 |
 
 ## Issues
 
@@ -46,37 +40,6 @@ ALICE3/Tasks/alice3-qa-multiplicity.cxx:44:  Using C-style cast.  Use static_cas
 ```
 
 ### Common
-
-#### `Common/CCDB/TriggerAliases.cxx`
-
-```text
-Common/CCDB/TriggerAliases.cxx:19:  Static/global string variables are not permitted.  [runtime/string] [4]
-```
-
-#### `Common/CCDB/macros/upload_event_selection_params.C`
-
-```text
-Common/CCDB/macros/upload_event_selection_params.C:38:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-Common/CCDB/macros/upload_event_selection_params.C:39:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-Common/CCDB/macros/upload_event_selection_params.C:40:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-```
-
-#### `Common/Core/PID/TPCPIDResponse.h`
-
-```text
-Common/Core/PID/TPCPIDResponse.h:80:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Common/Core/PID/TPCPIDResponse.h:89:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Common/Core/PID/TPCPIDResponse.h:102:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Common/Core/PID/TPCPIDResponse.h:138:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Common/Core/PID/TPCPIDResponse.h:147:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Common/Core/PID/TPCPIDResponse.h:191:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-```
-
-#### `Common/Core/TrackSelection.cxx`
-
-```text
-Common/Core/TrackSelection.cxx:40:  For a static/global string constant, use a C style string instead: "const char TrackSelection::mCutNames[]".  [runtime/string] [4]
-```
 
 #### `Common/TableProducer/match-mft-ft0.cxx`
 
@@ -98,31 +61,10 @@ Common/TableProducer/match-mft-ft0.cxx:206:  Using C-style cast.  Use static_cas
 Common/Tasks/checkDataModelMC.cxx:60:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `Common/Tasks/flowTest.cxx`
-
-```text
-Common/Tasks/flowTest.cxx:103:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-```
-
 #### `Common/Tasks/multiplicityQa.cxx`
 
 ```text
-Common/Tasks/multiplicityQa.cxx:293:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Common/Tasks/multiplicityQa.cxx:294:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Common/Tasks/multiplicityQa.cxx:350:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `Common/Tools/Multiplicity/MultModule.h`
-
-```text
-Common/Tools/Multiplicity/MultModule.h:483:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-```
-
-#### `Common/Tools/Multiplicity/multCalibrator.cxx`
-
-```text
-Common/Tools/Multiplicity/multCalibrator.cxx:356:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-Common/Tools/Multiplicity/multCalibrator.cxx:357:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
 ```
 
 ### DPG
@@ -132,12 +74,6 @@ Common/Tools/Multiplicity/multCalibrator.cxx:357:  Do not use variable-length ar
 ```text
 DPG/Tasks/AOTTrack/qaEventTrackLite.cxx:339:  Using C-style cast.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
 DPG/Tasks/AOTTrack/qaEventTrackLite.cxx:340:  Using C-style cast.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
-```
-
-#### `DPG/Tasks/AOTTrack/qaEventTrackLite.h`
-
-```text
-DPG/Tasks/AOTTrack/qaEventTrackLite.h:109:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 ```
 
 #### `DPG/Tasks/AOTTrack/qaTrackSplitting.cxx`
@@ -151,12 +87,6 @@ DPG/Tasks/AOTTrack/qaTrackSplitting.cxx:102:  Using C-style cast.  Use static_ca
 ```text
 DPG/Tasks/Monitor/MC/taskMcSimpleQC.cxx:59:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 DPG/Tasks/Monitor/MC/taskMcSimpleQC.cxx:82:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-```
-
-#### `DPG/Tasks/TOF/tofSkimsTableCreator.h`
-
-```text
-DPG/Tasks/TOF/tofSkimsTableCreator.h:49:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 ```
 
 #### `DPG/Tasks/TPC/tpcTreeCreatorLight.cxx`
@@ -189,57 +119,39 @@ EventFiltering/PWGUD/diffractionFilter.cxx:92:  Using C-style cast.  Use static_
 #### `PWGCF/Core/CorrelationContainer.cxx`
 
 ```text
-PWGCF/Core/CorrelationContainer.cxx:115:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGCF/Core/CorrelationContainer.cxx:425:  Using C-style cast.  Use reinterpret_cast<TH2*>(...) instead  [readability/casting] [4]
-PWGCF/Core/CorrelationContainer.cxx:730:  Using C-style cast.  Use reinterpret_cast<TH2*>(...) instead  [readability/casting] [4]
-PWGCF/Core/CorrelationContainer.cxx:838:  Using C-style cast.  Use reinterpret_cast<THnBase*>(...) instead  [readability/casting] [4]
-PWGCF/Core/CorrelationContainer.cxx:1012:  Using C-style cast.  Use reinterpret_cast<TH2*>(...) instead  [readability/casting] [4]
-PWGCF/Core/CorrelationContainer.cxx:1022:  Using C-style cast.  Use reinterpret_cast<TH2*>(...) instead  [readability/casting] [4]
-PWGCF/Core/CorrelationContainer.cxx:1172:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-PWGCF/Core/CorrelationContainer.cxx:1173:  Using C-style cast.  Use reinterpret_cast<TH3D*>(...) instead  [readability/casting] [4]
-PWGCF/Core/CorrelationContainer.cxx:1178:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-PWGCF/Core/CorrelationContainer.cxx:1179:  Using C-style cast.  Use reinterpret_cast<TH3D*>(...) instead  [readability/casting] [4]
-PWGCF/Core/CorrelationContainer.cxx:1432:  Using C-style cast.  Use reinterpret_cast<THnBase*>(...) instead  [readability/casting] [4]
+PWGCF/Core/CorrelationContainer.cxx:426:  Using C-style cast.  Use reinterpret_cast<TH2*>(...) instead  [readability/casting] [4]
+PWGCF/Core/CorrelationContainer.cxx:731:  Using C-style cast.  Use reinterpret_cast<TH2*>(...) instead  [readability/casting] [4]
+PWGCF/Core/CorrelationContainer.cxx:839:  Using C-style cast.  Use reinterpret_cast<THnBase*>(...) instead  [readability/casting] [4]
+PWGCF/Core/CorrelationContainer.cxx:1013:  Using C-style cast.  Use reinterpret_cast<TH2*>(...) instead  [readability/casting] [4]
+PWGCF/Core/CorrelationContainer.cxx:1023:  Using C-style cast.  Use reinterpret_cast<TH2*>(...) instead  [readability/casting] [4]
+PWGCF/Core/CorrelationContainer.cxx:1173:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+PWGCF/Core/CorrelationContainer.cxx:1174:  Using C-style cast.  Use reinterpret_cast<TH3D*>(...) instead  [readability/casting] [4]
+PWGCF/Core/CorrelationContainer.cxx:1179:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+PWGCF/Core/CorrelationContainer.cxx:1180:  Using C-style cast.  Use reinterpret_cast<TH3D*>(...) instead  [readability/casting] [4]
+PWGCF/Core/CorrelationContainer.cxx:1433:  Using C-style cast.  Use reinterpret_cast<THnBase*>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGCF/MultiparticleCorrelations/Tasks/multiparticle-correlations-ar.cxx`
 
 ```text
-PWGCF/MultiparticleCorrelations/Tasks/multiparticle-correlations-ar.cxx:89:  For a static/global string constant, use a C style string instead: "const char CorEventDepNames[]".  [runtime/string] [4]
-PWGCF/MultiparticleCorrelations/Tasks/multiparticle-correlations-ar.cxx:104:  For a static/global string constant, use a C style string instead: "const char CorTrackDepNames[]".  [runtime/string] [4]
-PWGCF/MultiparticleCorrelations/Tasks/multiparticle-correlations-ar.cxx:204:  For a static/global string constant, use a C style string instead: "const char BinningSuffix[]".  [runtime/string] [4]
-PWGCF/MultiparticleCorrelations/Tasks/multiparticle-correlations-ar.cxx:205:  For a static/global string constant, use a C style string instead: "const char CutSuffix[]".  [runtime/string] [4]
-PWGCF/MultiparticleCorrelations/Tasks/multiparticle-correlations-ar.cxx:206:  For a static/global string constant, use a C style string instead: "const char CorrelatorHistPrefix[]".  [runtime/string] [4]
 PWGCF/MultiparticleCorrelations/Tasks/multiparticle-correlations-ar.cxx:1307:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx`
 
 ```text
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:120:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:254:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:390:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:534:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:682:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:684:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:1191:  For a static/global string constant, use a C style string instead: "const char TrackSelectionBrick::mCutNames[]".  [runtime/string] [4]
+PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:121:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:255:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:391:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:535:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:683:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:685:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h`
 
 ```text
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:79:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:113:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:157:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:184:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:228:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:255:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:300:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:329:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:374:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:405:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:435:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:513:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:80:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx`
@@ -263,29 +175,7 @@ PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:445:  Usi
 PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.h:170:  Using C-style cast.  Use reinterpret_cast<TrackSelectionBrick*>(...) instead  [readability/casting] [4]
 ```
 
-### PWGDQ
-
-#### `PWGDQ/Core/AnalysisCompositeCut.h`
-
-```text
-PWGDQ/Core/AnalysisCompositeCut.h:30:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-```
-
 ### PWGEM
-
-#### `PWGEM/Dilepton/DataModel/dileptonTables.h`
-
-```text
-PWGEM/Dilepton/DataModel/dileptonTables.h:1237:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGEM/Dilepton/DataModel/dileptonTables.h:1284:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-PWGEM/Dilepton/DataModel/dileptonTables.h:1290:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-```
-
-#### `PWGEM/Dilepton/DataModel/lmeeMLTables.h`
-
-```text
-PWGEM/Dilepton/DataModel/lmeeMLTables.h:65:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-```
 
 #### `PWGEM/Dilepton/Tasks/MCtemplates.cxx`
 
@@ -312,24 +202,13 @@ PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:926:  Using deprecated casting style.  U
 PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:945:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:952:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:960:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1055:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1149:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1160:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1169:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1209:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1743:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1798:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1811:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1819:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-```
-
-### PWGHF
-
-#### `PWGHF/HFC/Macros/FitCorrel.C`
-
-```text
-PWGHF/HFC/Macros/FitCorrel.C:113:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-PWGHF/HFC/Macros/FitCorrel.C:132:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
+PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1145:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1162:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1202:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1736:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1791:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1804:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1812:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 ```
 
 ### PWGJE
@@ -354,36 +233,7 @@ PWGJE/Tasks/jetOutlierQA.cxx:714:  Using deprecated casting style.  Use static_c
 PWGJE/Tasks/jetOutlierQA.cxx:715:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 ```
 
-#### `PWGJE/Tasks/triggerCorrelations.cxx`
-
-```text
-PWGJE/Tasks/triggerCorrelations.cxx:41:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGJE/Tasks/triggerCorrelations.cxx:42:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGJE/Tasks/triggerCorrelations.cxx:43:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-```
-
 ### PWGLF
-
-#### `PWGLF/TableProducer/Common/lfTPCPID.cxx`
-
-```text
-PWGLF/TableProducer/Common/lfTPCPID.cxx:79:  For a static/global string constant, use a C style string instead: "const char defaultOptions[]".  [runtime/string] [4]
-PWGLF/TableProducer/Common/lfTPCPID.cxx:92:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-```
-
-#### `PWGLF/TableProducer/Common/zdc2stagecalibration.cxx`
-
-```text
-PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:317:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:324:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/TableProducer/Common/zdc2stagecalibration.cxx:333:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-```
-
-#### `PWGLF/TableProducer/Common/zdcvector.cxx`
-
-```text
-PWGLF/TableProducer/Common/zdcvector.cxx:242:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-```
 
 #### `PWGLF/TableProducer/Nuspex/threebodymcfinder.cxx`
 
@@ -392,29 +242,11 @@ PWGLF/TableProducer/Nuspex/threebodymcfinder.cxx:72:  Using C-style cast.  Use s
 PWGLF/TableProducer/Nuspex/threebodymcfinder.cxx:73:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 ```
 
-#### `PWGLF/TableProducer/Resonances/doublephitable.cxx`
-
-```text
-PWGLF/TableProducer/Resonances/doublephitable.cxx:462:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-```
-
-#### `PWGLF/TableProducer/Resonances/xi1530kaonreducedtable.cxx`
-
-```text
-PWGLF/TableProducer/Resonances/xi1530kaonreducedtable.cxx:516:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-```
-
 #### `PWGLF/TableProducer/Strangeness/cascadefinder.cxx`
 
 ```text
 PWGLF/TableProducer/Strangeness/cascadefinder.cxx:226:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 PWGLF/TableProducer/Strangeness/cascadefinder.cxx:316:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-```
-
-#### `PWGLF/TableProducer/Strangeness/strangenessbuilder.cxx`
-
-```text
-PWGLF/TableProducer/Strangeness/strangenessbuilder.cxx:690:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
 ```
 
 #### `PWGLF/Tasks/Nuspex/hyhe4analysis.cxx`
@@ -426,13 +258,6 @@ PWGLF/Tasks/Nuspex/hyhe4analysis.cxx:66:  Using C-style cast.  Use static_cast<i
 PWGLF/Tasks/Nuspex/hyhe4analysis.cxx:67:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 PWGLF/Tasks/Nuspex/hyhe4analysis.cxx:68:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 PWGLF/Tasks/Nuspex/hyhe4analysis.cxx:69:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-```
-
-#### `PWGLF/Tasks/Nuspex/hypertritonAnalysis.cxx`
-
-```text
-PWGLF/Tasks/Nuspex/hypertritonAnalysis.cxx:195:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/Tasks/Nuspex/hypertritonAnalysis.cxx:196:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
 #### `PWGLF/Tasks/QC/efficiencyQA.cxx`
@@ -458,7 +283,6 @@ PWGLF/Tasks/QC/findableStudy.cxx:381:  Using deprecated casting style.  Use stat
 #### `PWGLF/Tasks/QC/straRecoStudy.cxx`
 
 ```text
-PWGLF/Tasks/QC/straRecoStudy.cxx:101:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 PWGLF/Tasks/QC/straRecoStudy.cxx:102:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 PWGLF/Tasks/QC/straRecoStudy.cxx:103:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 PWGLF/Tasks/QC/straRecoStudy.cxx:104:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
@@ -468,20 +292,20 @@ PWGLF/Tasks/QC/straRecoStudy.cxx:107:  Using C-style cast.  Use static_cast<int>
 PWGLF/Tasks/QC/straRecoStudy.cxx:108:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 PWGLF/Tasks/QC/straRecoStudy.cxx:109:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 PWGLF/Tasks/QC/straRecoStudy.cxx:110:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/QC/straRecoStudy.cxx:112:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/QC/straRecoStudy.cxx:111:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 PWGLF/Tasks/QC/straRecoStudy.cxx:113:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 PWGLF/Tasks/QC/straRecoStudy.cxx:114:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/QC/straRecoStudy.cxx:331:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/Tasks/QC/straRecoStudy.cxx:355:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/QC/straRecoStudy.cxx:359:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/QC/straRecoStudy.cxx:115:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/QC/straRecoStudy.cxx:356:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 PWGLF/Tasks/QC/straRecoStudy.cxx:360:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/QC/straRecoStudy.cxx:379:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/QC/straRecoStudy.cxx:361:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 PWGLF/Tasks/QC/straRecoStudy.cxx:380:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/QC/straRecoStudy.cxx:568:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/QC/straRecoStudy.cxx:381:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 PWGLF/Tasks/QC/straRecoStudy.cxx:569:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGLF/Tasks/QC/straRecoStudy.cxx:719:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/QC/straRecoStudy.cxx:570:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 PWGLF/Tasks/QC/straRecoStudy.cxx:720:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 PWGLF/Tasks/QC/straRecoStudy.cxx:721:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+PWGLF/Tasks/QC/straRecoStudy.cxx:722:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGLF/Tasks/QC/strangenessQCPP.cxx`
@@ -547,24 +371,11 @@ PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4483:  Using C-style cast.  Us
 PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx:4538:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 ```
 
-#### `PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx`
-
-```text
-PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:2052:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:2062:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:2150:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:2160:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:2208:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:2223:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-PWGLF/Tasks/Strangeness/strangenessInJetsIons.cxx:2344:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-```
-
 #### `PWGLF/Utils/mcCentralityModule.h`
 
 ```text
-PWGLF/Utils/mcCentralityModule.h:260:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-PWGLF/Utils/mcCentralityModule.h:379:  Using C-style cast.  Use reinterpret_cast<THist*>(...) instead  [readability/casting] [4]
-PWGLF/Utils/mcCentralityModule.h:408:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+PWGLF/Utils/mcCentralityModule.h:380:  Using C-style cast.  Use reinterpret_cast<THist*>(...) instead  [readability/casting] [4]
+PWGLF/Utils/mcCentralityModule.h:409:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
 ```
 
 #### `PWGLF/Utils/v0SelectionGroup.cxx`
@@ -671,31 +482,6 @@ Tools/KFparticle/qaKFParticleLc.cxx:419:  Using C-style cast.  Use static_cast<i
 
 ```text
 Tutorials/OpenData/flowAnalysis.cxx:90:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-Tutorials/OpenData/flowAnalysis.cxx:289:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-```
-
-#### `Tutorials/src/ccdbaccess.cxx`
-
-```text
-Tutorials/src/ccdbaccess.cxx:42:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-```
-
-#### `Tutorials/src/configurableObjects.cxx`
-
-```text
-Tutorials/src/configurableObjects.cxx:68:  For a static/global string constant, use a C style string instead: "const char defaultmS[]".  [runtime/string] [4]
-```
-
-#### `Tutorials/src/efficiencyGlobal.cxx`
-
-```text
-Tutorials/src/efficiencyGlobal.cxx:40:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-```
-
-#### `Tutorials/src/efficiencyPerRun.cxx`
-
-```text
-Tutorials/src/efficiencyPerRun.cxx:43:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
 #### `Tutorials/src/extendedTables.cxx`
