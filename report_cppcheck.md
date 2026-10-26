@@ -18,9 +18,9 @@ To access the full raw file, add `.md` in the URL.
 | `constParameterReference`            | 46 |
 | `constVariable`                      | 29 |
 | `constVariablePointer`               | 12 |
-| `constVariableReference`             | 67 |
-| `containerOutOfBounds`               | 8 |
-| `cstyleCast`                         | 146 |
+| `constVariableReference`             | 66 |
+| `containerOutOfBounds`               | 9 |
+| `cstyleCast`                         | 126 |
 | `ctunullpointer`                     | 2 |
 | `dangerousTypeCast`                  | 2 |
 | `derefInvalidIteratorRedundantCheck` | 1 |
@@ -33,7 +33,7 @@ To access the full raw file, add `.md` in the URL.
 | `identicalConditionAfterEarlyExit`   | 3 |
 | `identicalInnerCondition`            | 3 |
 | `iterateByValue`                     | 4 |
-| `knownConditionTrueFalse`            | 182 |
+| `knownConditionTrueFalse`            | 177 |
 | `knownEmptyContainer`                | 3 |
 | `multiCondition`                     | 27 |
 | `negativeContainerIndex`             | 3 |
@@ -50,19 +50,19 @@ To access the full raw file, add `.md` in the URL.
 | `postfixOperator`                    | 6 |
 | `redundantAssignment`                | 38 |
 | `redundantCondition`                 | 15 |
-| `redundantInitialization`            | 45 |
+| `redundantInitialization`            | 44 |
 | `returnByReference`                  | 34 |
 | `shadowArgument`                     | 4 |
 | `shadowFunction`                     | 57 |
 | `shadowMember`                       | 205 |
-| `shadowVariable`                     | 114 |
+| `shadowVariable`                     | 113 |
 | `shiftTooManyBitsSigned`             | 1 |
 | `stlFindInsert`                      | 5 |
 | `stlIfStrFind`                       | 1 |
 | `stlcstrAssignment`                  | 8 |
 | `truncLongCastAssignment`            | 6 |
 | `uninitMemberVar`                    | 64 |
-| `uninitMemberVarNoCtor`              | 907 |
+| `uninitMemberVarNoCtor`              | 902 |
 | `uninitMemberVarPrivate`             | 28 |
 | `uninitvar`                          | 1 |
 | `unreachableCode`                    | 7 |
@@ -72,27 +72,27 @@ To access the full raw file, add `.md` in the URL.
 | `useInitializationList`              | 11 |
 | `uselessAssignmentArg`               | 1 |
 | `virtualCallInConstructor`           | 6 |
-| total                                | 2336 |
+| total                                | 2304 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 23 | 0.913 |
+| [`ALICE3`](#alice3)                 | 23 | 0.904 |
 | [`Common`](#common)                 | 134 | 3.12 |
 | [`DPG`](#dpg)                       | 107 | 3.2 |
 | [`EventFiltering`](#eventfiltering) | 56 | 3.27 |
-| [`PWGCF`](#pwgcf)                   | 494 | 2.02 |
-| [`PWGDQ`](#pwgdq)                   | 134 | 1.97 |
-| [`PWGEM`](#pwgem)                   | 193 | 2.32 |
-| [`PWGHF`](#pwghf)                   | 35 | 0.272 |
-| [`PWGJE`](#pwgje)                   | 87 | 1.03 |
-| [`PWGLF`](#pwglf)                   | 677 | 2.5 |
-| [`PWGMM`](#pwgmm)                   | 99 | 4.61 |
-| [`PWGUD`](#pwgud)                   | 222 | 4.24 |
+| [`PWGCF`](#pwgcf)                   | 495 | 2 |
+| [`PWGDQ`](#pwgdq)                   | 128 | 1.87 |
+| [`PWGEM`](#pwgem)                   | 193 | 2.27 |
+| [`PWGHF`](#pwghf)                   | 34 | 0.263 |
+| [`PWGJE`](#pwgje)                   | 85 | 0.999 |
+| [`PWGLF`](#pwglf)                   | 673 | 2.49 |
+| [`PWGMM`](#pwgmm)                   | 99 | 4.54 |
+| [`PWGUD`](#pwgud)                   | 202 | 3.85 |
 | [`Tools`](#tools)                   | 42 | 6.9 |
 | [`Tutorials`](#tutorials)           | 33 | 3.06 |
-| total                               | 2336 | 2.14 |
+| total                               | 2304 | 2.1 |
 
 ## Issues
 
@@ -902,7 +902,7 @@ PWGCF/EbyEFluctuations/Tasks/v0ptHadPiKaProt.cxx:248:24: warning: Member variabl
 #### `PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx`
 
 ```text
-PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:903:16: style: Local variable 'processHyperPairs' shadows outer function [shadowFunction]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:911:16: style: Local variable 'processHyperPairs' shadows outer function [shadowFunction]
 ```
 
 #### `PWGCF/Femto/Tasks/femtoPairEfficiency.cxx`
@@ -1578,6 +1578,12 @@ PWGCF/Flow/Tasks/flowRunbyRun.cxx:348:109: style: C-style pointer casting [cstyl
 PWGCF/Flow/Tasks/flowRunbyRun.cxx:355:91: style: C-style pointer casting [cstyleCast]
 ```
 
+#### `PWGCF/Flow/Tasks/pidFlowPtCorr.cxx`
+
+```text
+PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:360:70: warning: inconclusive: Either the condition 'matching>=static_cast<int>(modes.size())' is redundant or 'matching' can have the value greater or equal to 5. Expression 'modes[matching]' causes access out of bounds. [containerOutOfBounds]
+```
+
 #### `PWGCF/Flow/Tasks/resonancesGfwFlow.cxx`
 
 ```text
@@ -2011,14 +2017,8 @@ PWGDQ/Tasks/dqEfficiency_withAssoc.cxx:1216:10: style: Local variable 'runPrefil
 #### `PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx`
 
 ```text
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3227:7: warning: Member variable 'AnalysisDileptonTrackTrack::fCurrentRun' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3233:12: warning: Member variable 'AnalysisDileptonTrackTrack::fTrackCutBitMap1' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3234:12: warning: Member variable 'AnalysisDileptonTrackTrack::fTrackCutBitMap2' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3249:10: warning: Member variable 'AnalysisDileptonTrackTrack::fValuesQuadruplet' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3250:21: warning: Member variable 'AnalysisDileptonTrackTrack::fHistMan' has no initializer. [uninitMemberVarNoCtor]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2544:31: warning: Possible null pointer dereference: cfgDileptonTrack_objArrayTrackCuts [nullPointer]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:2570:31: warning: Possible null pointer dereference: cfgDileptonTrack_objArrayTrackCuts [nullPointer]
 PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:968:10: style: Local variable 'runPrefilter' shadows outer function [shadowFunction]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3547:31: style: Local variable 'isig' shadows outer variable [shadowVariable]
 ```
 
 #### `PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx`
@@ -2424,7 +2424,7 @@ PWGEM/PhotonMeson/Tasks/photonResoTask.cxx:307:25: style: Redundant initializati
 #### `PWGEM/PhotonMeson/Tasks/twoPhotonMcTask.cxx`
 
 ```text
-PWGEM/PhotonMeson/Tasks/twoPhotonMcTask.cxx:415:25: style: Redundant initialization for 'thnAxisCentOrMult'. The initialized value is overwritten before it is read. [redundantInitialization]
+PWGEM/PhotonMeson/Tasks/twoPhotonMcTask.cxx:416:25: style: Redundant initialization for 'thnAxisCentOrMult'. The initialized value is overwritten before it is read. [redundantInitialization]
 ```
 
 #### `PWGEM/Tasks/phosAlign.cxx`
@@ -2648,12 +2648,6 @@ PWGHF/TableProducer/candidateSelectorDstarToD0Pi.cxx:471:48: style: Condition 't
 PWGHF/TableProducer/candidateSelectorLcToK0sP.cxx:242:79: style: Argument 'outputMl' shadows outer member [shadowMember]
 ```
 
-#### `PWGHF/TableProducer/candidateSelectorToXiPiQa.cxx`
-
-```text
-PWGHF/TableProducer/candidateSelectorToXiPiQa.cxx:723:29: style: Redundant initialization for 'inputFeaturesXic0'. The initialized value is overwritten before it is read. [redundantInitialization]
-```
-
 #### `PWGHF/TableProducer/treeCreatorOmegacSt.cxx`
 
 ```text
@@ -2775,13 +2769,6 @@ PWGJE/TableProducer/rhoEstimator.cxx:109:9: warning: Member variable 'RhoEstimat
 
 ```text
 PWGJE/Tasks/dijetFinderQA.cxx:75:52: style: Argument 'registry' shadows outer member [shadowMember]
-```
-
-#### `PWGJE/Tasks/emcTmMonitor.cxx`
-
-```text
-PWGJE/Tasks/emcTmMonitor.cxx:496:20: style: Condition 'i<245' is always true [knownConditionTrueFalse]
-PWGJE/Tasks/emcTmMonitor.cxx:291:53: style: Variable 'e' can be declared as reference to const [constVariableReference]
 ```
 
 #### `PWGJE/Tasks/emcalGammaGammaBcWise.cxx`
@@ -3425,15 +3412,6 @@ PWGLF/Tasks/Nuspex/nucleiEbye.cxx:548:173: style: Condition 'candidateV0s[0].glo
 PWGLF/Tasks/Nuspex/nucleiEbye.cxx:548:139: style: Same expression on both sides of '&&'. [duplicateExpression]
 ```
 
-#### `PWGLF/Tasks/Nuspex/piKpRAA.cxx`
-
-```text
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:1550:15: style: Condition 'hasBcFT0TVX' is always true [knownConditionTrueFalse]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:1608:19: style: Condition 'hasBcFT0TVX' is always true [knownConditionTrueFalse]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:1617:19: style: Condition 'hasBcFT0TVX' is always true [knownConditionTrueFalse]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:1626:19: style: Condition 'hasBcFT0TVX' is always true [knownConditionTrueFalse]
-```
-
 #### `PWGLF/Tasks/Nuspex/spectraKinkPiKa.cxx`
 
 ```text
@@ -3797,7 +3775,7 @@ PWGLF/Tasks/Strangeness/derivedcascadeanalysis.cxx:1225:83: style: Argument 'sel
 #### `PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5050:78: style: Condition 'masterConfigurations.doCorrelationK0Short' is always true [knownConditionTrueFalse]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:5211:78: style: Condition 'masterConfigurations.doCorrelationK0Short' is always true [knownConditionTrueFalse]
 ```
 
 #### `PWGLF/Tasks/Strangeness/k0_mixed_events.cxx`
@@ -4516,11 +4494,6 @@ PWGUD/Core/decayTree.h:263:47: style: Parameter 'daughters' can be declared as r
 #### `PWGUD/TableProducer/UPCCandidateProducer.cxx`
 
 ```text
-PWGUD/TableProducer/UPCCandidateProducer.cxx:1993:29: style: C-style pointer casting [cstyleCast]
-PWGUD/TableProducer/UPCCandidateProducer.cxx:1993:63: style: C-style pointer casting [cstyleCast]
-PWGUD/TableProducer/UPCCandidateProducer.cxx:2010:29: style: C-style pointer casting [cstyleCast]
-PWGUD/TableProducer/UPCCandidateProducer.cxx:2079:25: style: C-style pointer casting [cstyleCast]
-PWGUD/TableProducer/UPCCandidateProducer.cxx:2119:31: style: C-style pointer casting [cstyleCast]
 PWGUD/TableProducer/UPCCandidateProducer.cxx:395:15: style: Local variable 'newEventID' shadows outer variable [shadowVariable]
 PWGUD/TableProducer/UPCCandidateProducer.cxx:307:70: style: Parameter 'bcs' can be declared as reference to const [constParameterReference]
 ```
@@ -4540,7 +4513,6 @@ PWGUD/TableProducer/fwdTrackPropagation.cxx:98:33: style: Expression is always t
 #### `PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx`
 
 ```text
-PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:925:98: style: C-style pointer casting [cstyleCast]
 PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:226:15: style: Local variable 'newEventID' shadows outer variable [shadowVariable]
 PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:345:29: style: Variable 'ids' can be declared as reference to const [constVariableReference]
 PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:356:97: style: Parameter 'inIt' can be declared as reference to const [constParameterReference]
@@ -4550,7 +4522,6 @@ PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:855:13: style: Variable 'vMuon
 #### `PWGUD/TableProducer/upcCandProducerMuon.cxx`
 
 ```text
-PWGUD/TableProducer/upcCandProducerMuon.cxx:523:76: style: C-style pointer casting [cstyleCast]
 PWGUD/TableProducer/upcCandProducerMuon.cxx:168:15: style: Local variable 'newEventID' shadows outer variable [shadowVariable]
 PWGUD/TableProducer/upcCandProducerMuon.cxx:287:29: style: Variable 'ids' can be declared as reference to const [constVariableReference]
 PWGUD/TableProducer/upcCandProducerMuon.cxx:298:97: style: Parameter 'inIt' can be declared as reference to const [constParameterReference]
@@ -4560,8 +4531,6 @@ PWGUD/TableProducer/upcCandProducerMuon.cxx:465:13: style: Variable 'vMuonIds' c
 #### `PWGUD/TableProducer/upcCandProducerSemiFwd.cxx`
 
 ```text
-PWGUD/TableProducer/upcCandProducerSemiFwd.cxx:656:22: style: C-style pointer casting [cstyleCast]
-PWGUD/TableProducer/upcCandProducerSemiFwd.cxx:656:59: style: C-style pointer casting [cstyleCast]
 PWGUD/TableProducer/upcCandProducerSemiFwd.cxx:358:29: style: Variable 'ids' can be declared as reference to const [constVariableReference]
 PWGUD/TableProducer/upcCandProducerSemiFwd.cxx:368:97: style: Parameter 'inIt' can be declared as reference to const [constParameterReference]
 PWGUD/TableProducer/upcCandProducerSemiFwd.cxx:591:13: style: Variable 'vMuonIds' can be declared as reference to const [constVariableReference]
@@ -4660,22 +4629,6 @@ PWGUD/Tasks/sgSpectraAnalyzer.cxx:241:13: style: Redundant initialization for 'g
 
 ```text
 PWGUD/Tasks/sgTwoPiAnalyzer.cxx:139:22: style: Local variable 'a' shadows outer variable [shadowVariable]
-```
-
-#### `PWGUD/Tasks/upcCandidateAnalyzer.cxx`
-
-```text
-PWGUD/Tasks/upcCandidateAnalyzer.cxx:611:57: style: C-style pointer casting [cstyleCast]
-PWGUD/Tasks/upcCandidateAnalyzer.cxx:632:43: style: C-style pointer casting [cstyleCast]
-PWGUD/Tasks/upcCandidateAnalyzer.cxx:632:77: style: C-style pointer casting [cstyleCast]
-PWGUD/Tasks/upcCandidateAnalyzer.cxx:632:113: style: C-style pointer casting [cstyleCast]
-PWGUD/Tasks/upcCandidateAnalyzer.cxx:690:43: style: C-style pointer casting [cstyleCast]
-PWGUD/Tasks/upcCandidateAnalyzer.cxx:690:77: style: C-style pointer casting [cstyleCast]
-PWGUD/Tasks/upcCandidateAnalyzer.cxx:690:113: style: C-style pointer casting [cstyleCast]
-PWGUD/Tasks/upcCandidateAnalyzer.cxx:716:73: style: C-style pointer casting [cstyleCast]
-PWGUD/Tasks/upcCandidateAnalyzer.cxx:737:43: style: C-style pointer casting [cstyleCast]
-PWGUD/Tasks/upcCandidateAnalyzer.cxx:737:77: style: C-style pointer casting [cstyleCast]
-PWGUD/Tasks/upcCandidateAnalyzer.cxx:737:113: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `PWGUD/Tasks/upcFwdJpsiRl.cxx`

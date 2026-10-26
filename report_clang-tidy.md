@@ -10,17 +10,16 @@ To access the full raw file, add `.md` in the URL.
 |---|---|
 | `bugprone-assignment-in-if-condition`                  | 2 |
 | `bugprone-branch-clone`                                | 311 |
-| `bugprone-casting-through-void`                        | 3 |
 | `bugprone-copy-constructor-init`                       | 1 |
 | `bugprone-empty-catch`                                 | 4 |
 | `bugprone-exception-escape`                            | 1 |
 | `bugprone-fold-init-type`                              | 1 |
 | `bugprone-incorrect-roundings`                         | 6 |
 | `bugprone-integer-division`                            | 39 |
-| `bugprone-macro-parentheses`                           | 102 |
+| `bugprone-macro-parentheses`                           | 101 |
 | `bugprone-narrowing-conversions`                       | 466 |
 | `bugprone-non-zero-enum-to-bool-conversion`            | 8 |
-| `bugprone-redundant-branch-condition`                  | 8 |
+| `bugprone-redundant-branch-condition`                  | 4 |
 | `bugprone-reserved-identifier`                         | 60 |
 | `bugprone-suspicious-missing-comma`                    | 1 |
 | `bugprone-switch-missing-default-case`                 | 68 |
@@ -33,7 +32,7 @@ To access the full raw file, add `.md` in the URL.
 | `clang-analyzer-core.StackAddressEscape`               | 2 |
 | `clang-analyzer-core.UndefinedBinaryOperatorResult`    | 4 |
 | `clang-analyzer-core.uninitialized.Assign`             | 4 |
-| `clang-analyzer-core.uninitialized.Branch`             | 2 |
+| `clang-analyzer-core.uninitialized.Branch`             | 1 |
 | `clang-analyzer-cplusplus.NewDeleteLeaks`              | 1 |
 | `clang-analyzer-deadcode.DeadStores`                   | 81 |
 | `clang-analyzer-optin.cplusplus.UninitializedObject`   | 1 |
@@ -41,7 +40,6 @@ To access the full raw file, add `.md` in the URL.
 | `clang-analyzer-security.FloatLoopCounter`             | 18 |
 | `clang-analyzer-unix.Malloc`                           | 1 |
 | `clang-analyzer-unix.Stream`                           | 1 |
-| `clang-diagnostic-absolute-value`                      | 2 |
 | `clang-diagnostic-error`                               | 60 |
 | `clang-diagnostic-reorder-ctor`                        | 2 |
 | `clang-diagnostic-sign-compare`                        | 13 |
@@ -51,89 +49,89 @@ To access the full raw file, add `.md` in the URL.
 | `clang-diagnostic-vla-cxx-extension`                   | 53 |
 | `cppcoreguidelines-avoid-const-or-ref-data-members`    | 88 |
 | `cppcoreguidelines-avoid-non-const-global-variables`   | 1459 |
-| `cppcoreguidelines-init-variables`                     | 1003 |
-| `cppcoreguidelines-macro-usage`                        | 226 |
+| `cppcoreguidelines-init-variables`                     | 991 |
+| `cppcoreguidelines-macro-usage`                        | 228 |
 | `cppcoreguidelines-missing-std-forward`                | 5 |
 | `cppcoreguidelines-prefer-member-initializer`          | 133 |
-| `cppcoreguidelines-pro-bounds-array-to-pointer-decay`  | 1593 |
+| `cppcoreguidelines-pro-bounds-array-to-pointer-decay`  | 1595 |
 | `cppcoreguidelines-pro-type-const-cast`                | 2 |
 | `cppcoreguidelines-pro-type-cstyle-cast`               | 59 |
 | `cppcoreguidelines-pro-type-member-init`               | 768 |
-| `cppcoreguidelines-pro-type-reinterpret-cast`          | 551 |
-| `cppcoreguidelines-pro-type-static-cast-downcast`      | 137 |
+| `cppcoreguidelines-pro-type-reinterpret-cast`          | 544 |
+| `cppcoreguidelines-pro-type-static-cast-downcast`      | 133 |
 | `cppcoreguidelines-pro-type-union-access`              | 3 |
 | `cppcoreguidelines-slicing`                            | 2 |
 | `cppcoreguidelines-virtual-class-destructor`           | 1 |
 | `google-default-arguments`                             | 4 |
-| `misc-include-cleaner`                                 | 51 |
+| `misc-include-cleaner`                                 | 56 |
 | `misc-redundant-expression`                            | 8 |
 | `misc-unused-parameters`                               | 3 |
-| `modernize-avoid-c-arrays`                             | 2839 |
+| `modernize-avoid-c-arrays`                             | 2843 |
 | `modernize-concat-nested-namespaces`                   | 46 |
 | `modernize-deprecated-headers`                         | 113 |
 | `modernize-make-shared`                                | 2 |
 | `modernize-redundant-void-arg`                         | 1 |
-| `modernize-return-braced-init-list`                    | 17 |
-| `modernize-use-auto`                                   | 535 |
+| `modernize-return-braced-init-list`                    | 18 |
+| `modernize-use-auto`                                   | 523 |
 | `modernize-use-default-member-init`                    | 511 |
-| `modernize-use-designated-initializers`                | 156 |
+| `modernize-use-designated-initializers`                | 169 |
 | `modernize-use-equals-default`                         | 75 |
-| `modernize-use-nodiscard`                              | 558 |
-| `modernize-use-nullptr`                                | 240 |
+| `modernize-use-nodiscard`                              | 559 |
+| `modernize-use-nullptr`                                | 238 |
 | `modernize-use-override`                               | 36 |
 | `modernize-use-starts-ends-with`                       | 8 |
 | `performance-for-range-copy`                           | 2 |
 | `performance-inefficient-string-concatenation`         | 52 |
 | `performance-inefficient-vector-operation`             | 24 |
-| `performance-move-const-arg`                           | 18 |
+| `performance-move-const-arg`                           | 19 |
 | `performance-no-automatic-move`                        | 7 |
 | `performance-type-promotion-in-math-fn`                | 7 |
 | `performance-unnecessary-copy-initialization`          | 1 |
 | `readability-avoid-unconditional-preprocessor-if`      | 1 |
-| `readability-braces-around-statements`                 | 17389 |
+| `readability-braces-around-statements`                 | 17263 |
 | `readability-const-return-type`                        | 6 |
 | `readability-container-contains`                       | 170 |
 | `readability-container-data-pointer`                   | 163 |
-| `readability-container-size-empty`                     | 232 |
+| `readability-container-size-empty`                     | 233 |
 | `readability-delete-null-pointer`                      | 20 |
 | `readability-else-after-return`                        | 650 |
-| `readability-enum-initial-value`                       | 41 |
-| `readability-implicit-bool-conversion`                 | 3016 |
+| `readability-enum-initial-value`                       | 40 |
+| `readability-implicit-bool-conversion`                 | 3014 |
 | `readability-inconsistent-declaration-parameter-name`  | 22 |
 | `readability-non-const-parameter`                      | 16 |
 | `readability-redundant-access-specifiers`              | 14 |
 | `readability-redundant-casting`                        | 178 |
 | `readability-redundant-control-flow`                   | 85 |
 | `readability-redundant-declaration`                    | 4 |
-| `readability-redundant-member-init`                    | 212 |
+| `readability-redundant-member-init`                    | 213 |
 | `readability-redundant-string-cstr`                    | 44 |
 | `readability-redundant-string-init`                    | 81 |
 | `readability-reference-to-constructed-temporary`       | 3 |
-| `readability-simplify-boolean-expr`                    | 1056 |
+| `readability-simplify-boolean-expr`                    | 1061 |
 | `readability-static-definition-in-anonymous-namespace` | 127 |
 | `readability-string-compare`                           | 138 |
 | `readability-suspicious-call-argument`                 | 52 |
-| total                                                  | 36450 |
+| total                                                  | 36309 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 388 | 15.4 |
-| [`Common`](#common)                 | 1911 | 44.4 |
+| [`ALICE3`](#alice3)                 | 392 | 15.4 |
+| [`Common`](#common)                 | 1912 | 44.4 |
 | [`DPG`](#dpg)                       | 1544 | 46.2 |
 | [`EventFiltering`](#eventfiltering) | 773 | 45.1 |
-| [`PWGCF`](#pwgcf)                   | 8278 | 33.9 |
-| [`PWGDQ`](#pwgdq)                   | 1193 | 17.6 |
-| [`PWGEM`](#pwgem)                   | 1898 | 22.8 |
-| [`PWGHF`](#pwghf)                   | 1099 | 8.53 |
-| [`PWGJE`](#pwgje)                   | 1549 | 18.3 |
-| [`PWGLF`](#pwglf)                   | 12631 | 46.7 |
-| [`PWGMM`](#pwgmm)                   | 774 | 36 |
-| [`PWGUD`](#pwgud)                   | 3809 | 72.7 |
-| [`Tools`](#tools)                   | 212 | 34.8 |
+| [`PWGCF`](#pwgcf)                   | 8180 | 33 |
+| [`PWGDQ`](#pwgdq)                   | 1188 | 17.4 |
+| [`PWGEM`](#pwgem)                   | 1911 | 22.5 |
+| [`PWGHF`](#pwghf)                   | 1096 | 8.48 |
+| [`PWGJE`](#pwgje)                   | 1535 | 18 |
+| [`PWGLF`](#pwglf)                   | 12591 | 46.6 |
+| [`PWGMM`](#pwgmm)                   | 774 | 35.5 |
+| [`PWGUD`](#pwgud)                   | 3808 | 72.6 |
+| [`Tools`](#tools)                   | 214 | 35.1 |
 | [`Tutorials`](#tutorials)           | 391 | 36.2 |
-| total                               | 36450 | 33.5 |
+| total                               | 36309 | 33.1 |
 
 ## Issues
 
@@ -193,30 +191,31 @@ ALICE3/Core/FastTracker.h:141:3: warning: function 'getCovMatNotOK' should be ma
 ALICE3/Core/FastTracker.h:154:15: warning: member 'mCrossSectionMinB' of type 'const float' is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
 ```
 
-#### `ALICE3/Core/FlatLutEntry.cxx`
+#### `ALICE3/Core/FlatLutRootWriter.cxx`
 
 ```text
-ALICE3/Core/FlatLutEntry.cxx:143:10: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-ALICE3/Core/FlatLutEntry.cxx:149:10: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-ALICE3/Core/FlatLutEntry.cxx:154:43: error: do not cast 'pointer' (aka 'const unsigned char *') to 'const lutHeader_t *' (aka 'const o2::fastsim::LutHeader *') through 'const void *'; use reinterpret_cast instead [bugprone-casting-through-void,-warnings-as-errors]
-ALICE3/Core/FlatLutEntry.cxx:159:37: error: do not cast 'unsigned char *' to 'lutHeader_t *' (aka 'o2::fastsim::LutHeader *') through 'void *'; use reinterpret_cast instead [bugprone-casting-through-void,-warnings-as-errors]
-ALICE3/Core/FlatLutEntry.cxx:219:56: error: do not cast 'const uint8_t *' (aka 'const unsigned char *') to 'const lutHeader_t *' (aka 'const o2::fastsim::LutHeader *') through 'const void *'; use reinterpret_cast instead [bugprone-casting-through-void,-warnings-as-errors]
-ALICE3/Core/FlatLutEntry.cxx:249:25: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-ALICE3/Core/FlatLutEntry.cxx:260:13: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-ALICE3/Core/FlatLutEntry.cxx:285:13: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+ALICE3/Core/FlatLutRootWriter.cxx:24:44: error: no header providing "o2::fastsim::lutHeader_t" is directly included [misc-include-cleaner,-warnings-as-errors]
+ALICE3/Core/FlatLutRootWriter.cxx:30:38: error: no header providing "std::size_t" is directly included [misc-include-cleaner,-warnings-as-errors]
+ALICE3/Core/FlatLutRootWriter.cxx:40:40: error: no header providing "o2::fastsim::lutEntry_t" is directly included [misc-include-cleaner,-warnings-as-errors]
+ALICE3/Core/FlatLutRootWriter.cxx:64:19: error: std::move of the variable 'row' of the trivially-copyable type 'FlatLutRootRow' has no effect [performance-move-const-arg,-warnings-as-errors]
+ALICE3/Core/FlatLutRootWriter.cxx:148:3: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+ALICE3/Core/FlatLutRootWriter.cxx:148:14: error: no header providing "o2::fastsim::kNumCovarianceTerms" is directly included [misc-include-cleaner,-warnings-as-errors]
+ALICE3/Core/FlatLutRootWriter.cxx:149:3: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+ALICE3/Core/FlatLutRootWriter.cxx:149:16: error: no header providing "o2::fastsim::kNumEigenModes" is directly included [misc-include-cleaner,-warnings-as-errors]
+ALICE3/Core/FlatLutRootWriter.cxx:150:3: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+ALICE3/Core/FlatLutRootWriter.cxx:151:3: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+ALICE3/Core/FlatLutRootWriter.cxx:169:28: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
+ALICE3/Core/FlatLutRootWriter.cxx:170:30: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
+ALICE3/Core/FlatLutRootWriter.cxx:171:30: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
+ALICE3/Core/FlatLutRootWriter.cxx:172:30: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
+ALICE3/Core/FlatLutRootWriter.cxx:191:49: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
+ALICE3/Core/FlatLutRootWriter.cxx:192:53: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 ```
 
-#### `ALICE3/Core/FlatLutWriter.cxx`
+#### `ALICE3/Core/FlatLutRootWriter.h`
 
 ```text
-ALICE3/Core/FlatLutWriter.cxx:269:17: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-ALICE3/Core/FlatLutWriter.cxx:364:25: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-```
-
-#### `ALICE3/Core/FlatTrackSmearer.cxx`
-
-```text
-ALICE3/Core/FlatTrackSmearer.cxx:174:25: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+ALICE3/Core/FlatLutRootWriter.h:61:3: warning: function 'writeToFile' should be marked [[nodiscard]] [modernize-use-nodiscard]
 ```
 
 #### `ALICE3/Core/GeometryContainer.cxx`
@@ -284,7 +283,6 @@ ALICE3/TableProducer/OTF/onTheFlyMidPid.cxx:827:17: warning: statement should be
 ALICE3/TableProducer/OTF/onTheFlyMidPid.cxx:838:17: warning: statement should be inside braces [readability-braces-around-statements]
 ALICE3/TableProducer/OTF/onTheFlyMidPid.cxx:887:35: warning: statement should be inside braces [readability-braces-around-statements]
 ALICE3/TableProducer/OTF/onTheFlyMidPid.cxx:919:9: warning: do not use 'else' after 'continue' [readability-else-after-return]
-ALICE3/TableProducer/OTF/onTheFlyMidPid.cxx:1039:7: warning: do not use static_cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-static-cast-downcast]
 ```
 
 #### `ALICE3/TableProducer/OTF/onTheFlyRichPid.cxx`
@@ -318,9 +316,9 @@ ALICE3/TableProducer/alice3-correlatorDDbar.cxx:61:7: warning: do not declare C-
 ALICE3/TableProducer/alice3-correlatorDDbar.cxx:62:6: warning: variable 'efficiencyDmeson_v' is non-const and globally accessible, consider making it const [cppcoreguidelines-avoid-non-const-global-variables]
 ALICE3/TableProducer/alice3-correlatorDDbar.cxx:62:47: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 ALICE3/TableProducer/alice3-correlatorDDbar.cxx:62:72: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-ALICE3/TableProducer/alice3-correlatorDDbar.cxx:147:11: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
-ALICE3/TableProducer/alice3-correlatorDDbar.cxx:231:11: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
-ALICE3/TableProducer/alice3-correlatorDDbar.cxx:235:11: warning: implicit conversion 'unwrap_t<int>' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+ALICE3/TableProducer/alice3-correlatorDDbar.cxx:145:11: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+ALICE3/TableProducer/alice3-correlatorDDbar.cxx:229:11: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+ALICE3/TableProducer/alice3-correlatorDDbar.cxx:233:11: warning: implicit conversion 'unwrap_t<int>' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
 ```
 
 #### `ALICE3/TableProducer/alice3-decayfinder.cxx`
@@ -460,25 +458,26 @@ ALICE3/TableProducer/alice3Centrality.cxx:44:8: warning: constructor does not in
 ALICE3/TableProducer/alice3HfSelector3Prong.cxx:77:74: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 ALICE3/TableProducer/alice3HfSelector3Prong.cxx:80:52: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 ALICE3/TableProducer/alice3HfSelector3Prong.cxx:86:56: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-ALICE3/TableProducer/alice3HfSelector3Prong.cxx:110:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-ALICE3/TableProducer/alice3HfSelector3Prong.cxx:242:14: warning: redundant boolean literal in conditional return statement [readability-simplify-boolean-expr]
-ALICE3/TableProducer/alice3HfSelector3Prong.cxx:270:25: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
-ALICE3/TableProducer/alice3HfSelector3Prong.cxx:271:22: warning: statement should be inside braces [readability-braces-around-statements]
-ALICE3/TableProducer/alice3HfSelector3Prong.cxx:303:5: warning: redundant return statement at the end of a function with a void return type [readability-redundant-control-flow]
+ALICE3/TableProducer/alice3HfSelector3Prong.cxx:109:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+ALICE3/TableProducer/alice3HfSelector3Prong.cxx:241:14: warning: redundant boolean literal in conditional return statement [readability-simplify-boolean-expr]
+ALICE3/TableProducer/alice3HfSelector3Prong.cxx:269:25: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
+ALICE3/TableProducer/alice3HfSelector3Prong.cxx:270:22: warning: statement should be inside braces [readability-braces-around-statements]
+ALICE3/TableProducer/alice3HfSelector3Prong.cxx:302:5: warning: redundant return statement at the end of a function with a void return type [readability-redundant-control-flow]
 ```
 
 #### `ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx`
 
 ```text
-ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:304:36: warning: statement should be inside braces [readability-braces-around-statements]
+ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:302:36: warning: statement should be inside braces [readability-braces-around-statements]
+ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:304:37: warning: statement should be inside braces [readability-braces-around-statements]
 ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:306:37: warning: statement should be inside braces [readability-braces-around-statements]
-ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:308:37: warning: statement should be inside braces [readability-braces-around-statements]
-ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:310:36: warning: statement should be inside braces [readability-braces-around-statements]
-ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:312:37: warning: statement should be inside braces [readability-braces-around-statements]
-ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:314:40: warning: statement should be inside braces [readability-braces-around-statements]
-ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:316:37: warning: statement should be inside braces [readability-braces-around-statements]
-ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:318:40: warning: statement should be inside braces [readability-braces-around-statements]
-ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:320:39: warning: statement should be inside braces [readability-braces-around-statements]
+ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:308:36: warning: statement should be inside braces [readability-braces-around-statements]
+ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:310:37: warning: statement should be inside braces [readability-braces-around-statements]
+ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:312:40: warning: statement should be inside braces [readability-braces-around-statements]
+ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:314:37: warning: statement should be inside braces [readability-braces-around-statements]
+ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:316:40: warning: statement should be inside braces [readability-braces-around-statements]
+ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:318:39: warning: statement should be inside braces [readability-braces-around-statements]
+ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:322:53: warning: statement should be inside braces [readability-braces-around-statements]
 ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:324:53: warning: statement should be inside braces [readability-braces-around-statements]
 ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:326:53: warning: statement should be inside braces [readability-braces-around-statements]
 ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:328:53: warning: statement should be inside braces [readability-braces-around-statements]
@@ -487,8 +486,8 @@ ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:332:53: warning: statement sh
 ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:334:53: warning: statement should be inside braces [readability-braces-around-statements]
 ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:336:53: warning: statement should be inside braces [readability-braces-around-statements]
 ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:338:53: warning: statement should be inside braces [readability-braces-around-statements]
-ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:340:53: warning: statement should be inside braces [readability-braces-around-statements]
-ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:410:40: warning: statement should be inside braces [readability-braces-around-statements]
+ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:408:40: warning: statement should be inside braces [readability-braces-around-statements]
+ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:413:53: warning: statement should be inside braces [readability-braces-around-statements]
 ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:415:53: warning: statement should be inside braces [readability-braces-around-statements]
 ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:417:53: warning: statement should be inside braces [readability-braces-around-statements]
 ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:419:53: warning: statement should be inside braces [readability-braces-around-statements]
@@ -497,7 +496,6 @@ ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:423:53: warning: statement sh
 ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:425:53: warning: statement should be inside braces [readability-braces-around-statements]
 ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:427:53: warning: statement should be inside braces [readability-braces-around-statements]
 ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:429:53: warning: statement should be inside braces [readability-braces-around-statements]
-ALICE3/TableProducer/alice3HfTreeCreator3Prong.cxx:431:53: warning: statement should be inside braces [readability-braces-around-statements]
 ```
 
 #### `ALICE3/TableProducer/alice3MulticharmFinder.cxx`
@@ -542,7 +540,6 @@ ALICE3/TableProducer/alice3TrackingTranslator.cxx:322:108: error: std::move of t
 ALICE3/TableProducer/alice3TrackingTranslator.cxx:331:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 ALICE3/TableProducer/alice3TrackingTranslator.cxx:332:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 ALICE3/TableProducer/alice3TrackingTranslator.cxx:362:20: warning: variable 'file' is not initialized [cppcoreguidelines-init-variables]
-ALICE3/TableProducer/alice3TrackingTranslator.cxx:363:22: warning: do not use static_cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-static-cast-downcast]
 ALICE3/TableProducer/alice3TrackingTranslator.cxx:491:34: warning: use 'contains' to check for membership [readability-container-contains]
 ALICE3/TableProducer/alice3TrackingTranslator.cxx:496:37: warning: use 'contains' to check for membership [readability-container-contains]
 ALICE3/TableProducer/alice3TrackingTranslator.cxx:498:15: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
@@ -595,8 +592,8 @@ ALICE3/Tasks/alice3-prefilterdimuon.cxx:126:8: warning: constructor does not ini
 #### `ALICE3/Tasks/alice3-qa-singleparticle.cxx`
 
 ```text
-ALICE3/Tasks/alice3-qa-singleparticle.cxx:85:5: warning: function 'contains' should be marked [[nodiscard]] [modernize-use-nodiscard]
-ALICE3/Tasks/alice3-qa-singleparticle.cxx:92:12: warning: use designated initializer list to initialize 'Range' [modernize-use-designated-initializers]
+ALICE3/Tasks/alice3-qa-singleparticle.cxx:89:5: warning: function 'getBins' should be marked [[nodiscard]] [modernize-use-nodiscard]
+ALICE3/Tasks/alice3-qa-singleparticle.cxx:97:12: warning: avoid repeating the return type from the declaration; use a braced initializer list instead [modernize-return-braced-init-list]
 ```
 
 #### `ALICE3/Tasks/alice3-taskcorrelationDDbar.cxx`
@@ -656,8 +653,8 @@ ALICE3/Tasks/alice3Efficiency.cxx:93:19: warning: use 'contains' to check for me
 
 ```text
 ALICE3/Tasks/alice3HfTask3Prong.cxx:51:8: warning: constructor does not initialize these fields: ccdb [cppcoreguidelines-pro-type-member-init]
+ALICE3/Tasks/alice3HfTask3Prong.cxx:92:20: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 ALICE3/Tasks/alice3HfTask3Prong.cxx:93:20: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-ALICE3/Tasks/alice3HfTask3Prong.cxx:94:20: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 ```
 
 #### `ALICE3/Tasks/alice3PidEvaluation.cxx`
@@ -1964,6 +1961,7 @@ Common/TableProducer/multiplicityExtraTable.cxx:41:10: warning: inclusion of dep
 Common/TableProducer/multiplicityExtraTable.cxx:108:42: warning: implicit conversion 'bool' -> 'value_type' (aka 'int') [readability-implicit-bool-conversion]
 Common/TableProducer/multiplicityExtraTable.cxx:116:47: warning: implicit conversion 'bool' -> 'value_type' (aka 'int') [readability-implicit-bool-conversion]
 Common/TableProducer/multiplicityExtraTable.cxx:140:41: warning: implicit conversion 'value_type' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+Common/TableProducer/multiplicityExtraTable.cxx:269:35: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 Common/TableProducer/multiplicityExtraTable.cxx:272:35: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 ```
 
@@ -6914,12 +6912,13 @@ PWGCF/Femto/Core/photonBuilder.h:340:38: warning: do not implicitly decay an arr
 #### `PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx`
 
 ```text
-PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:538:31: warning: initializer for member 'info' is redundant [readability-redundant-member-init]
-PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:577:27: warning: initializer for member 'info' is redundant [readability-redundant-member-init]
-PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:595:27: warning: initializer for member 'info' is redundant [readability-redundant-member-init]
-PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:2056:7: warning: switch has 2 consecutive identical branches [bugprone-branch-clone]
-PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:3592:25: warning: implicit conversion 'bool' -> 'uint64_t' (aka 'unsigned long') [readability-implicit-bool-conversion]
-PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:3597:25: warning: implicit conversion 'bool' -> 'uint64_t' (aka 'unsigned long') [readability-implicit-bool-conversion]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:545:31: warning: initializer for member 'info' is redundant [readability-redundant-member-init]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:584:27: warning: initializer for member 'info' is redundant [readability-redundant-member-init]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:602:27: warning: initializer for member 'info' is redundant [readability-redundant-member-init]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:2061:7: warning: switch has 2 consecutive identical branches [bugprone-branch-clone]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:3601:25: warning: implicit conversion 'bool' -> 'uint64_t' (aka 'unsigned long') [readability-implicit-bool-conversion]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:3606:25: warning: implicit conversion 'bool' -> 'uint64_t' (aka 'unsigned long') [readability-implicit-bool-conversion]
+PWGCF/Femto/FemtoNuclei/TableProducer/HadNucleiFemto.cxx:4093:40: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
 ```
 
 #### `PWGCF/Femto/Tasks/femtoPairEfficiency.cxx`
@@ -9195,33 +9194,33 @@ PWGCF/FemtoWorld/DataModel/FemtoWorldDerived.h:92:38: warning: do not declare C-
 
 ```text
 PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:116:8: warning: constructor does not initialize these fields: o2PhysicsTrackSelection, mRunNumber, mMagField, ccdb [cppcoreguidelines-pro-type-member-init]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:335:18: warning: redundant boolean literal in conditional return statement [readability-simplify-boolean-expr]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:336:11: warning: do not use 'else' after 'return' [readability-else-after-return]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:341:18: warning: redundant boolean literal in conditional return statement [readability-simplify-boolean-expr]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:342:11: warning: do not use 'else' after 'return' [readability-else-after-return]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:355:38: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:416:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:505:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:701:9: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:782:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:845:143: warning: repeated branch body in conditional chain [bugprone-branch-clone]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:847:9: warning: do not use 'else' after 'continue' [readability-else-after-return]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:889:11: warning: redundant boolean literal in if statement condition [readability-simplify-boolean-expr]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1003:9: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1090:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1168:12: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1294:9: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1374:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1463:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1660:11: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1742:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1805:143: warning: repeated branch body in conditional chain [bugprone-branch-clone]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1807:9: warning: do not use 'else' after 'continue' [readability-else-after-return]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1849:11: warning: redundant boolean literal in if statement condition [readability-simplify-boolean-expr]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1963:9: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:2051:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:2115:12: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
-PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:2243:9: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:334:18: warning: redundant boolean literal in conditional return statement [readability-simplify-boolean-expr]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:335:11: warning: do not use 'else' after 'return' [readability-else-after-return]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:340:18: warning: redundant boolean literal in conditional return statement [readability-simplify-boolean-expr]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:341:11: warning: do not use 'else' after 'return' [readability-else-after-return]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:354:38: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:415:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:504:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:700:9: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:781:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:844:143: warning: repeated branch body in conditional chain [bugprone-branch-clone]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:846:9: warning: do not use 'else' after 'continue' [readability-else-after-return]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:888:11: warning: redundant boolean literal in if statement condition [readability-simplify-boolean-expr]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1002:9: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1089:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1167:12: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1293:9: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1373:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1462:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1659:11: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1741:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1804:143: warning: repeated branch body in conditional chain [bugprone-branch-clone]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1806:9: warning: do not use 'else' after 'continue' [readability-else-after-return]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1848:11: warning: redundant boolean literal in if statement condition [readability-simplify-boolean-expr]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:1962:9: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:2050:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:2114:12: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+PWGCF/FemtoWorld/TableProducer/femtoWorldProducerTask.cxx:2242:9: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 ```
 
 #### `PWGCF/FemtoWorld/Tasks/femtoWorldEfficiencyTask.cxx`
@@ -10983,7 +10982,7 @@ PWGCF/Flow/Tasks/flowZdcEnergy.cxx:77:8: warning: constructor does not initializ
 #### `PWGCF/Flow/Tasks/pidFlowPtCorr.cxx`
 
 ```text
-PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:521:3: warning: initial values in enum 'PidFlowPtCorr::PidResponseBin' are not consistent, consider explicit initialization of all, none or only the first enumerator [readability-enum-initial-value]
+PWGCF/Flow/Tasks/pidFlowPtCorr.cxx:3698:13: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
 ```
 
 #### `PWGCF/Flow/Tasks/resonancesGfwFlow.cxx`
@@ -12991,6 +12990,13 @@ PWGCF/MultiparticleCorrelations/Tasks/multiparticleCorrelationsAb.cxx:246:3: err
 PWGCF/MultiparticleCorrelations/Tasks/multiparticleCorrelationsAb.cxx:369:14: error: no header providing "std::abs" is directly included [misc-include-cleaner,-warnings-as-errors]
 ```
 
+#### `PWGCF/MultiparticleCorrelations/Tasks/multiparticleCorrelationsMei.cxx`
+
+```text
+PWGCF/MultiparticleCorrelations/Tasks/multiparticleCorrelationsMei.cxx:253:45: warning: initializer for member 'fEventCutSwitch' is redundant [readability-redundant-member-init]
+PWGCF/MultiparticleCorrelations/Tasks/multiparticleCorrelationsMei.cxx:256:48: warning: initializer for member 'fParticleCutSwitch' is redundant [readability-redundant-member-init]
+```
+
 #### `PWGCF/MultiparticleCorrelations/Tasks/threeParticleCorrelations.cxx`
 
 ```text
@@ -13341,78 +13347,89 @@ PWGCF/TableProducer/dptDptFilter.h:2075:7: warning: do not use 'else' after 'ret
 ```text
 PWGCF/TableProducer/filter2Prong.cxx:70:78: warning: macro argument should be enclosed in parentheses [bugprone-macro-parentheses]
 PWGCF/TableProducer/filter2Prong.cxx:72:8: warning: constructor does not initialize these fields: sigmaFormulaParamIndex [cppcoreguidelines-pro-type-member-init]
-PWGCF/TableProducer/filter2Prong.cxx:188:28: warning: initializer for member 'mlvecd' is redundant [readability-redundant-member-init]
-PWGCF/TableProducer/filter2Prong.cxx:189:31: warning: initializer for member 'mlvecdbar' is redundant [readability-redundant-member-init]
-PWGCF/TableProducer/filter2Prong.cxx:210:97: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:217:29: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:219:13: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:228:58: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:230:51: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:233:7: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGCF/TableProducer/filter2Prong.cxx:247:78: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:249:66: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:252:101: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:261:47: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:264:50: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:276:47: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:279:50: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:315:7: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGCF/TableProducer/filter2Prong.cxx:341:7: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGCF/TableProducer/filter2Prong.cxx:359:14: warning: redundant boolean literal in conditional return statement [readability-simplify-boolean-expr]
-PWGCF/TableProducer/filter2Prong.cxx:370:14: warning: redundant boolean literal in conditional return statement [readability-simplify-boolean-expr]
-PWGCF/TableProducer/filter2Prong.cxx:378:12: warning: variable 'pt1' is not initialized [cppcoreguidelines-init-variables]
-PWGCF/TableProducer/filter2Prong.cxx:378:17: warning: variable 'pt2' is not initialized [cppcoreguidelines-init-variables]
-PWGCF/TableProducer/filter2Prong.cxx:378:22: warning: variable 'pz1' is not initialized [cppcoreguidelines-init-variables]
-PWGCF/TableProducer/filter2Prong.cxx:378:27: warning: variable 'pz2' is not initialized [cppcoreguidelines-init-variables]
-PWGCF/TableProducer/filter2Prong.cxx:378:32: warning: variable 'p1' is not initialized [cppcoreguidelines-init-variables]
-PWGCF/TableProducer/filter2Prong.cxx:378:36: warning: variable 'p2' is not initialized [cppcoreguidelines-init-variables]
-PWGCF/TableProducer/filter2Prong.cxx:378:40: warning: variable 'angle' is not initialized [cppcoreguidelines-init-variables]
-PWGCF/TableProducer/filter2Prong.cxx:387:14: warning: redundant boolean literal in conditional return statement [readability-simplify-boolean-expr]
-PWGCF/TableProducer/filter2Prong.cxx:398:14: warning: redundant boolean literal in conditional return statement [readability-simplify-boolean-expr]
-PWGCF/TableProducer/filter2Prong.cxx:510:95: warning: repeated branch body in conditional chain [bugprone-branch-clone]
-PWGCF/TableProducer/filter2Prong.cxx:512:11: warning: do not use 'else' after 'return' [readability-else-after-return]
-PWGCF/TableProducer/filter2Prong.cxx:519:93: warning: repeated branch body in conditional chain [bugprone-branch-clone]
-PWGCF/TableProducer/filter2Prong.cxx:521:9: warning: do not use 'else' after 'return' [readability-else-after-return]
-PWGCF/TableProducer/filter2Prong.cxx:604:58: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:608:26: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:614:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:617:62: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:620:29: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:626:42: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:631:87: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:645:34: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:723:30: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:736:79: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
-PWGCF/TableProducer/filter2Prong.cxx:747:62: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:760:81: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
-PWGCF/TableProducer/filter2Prong.cxx:852:49: warning: use 'contains' to check for membership [readability-container-contains]
-PWGCF/TableProducer/filter2Prong.cxx:881:13: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
-PWGCF/TableProducer/filter2Prong.cxx:900:15: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
-PWGCF/TableProducer/filter2Prong.cxx:963:58: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:1004:58: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:1017:79: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
-PWGCF/TableProducer/filter2Prong.cxx:1028:62: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TableProducer/filter2Prong.cxx:1041:81: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
+PWGCF/TableProducer/filter2Prong.cxx:187:28: warning: initializer for member 'mlvecd' is redundant [readability-redundant-member-init]
+PWGCF/TableProducer/filter2Prong.cxx:188:31: warning: initializer for member 'mlvecdbar' is redundant [readability-redundant-member-init]
+PWGCF/TableProducer/filter2Prong.cxx:209:97: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:216:29: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:218:13: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:227:58: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:229:51: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:232:7: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGCF/TableProducer/filter2Prong.cxx:246:78: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:248:67: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:251:101: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:260:47: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:263:50: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:275:47: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:278:50: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:314:7: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGCF/TableProducer/filter2Prong.cxx:340:7: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGCF/TableProducer/filter2Prong.cxx:358:14: warning: redundant boolean literal in conditional return statement [readability-simplify-boolean-expr]
+PWGCF/TableProducer/filter2Prong.cxx:369:14: warning: redundant boolean literal in conditional return statement [readability-simplify-boolean-expr]
+PWGCF/TableProducer/filter2Prong.cxx:377:12: warning: variable 'pt1' is not initialized [cppcoreguidelines-init-variables]
+PWGCF/TableProducer/filter2Prong.cxx:377:17: warning: variable 'pt2' is not initialized [cppcoreguidelines-init-variables]
+PWGCF/TableProducer/filter2Prong.cxx:377:22: warning: variable 'pz1' is not initialized [cppcoreguidelines-init-variables]
+PWGCF/TableProducer/filter2Prong.cxx:377:27: warning: variable 'pz2' is not initialized [cppcoreguidelines-init-variables]
+PWGCF/TableProducer/filter2Prong.cxx:377:32: warning: variable 'p1' is not initialized [cppcoreguidelines-init-variables]
+PWGCF/TableProducer/filter2Prong.cxx:377:36: warning: variable 'p2' is not initialized [cppcoreguidelines-init-variables]
+PWGCF/TableProducer/filter2Prong.cxx:377:40: warning: variable 'angle' is not initialized [cppcoreguidelines-init-variables]
+PWGCF/TableProducer/filter2Prong.cxx:386:14: warning: redundant boolean literal in conditional return statement [readability-simplify-boolean-expr]
+PWGCF/TableProducer/filter2Prong.cxx:397:14: warning: redundant boolean literal in conditional return statement [readability-simplify-boolean-expr]
+PWGCF/TableProducer/filter2Prong.cxx:509:95: warning: repeated branch body in conditional chain [bugprone-branch-clone]
+PWGCF/TableProducer/filter2Prong.cxx:511:11: warning: do not use 'else' after 'return' [readability-else-after-return]
+PWGCF/TableProducer/filter2Prong.cxx:518:93: warning: repeated branch body in conditional chain [bugprone-branch-clone]
+PWGCF/TableProducer/filter2Prong.cxx:520:9: warning: do not use 'else' after 'return' [readability-else-after-return]
+PWGCF/TableProducer/filter2Prong.cxx:603:58: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:607:26: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:613:40: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:616:62: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:619:29: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:625:42: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:630:87: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:644:34: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:722:30: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:735:79: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
+PWGCF/TableProducer/filter2Prong.cxx:746:62: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:759:81: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
+PWGCF/TableProducer/filter2Prong.cxx:851:49: warning: use 'contains' to check for membership [readability-container-contains]
+PWGCF/TableProducer/filter2Prong.cxx:880:13: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
+PWGCF/TableProducer/filter2Prong.cxx:899:15: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
+PWGCF/TableProducer/filter2Prong.cxx:962:58: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:1003:58: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:1016:79: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
+PWGCF/TableProducer/filter2Prong.cxx:1027:62: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/TableProducer/filter2Prong.cxx:1040:81: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
 ```
 
 #### `PWGCF/Tasks/correlations.cxx`
 
 ```text
-PWGCF/Tasks/correlations.cxx:249:11: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
-PWGCF/Tasks/correlations.cxx:252:11: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
-PWGCF/Tasks/correlations.cxx:255:11: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
-PWGCF/Tasks/correlations.cxx:258:11: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
-PWGCF/Tasks/correlations.cxx:261:11: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
-PWGCF/Tasks/correlations.cxx:908:47: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
-PWGCF/Tasks/correlations.cxx:911:34: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-PWGCF/Tasks/correlations.cxx:920:50: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
-PWGCF/Tasks/correlations.cxx:923:37: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-PWGCF/Tasks/correlations.cxx:937:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGCF/Tasks/correlations.cxx:942:31: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGCF/Tasks/correlations.cxx:960:60: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
-PWGCF/Tasks/correlations.cxx:1069:78: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
-PWGCF/Tasks/correlations.cxx:1260:5: warning: switching on non-enum value without default case may not cover all cases [bugprone-switch-missing-default-case]
-PWGCF/Tasks/correlations.cxx:1273:7: warning: do not use 'else' after 'return' [readability-else-after-return]
+PWGCF/Tasks/correlations.cxx:228:111: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/Tasks/correlations.cxx:230:11: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
+PWGCF/Tasks/correlations.cxx:230:47: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/Tasks/correlations.cxx:232:11: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/Tasks/correlations.cxx:234:11: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
+PWGCF/Tasks/correlations.cxx:234:50: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/Tasks/correlations.cxx:263:11: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+PWGCF/Tasks/correlations.cxx:266:11: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+PWGCF/Tasks/correlations.cxx:269:11: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+PWGCF/Tasks/correlations.cxx:272:11: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+PWGCF/Tasks/correlations.cxx:275:11: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+PWGCF/Tasks/correlations.cxx:674:38: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/Tasks/correlations.cxx:952:47: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
+PWGCF/Tasks/correlations.cxx:955:34: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+PWGCF/Tasks/correlations.cxx:964:50: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
+PWGCF/Tasks/correlations.cxx:967:37: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+PWGCF/Tasks/correlations.cxx:976:40: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
+PWGCF/Tasks/correlations.cxx:978:25: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+PWGCF/Tasks/correlations.cxx:986:5: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGCF/Tasks/correlations.cxx:991:31: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
+PWGCF/Tasks/correlations.cxx:1009:60: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
+PWGCF/Tasks/correlations.cxx:1119:78: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
+PWGCF/Tasks/correlations.cxx:1310:5: warning: switching on non-enum value without default case may not cover all cases [bugprone-switch-missing-default-case]
+PWGCF/Tasks/correlations.cxx:1323:7: warning: do not use 'else' after 'return' [readability-else-after-return]
+PWGCF/Tasks/correlations.cxx:1438:38: warning: statement should be inside braces [readability-braces-around-statements]
+PWGCF/Tasks/correlations.cxx:1475:39: warning: statement should be inside braces [readability-braces-around-statements]
 ```
 
 #### `PWGCF/Tasks/dptDptCorrelations.cxx`
@@ -13557,7 +13574,6 @@ PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:184:34: war
 PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:189:36: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
 PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:223:7: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
 PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:255:7: warning: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty]
-PWGCF/TwoParticleCorrelations/Core/EventSelectionFilterAndAnalysis.h:145:31: error: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value,-warnings-as-errors]
 ```
 
 #### `PWGCF/TwoParticleCorrelations/Core/FilterAndAnalysisFramework.cxx`
@@ -13726,7 +13742,6 @@ PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:490:2: warning: re
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:555:7: warning: do not use 'else' after 'return' [readability-else-after-return]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:612:45: warning: initializer for member 'mMaxDcaXYPtDep' is redundant [readability-redundant-member-init]
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:628:69: warning: initializer for member 'mRequiredITSHits' is redundant [readability-redundant-member-init]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:551:29: error: using integer absolute value function 'abs' when argument is of floating point type [clang-diagnostic-absolute-value,-warnings-as-errors]
 ```
 
 #### `PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx`
@@ -14336,123 +14351,6 @@ PWGCF/TwoParticleCorrelations/Tasks/cascDiHadronCorr.cxx:1990:98: warning: state
 PWGCF/TwoParticleCorrelations/Tasks/cascDiHadronCorr.cxx:1999:27: warning: statement should be inside braces [readability-braces-around-statements]
 ```
 
-#### `PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx`
-
-```text
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:540:23: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:545:21: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:554:9: error: Branch condition evaluates to a garbage value [clang-analyzer-core.uninitialized.Branch,-warnings-as-errors]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:557:83: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:563:84: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:571:83: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:579:81: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:587:91: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:596:82: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:602:82: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:610:85: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:617:89: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:626:75: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:632:71: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:634:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:638:60: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:640:61: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:644:74: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:646:75: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:650:80: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:652:81: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:657:77: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:661:236: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:663:75: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:781:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:783:41: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:821:31: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:830:31: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:881:20: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:886:22: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:890:22: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:894:22: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:955:21: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:974:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1003:38: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1028:102: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1050:44: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1060:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1065:44: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1075:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1080:44: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1090:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1112:44: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1115:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1127:44: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1130:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1142:44: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1145:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1164:34: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1167:51: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1170:103: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1173:51: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1176:84: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1298:34: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1302:51: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1305:103: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1308:51: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1311:67: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1320:36: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1323:71: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1331:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1358:26: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1399:27: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1402:36: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1409:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1413:84: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1416:35: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1430:5: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1471:52: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1474:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1477:89: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1479:89: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1482:69: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1490:42: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1498:7: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1521:27: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1524:36: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1530:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1534:84: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1536:35: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1548:5: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1587:52: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1590:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1593:89: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1596:89: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1599:69: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1606:42: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1614:7: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1636:27: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1639:36: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1645:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1649:84: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1652:35: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1666:5: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1707:52: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1710:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1713:89: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1715:89: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1718:69: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1724:42: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1734:7: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1757:36: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1760:27: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1766:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1770:84: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1778:5: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1818:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1821:52: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1824:89: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1826:89: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1834:42: warning: statement should be inside braces [readability-braces-around-statements]
-PWGCF/TwoParticleCorrelations/Tasks/corrFit.cxx:1840:7: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-```
-
 #### `PWGCF/TwoParticleCorrelations/Tasks/diHadronCor.cxx`
 
 ```text
@@ -14883,6 +14781,12 @@ PWGCF/TwoParticleCorrelations/Tasks/flowDecorrelation.cxx:1993:224: warning: sta
 PWGCF/TwoParticleCorrelations/Tasks/lambdaProtonBalanceFunction.cxx:1472:13: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 PWGCF/TwoParticleCorrelations/Tasks/lambdaProtonBalanceFunction.cxx:1487:13: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 PWGCF/TwoParticleCorrelations/Tasks/lambdaProtonBalanceFunction.cxx:2736:15: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+```
+
+#### `PWGCF/TwoParticleCorrelations/Tasks/lambdaR2Correlation.cxx`
+
+```text
+PWGCF/TwoParticleCorrelations/Tasks/lambdaR2Correlation.cxx:718:14: warning: redundant boolean literal in conditional return statement [readability-simplify-boolean-expr]
 ```
 
 #### `PWGCF/TwoParticleCorrelations/Tasks/longRangeDihadronCor.cxx`
@@ -15449,6 +15353,12 @@ PWGCF/TwoParticleCorrelations/Tasks/twoParticleCorrelations.cxx:884:62: warning:
 PWGCF/TwoParticleCorrelations/Tasks/twoParticleCorrelations.cxx:885:62: warning: do not use static_cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-static-cast-downcast]
 ```
 
+#### `PWGCF/TwoParticleCorrelations/Tasks/twoParticleCorrelationsMpi.cxx`
+
+```text
+PWGCF/TwoParticleCorrelations/Tasks/twoParticleCorrelationsMpi.cxx:2629:67: warning: use designated initializer list to initialize 'DetectorClosureResponseCoordinates' [modernize-use-designated-initializers]
+```
+
 #### `PWGCF/TwoParticleCorrelations/Tasks/twoParticleCorrelationsMultSpher.cxx`
 
 ```text
@@ -15523,13 +15433,6 @@ PWGDQ/Core/CutsLibrary.h:152:37: warning: function 'o2::aod::dqmlcuts::makeLabel
 PWGDQ/Core/DQMlResponse.h:111:3: warning: function 'getBinsCent' should be marked [[nodiscard]] [modernize-use-nodiscard]
 PWGDQ/Core/DQMlResponse.h:112:3: warning: function 'getBinsPt' should be marked [[nodiscard]] [modernize-use-nodiscard]
 PWGDQ/Core/DQMlResponse.h:113:3: warning: function 'getCentType' should be marked [[nodiscard]] [modernize-use-nodiscard]
-```
-
-#### `PWGDQ/Core/HistogramsLibrary.cxx`
-
-```text
-PWGDQ/Core/HistogramsLibrary.cxx:1309:137: warning: use nullptr [modernize-use-nullptr]
-PWGDQ/Core/HistogramsLibrary.cxx:1316:137: warning: use nullptr [modernize-use-nullptr]
 ```
 
 #### `PWGDQ/Core/HistogramsLibrary.h`
@@ -15648,23 +15551,23 @@ PWGDQ/Core/VarManager.cxx:147:14: warning: do not implicitly decay an array into
 PWGDQ/Core/VarManager.cxx:309:5: warning: do not use 'else' after 'return' [readability-else-after-return]
 PWGDQ/Core/VarManager.cxx:416:14: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 PWGDQ/Core/VarManager.cxx:483:5: warning: do not use 'else' after 'return' [readability-else-after-return]
-PWGDQ/Core/VarManager.cxx:2946:14: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGDQ/Core/VarManager.cxx:2956:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGDQ/Core/VarManager.cxx:2957:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGDQ/Core/VarManager.cxx:2982:14: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
+PWGDQ/Core/VarManager.cxx:2992:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGDQ/Core/VarManager.cxx:2993:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
 ```
 
 #### `PWGDQ/Core/VarManager.h`
 
 ```text
-PWGDQ/Core/VarManager.h:1238:10: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGDQ/Core/VarManager.h:1239:10: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGDQ/Core/VarManager.h:1655:10: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGDQ/Core/VarManager.h:1659:10: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGDQ/Core/VarManager.h:4591:14: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGDQ/Core/VarManager.h:5255:7: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
-PWGDQ/Core/VarManager.h:5258:33: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGDQ/Core/VarManager.h:5259:33: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGDQ/Core/VarManager.h:1624:15: warning: function 'VarManager::SetPhiMap' has a definition with different parameter names [readability-inconsistent-declaration-parameter-name]
+PWGDQ/Core/VarManager.h:1250:10: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGDQ/Core/VarManager.h:1251:10: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGDQ/Core/VarManager.h:1667:10: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGDQ/Core/VarManager.h:1671:10: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGDQ/Core/VarManager.h:4735:14: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
+PWGDQ/Core/VarManager.h:5465:7: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+PWGDQ/Core/VarManager.h:5468:33: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
+PWGDQ/Core/VarManager.h:5469:33: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
+PWGDQ/Core/VarManager.h:1636:15: warning: function 'VarManager::SetPhiMap' has a definition with different parameter names [readability-inconsistent-declaration-parameter-name]
 ```
 
 #### `PWGDQ/DataModel/ReducedInfoTables.h`
@@ -16258,17 +16161,18 @@ PWGDQ/Tasks/dqEfficiency.cxx:1630:77: warning: do not implicitly decay an array 
 #### `PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx`
 
 ```text
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3192:8: warning: constructor does not initialize these fields: fCurrentRun, fTrackCutBitMap1, fTrackCutBitMap2, fCCDB, fValuesQuadruplet, fHistMan [cppcoreguidelines-pro-type-member-init]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3236:36: warning: initializer for member 'fDileptonCut' is redundant [readability-redundant-member-init]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3269:9: warning: do not use 'else' after 'return' [readability-else-after-return]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3289:34: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3289:63: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3412:7: warning: use auto when initializing with a template cast to avoid duplicating the type name [modernize-use-auto]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3449:5: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3452:15: error: loop variable is copied but only used as const reference; consider making it a const reference [performance-for-range-copy,-warnings-as-errors]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3481:55: warning: statement should be inside braces [readability-braces-around-statements]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3573:26: warning: statement should be inside braces [readability-braces-around-statements]
-PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3575:25: warning: statement should be inside braces [readability-braces-around-statements]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3218:8: warning: constructor does not initialize these fields: fCCDB [cppcoreguidelines-pro-type-member-init]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3262:36: warning: initializer for member 'fDileptonCut' is redundant [readability-redundant-member-init]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3295:9: warning: do not use 'else' after 'return' [readability-else-after-return]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3315:34: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3315:63: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3438:7: warning: use auto when initializing with a template cast to avoid duplicating the type name [modernize-use-auto]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3475:5: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3478:15: error: loop variable is copied but only used as const reference; consider making it a const reference [performance-for-range-copy,-warnings-as-errors]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3507:55: warning: statement should be inside braces [readability-braces-around-statements]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3598:26: warning: statement should be inside braces [readability-braces-around-statements]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3600:25: warning: statement should be inside braces [readability-braces-around-statements]
+PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx:3709:74: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 ```
 
 #### `PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx`
@@ -16327,7 +16231,6 @@ PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:948:19: warning: implicit conversion '
 PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:975:79: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:980:116: warning: statement should be inside braces [readability-braces-around-statements]
 PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:982:71: warning: statement should be inside braces [readability-braces-around-statements]
-PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:1021:78: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:1026:93: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:1029:95: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx:1032:98: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
@@ -16865,9 +16768,6 @@ PWGDQ/Tasks/tableReader.cxx:1925:34: warning: do not implicitly decay an array i
 PWGDQ/Tasks/tableReader.cxx:1925:63: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 PWGDQ/Tasks/tableReader.cxx:2058:53: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 PWGDQ/Tasks/tableReader.cxx:2069:16: warning: implicit conversion 'uint32_t' (aka 'unsigned int') -> 'bool' [readability-implicit-bool-conversion]
-PWGDQ/Tasks/tableReader.cxx:2073:59: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGDQ/Tasks/tableReader.cxx:2074:62: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGDQ/Tasks/tableReader.cxx:2075:66: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 PWGDQ/Tasks/tableReader.cxx:2120:36: warning: initializer for member 'fDileptonCut' is redundant [readability-redundant-member-init]
 PWGDQ/Tasks/tableReader.cxx:2134:34: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 PWGDQ/Tasks/tableReader.cxx:2134:63: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
@@ -18804,6 +18704,16 @@ PWGEM/PhotonMeson/Core/HistogramsLibrary.h:220:5: warning: do not use reinterpre
 PWGEM/PhotonMeson/Core/HistogramsLibrary.h:222:7: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
 ```
 
+#### `PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.h`
+
+```text
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.h:1153:20: warning: use designated initializer list to initialize 'PairFit' [modernize-use-designated-initializers]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.h:1277:19: warning: use designated initializer list to initialize 'CandKey' [modernize-use-designated-initializers]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.h:1614:33: warning: use designated initializer list to initialize 'CandKey' [modernize-use-designated-initializers]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.h:1615:33: warning: use designated initializer list to initialize 'CandKey' [modernize-use-designated-initializers]
+PWGEM/PhotonMeson/TableProducer/photonconversionbuilder.h:1710:43: warning: use designated initializer list to initialize 'CandKey' [modernize-use-designated-initializers]
+```
+
 #### `PWGEM/PhotonMeson/TableProducer/skimmerPHOS.cxx`
 
 ```text
@@ -18840,6 +18750,19 @@ PWGEM/PhotonMeson/Tasks/phosQC.cxx:140:7: warning: do not use reinterpret_cast [
 PWGEM/PhotonMeson/Tasks/phosQC.cxx:145:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
 PWGEM/PhotonMeson/Tasks/phosQC.cxx:145:39: warning: do not use static_cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-static-cast-downcast]
 PWGEM/PhotonMeson/Tasks/phosQC.cxx:154:9: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+```
+
+#### `PWGEM/PhotonMeson/Utils/V0DedupUtilities.h`
+
+```text
+PWGEM/PhotonMeson/Utils/V0DedupUtilities.h:274:3: warning: use designated initializer list to initialize 'FinderScoreTable' [modernize-use-designated-initializers]
+PWGEM/PhotonMeson/Utils/V0DedupUtilities.h:275:3: warning: use designated initializer list to initialize 'FinderScoreTable' [modernize-use-designated-initializers]
+PWGEM/PhotonMeson/Utils/V0DedupUtilities.h:276:3: warning: use designated initializer list to initialize 'FinderScoreTable' [modernize-use-designated-initializers]
+PWGEM/PhotonMeson/Utils/V0DedupUtilities.h:277:3: warning: use designated initializer list to initialize 'FinderScoreTable' [modernize-use-designated-initializers]
+PWGEM/PhotonMeson/Utils/V0DedupUtilities.h:278:3: warning: use designated initializer list to initialize 'FinderScoreTable' [modernize-use-designated-initializers]
+PWGEM/PhotonMeson/Utils/V0DedupUtilities.h:279:3: warning: use designated initializer list to initialize 'FinderScoreTable' [modernize-use-designated-initializers]
+PWGEM/PhotonMeson/Utils/V0DedupUtilities.h:280:3: warning: use designated initializer list to initialize 'FinderScoreTable' [modernize-use-designated-initializers]
+PWGEM/PhotonMeson/Utils/V0DedupUtilities.h:281:3: warning: use designated initializer list to initialize 'FinderScoreTable' [modernize-use-designated-initializers]
 ```
 
 #### `PWGEM/Tasks/phosAlign.cxx`
@@ -19479,8 +19402,9 @@ PWGHF/Core/HfMlResponseXic0ToXiPi.h:45:9: warning: function-like macro 'CHECK_AN
 
 ```text
 PWGHF/Core/HfMlResponseXic0ToXiPiKf.h:38:9: warning: function-like macro 'CHECK_AND_FILL_VEC_XIC0TOXIPIKF_FULL' used; consider a 'constexpr' template function [cppcoreguidelines-macro-usage]
-PWGHF/Core/HfMlResponseXic0ToXiPiKf.h:40:32: warning: macro argument should be enclosed in parentheses [bugprone-macro-parentheses]
 PWGHF/Core/HfMlResponseXic0ToXiPiKf.h:45:9: warning: function-like macro 'CHECK_AND_FILL_VEC_XIC0TOXIPIKF' used; consider a 'constexpr' template function [cppcoreguidelines-macro-usage]
+PWGHF/Core/HfMlResponseXic0ToXiPiKf.h:51:9: warning: function-like macro 'CHECK_AND_FILL_VEC_XIC0TOXIPIKF_VALUE' used; consider a 'constexpr' template function [cppcoreguidelines-macro-usage]
+PWGHF/Core/HfMlResponseXic0ToXiPiKf.h:57:9: warning: function-like macro 'FILL_MAP_XIC0TOXIPIKF_AS' used; consider a 'constexpr' template function [cppcoreguidelines-macro-usage]
 ```
 
 #### `PWGHF/Core/HfMlResponseXicToPKPi.h`
@@ -20781,21 +20705,6 @@ PWGHF/TableProducer/candidateSelectorToXiPi.cxx:145:56: warning: do not implicit
 PWGHF/TableProducer/candidateSelectorToXiPi.cxx:157:41: warning: initializer for member 'outputMlXic0ToXiPi' is redundant [readability-redundant-member-init]
 ```
 
-#### `PWGHF/TableProducer/candidateSelectorToXiPiQa.cxx`
-
-```text
-PWGHF/TableProducer/candidateSelectorToXiPiQa.cxx:81:52: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGHF/TableProducer/candidateSelectorToXiPiQa.cxx:86:56: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGHF/TableProducer/candidateSelectorToXiPiQa.cxx:147:41: warning: initializer for member 'outputMlXic0ToXiPi' is redundant [readability-redundant-member-init]
-```
-
-#### `PWGHF/TableProducer/candidateSelectorXic0ToXiPiKf.cxx`
-
-```text
-PWGHF/TableProducer/candidateSelectorXic0ToXiPiKf.cxx:123:52: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGHF/TableProducer/candidateSelectorXic0ToXiPiKf.cxx:129:56: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-```
-
 #### `PWGHF/TableProducer/candidateSelectorXicToPKPi.cxx`
 
 ```text
@@ -20923,6 +20832,12 @@ PWGHF/TableProducer/treeCreatorDsToKKPi.cxx:262:64: warning: variable 'channelsR
 
 ```text
 PWGHF/TableProducer/treeCreatorSigmacCorrBkg.cxx:368:7: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+```
+
+#### `PWGHF/TableProducer/treeCreatorXicToXiPiPi.cxx`
+
+```text
+PWGHF/TableProducer/treeCreatorXicToXiPiPi.cxx:423:327: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
 ```
 
 #### `PWGHF/Tasks/taskMcEfficiency.cxx`
@@ -21690,25 +21605,6 @@ PWGJE/Tasks/emcEventSelectionQA.cxx:166:9: warning: do not use 'else' after 'con
 PWGJE/Tasks/emcEventSelectionQA.cxx:237:12: warning: implicit conversion 'int64_t' (aka 'long') -> 'bool' [readability-implicit-bool-conversion]
 ```
 
-#### `PWGJE/Tasks/emcTmMonitor.cxx`
-
-```text
-PWGJE/Tasks/emcTmMonitor.cxx:185:9: warning: the 'empty' method should be used to check for emptiness instead of 'length' [readability-container-size-empty]
-PWGJE/Tasks/emcTmMonitor.cxx:185:9: warning: implicit conversion 'size_type' (aka 'unsigned long') -> 'bool' [readability-implicit-bool-conversion]
-PWGJE/Tasks/emcTmMonitor.cxx:188:11: warning: variable 'bcid' is not initialized [cppcoreguidelines-init-variables]
-PWGJE/Tasks/emcTmMonitor.cxx:198:11: warning: variable 'bcid' is not initialized [cppcoreguidelines-init-variables]
-PWGJE/Tasks/emcTmMonitor.cxx:248:14: warning: variable 'trackEta' is not initialized [cppcoreguidelines-init-variables]
-PWGJE/Tasks/emcTmMonitor.cxx:248:24: warning: variable 'trackPhi' is not initialized [cppcoreguidelines-init-variables]
-PWGJE/Tasks/emcTmMonitor.cxx:287:13: warning: variable 'dEta' is not initialized [cppcoreguidelines-init-variables]
-PWGJE/Tasks/emcTmMonitor.cxx:287:19: warning: variable 'dPhi' is not initialized [cppcoreguidelines-init-variables]
-PWGJE/Tasks/emcTmMonitor.cxx:287:25: warning: variable 'pT' is not initialized [cppcoreguidelines-init-variables]
-PWGJE/Tasks/emcTmMonitor.cxx:287:29: warning: variable 'abs_p' is not initialized [cppcoreguidelines-init-variables]
-PWGJE/Tasks/emcTmMonitor.cxx:287:36: warning: variable 'trackEta' is not initialized [cppcoreguidelines-init-variables]
-PWGJE/Tasks/emcTmMonitor.cxx:287:46: warning: variable 'trackPhi' is not initialized [cppcoreguidelines-init-variables]
-PWGJE/Tasks/emcTmMonitor.cxx:287:56: warning: variable 'nSigmaEl' is not initialized [cppcoreguidelines-init-variables]
-PWGJE/Tasks/emcTmMonitor.cxx:288:11: warning: variable 'supermoduleID' is not initialized [cppcoreguidelines-init-variables]
-```
-
 #### `PWGJE/Tasks/emcVertexSelectionQA.cxx`
 
 ```text
@@ -21922,19 +21818,19 @@ PWGJE/Tasks/jetFinderFullQA.cxx:103:28: warning: implicit conversion 'double' ->
 #### `PWGJE/Tasks/jetFinderHFQA.h`
 
 ```text
-PWGJE/Tasks/jetFinderHFQA.h:46:10: warning: inclusion of deprecated C++ header 'math.h'; consider using 'cmath' instead [modernize-deprecated-headers]
+PWGJE/Tasks/jetFinderHFQA.h:45:10: warning: inclusion of deprecated C++ header 'math.h'; consider using 'cmath' instead [modernize-deprecated-headers]
+PWGJE/Tasks/jetFinderHFQA.h:97:33: warning: narrowing conversion from constant 'double' to 'bool' [bugprone-narrowing-conversions]
+PWGJE/Tasks/jetFinderHFQA.h:97:33: warning: implicit conversion 'double' -> 'bool' [readability-implicit-bool-conversion]
+PWGJE/Tasks/jetFinderHFQA.h:98:32: warning: narrowing conversion from constant 'double' to 'bool' [bugprone-narrowing-conversions]
+PWGJE/Tasks/jetFinderHFQA.h:98:32: warning: implicit conversion 'double' -> 'bool' [readability-implicit-bool-conversion]
 PWGJE/Tasks/jetFinderHFQA.h:99:33: warning: narrowing conversion from constant 'double' to 'bool' [bugprone-narrowing-conversions]
 PWGJE/Tasks/jetFinderHFQA.h:99:33: warning: implicit conversion 'double' -> 'bool' [readability-implicit-bool-conversion]
-PWGJE/Tasks/jetFinderHFQA.h:100:32: warning: narrowing conversion from constant 'double' to 'bool' [bugprone-narrowing-conversions]
-PWGJE/Tasks/jetFinderHFQA.h:100:32: warning: implicit conversion 'double' -> 'bool' [readability-implicit-bool-conversion]
-PWGJE/Tasks/jetFinderHFQA.h:101:33: warning: narrowing conversion from constant 'double' to 'bool' [bugprone-narrowing-conversions]
-PWGJE/Tasks/jetFinderHFQA.h:101:33: warning: implicit conversion 'double' -> 'bool' [readability-implicit-bool-conversion]
-PWGJE/Tasks/jetFinderHFQA.h:102:34: warning: narrowing conversion from constant 'double' to 'bool' [bugprone-narrowing-conversions]
-PWGJE/Tasks/jetFinderHFQA.h:102:34: warning: implicit conversion 'double' -> 'bool' [readability-implicit-bool-conversion]
-PWGJE/Tasks/jetFinderHFQA.h:103:34: warning: narrowing conversion from constant 'double' to 'bool' [bugprone-narrowing-conversions]
-PWGJE/Tasks/jetFinderHFQA.h:103:34: warning: implicit conversion 'double' -> 'bool' [readability-implicit-bool-conversion]
-PWGJE/Tasks/jetFinderHFQA.h:104:35: warning: narrowing conversion from constant 'double' to 'bool' [bugprone-narrowing-conversions]
-PWGJE/Tasks/jetFinderHFQA.h:104:35: warning: implicit conversion 'double' -> 'bool' [readability-implicit-bool-conversion]
+PWGJE/Tasks/jetFinderHFQA.h:100:34: warning: narrowing conversion from constant 'double' to 'bool' [bugprone-narrowing-conversions]
+PWGJE/Tasks/jetFinderHFQA.h:100:34: warning: implicit conversion 'double' -> 'bool' [readability-implicit-bool-conversion]
+PWGJE/Tasks/jetFinderHFQA.h:101:34: warning: narrowing conversion from constant 'double' to 'bool' [bugprone-narrowing-conversions]
+PWGJE/Tasks/jetFinderHFQA.h:101:34: warning: implicit conversion 'double' -> 'bool' [readability-implicit-bool-conversion]
+PWGJE/Tasks/jetFinderHFQA.h:102:35: warning: narrowing conversion from constant 'double' to 'bool' [bugprone-narrowing-conversions]
+PWGJE/Tasks/jetFinderHFQA.h:102:35: warning: implicit conversion 'double' -> 'bool' [readability-implicit-bool-conversion]
 ```
 
 #### `PWGJE/Tasks/jetFinderQA.cxx`
@@ -25571,11 +25467,11 @@ PWGLF/TableProducer/Strangeness/doubleOmegaTreeCreator.cxx:1469:10: warning: imp
 
 ```text
 PWGLF/TableProducer/Strangeness/hStrangeCorrelationFilter.cxx:66:8: warning: constructor does not initialize these fields: ccdb [cppcoreguidelines-pro-type-member-init]
-PWGLF/TableProducer/Strangeness/hStrangeCorrelationFilter.cxx:385:9: warning: the 'empty' method should be used to check for emptiness instead of comparing to an empty object [readability-container-size-empty]
-PWGLF/TableProducer/Strangeness/hStrangeCorrelationFilter.cxx:713:9: warning: the 'empty' method should be used to check for emptiness instead of comparing to an empty object [readability-container-size-empty]
-PWGLF/TableProducer/Strangeness/hStrangeCorrelationFilter.cxx:742:9: warning: the 'empty' method should be used to check for emptiness instead of comparing to an empty object [readability-container-size-empty]
-PWGLF/TableProducer/Strangeness/hStrangeCorrelationFilter.cxx:771:9: warning: the 'empty' method should be used to check for emptiness instead of comparing to an empty object [readability-container-size-empty]
-PWGLF/TableProducer/Strangeness/hStrangeCorrelationFilter.cxx:799:9: warning: the 'empty' method should be used to check for emptiness instead of comparing to an empty object [readability-container-size-empty]
+PWGLF/TableProducer/Strangeness/hStrangeCorrelationFilter.cxx:389:9: warning: the 'empty' method should be used to check for emptiness instead of comparing to an empty object [readability-container-size-empty]
+PWGLF/TableProducer/Strangeness/hStrangeCorrelationFilter.cxx:724:9: warning: the 'empty' method should be used to check for emptiness instead of comparing to an empty object [readability-container-size-empty]
+PWGLF/TableProducer/Strangeness/hStrangeCorrelationFilter.cxx:753:9: warning: the 'empty' method should be used to check for emptiness instead of comparing to an empty object [readability-container-size-empty]
+PWGLF/TableProducer/Strangeness/hStrangeCorrelationFilter.cxx:782:9: warning: the 'empty' method should be used to check for emptiness instead of comparing to an empty object [readability-container-size-empty]
+PWGLF/TableProducer/Strangeness/hStrangeCorrelationFilter.cxx:810:9: warning: the 'empty' method should be used to check for emptiness instead of comparing to an empty object [readability-container-size-empty]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx`
@@ -27405,281 +27301,240 @@ PWGLF/Tasks/Nuspex/angularCorrelationsInJets.cxx:1553:45: warning: statement sho
 #### `PWGLF/Tasks/Nuspex/antinucleiInJets.cxx`
 
 ```text
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:103:3: warning: function 'eta' should be marked [[nodiscard]] [modernize-use-nodiscard]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:113:3: warning: function 'phi' should be marked [[nodiscard]] [modernize-use-nodiscard]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:120:3: warning: function 'pt' should be marked [[nodiscard]] [modernize-use-nodiscard]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:697:5: warning: use auto when initializing with a template cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:737:37: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:751:39: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:763:9: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:763:187: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:903:20: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:905:19: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:942:25: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:944:84: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:946:25: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:948:47: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:950:41: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:952:41: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:954:41: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:956:36: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:958:118: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:960:48: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:969:60: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:971:25: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:973:84: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:975:43: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:977:25: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:979:57: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:981:46: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:983:46: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:985:46: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:987:54: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:989:28: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1029:60: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1031:25: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1033:54: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1035:25: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1037:68: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1039:57: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1041:57: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1043:54: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1045:28: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1062:66: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1064:125: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1083:41: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1087:26: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1108:41: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1112:26: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1132:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1136:26: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1156:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1160:26: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1185:65: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1192:93: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1197:88: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1202:87: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1207:95: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1212:98: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1217:100: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1224:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1236:7: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1237:7: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1276:60: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1291:29: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1307:89: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1309:66: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1319:75: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1321:92: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1325:73: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1349:42: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1368:70: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1378:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1379:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1380:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1401:92: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1406:92: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1423:92: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1441:42: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1453:50: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1472:70: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1477:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1478:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1479:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1495:92: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1500:92: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1517:92: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1542:65: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1544:93: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1546:88: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1548:87: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1550:95: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1552:98: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1554:100: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1565:60: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1599:67: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1605:70: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1609:73: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1625:65: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1627:93: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1629:88: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1631:87: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1633:95: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1635:98: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1637:100: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1643:60: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1652:29: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1668:67: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1682:70: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1712:62: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1721:50: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1751:46: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1761:43: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1765:64: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1817:67: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1824:95: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1829:90: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1834:89: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1839:97: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1844:100: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1849:102: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1860:42: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1864:86: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1868:37: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1966:43: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1979:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1980:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1981:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2086:46: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2103:63: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2108:97: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2132:31: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2149:91: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2151:68: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2161:77: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2163:94: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2167:75: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2183:66: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2245:52: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2285:52: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2351:67: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2358:95: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2363:90: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2368:89: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2373:97: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2378:100: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2383:102: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2400:37: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2428:62: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2438:31: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2452:91: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2454:68: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2464:77: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2466:94: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2470:75: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2493:44: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2497:32: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:97:3: warning: function 'eta' should be marked [[nodiscard]] [modernize-use-nodiscard]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:107:3: warning: function 'phi' should be marked [[nodiscard]] [modernize-use-nodiscard]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:114:3: warning: function 'pt' should be marked [[nodiscard]] [modernize-use-nodiscard]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:570:5: warning: use auto when initializing with a template cast to avoid duplicating the type name [modernize-use-auto]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:617:37: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:631:39: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:643:9: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:643:187: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:783:20: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:785:19: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:811:25: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:813:84: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:815:25: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:817:47: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:819:41: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:821:41: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:823:41: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:825:36: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:827:118: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:829:48: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:838:60: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:840:25: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:842:84: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:844:43: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:846:25: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:848:57: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:850:46: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:852:46: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:854:46: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:856:54: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:858:28: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:898:60: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:900:25: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:902:54: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:904:25: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:906:68: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:908:57: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:910:57: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:912:54: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:914:28: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:931:66: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:933:125: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:956:65: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:963:93: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:968:88: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:973:87: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:978:95: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:983:98: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:988:100: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:995:40: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1007:7: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1008:7: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1047:60: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1062:29: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1078:89: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1080:66: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1090:75: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1092:92: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1096:73: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1120:42: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1139:70: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1149:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1150:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1151:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1172:92: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1177:92: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1194:92: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1212:42: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1224:50: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1243:70: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1248:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1249:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1250:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1266:92: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1271:92: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1288:92: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1313:65: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1315:93: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1317:88: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1319:87: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1321:95: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1323:98: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1325:100: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1336:60: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1370:67: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1376:70: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1380:73: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1396:65: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1398:93: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1400:88: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1402:87: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1404:95: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1406:98: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1408:100: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1414:60: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1423:29: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1439:67: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1453:70: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1483:62: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1492:50: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1522:46: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1532:43: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1536:64: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1588:67: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1595:95: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1600:90: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1605:89: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1610:97: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1615:100: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1620:102: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1631:42: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1635:86: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1639:37: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1737:43: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1750:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1751:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1752:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1851:46: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1868:63: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1873:97: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1897:31: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1914:91: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1916:68: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1936:77: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1938:94: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1942:75: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:1958:66: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2024:52: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2066:52: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2122:67: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2129:95: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2134:90: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2139:89: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2144:97: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2149:100: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2154:102: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2171:37: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2199:62: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2209:31: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2223:91: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2225:68: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2245:77: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2247:94: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2251:75: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2274:44: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2278:32: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2282:39: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2316:74: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2320:13: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2332:49: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2374:74: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2378:49: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2408:39: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2429:72: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2441:52: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2446:11: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2455:47: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2501:39: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2535:74: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2539:13: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2551:49: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2591:74: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2595:49: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2623:39: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2644:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2656:52: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2661:11: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2670:47: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2714:39: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2726:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2738:52: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2742:47: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2787:65: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2794:93: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2799:88: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2804:87: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2809:95: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2814:98: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2819:100: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2870:28: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2877:53: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2891:92: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2896:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2897:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2898:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2913:112: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2918:112: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2993:46: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3003:43: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3007:64: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3031:67: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3035:95: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3039:90: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3043:89: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3047:97: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3051:100: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3055:102: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3065:30: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3069:37: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3077:55: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3091:94: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3098:47: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3106:11: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3107:11: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3108:11: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3123:114: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3129:114: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3149:65: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3156:93: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3161:88: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3166:87: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3171:95: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3176:98: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3181:100: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3210:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3214:84: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3219:7: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3220:7: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3619:65: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3624:93: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3628:88: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3632:87: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3636:95: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3640:98: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3644:100: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3676:53: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3680:108: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3685:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3686:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3782:46: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3808:63: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3812:97: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3818:36: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3825:25: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3830:28: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3843:83: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3857:23: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3872:23: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3882:31: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3889:24: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3899:69: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3905:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3909:75: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3916:58: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3918:80: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3934:31: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3946:52: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3950:55: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3952:77: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3996:46: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4031:65: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4038:39: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4042:42: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4046:80: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4090:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4099:61: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4107:41: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4118:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4127:81: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4135:41: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4185:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4189:67: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4193:95: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4197:90: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4201:89: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4205:97: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4209:100: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4213:102: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4224:62: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4236:63: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4240:97: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4250:51: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4265:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4269:78: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4278:74: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4282:80: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4288:29: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:4291:31: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2513:72: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2525:52: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2529:47: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2570:65: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2577:93: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2582:88: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2587:87: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2592:95: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2597:98: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2602:100: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2653:28: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2660:53: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2674:92: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2679:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2680:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2681:9: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2696:112: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2701:112: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2776:46: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2786:43: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2790:64: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2814:67: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2818:95: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2822:90: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2826:89: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2830:97: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2834:100: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2838:102: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2848:30: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2852:37: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2860:55: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2874:94: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2881:47: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2889:11: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2890:11: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2891:11: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2906:114: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2912:114: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2955:46: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2981:63: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2985:97: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2991:36: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:2998:25: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3003:28: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3016:83: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3030:23: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3045:23: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3055:31: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3062:24: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3072:69: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3078:72: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3082:75: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3089:58: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3091:80: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3107:31: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3119:52: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3123:55: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3125:77: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3155:40: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3159:67: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3163:95: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3167:90: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3171:89: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3175:97: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3179:100: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3183:102: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3194:62: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3206:63: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3210:97: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3220:51: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3235:72: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3239:78: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3248:74: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3252:80: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3258:29: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/antinucleiInJets.cxx:3261:31: warning: statement should be inside braces [readability-braces-around-statements]
 ```
 
 #### `PWGLF/Tasks/Nuspex/antinucleiInJetsCDF.cxx`
@@ -27796,125 +27651,125 @@ PWGLF/Tasks/Nuspex/chargedparticleRaa.cxx:390:17: warning: narrowing conversion 
 #### `PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx`
 
 ```text
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:923:57: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:927:54: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:945:7: warning: do not use 'else' after 'return' [readability-else-after-return]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:962:35: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:966:76: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:970:49: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:983:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:986:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:988:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1007:30: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1009:42: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1013:30: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1015:42: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1020:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1022:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1026:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1029:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1031:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1034:54: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1036:54: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1038:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1041:55: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1043:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1046:49: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1048:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1052:49: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1054:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1057:63: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1059:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1071:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1074:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1076:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1096:30: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1098:42: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1102:30: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1104:42: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1109:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1111:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1115:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1118:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1120:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1123:59: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1125:57: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1127:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1130:48: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1132:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1136:52: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1138:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1141:64: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1143:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1154:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1158:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1160:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1179:30: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1181:42: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1185:30: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1187:42: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1192:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1194:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1198:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1202:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1204:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1207:57: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1209:59: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1211:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1214:48: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1216:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1220:52: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1222:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1225:68: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1227:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1238:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1242:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1244:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1264:30: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1266:42: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1270:30: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1272:42: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1277:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1279:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1283:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1286:45: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1288:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1292:42: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1294:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1297:61: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1299:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1329:20: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1332:22: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1334:20: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1347:67: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1373:24: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1382:34: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1409:24: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1418:32: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1438:20: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1441:22: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1443:20: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1514:27: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1519:55: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1525:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1531:72: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1537:73: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1545:34: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1549:34: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1563:69: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1581:44: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1589:32: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1591:31: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1604:45: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1612:41: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1622:43: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1742:29: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1805:60: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1808:60: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1845:58: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1848:58: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1855:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1858:56: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:961:57: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:965:54: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:983:7: warning: do not use 'else' after 'return' [readability-else-after-return]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1000:35: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1004:76: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1008:49: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1021:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1024:56: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1026:56: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1045:30: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1047:42: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1051:30: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1053:42: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1058:40: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1060:40: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1064:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1067:40: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1069:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1072:54: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1074:54: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1076:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1079:55: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1081:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1084:49: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1086:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1090:49: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1092:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1095:63: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1097:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1109:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1112:56: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1114:56: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1134:30: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1136:42: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1140:30: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1142:42: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1147:40: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1149:40: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1153:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1156:40: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1158:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1161:59: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1163:57: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1165:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1168:48: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1170:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1174:52: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1176:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1179:64: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1181:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1192:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1196:56: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1198:56: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1217:30: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1219:42: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1223:30: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1225:42: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1230:40: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1232:40: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1236:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1240:40: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1242:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1245:57: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1247:59: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1249:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1252:48: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1254:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1258:52: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1260:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1263:68: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1265:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1276:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1280:56: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1282:56: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1302:30: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1304:42: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1308:30: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1310:42: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1315:40: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1317:40: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1321:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1324:45: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1326:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1330:42: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1332:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1335:61: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1337:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1367:20: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1370:22: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1372:20: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1385:67: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1411:24: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1420:34: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1447:24: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1456:32: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1476:20: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1479:22: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1481:20: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1552:27: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1557:55: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1563:72: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1569:72: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1575:73: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1583:34: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1587:34: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1601:69: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1619:44: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1627:32: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1629:31: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1642:45: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1650:41: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1660:43: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1821:29: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1894:60: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1897:60: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1934:58: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1937:58: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1944:56: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx:1947:56: warning: statement should be inside braces [readability-braces-around-statements]
 ```
 
 #### `PWGLF/Tasks/Nuspex/deutRtTask.cxx`
@@ -28016,9 +27871,9 @@ PWGLF/Tasks/Nuspex/flattenicityPtSpectra.cxx:284:31: warning: statement should b
 #### `PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx`
 
 ```text
-PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:1752:22: warning: use designated initializer list to initialize 'GenCandidate' [modernize-use-designated-initializers]
-PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:1973:40: error: std::move of the expression of the trivially-copyable type 'value_type' (aka 'GenCoalescenceCandidate') has no effect [performance-move-const-arg,-warnings-as-errors]
-PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:1978:38: error: std::move of the variable 'deuteron' of the trivially-copyable type 'GenCoalescenceCandidate' has no effect [performance-move-const-arg,-warnings-as-errors]
+PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:1751:22: warning: use designated initializer list to initialize 'GenCandidate' [modernize-use-designated-initializers]
+PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:1972:40: error: std::move of the expression of the trivially-copyable type 'value_type' (aka 'GenCoalescenceCandidate') has no effect [performance-move-const-arg,-warnings-as-errors]
+PWGLF/Tasks/Nuspex/hadronnucleicorrelation.cxx:1977:38: error: std::move of the variable 'deuteron' of the trivially-copyable type 'GenCoalescenceCandidate' has no effect [performance-move-const-arg,-warnings-as-errors]
 ```
 
 #### `PWGLF/Tasks/Nuspex/he3LambdaDerivedAnalysis.cxx`
@@ -29008,46 +28863,41 @@ PWGLF/Tasks/Nuspex/piKpRAA.cxx:100:46: warning: variable 'etaTest' is non-const 
 PWGLF/Tasks/Nuspex/piKpRAA.cxx:114:8: warning: constructor does not initialize these fields: pdg [cppcoreguidelines-pro-type-member-init]
 PWGLF/Tasks/Nuspex/piKpRAA.cxx:138:20: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 PWGLF/Tasks/Nuspex/piKpRAA.cxx:139:65: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:1235:17: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:1550:11: warning: redundant condition 'hasBcFT0TVX' [bugprone-redundant-branch-condition]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:1550:30: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:1608:15: warning: redundant condition 'hasBcFT0TVX' [bugprone-redundant-branch-condition]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:1617:15: warning: redundant condition 'hasBcFT0TVX' [bugprone-redundant-branch-condition]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:1626:15: warning: redundant condition 'hasBcFT0TVX' [bugprone-redundant-branch-condition]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2172:34: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2301:193: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2315:64: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2316:82: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2331:99: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2335:11: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2342:142: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2346:232: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2349:258: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2372:64: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2373:82: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2387:115: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2391:11: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2398:145: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2402:235: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2405:261: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2428:64: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2429:82: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2443:115: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2447:11: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2454:145: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2458:235: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2461:261: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2491:119: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2494:11: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2499:9: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2505:34: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2508:122: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2746:36: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2753:35: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2766:41: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2773:40: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2787:37: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
-PWGLF/Tasks/Nuspex/piKpRAA.cxx:2801:44: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:1237:17: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2175:34: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2304:193: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2318:64: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2319:82: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2334:99: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2338:11: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2345:142: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2349:232: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2352:258: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2375:64: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2376:82: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2390:115: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2394:11: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2401:145: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2405:235: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2408:261: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2431:64: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2432:82: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2446:115: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2450:11: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2457:145: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2461:235: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2464:261: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2494:119: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2497:11: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2502:9: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2508:34: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2511:122: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2749:36: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2756:35: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2769:41: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2776:40: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2790:37: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
+PWGLF/Tasks/Nuspex/piKpRAA.cxx:2804:44: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
 ```
 
 #### `PWGLF/Tasks/Nuspex/spectraKinkPiKa.cxx`
@@ -31841,161 +31691,168 @@ PWGLF/Tasks/Resonances/kstarInJets.cxx:741:31: warning: statement should be insi
 
 ```text
 PWGLF/Tasks/Resonances/kstarqa.cxx:319:24: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:473:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:476:58: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:478:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:481:46: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:483:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:486:86: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:488:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:491:98: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:493:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:496:100: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:498:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:501:64: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:503:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:509:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:512:102: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:514:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:520:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:533:38: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:538:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:543:61: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:549:67: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:553:170: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:560:62: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:563:169: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:569:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:574:61: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:579:50: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:593:69: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:602:43: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:607:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:612:61: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:618:67: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:622:170: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:629:62: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:632:169: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:638:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:643:61: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:646:50: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:660:69: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1215:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1233:66: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:474:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:477:86: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:479:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:482:58: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:484:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:487:98: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:489:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:492:100: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:494:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:497:46: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:499:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:502:64: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:504:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:510:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:513:102: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:515:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:521:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:534:38: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:539:56: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:544:61: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:550:67: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:554:170: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:561:62: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:564:169: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:570:56: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:575:61: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:580:50: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:594:69: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:603:43: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:608:56: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:613:61: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:619:67: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:623:170: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:630:62: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:633:169: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:639:56: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:644:61: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:647:50: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:661:69: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1217:56: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1235:66: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1244:60: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1237:66: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1246:60: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1249:69: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1248:60: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1251:69: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1254:75: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1253:69: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1256:75: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1259:61: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1258:75: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1261:61: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1266:54: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1273:37: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1263:61: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1268:54: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1275:37: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1280:42: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1277:37: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1282:42: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1287:43: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1284:42: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1289:43: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1396:58: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1399:60: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1291:43: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1398:58: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1401:60: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1404:69: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1403:60: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1406:69: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1409:75: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1408:69: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1411:75: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1414:61: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1413:75: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1416:61: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1425:54: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1429:37: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1433:37: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1440:42: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1418:61: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1427:54: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1431:37: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1435:37: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1442:42: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1447:43: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1444:42: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1449:43: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1500:58: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1503:60: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1451:43: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1502:58: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1505:60: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1508:69: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1507:60: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1510:69: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1514:37: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1512:69: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1516:37: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1521:42: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1518:37: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1523:42: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1528:43: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1525:42: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1530:43: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1533:61: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1532:43: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1535:61: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1638:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1657:60: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1537:61: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1640:56: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1659:60: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1663:69: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1661:60: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1665:69: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1669:61: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1667:69: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1671:61: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1675:37: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1673:61: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1677:37: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1682:42: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1679:37: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1684:42: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1689:43: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1686:42: warning: statement should be inside braces [readability-braces-around-statements]
 PWGLF/Tasks/Resonances/kstarqa.cxx:1691:43: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1702:54: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1924:43: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1926:48: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1969:131: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:1990:87: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2004:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2006:45: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2033:67: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2060:24: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2062:24: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2088:32: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2249:69: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2254:45: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2256:45: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2261:50: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2263:50: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2268:51: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2270:51: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2307:69: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2309:69: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2314:45: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2316:45: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2321:50: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2323:50: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2328:51: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2330:51: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2560:67: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2562:67: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2567:43: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2569:43: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2575:48: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2577:48: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2582:49: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2584:49: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2665:56: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2686:65: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2688:65: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2691:69: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2693:69: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2698:54: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2754:58: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2756:60: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2803:75: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2917:87: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2931:40: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2933:45: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2960:67: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2987:24: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:2989:24: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:3015:32: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:3268:43: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:3270:48: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:3294:131: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:3337:43: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:3339:48: warning: statement should be inside braces [readability-braces-around-statements]
-PWGLF/Tasks/Resonances/kstarqa.cxx:3366:125: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1693:43: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1704:54: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1927:43: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1929:48: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1949:43: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1952:91: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1955:63: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1958:103: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1961:105: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1964:51: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:1967:69: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2001:131: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2022:87: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2036:40: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2038:45: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2065:67: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2092:24: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2094:24: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2120:32: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2281:69: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2286:45: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2288:45: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2293:50: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2295:50: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2300:51: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2302:51: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2339:69: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2341:69: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2346:45: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2348:45: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2353:50: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2355:50: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2360:51: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2362:51: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2592:67: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2594:67: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2599:43: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2601:43: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2607:48: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2609:48: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2614:49: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2616:49: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2697:56: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2718:65: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2720:65: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2723:69: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2725:69: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2730:54: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2786:58: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2788:60: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2835:75: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2949:87: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2963:40: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2965:45: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:2992:67: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:3019:24: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:3021:24: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:3047:32: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:3300:43: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:3302:48: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:3326:131: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:3369:43: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:3371:48: warning: statement should be inside braces [readability-braces-around-statements]
+PWGLF/Tasks/Resonances/kstarqa.cxx:3398:125: warning: statement should be inside braces [readability-braces-around-statements]
 ```
 
 #### `PWGLF/Tasks/Resonances/lambda1405analysis.cxx`
@@ -33706,7 +33563,7 @@ PWGLF/Tasks/Strangeness/forwardlambdakzeroanalysis.cxx:2924:42: warning: stateme
 #### `PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx`
 
 ```text
-PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1271:45: warning: casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include <cmath>) instead [bugprone-incorrect-roundings]
+PWGLF/Tasks/Strangeness/hStrangeCorrelation.cxx:1359:45: warning: casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include <cmath>) instead [bugprone-incorrect-roundings]
 ```
 
 #### `PWGLF/Tasks/Strangeness/k0_mixed_events.cxx`
@@ -36565,12 +36422,6 @@ PWGLF/Tasks/Strangeness/zdccalderived.cxx:551:11: warning: implicit conversion '
 PWGLF/Tasks/Strangeness/zdccalderived.cxx:551:23: warning: implicit conversion 'bool' -> 'int' [readability-implicit-bool-conversion]
 ```
 
-#### `PWGLF/Utils/ResonanceMlResponse.h`
-
-```text
-PWGLF/Utils/ResonanceMlResponse.h:28:1: error: included header vector is not used directly [misc-include-cleaner,-warnings-as-errors]
-```
-
 #### `PWGLF/Utils/collisionCuts.h`
 
 ```text
@@ -37523,7 +37374,7 @@ PWGMM/Mult/Tasks/dndeta.cxx:58:8: warning: constructor does not initialize these
 #### `PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx`
 
 ```text
-PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:2650:33: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
+PWGMM/Mult/Tasks/dndetaMFTPbPb.cxx:2991:33: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
 ```
 
 #### `PWGMM/Mult/Tasks/effpt-mft.cxx`
@@ -39534,7 +39385,6 @@ PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:522:27: warning: statement sho
 PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:568:25: warning: use 'contains' to check for membership [readability-container-contains]
 PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:606:60: warning: statement should be inside braces [readability-braces-around-statements]
 PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:613:11: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:613:45: warning: do not use static_cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-static-cast-downcast]
 PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:614:28: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:615:35: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 PWGUD/TableProducer/upcCandProducerGlobalMuon.cxx:642:47: warning: statement should be inside braces [readability-braces-around-statements]
@@ -40077,66 +39927,66 @@ PWGUD/Tasks/flowCorrelationsUpc.cxx:470:60: warning: statement should be inside 
 #### `PWGUD/Tasks/flowCumulantsUpc.cxx`
 
 ```text
-PWGUD/Tasks/flowCumulantsUpc.cxx:67:78: warning: macro argument should be enclosed in parentheses [bugprone-macro-parentheses]
-PWGUD/Tasks/flowCumulantsUpc.cxx:69:8: warning: constructor does not initialize these fields: ccdb [cppcoreguidelines-pro-type-member-init]
-PWGUD/Tasks/flowCumulantsUpc.cxx:245:22: warning: 'data' should be used for accessing the data pointer instead of taking the address of the 0-th element [readability-container-data-pointer]
-PWGUD/Tasks/flowCumulantsUpc.cxx:256:5: warning: use auto when initializing with new to avoid duplicating the type name [modernize-use-auto]
-PWGUD/Tasks/flowCumulantsUpc.cxx:263:51: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:68:78: warning: macro argument should be enclosed in parentheses [bugprone-macro-parentheses]
+PWGUD/Tasks/flowCumulantsUpc.cxx:70:8: warning: constructor does not initialize these fields: ccdb [cppcoreguidelines-pro-type-member-init]
+PWGUD/Tasks/flowCumulantsUpc.cxx:247:22: warning: 'data' should be used for accessing the data pointer instead of taking the address of the 0-th element [readability-container-data-pointer]
+PWGUD/Tasks/flowCumulantsUpc.cxx:258:5: warning: use auto when initializing with new to avoid duplicating the type name [modernize-use-auto]
 PWGUD/Tasks/flowCumulantsUpc.cxx:265:51: warning: statement should be inside braces [readability-braces-around-statements]
 PWGUD/Tasks/flowCumulantsUpc.cxx:267:51: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:273:51: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:280:51: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:287:51: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:303:51: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:315:63: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:512:59: warning: redundant call to 'c_str' [readability-redundant-string-cstr]
-PWGUD/Tasks/flowCumulantsUpc.cxx:512:92: warning: redundant call to 'c_str' [readability-redundant-string-cstr]
-PWGUD/Tasks/flowCumulantsUpc.cxx:515:59: warning: redundant call to 'c_str' [readability-redundant-string-cstr]
-PWGUD/Tasks/flowCumulantsUpc.cxx:515:92: warning: redundant call to 'c_str' [readability-redundant-string-cstr]
-PWGUD/Tasks/flowCumulantsUpc.cxx:532:12: warning: variable 'dnx' is not initialized [cppcoreguidelines-init-variables]
-PWGUD/Tasks/flowCumulantsUpc.cxx:532:17: warning: variable 'val' is not initialized [cppcoreguidelines-init-variables]
-PWGUD/Tasks/flowCumulantsUpc.cxx:554:5: warning: redundant return statement at the end of a function with a void return type [readability-redundant-control-flow]
-PWGUD/Tasks/flowCumulantsUpc.cxx:559:12: warning: variable 'dnx' is not initialized [cppcoreguidelines-init-variables]
-PWGUD/Tasks/flowCumulantsUpc.cxx:559:17: warning: variable 'val' is not initialized [cppcoreguidelines-init-variables]
-PWGUD/Tasks/flowCumulantsUpc.cxx:581:5: warning: redundant return statement at the end of a function with a void return type [readability-redundant-control-flow]
-PWGUD/Tasks/flowCumulantsUpc.cxx:589:40: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
-PWGUD/Tasks/flowCumulantsUpc.cxx:597:40: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
-PWGUD/Tasks/flowCumulantsUpc.cxx:610:21: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:612:9: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:614:18: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:618:21: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:620:9: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:726:37: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:728:37: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:730:29: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:732:29: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:794:22: warning: use 'contains' to check for membership [readability-container-contains]
-PWGUD/Tasks/flowCumulantsUpc.cxx:800:26: warning: implicit conversion 'unwrap_t<int>' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGUD/Tasks/flowCumulantsUpc.cxx:804:20: warning: implicit conversion 'unwrap_t<int>' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGUD/Tasks/flowCumulantsUpc.cxx:808:24: warning: implicit conversion 'unwrap_t<int>' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGUD/Tasks/flowCumulantsUpc.cxx:812:20: warning: implicit conversion 'unwrap_t<int>' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
-PWGUD/Tasks/flowCumulantsUpc.cxx:818:37: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:827:34: warning: use designated initializer list to initialize 'AcceptedTracks' [modernize-use-designated-initializers]
-PWGUD/Tasks/flowCumulantsUpc.cxx:844:45: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:849:43: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:858:11: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
-PWGUD/Tasks/flowCumulantsUpc.cxx:860:78: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:862:78: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:864:78: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:898:9: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
-PWGUD/Tasks/flowCumulantsUpc.cxx:899:11: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
-PWGUD/Tasks/flowCumulantsUpc.cxx:900:14: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
-PWGUD/Tasks/flowCumulantsUpc.cxx:900:38: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
-PWGUD/Tasks/flowCumulantsUpc.cxx:900:58: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:902:18: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
-PWGUD/Tasks/flowCumulantsUpc.cxx:903:38: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:905:18: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
-PWGUD/Tasks/flowCumulantsUpc.cxx:906:64: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:909:11: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
-PWGUD/Tasks/flowCumulantsUpc.cxx:910:91: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:948:5: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGUD/Tasks/flowCumulantsUpc.cxx:951:43: warning: statement should be inside braces [readability-braces-around-statements]
-PWGUD/Tasks/flowCumulantsUpc.cxx:958:11: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
+PWGUD/Tasks/flowCumulantsUpc.cxx:269:51: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:275:51: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:282:51: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:289:51: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:305:51: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:317:63: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:534:59: warning: redundant call to 'c_str' [readability-redundant-string-cstr]
+PWGUD/Tasks/flowCumulantsUpc.cxx:534:92: warning: redundant call to 'c_str' [readability-redundant-string-cstr]
+PWGUD/Tasks/flowCumulantsUpc.cxx:537:59: warning: redundant call to 'c_str' [readability-redundant-string-cstr]
+PWGUD/Tasks/flowCumulantsUpc.cxx:537:92: warning: redundant call to 'c_str' [readability-redundant-string-cstr]
+PWGUD/Tasks/flowCumulantsUpc.cxx:564:12: warning: variable 'dnx' is not initialized [cppcoreguidelines-init-variables]
+PWGUD/Tasks/flowCumulantsUpc.cxx:564:17: warning: variable 'val' is not initialized [cppcoreguidelines-init-variables]
+PWGUD/Tasks/flowCumulantsUpc.cxx:587:5: warning: redundant return statement at the end of a function with a void return type [readability-redundant-control-flow]
+PWGUD/Tasks/flowCumulantsUpc.cxx:592:12: warning: variable 'dnx' is not initialized [cppcoreguidelines-init-variables]
+PWGUD/Tasks/flowCumulantsUpc.cxx:592:17: warning: variable 'val' is not initialized [cppcoreguidelines-init-variables]
+PWGUD/Tasks/flowCumulantsUpc.cxx:614:5: warning: redundant return statement at the end of a function with a void return type [readability-redundant-control-flow]
+PWGUD/Tasks/flowCumulantsUpc.cxx:622:40: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
+PWGUD/Tasks/flowCumulantsUpc.cxx:630:40: warning: redundant boolean literal supplied to boolean operator [readability-simplify-boolean-expr]
+PWGUD/Tasks/flowCumulantsUpc.cxx:643:21: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:645:9: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:647:18: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:651:21: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:653:9: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:759:37: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:761:37: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:763:29: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:765:29: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:827:22: warning: use 'contains' to check for membership [readability-container-contains]
+PWGUD/Tasks/flowCumulantsUpc.cxx:833:26: warning: implicit conversion 'unwrap_t<int>' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGUD/Tasks/flowCumulantsUpc.cxx:837:20: warning: implicit conversion 'unwrap_t<int>' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGUD/Tasks/flowCumulantsUpc.cxx:841:24: warning: implicit conversion 'unwrap_t<int>' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGUD/Tasks/flowCumulantsUpc.cxx:845:20: warning: implicit conversion 'unwrap_t<int>' (aka 'int') -> 'bool' [readability-implicit-bool-conversion]
+PWGUD/Tasks/flowCumulantsUpc.cxx:851:37: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:860:34: warning: use designated initializer list to initialize 'AcceptedTracks' [modernize-use-designated-initializers]
+PWGUD/Tasks/flowCumulantsUpc.cxx:877:45: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:882:43: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:891:11: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+PWGUD/Tasks/flowCumulantsUpc.cxx:893:78: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:895:78: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:897:78: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:931:9: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+PWGUD/Tasks/flowCumulantsUpc.cxx:932:11: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+PWGUD/Tasks/flowCumulantsUpc.cxx:933:14: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+PWGUD/Tasks/flowCumulantsUpc.cxx:933:38: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+PWGUD/Tasks/flowCumulantsUpc.cxx:933:58: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:935:18: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+PWGUD/Tasks/flowCumulantsUpc.cxx:936:38: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:938:18: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+PWGUD/Tasks/flowCumulantsUpc.cxx:939:64: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:942:11: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+PWGUD/Tasks/flowCumulantsUpc.cxx:943:91: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:981:5: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
+PWGUD/Tasks/flowCumulantsUpc.cxx:984:43: warning: statement should be inside braces [readability-braces-around-statements]
+PWGUD/Tasks/flowCumulantsUpc.cxx:991:11: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
 ```
 
 #### `PWGUD/Tasks/flowLongRangeCorrUpc.cxx`
@@ -40798,7 +40648,6 @@ PWGUD/Tasks/upcMft.cxx:60:54: warning: initializer for member 'trackParams' is r
 PWGUD/Tasks/upcMft.cxx:64:8: warning: constructor does not initialize these fields: ccdb [cppcoreguidelines-pro-type-member-init]
 PWGUD/Tasks/upcMft.cxx:75:20: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 PWGUD/Tasks/upcMft.cxx:130:5: warning: use auto when initializing with a cast to avoid duplicating the type name [modernize-use-auto]
-PWGUD/Tasks/upcMft.cxx:130:39: warning: do not use static_cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-static-cast-downcast]
 PWGUD/Tasks/upcMft.cxx:132:23: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 PWGUD/Tasks/upcMft.cxx:228:72: warning: statement should be inside braces [readability-braces-around-statements]
 PWGUD/Tasks/upcMft.cxx:279:92: warning: statement should be inside braces [readability-braces-around-statements]
@@ -40879,6 +40728,7 @@ PWGUD/Tasks/upcPolarisationJpsiIncoh.cxx:285:37: warning: statement should be in
 #### `PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx`
 
 ```text
+PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx:52:1: error: included header TObject.h is not used directly [misc-include-cleaner,-warnings-as-errors]
 PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx:73:9: warning: function-like macro 'BITSET' used; consider a 'constexpr' template function [cppcoreguidelines-macro-usage]
 PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx:74:9: warning: function-like macro 'BITCHECK' used; consider a 'constexpr' template function [cppcoreguidelines-macro-usage]
 PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx:76:8: warning: constructor does not initialize these fields: pdgDB [cppcoreguidelines-pro-type-member-init]
@@ -42482,7 +42332,9 @@ Tools/PIDML/qaPid.cxx:442:69: warning: do not implicitly decay an array into a p
 Tools/PIDML/qaPid.cxx:451:69: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 Tools/PIDML/qaPid.cxx:538:13: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 Tools/PIDML/qaPid.cxx:539:13: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+Tools/PIDML/qaPid.cxx:544:40: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 Tools/PIDML/qaPid.cxx:544:40: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+Tools/PIDML/qaPid.cxx:544:52: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 Tools/PIDML/qaPid.cxx:544:52: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 Tools/PIDML/qaPid.cxx:549:48: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
 Tools/PIDML/qaPid.cxx:549:48: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
@@ -42534,7 +42386,7 @@ Tools/PIDML/simpleApplyPidOnnxInterface.cxx:53:56: warning: do not implicitly de
 ```text
 Tutorials/ML/applyMlSelection.cxx:47:18: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
 Tutorials/ML/applyMlSelection.cxx:57:56: warning: do not implicitly decay an array into a pointer; consider using gsl::array_view or an explicit cast instead [cppcoreguidelines-pro-bounds-array-to-pointer-decay]
-Tutorials/ML/applyMlSelection.cxx:74:31: warning: initializer for member 'outputMl' is redundant [readability-redundant-member-init]
+Tutorials/ML/applyMlSelection.cxx:73:31: warning: initializer for member 'outputMl' is redundant [readability-redundant-member-init]
 ```
 
 #### `Tutorials/OpenData/flowAnalysis.cxx`

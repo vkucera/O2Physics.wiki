@@ -8,36 +8,26 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `readability/casting` | 235 |
-| total                 | 235 |
+| `readability/casting` | 227 |
+| total                 | 227 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 1 | 0.0397 |
 | [`Common`](#common)                 | 11 | 0.256 |
 | [`DPG`](#dpg)                       | 6 | 0.179 |
 | [`EventFiltering`](#eventfiltering) | 7 | 0.408 |
-| [`PWGCF`](#pwgcf)                   | 29 | 0.119 |
-| [`PWGEM`](#pwgem)                   | 24 | 0.289 |
-| [`PWGJE`](#pwgje)                   | 15 | 0.177 |
+| [`PWGCF`](#pwgcf)                   | 29 | 0.117 |
+| [`PWGEM`](#pwgem)                   | 24 | 0.283 |
+| [`PWGJE`](#pwgje)                   | 15 | 0.176 |
 | [`PWGLF`](#pwglf)                   | 116 | 0.429 |
-| [`PWGMM`](#pwgmm)                   | 14 | 0.652 |
-| [`PWGUD`](#pwgud)                   | 7 | 0.134 |
+| [`PWGMM`](#pwgmm)                   | 14 | 0.642 |
 | [`Tools`](#tools)                   | 3 | 0.493 |
 | [`Tutorials`](#tutorials)           | 2 | 0.185 |
-| total                               | 235 | 0.216 |
+| total                               | 227 | 0.207 |
 
 ## Issues
-
-### ALICE3
-
-#### `ALICE3/Tasks/alice3-qa-multiplicity.cxx`
-
-```text
-ALICE3/Tasks/alice3-qa-multiplicity.cxx:44:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-```
 
 ### Common
 
@@ -440,25 +430,6 @@ PWGMM/Mult/Tasks/effpt-mft.cxx:115:  Using C-style cast.  Use static_cast<int>(.
 ```text
 PWGMM/Mult/Tasks/run2dndeta.cxx:203:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 PWGMM/Mult/Tasks/run2dndeta.cxx:238:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-```
-
-### PWGUD
-
-#### `PWGUD/TableProducer/DGBCCandProducer.cxx`
-
-```text
-PWGUD/TableProducer/DGBCCandProducer.cxx:134:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGUD/TableProducer/DGBCCandProducer.cxx:150:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-PWGUD/TableProducer/DGBCCandProducer.cxx:218:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-PWGUD/TableProducer/DGBCCandProducer.cxx:234:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx`
-
-```text
-PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx:541:  Using C-style cast.  Use reinterpret_cast<TObject*>(...) instead  [readability/casting] [4]
-PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx:544:  Using C-style cast.  Use reinterpret_cast<TObject*>(...) instead  [readability/casting] [4]
-PWGUD/Tasks/upcQuarkoniaCentralBarrel.cxx:547:  Using C-style cast.  Use reinterpret_cast<TObject*>(...) instead  [readability/casting] [4]
 ```
 
 ### Tools
