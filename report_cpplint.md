@@ -8,54 +8,21 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `readability/casting` | 227 |
-| total                 | 227 |
+| `readability/casting` | 189 |
+| total                 | 189 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`Common`](#common)                 | 11 | 0.256 |
-| [`DPG`](#dpg)                       | 6 | 0.179 |
-| [`EventFiltering`](#eventfiltering) | 7 | 0.408 |
-| [`PWGCF`](#pwgcf)                   | 29 | 0.117 |
-| [`PWGEM`](#pwgem)                   | 24 | 0.283 |
-| [`PWGJE`](#pwgje)                   | 15 | 0.176 |
-| [`PWGLF`](#pwglf)                   | 116 | 0.429 |
-| [`PWGMM`](#pwgmm)                   | 14 | 0.642 |
-| [`Tools`](#tools)                   | 3 | 0.493 |
-| [`Tutorials`](#tutorials)           | 2 | 0.185 |
-| total                               | 227 | 0.207 |
+| [`DPG`](#dpg)     | 6 | 0.179 |
+| [`PWGCF`](#pwgcf) | 29 | 0.115 |
+| [`PWGEM`](#pwgem) | 24 | 0.277 |
+| [`PWGLF`](#pwglf) | 116 | 0.428 |
+| [`PWGMM`](#pwgmm) | 14 | 0.639 |
+| total             | 189 | 0.171 |
 
 ## Issues
-
-### Common
-
-#### `Common/TableProducer/match-mft-ft0.cxx`
-
-```text
-Common/TableProducer/match-mft-ft0.cxx:150:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Common/TableProducer/match-mft-ft0.cxx:151:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Common/TableProducer/match-mft-ft0.cxx:166:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Common/TableProducer/match-mft-ft0.cxx:170:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Common/TableProducer/match-mft-ft0.cxx:181:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Common/TableProducer/match-mft-ft0.cxx:186:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Common/TableProducer/match-mft-ft0.cxx:195:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Common/TableProducer/match-mft-ft0.cxx:199:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Common/TableProducer/match-mft-ft0.cxx:206:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-```
-
-#### `Common/Tasks/checkDataModelMC.cxx`
-
-```text
-Common/Tasks/checkDataModelMC.cxx:60:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-```
-
-#### `Common/Tasks/multiplicityQa.cxx`
-
-```text
-Common/Tasks/multiplicityQa.cxx:350:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-```
 
 ### DPG
 
@@ -83,25 +50,6 @@ DPG/Tasks/Monitor/MC/taskMcSimpleQC.cxx:82:  Using deprecated casting style.  Us
 
 ```text
 DPG/Tasks/TPC/tpcTreeCreatorLight.cxx:90:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-```
-
-### EventFiltering
-
-#### `EventFiltering/PWGUD/diffractionBCFilter.cxx`
-
-```text
-EventFiltering/PWGUD/diffractionBCFilter.cxx:115:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-EventFiltering/PWGUD/diffractionBCFilter.cxx:119:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-EventFiltering/PWGUD/diffractionBCFilter.cxx:131:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-EventFiltering/PWGUD/diffractionBCFilter.cxx:198:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-EventFiltering/PWGUD/diffractionBCFilter.cxx:203:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-EventFiltering/PWGUD/diffractionBCFilter.cxx:215:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `EventFiltering/PWGUD/diffractionFilter.cxx`
-
-```text
-EventFiltering/PWGUD/diffractionFilter.cxx:92:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
 ```
 
 ### PWGCF
@@ -199,28 +147,6 @@ PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1736:  Using deprecated casting style.  
 PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1791:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1804:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1812:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-```
-
-### PWGJE
-
-#### `PWGJE/Tasks/jetOutlierQA.cxx`
-
-```text
-PWGJE/Tasks/jetOutlierQA.cxx:361:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:364:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:610:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:611:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:661:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:662:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:663:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:664:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:665:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:668:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:674:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:686:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:702:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:714:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGJE/Tasks/jetOutlierQA.cxx:715:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 ```
 
 ### PWGLF
@@ -430,33 +356,4 @@ PWGMM/Mult/Tasks/effpt-mft.cxx:115:  Using C-style cast.  Use static_cast<int>(.
 ```text
 PWGMM/Mult/Tasks/run2dndeta.cxx:203:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 PWGMM/Mult/Tasks/run2dndeta.cxx:238:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-```
-
-### Tools
-
-#### `Tools/KFparticle/qaKFEventTrack.cxx`
-
-```text
-Tools/KFparticle/qaKFEventTrack.cxx:250:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Tools/KFparticle/qaKFEventTrack.cxx:632:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-```
-
-#### `Tools/KFparticle/qaKFParticleLc.cxx`
-
-```text
-Tools/KFparticle/qaKFParticleLc.cxx:419:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-```
-
-### Tutorials
-
-#### `Tutorials/OpenData/flowAnalysis.cxx`
-
-```text
-Tutorials/OpenData/flowAnalysis.cxx:90:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-```
-
-#### `Tutorials/src/extendedTables.cxx`
-
-```text
-Tutorials/src/extendedTables.cxx:124:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 ```
