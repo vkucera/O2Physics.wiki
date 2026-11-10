@@ -8,66 +8,23 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `readability/casting` | 189 |
-| total                 | 189 |
+| `readability/casting` | 173 |
+| `runtime/int`         | 1 |
+| total                 | 174 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`DPG`](#dpg)     | 6 | 0.179 |
-| [`PWGCF`](#pwgcf) | 29 | 0.115 |
-| [`PWGEM`](#pwgem) | 24 | 0.277 |
-| [`PWGLF`](#pwglf) | 116 | 0.428 |
-| [`PWGMM`](#pwgmm) | 14 | 0.639 |
-| total             | 189 | 0.171 |
+| [`PWGCF`](#pwgcf) | 19 | 0.0733 |
+| [`PWGEM`](#pwgem) | 24 | 0.262 |
+| [`PWGLF`](#pwglf) | 117 | 0.428 |
+| [`PWGMM`](#pwgmm) | 14 | 0.636 |
+| total             | 174 | 0.155 |
 
 ## Issues
 
-### DPG
-
-#### `DPG/Tasks/AOTTrack/qaEventTrackLite.cxx`
-
-```text
-DPG/Tasks/AOTTrack/qaEventTrackLite.cxx:339:  Using C-style cast.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
-DPG/Tasks/AOTTrack/qaEventTrackLite.cxx:340:  Using C-style cast.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
-```
-
-#### `DPG/Tasks/AOTTrack/qaTrackSplitting.cxx`
-
-```text
-DPG/Tasks/AOTTrack/qaTrackSplitting.cxx:102:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `DPG/Tasks/Monitor/MC/taskMcSimpleQC.cxx`
-
-```text
-DPG/Tasks/Monitor/MC/taskMcSimpleQC.cxx:59:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-DPG/Tasks/Monitor/MC/taskMcSimpleQC.cxx:82:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-```
-
-#### `DPG/Tasks/TPC/tpcTreeCreatorLight.cxx`
-
-```text
-DPG/Tasks/TPC/tpcTreeCreatorLight.cxx:90:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-```
-
 ### PWGCF
-
-#### `PWGCF/Core/CorrelationContainer.cxx`
-
-```text
-PWGCF/Core/CorrelationContainer.cxx:426:  Using C-style cast.  Use reinterpret_cast<TH2*>(...) instead  [readability/casting] [4]
-PWGCF/Core/CorrelationContainer.cxx:731:  Using C-style cast.  Use reinterpret_cast<TH2*>(...) instead  [readability/casting] [4]
-PWGCF/Core/CorrelationContainer.cxx:839:  Using C-style cast.  Use reinterpret_cast<THnBase*>(...) instead  [readability/casting] [4]
-PWGCF/Core/CorrelationContainer.cxx:1013:  Using C-style cast.  Use reinterpret_cast<TH2*>(...) instead  [readability/casting] [4]
-PWGCF/Core/CorrelationContainer.cxx:1023:  Using C-style cast.  Use reinterpret_cast<TH2*>(...) instead  [readability/casting] [4]
-PWGCF/Core/CorrelationContainer.cxx:1173:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-PWGCF/Core/CorrelationContainer.cxx:1174:  Using C-style cast.  Use reinterpret_cast<TH3D*>(...) instead  [readability/casting] [4]
-PWGCF/Core/CorrelationContainer.cxx:1179:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-PWGCF/Core/CorrelationContainer.cxx:1180:  Using C-style cast.  Use reinterpret_cast<TH3D*>(...) instead  [readability/casting] [4]
-PWGCF/Core/CorrelationContainer.cxx:1433:  Using C-style cast.  Use reinterpret_cast<THnBase*>(...) instead  [readability/casting] [4]
-```
 
 #### `PWGCF/MultiparticleCorrelations/Tasks/multiparticle-correlations-ar.cxx`
 
@@ -245,6 +202,12 @@ PWGLF/Tasks/Resonances/f1protoncorrelation.cxx:393:  Using C-style cast.  Use st
 PWGLF/Tasks/Resonances/f1protoncorrelation.cxx:395:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 PWGLF/Tasks/Resonances/f1protoncorrelation.cxx:991:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
 PWGLF/Tasks/Resonances/f1protoncorrelation.cxx:1137:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+```
+
+#### `PWGLF/Tasks/Strangeness/derivedcascadeanalysis.cxx`
+
+```text
+PWGLF/Tasks/Strangeness/derivedcascadeanalysis.cxx:584:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
 #### `PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx`
