@@ -43,7 +43,7 @@
   - **O2Physics is a project of the ALICE collaboration, not a collection of personal analysis tasks, macros, and scripts.**
     - **We share the code.**
       - We benefit from each other's code. Make it easy for others to use it and to contribute to it.
-        - Write code that could be used by others if you died tomorrow. ;-)
+        - Write code that could be used by others if you disappeared tonight. ;-)
       - There is no such thing as private or personal code in O2Physics. It's all collaboration code which can be used and modified by any collaboration member. So code quality, readability, and maintainability all matter.
     - **We share the resources.**
       - If a PR with a problem is merged, it will eventually have to be fixed later. Until then, it has wasted the compilation resources (in CI build checks) and the Grid resources (in trains) at the expense of everybody else. Don't ignore problems reported by the CI checks.
