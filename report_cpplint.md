@@ -8,19 +8,18 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `readability/casting` | 173 |
+| `readability/casting` | 132 |
 | `runtime/int`         | 1 |
-| total                 | 174 |
+| total                 | 133 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`PWGCF`](#pwgcf) | 19 | 0.0733 |
-| [`PWGEM`](#pwgem) | 24 | 0.262 |
-| [`PWGLF`](#pwglf) | 117 | 0.428 |
+| [`PWGCF`](#pwgcf) | 2 | 0.0076 |
+| [`PWGLF`](#pwglf) | 117 | 0.423 |
 | [`PWGMM`](#pwgmm) | 14 | 0.636 |
-| total             | 174 | 0.155 |
+| total             | 133 | 0.117 |
 
 ## Issues
 
@@ -32,78 +31,10 @@ To access the full raw file, add `.md` in the URL.
 PWGCF/MultiparticleCorrelations/Tasks/multiparticle-correlations-ar.cxx:1307:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
 ```
 
-#### `PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx`
-
-```text
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:121:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:255:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:391:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:535:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:683:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.cxx:685:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-```
-
 #### `PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h`
 
 ```text
 PWGCF/TwoParticleCorrelations/Core/SkimmingConfigurableCuts.h:80:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-```
-
-#### `PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx`
-
-```text
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:235:  Using C-style cast.  Use reinterpret_cast<SpecialCutBrick*>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:361:  Using C-style cast.  Use reinterpret_cast<TrackSelectionBrick*>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:366:  Using C-style cast.  Use reinterpret_cast<TrackSelectionBrick*>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:371:  Using C-style cast.  Use reinterpret_cast<TrackSelectionBrick*>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:376:  Using C-style cast.  Use reinterpret_cast<TrackSelectionBrick*>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:381:  Using C-style cast.  Use reinterpret_cast<TrackSelectionBrick*>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:386:  Using C-style cast.  Use reinterpret_cast<TrackSelectionBrick*>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:391:  Using C-style cast.  Use reinterpret_cast<TrackSelectionBrick*>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:396:  Using C-style cast.  Use reinterpret_cast<TrackSelectionBrick*>(...) instead  [readability/casting] [4]
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.cxx:445:  Using C-style cast.  Use reinterpret_cast<TrackSelectionBrick*>(...) instead  [readability/casting] [4]
-```
-
-#### `PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.h`
-
-```text
-PWGCF/TwoParticleCorrelations/Core/TrackSelectionFilterAndAnalysis.h:170:  Using C-style cast.  Use reinterpret_cast<TrackSelectionBrick*>(...) instead  [readability/casting] [4]
-```
-
-### PWGEM
-
-#### `PWGEM/Dilepton/Tasks/MCtemplates.cxx`
-
-```text
-PWGEM/Dilepton/Tasks/MCtemplates.cxx:304:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/MCtemplates.cxx:326:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/MCtemplates.cxx:331:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/MCtemplates.cxx:338:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/MCtemplates.cxx:534:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/MCtemplates.cxx:547:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/MCtemplates.cxx:552:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/MCtemplates.cxx:566:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/MCtemplates.cxx:574:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/MCtemplates.cxx:581:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx`
-
-```text
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:272:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:385:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:718:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:926:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:945:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:952:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:960:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1145:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1162:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1202:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1736:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1791:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1804:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-PWGEM/Dilepton/Tasks/emEfficiencyEE.cxx:1812:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 ```
 
 ### PWGLF
