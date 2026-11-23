@@ -20,15 +20,15 @@ To access the full raw file, add `.md` in the URL.
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`ALICE3`](#alice3)                 | 4 | 0.155 |
-| [`Common`](#common)                 | 3 | 0.0694 |
-| [`DPG`](#dpg)                       | 1 | 0.0286 |
+| [`Common`](#common)                 | 3 | 0.0693 |
+| [`DPG`](#dpg)                       | 1 | 0.0285 |
 | [`EventFiltering`](#eventfiltering) | 11 | 0.642 |
-| [`PWGEM`](#pwgem)                   | 5 | 0.0543 |
-| [`PWGHF`](#pwghf)                   | 1 | 0.00764 |
-| [`PWGJE`](#pwgje)                   | 7 | 0.0785 |
-| [`PWGLF`](#pwglf)                   | 9 | 0.0325 |
+| [`PWGEM`](#pwgem)                   | 5 | 0.0548 |
+| [`PWGHF`](#pwghf)                   | 1 | 0.00755 |
+| [`PWGJE`](#pwgje)                   | 7 | 0.077 |
+| [`PWGLF`](#pwglf)                   | 9 | 0.0321 |
 | [`PWGMM`](#pwgmm)                   | 12 | 0.545 |
-| total                               | 53 | 0.0466 |
+| total                               | 53 | 0.0463 |
 
 ## Issues
 
@@ -191,7 +191,7 @@ PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:17: Incomplete absolute path EMPhotonEve
 #### `PWGHF/TableProducer/candidateCreatorXic0Omegac0Qa.cxx`
 
 ```text
-PWGHF/TableProducer/candidateCreatorXic0Omegac0Qa.cxx:30: Wrong include format for external header PWGLF/Utils/strangenessBuilderHelper.h" // - [wrong-format-external]
+PWGHF/TableProducer/candidateCreatorXic0Omegac0Qa.cxx:31: Wrong include format for external header PWGLF/Utils/strangenessBuilderHelper.h" // - [wrong-format-external]
 ```
 
 ### PWGJE
