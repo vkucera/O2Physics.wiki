@@ -10,25 +10,25 @@ To access the full raw file, add `.md` in the URL.
 |---|---|
 | `ambiguous`                | 1 |
 | `explicit-relative-path`   | 11 |
-| `incomplete-absolute-path` | 32 |
+| `incomplete-absolute-path` | 33 |
 | `incomplete-relative-path` | 1 |
 | `wrong-format-external`    | 8 |
-| total                      | 53 |
+| total                      | 54 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`ALICE3`](#alice3)                 | 4 | 0.155 |
-| [`Common`](#common)                 | 3 | 0.0693 |
+| [`ALICE3`](#alice3)                 | 4 | 0.149 |
+| [`Common`](#common)                 | 3 | 0.0692 |
 | [`DPG`](#dpg)                       | 1 | 0.0285 |
 | [`EventFiltering`](#eventfiltering) | 11 | 0.642 |
 | [`PWGEM`](#pwgem)                   | 5 | 0.0548 |
-| [`PWGHF`](#pwghf)                   | 1 | 0.00755 |
-| [`PWGJE`](#pwgje)                   | 7 | 0.077 |
-| [`PWGLF`](#pwglf)                   | 9 | 0.0321 |
-| [`PWGMM`](#pwgmm)                   | 12 | 0.545 |
-| total                               | 53 | 0.0463 |
+| [`PWGHF`](#pwghf)                   | 1 | 0.00752 |
+| [`PWGJE`](#pwgje)                   | 8 | 0.0866 |
+| [`PWGLF`](#pwglf)                   | 9 | 0.032 |
+| [`PWGMM`](#pwgmm)                   | 12 | 0.54 |
+| total                               | 54 | 0.0469 |
 
 ## Issues
 
@@ -224,6 +224,12 @@ PWGJE/Tasks/jetFragmentation.cxx:17: Incomplete absolute path JetDerivedDataUtil
 
 ```text
 PWGJE/Tasks/jetPlanarFlow.cxx:18: Incomplete absolute path JetDerivedDataUtilities.h to PWGJE/Core/JetDerivedDataUtilities.h [incomplete-absolute-path]
+```
+
+#### `PWGJE/Tasks/neutralMesonInFullJets.cxx`
+
+```text
+PWGJE/Tasks/neutralMesonInFullJets.cxx:18: Incomplete absolute path TriggerAliases.h to Common/CCDB/TriggerAliases.h [incomplete-absolute-path]
 ```
 
 #### `PWGJE/Tasks/v0JetSpectra.cxx`
