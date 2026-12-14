@@ -21,14 +21,14 @@ To access the full raw file, add `.md` in the URL.
 |---|---|---|
 | [`ALICE3`](#alice3)                 | 4 | 0.148 |
 | [`Common`](#common)                 | 3 | 0.0692 |
-| [`DPG`](#dpg)                       | 1 | 0.0284 |
+| [`DPG`](#dpg)                       | 1 | 0.0283 |
 | [`EventFiltering`](#eventfiltering) | 11 | 0.642 |
-| [`PWGEM`](#pwgem)                   | 5 | 0.054 |
-| [`PWGHF`](#pwghf)                   | 1 | 0.00748 |
-| [`PWGJE`](#pwgje)                   | 7 | 0.0741 |
-| [`PWGLF`](#pwglf)                   | 9 | 0.0316 |
+| [`PWGEM`](#pwgem)                   | 5 | 0.0538 |
+| [`PWGHF`](#pwghf)                   | 1 | 0.00743 |
+| [`PWGJE`](#pwgje)                   | 7 | 0.0706 |
+| [`PWGLF`](#pwglf)                   | 9 | 0.0315 |
 | [`PWGMM`](#pwgmm)                   | 12 | 0.538 |
-| total                               | 53 | 0.0454 |
+| total                               | 53 | 0.0448 |
 
 ## Issues
 
@@ -191,7 +191,7 @@ PWGEM/PhotonMeson/Tasks/TagAndProbe.cxx:17: Incomplete absolute path EMPhotonEve
 #### `PWGHF/TableProducer/candidateCreatorXic0Omegac0Qa.cxx`
 
 ```text
-PWGHF/TableProducer/candidateCreatorXic0Omegac0Qa.cxx:31: Wrong include format for external header PWGLF/Utils/strangenessBuilderHelper.h" // - [wrong-format-external]
+PWGHF/TableProducer/candidateCreatorXic0Omegac0Qa.cxx:32: Wrong include format for external header PWGLF/Utils/strangenessBuilderHelper.h" // - [wrong-format-external]
 ```
 
 ### PWGJE
