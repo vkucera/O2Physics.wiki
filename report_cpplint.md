@@ -15,8 +15,8 @@ To access the full raw file, add `.md` in the URL.
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`PWGLF`](#pwglf) | 1 | 0.0035 |
-| total             | 1 | 0.000846 |
+| [`PWGLF`](#pwglf) | 1 | 0.00344 |
+| total             | 1 | 0.000835 |
 
 ## Issues
 

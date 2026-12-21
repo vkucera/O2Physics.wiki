@@ -21,14 +21,14 @@ To access the full raw file, add `.md` in the URL.
 |---|---|---|
 | [`ALICE3`](#alice3)                 | 4 | 0.148 |
 | [`Common`](#common)                 | 3 | 0.0692 |
-| [`DPG`](#dpg)                       | 1 | 0.0283 |
-| [`EventFiltering`](#eventfiltering) | 11 | 0.642 |
-| [`PWGEM`](#pwgem)                   | 5 | 0.0538 |
-| [`PWGHF`](#pwghf)                   | 1 | 0.00743 |
-| [`PWGJE`](#pwgje)                   | 7 | 0.0706 |
-| [`PWGLF`](#pwglf)                   | 9 | 0.0315 |
+| [`DPG`](#dpg)                       | 1 | 0.0281 |
+| [`EventFiltering`](#eventfiltering) | 11 | 0.637 |
+| [`PWGEM`](#pwgem)                   | 5 | 0.0532 |
+| [`PWGHF`](#pwghf)                   | 1 | 0.00739 |
+| [`PWGJE`](#pwgje)                   | 7 | 0.0698 |
+| [`PWGLF`](#pwglf)                   | 9 | 0.031 |
 | [`PWGMM`](#pwgmm)                   | 12 | 0.538 |
-| total                               | 53 | 0.0448 |
+| total                               | 53 | 0.0443 |
 
 ## Issues
 
@@ -243,7 +243,7 @@ PWGJE/Tasks/v0QA.cxx:17: Incomplete absolute path JetDerivedDataUtilities.h to P
 #### `PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx`
 
 ```text
-PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx:609: Wrong include format for external header PWGLF/Utils/EventSelectionFlagsMapping.def [wrong-format-external]
+PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx:636: Wrong include format for external header PWGLF/Utils/EventSelectionFlagsMapping.def [wrong-format-external]
 ```
 
 #### `PWGLF/TableProducer/Strangeness/lambdaJetPolarizationIons.cxx`
